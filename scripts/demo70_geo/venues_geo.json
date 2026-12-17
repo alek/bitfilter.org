@@ -1,0 +1,2160 @@
+[
+ {
+  "name": "Public Records",
+  "lon": -73.9863886,
+  "lat": 40.6821674,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "query": "233 Butler St. Gowanus, Brooklyn, New York",
+  "osm": "233, Butler Street, Gowanus, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Nowadays",
+  "lon": -73.9015127,
+  "lat": 40.6924461,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "56-06 Cooper Ave., Queens, New York",
+  "osm": "56-06, Cooper Avenue, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Roulette",
+  "lon": -73.9807166,
+  "lat": 40.6855576,
+  "nta": "Downtown Brooklyn-DUMBO-Boerum Hill",
+  "boro": "Brooklyn",
+  "query": "509 Atlantic Ave., Brooklyn, New York",
+  "osm": "Roulette, 509, Atlantic Avenue, Boerum Hill, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Union Pool",
+  "lon": -73.9516171,
+  "lat": 40.7150021,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "484 Union Ave., Brooklyn, New York",
+  "osm": "Union Pool, 484, Union Avenue, Williamsburg, Brooklyn, Kings County, New York, 11211, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Light & Sound Design Studios",
+  "lon": -73.94906387560087,
+  "lat": 40.734549353086166,
+  "nta": "Greenpoint",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Good Room",
+  "lon": -73.9528103,
+  "lat": 40.7269085,
+  "nta": "Greenpoint",
+  "boro": "Brooklyn",
+  "query": "98 Meserole Ave., Brooklyn, New York",
+  "osm": "Good Room, 98, Meserole Avenue, Greenpoint, Brooklyn, Kings County, New York, 11222, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Nublu",
+  "lon": -73.9780204,
+  "lat": 40.7256507,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "151 Ave. C, Manhattan, New York",
+  "osm": "151, Avenue C, Alphabet City, Manhattan Community Board 3, Manhattan, New York County, New York, 10009, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Bossa Nova Civic Club",
+  "lon": -73.9279584,
+  "lat": 40.6979767,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "1271 Myrtle Ave. Bushwick, Brooklyn, New York",
+  "osm": "1271, Myrtle Avenue, Bushwick, Brooklyn, Kings County, New York, 11221, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Sisters",
+  "lon": -73.9652113,
+  "lat": 40.6828902,
+  "nta": "Clinton Hill",
+  "boro": "Brooklyn",
+  "query": "900 Fulton St., Brooklyn, New York",
+  "osm": "900, Fulton Street, Brooklyn, Kings County, New York, 11238, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Le Poisson Rouge",
+  "lon": -73.9998816,
+  "lat": 40.7284254,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "158 Bleecker St., Manhattan, New York",
+  "osm": "Le Poisson Rouge, 158, Bleecker Street, NoHo, Manhattan Community Board 2, Manhattan, New York County, New York, 10012, ",
+  "status": "ok"
+ },
+ {
+  "name": "Bar Lun\u00c0tico",
+  "lon": -73.9346786,
+  "lat": 40.6833788,
+  "nta": "Bedford-Stuyvesant (East)",
+  "boro": "Brooklyn",
+  "query": "486 Halsey St., Brooklyn, New York",
+  "osm": "486, Halsey Street, Brooklyn, Kings County, New York, 11233, United States",
+  "status": "ok"
+ },
+ {
+  "name": "The Stone",
+  "lon": -73.9964883,
+  "lat": 40.7365695,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "55 West 13th Street, Manhattan, New York",
+  "osm": "The New School Arnold Hall, 55, West 13th Street, Greenwich Village, Manhattan Community Board 2, Manhattan, New York Co",
+  "status": "ok"
+ },
+ {
+  "name": "CloseUp",
+  "lon": -73.9886623,
+  "lat": 40.7207994,
+  "nta": "Lower East Side",
+  "boro": "Manhattan",
+  "query": "154 Orchard Street, Manhattan, New York",
+  "osm": "154, Orchard Street, Lower East Side, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, United S",
+  "status": "ok"
+ },
+ {
+  "name": "Barb\u00e8s",
+  "lon": -73.9838847,
+  "lat": 40.6677432,
+  "nta": "Park Slope",
+  "boro": "Brooklyn",
+  "query": "376 9th St. Park Slope, Brooklyn, New York",
+  "osm": "376, 9th Street, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Mama Tried",
+  "lon": -74.0007768,
+  "lat": 40.6605109,
+  "nta": "Sunset Park (West)",
+  "boro": "Brooklyn",
+  "query": "Mama Tried, Brooklyn, New York",
+  "osm": "Mama Tried, 787, 3rd Avenue, Sunset Park, Brooklyn, Kings County, New York, 11232, United States",
+  "status": "ok"
+ },
+ {
+  "name": "TV Eye",
+  "lon": -73.9052427,
+  "lat": 40.6978683,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "TV Eye, Queens, New York",
+  "osm": "TV Eye NYC, 16-47, Weirfield Street, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "The Sultan Room",
+  "lon": -73.9223382,
+  "lat": 40.7055479,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "234 Starr St., Brooklyn, New York",
+  "osm": "234, Starr Street, Ridgewood, Bushwick, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "H0L0",
+  "lon": -73.9021778,
+  "lat": 40.6942754,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "H0L0, Queens, New York",
+  "osm": "H0L0, 1090, Wyckoff Avenue, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Knockdown Center",
+  "lon": -73.9136706,
+  "lat": 40.7152788,
+  "nta": "Maspeth",
+  "boro": "Queens",
+  "query": "Knockdown Center, Queens, New York",
+  "osm": "Knockdown center, 52-19, Flushing Avenue, Queens, Queens County, New York, 11378, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Elsewhere",
+  "lon": -73.9232355,
+  "lat": 40.7094772,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Elsewhere, Brooklyn, New York",
+  "osm": "Elsewhere, 599, Johnson Avenue, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Jupiter Disco",
+  "lon": -73.9235226,
+  "lat": 40.7081305,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "1237 Flushing Ave., Brooklyn, New York",
+  "osm": "1237, Flushing Avenue, Bushwick, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "360 Record Shop",
+  "lon": -74.0127327,
+  "lat": 40.6777233,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "query": "360 Van Brunt Street, Brooklyn, New York",
+  "osm": "360, Van Brunt Street, Red Hook, Brooklyn, Kings County, New York, 11231, United States",
+  "status": "ok"
+ },
+ {
+  "name": "The Jazz Gallery",
+  "lon": -73.988682,
+  "lat": 40.7445908,
+  "nta": "Midtown South-Flatiron-Union Square",
+  "boro": "Manhattan",
+  "query": "1158 Broadway, Manhattan, New York",
+  "osm": "Cha Cha Matcha, 1158, Broadway, NoMad, Manhattan Community Board 5, Manhattan, New York County, New York, 10001, United ",
+  "status": "ok"
+ },
+ {
+  "name": "Blue Note",
+  "lon": -74.0007251,
+  "lat": 40.7308315,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "131 West 3rd Street, Manhattan, New York",
+  "osm": "Blue Note Jazz Club, 131, West 3rd Street, University Village, Manhattan Community Board 2, Manhattan, New York County, ",
+  "status": "ok"
+ },
+ {
+  "name": "Baby's All Right",
+  "lon": -73.9634234,
+  "lat": 40.7099599,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Baby's All Right, Brooklyn, New York",
+  "osm": "Baby's All Right, 146, Broadway, Williamsburg, Brooklyn, Kings County, New York, 11211, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Pioneer Works",
+  "lon": -74.011894,
+  "lat": 40.679378,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "query": "159 Pioneer St., Brooklyn, New York",
+  "osm": "159, Pioneer Street, Red Hook, Brooklyn, Kings County, New York, 11231, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Signal",
+  "lon": -73.9335081,
+  "lat": 40.7101272,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Signal, Brooklyn, New York",
+  "osm": "Signal, 175, Morgan Avenue, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Friends & Lovers",
+  "lon": -73.9585722,
+  "lat": 40.6785668,
+  "nta": "Crown Heights (North)",
+  "boro": "Brooklyn",
+  "query": "Friends & Lovers, Brooklyn, New York",
+  "osm": "Friends and Lovers, 641, Classon Avenue, Brooklyn, Kings County, New York, 11238, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Brooklyn Bowl",
+  "lon": -73.9575486,
+  "lat": 40.7220528,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "61 Wythe Ave., Brooklyn, New York",
+  "osm": "Brooklyn Bowl, 61, Wythe Avenue, Williamsburg, Brooklyn, Kings County, New York, 11249, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Lowlands",
+  "lon": -73.993285,
+  "lat": 40.6685272,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "query": "Lowlands, Brooklyn, New York",
+  "osm": "Lowlands Bar, 543, 3rd Avenue, Brooklyn, Kings County, New York, 11215, United States",
+  "status": "ok"
+ },
+ {
+  "name": "The Owl",
+  "lon": -73.9532124,
+  "lat": 40.6601187,
+  "nta": "Prospect Lefferts Gardens-Wingate",
+  "boro": "Brooklyn",
+  "query": "497 Rogers Avenue, Brooklyn, New York",
+  "osm": "497, Rogers Avenue, Flatbush, Brooklyn, Kings County, New York, 11225, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Trans-Pecos",
+  "lon": -73.9062316,
+  "lat": 40.6970432,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "9-15 Wyckoff Ave, Queens, New York",
+  "osm": "9-15, Wyckoff Avenue, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Earthly Delights",
+  "lon": -73.90415637097627,
+  "lat": 40.70470403810014,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "status": "approx"
+ },
+ {
+  "name": "National Sawdust",
+  "lon": -73.9612182,
+  "lat": 40.7189566,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "80 North 6th St, Brooklyn, New York",
+  "osm": "Nem\u2019s Japandi Bistro, 80, North 6th Street, Williamsburg, Brooklyn, Kings County, New York, 11211, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Gabriela",
+  "lon": -73.9582538,
+  "lat": 40.7217038,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Gabriela, Brooklyn, New York",
+  "osm": "Gabriela, 90, Wythe Avenue, Williamsburg, Brooklyn, Kings County, New York, 11249, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Lena Horne Bandshell",
+  "lon": -73.97190867854357,
+  "lat": 40.66097900334626,
+  "nta": "Prospect Park",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Property Is Theft",
+  "lon": -73.9518978,
+  "lat": 40.7072569,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "411 South 5th St., Brooklyn, New York",
+  "osm": "411, South 5th Street, Williamsburg, Brooklyn, Kings County, New York, 11211, United States",
+  "status": "ok"
+ },
+ {
+  "name": "David Rubenstein Atrium",
+  "lon": -73.982845,
+  "lat": 40.7711324,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "query": "61 W. 62nd St, Manhattan, New York",
+  "osm": "The Harmony, 61, West 62nd Street, Lincoln Square, Manhattan Community Board 7, Manhattan, New York County, New York, 10",
+  "status": "ok"
+ },
+ {
+  "name": "Bowery Ballroom",
+  "lon": -73.993334,
+  "lat": 40.7204449,
+  "nta": "Lower East Side",
+  "boro": "Manhattan",
+  "query": "Bowery Ballroom, Manhattan, New York",
+  "osm": "Bowery Ballroom, 6, Delancey Street, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, United St",
+  "status": "ok"
+ },
+ {
+  "name": "Black Flamingo",
+  "lon": -73.9541345,
+  "lat": 40.7105116,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "168 Borinquen Pl. Williamsburg, Brooklyn, New York",
+  "osm": "The black flamingo, 168, Borinquen Place, Williamsburg, Brooklyn, Kings County, New York, 11221, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Caf\u00e9 Erzulie",
+  "lon": -73.9372058,
+  "lat": 40.6978455,
+  "nta": "Bedford-Stuyvesant (East)",
+  "boro": "Brooklyn",
+  "query": "894 Broadway, Brooklyn, New York",
+  "osm": "894, Broadway, Brooklyn, Kings County, New York, 11206, United States",
+  "status": "ok"
+ },
+ {
+  "name": "iBeam",
+  "lon": -73.9910311,
+  "lat": 40.6730245,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "query": "iBeam, Brooklyn, New York",
+  "osm": "Ibeam Brooklyn, 168, 7th Street, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Joe's Pub",
+  "lon": -73.9917737,
+  "lat": 40.7290966,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "Joe's Pub, Manhattan, New York",
+  "osm": "Joe\u2019s Pub, Lafayette Street, NoHo, Manhattan Community Board 2, Manhattan, New York County, New York, 10003, United Stat",
+  "status": "ok"
+ },
+ {
+  "name": "SummerStage",
+  "lon": -73.96590836978787,
+  "lat": 40.78247000705674,
+  "nta": "Central Park",
+  "boro": "Manhattan",
+  "status": "approx"
+ },
+ {
+  "name": "Xanadu",
+  "lon": -73.9214321,
+  "lat": 40.7064509,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "Xanadu, Brooklyn, New York",
+  "osm": "Xanadu Roller Arts, 262, Starr Street, Ridgewood, Bushwick, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Nightclub 101",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Cassette",
+  "lon": -73.9011814,
+  "lat": 40.702567,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "Cassette, Queens, New York",
+  "osm": "Cassette, 68-38, Forest Avenue, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Paragon",
+  "lon": -73.9340906,
+  "lat": 40.6960747,
+  "nta": "Bedford-Stuyvesant (East)",
+  "boro": "Brooklyn",
+  "query": "990 Broadway, Brooklyn, New York",
+  "osm": "990, Broadway, Brooklyn, Kings County, New York, 11221, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Artists Space",
+  "lon": -74.0028789,
+  "lat": 40.7173293,
+  "nta": "Tribeca-Civic Center",
+  "boro": "Manhattan",
+  "query": "11 Cortlandt Alley, Manhattan, New York",
+  "osm": "11, Cortlandt Alley, Civic Center, Manhattan Community Board 1, Manhattan, New York County, New York, 10013, United Stat",
+  "status": "ok"
+ },
+ {
+  "name": "Village Vanguard",
+  "lon": -74.0016392,
+  "lat": 40.7360198,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "Village Vanguard, Manhattan, New York",
+  "osm": "Village Vanguard, 178, 7th Avenue South, West Village, Manhattan Community Board 2, Manhattan, New York County, New York",
+  "status": "ok"
+ },
+ {
+  "name": "Performance Space New York",
+  "lon": -73.9843931,
+  "lat": 40.7281228,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Performance Space New York, Manhattan, New York",
+  "osm": "Performance Space 122, 150, 1st Avenue, East Village, Manhattan Community Board 3, Manhattan, New York County, New York,",
+  "status": "ok"
+ },
+ {
+  "name": "Musicland",
+  "lon": -73.92677364475884,
+  "lat": 40.7006309832416,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Pianos",
+  "lon": -73.9876202,
+  "lat": 40.7210032,
+  "nta": "Lower East Side",
+  "boro": "Manhattan",
+  "query": "158 Ludlow Street, Manhattan, New York",
+  "osm": "158, Ludlow Street, Lower East Side, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, United St",
+  "status": "ok"
+ },
+ {
+  "name": "House of Yes",
+  "lon": -73.9235822,
+  "lat": 40.7067833,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "2 Wyckoff Ave., Brooklyn, New York",
+  "osm": "House of Yes, 2, Wyckoff Avenue, Bushwick, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Mood Ring",
+  "lon": -73.9269769,
+  "lat": 40.6977941,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "1260 Myrtle Ave. Bushwick, Brooklyn, New York",
+  "osm": "Mood Ring, 1260, Myrtle Avenue, Bushwick, Brooklyn, Kings County, New York, 11221, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Cosmic Arts",
+  "lon": -73.92677364475884,
+  "lat": 40.7006309832416,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Sony Hall",
+  "lon": -73.9870077,
+  "lat": 40.7596487,
+  "nta": "Midtown-Times Square",
+  "boro": "Manhattan",
+  "query": "235 West 46th Street, Manhattan, New York",
+  "osm": "Paramount Hotel, 235, West 46th Street, Times Square, Manhattan Community Board 5, Manhattan, New York County, New York,",
+  "status": "ok"
+ },
+ {
+  "name": "ISSUE Project Room",
+  "lon": -73.9897754,
+  "lat": 40.6907684,
+  "nta": "Brooklyn Heights",
+  "boro": "Brooklyn",
+  "query": "22 Boerum Place, Brooklyn, New York",
+  "osm": "22, Boerum Place, Downtown Brooklyn, Brooklyn, Kings County, New York, 11201, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Herbert Von King Park",
+  "lon": -73.9466422,
+  "lat": 40.6897815,
+  "nta": "Bedford-Stuyvesant (West)",
+  "boro": "Brooklyn",
+  "query": "Herbert Von King Park, Brooklyn, New York",
+  "osm": "Herbert Von King Park, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Music Hall of Williamsburg",
+  "lon": -73.9617836,
+  "lat": 40.7191523,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Music Hall of Williamsburg, Brooklyn, New York",
+  "osm": "Music Hall of Williamsburg, 66, North 6th Street, Williamsburg, Brooklyn, Kings County, New York, 11249, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Sleepwalk",
+  "lon": -73.92677364475884,
+  "lat": 40.7006309832416,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Giorno Poetry Systems",
+  "lon": -73.9937434,
+  "lat": 40.7221308,
+  "nta": "SoHo-Little Italy-Hudson Square",
+  "boro": "Manhattan",
+  "query": "222 Bowery, Manhattan, New York",
+  "osm": "222, Bowery, NoHo, Manhattan Community Board 2, Manhattan, New York County, New York, 10012, United States",
+  "status": "ok"
+ },
+ {
+  "name": "MoMA PS1",
+  "lon": -73.9474668,
+  "lat": 40.7455823,
+  "nta": "Long Island City-Hunters Point",
+  "boro": "Queens",
+  "query": "MoMA PS1, Queens, New York",
+  "osm": "MoMA PS1, 46th Road, Court Square, Long Island City, Queens, Queens County, New York, 11109, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Bar Bayeux",
+  "lon": -73.951006,
+  "lat": 40.6620096,
+  "nta": "Prospect Lefferts Gardens-Wingate",
+  "boro": "Brooklyn",
+  "query": "1066 Nostrand Ave., Brooklyn, New York",
+  "osm": "1066, Nostrand Avenue, Brooklyn Community District 17, Brooklyn, Kings County, New York, 11225, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Nublu Classic",
+  "lon": -73.979784,
+  "lat": 40.7225383,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Nublu Classic, Manhattan, New York",
+  "osm": "Nublu Classic, 62, Avenue C, Alphabet City, Manhattan Community Board 3, Manhattan, New York County, New York, 10009, Un",
+  "status": "ok"
+ },
+ {
+  "name": "Basement",
+  "lon": -73.9136973,
+  "lat": 40.7152945,
+  "nta": "Maspeth",
+  "boro": "Queens",
+  "query": "Basement, Queens, New York",
+  "osm": "Basement NYC, 54th Street, Queens, Queens County, New York, 11378, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Radio City Music Hall",
+  "lon": -73.9792791,
+  "lat": 40.7598116,
+  "nta": "Midtown-Times Square",
+  "boro": "Manhattan",
+  "query": "Radio City Music Hall, Manhattan, New York",
+  "osm": "Radio City Music Hall, 1260, 6th Avenue, Rockefeller Center, Manhattan Community Board 5, Manhattan, New York County, Ne",
+  "status": "ok"
+ },
+ {
+  "name": "Blank Forms",
+  "lon": -73.9617601,
+  "lat": 40.6820895,
+  "nta": "Clinton Hill",
+  "boro": "Brooklyn",
+  "query": "468 Grand Avenue, Brooklyn, New York",
+  "osm": "468, Grand Avenue, Brooklyn, Kings County, New York, 11238, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Market Hotel",
+  "lon": -73.934588,
+  "lat": 40.6969323,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "1140 Myrtle Ave., Brooklyn, New York",
+  "osm": "Market Hotel, 1140, Myrtle Avenue, Brooklyn, Kings County, New York, 11221, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Sista's Place",
+  "lon": -73.9504717,
+  "lat": 40.6833812,
+  "nta": "Bedford-Stuyvesant (West)",
+  "boro": "Brooklyn",
+  "query": "456 Nostrand Avenue, Brooklyn, New York",
+  "osm": "456, Nostrand Avenue, Brooklyn, Kings County, New York, 11216, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Judson Church",
+  "lon": -73.998307,
+  "lat": 40.730295,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "55 Washington Square South, Manhattan, New York",
+  "osm": "55, Washington Square South, Greenwich Village, Manhattan Community Board 2, Manhattan, New York County, New York, 10012",
+  "status": "ok"
+ },
+ {
+  "name": "Whitney Museum",
+  "lon": -74.008921,
+  "lat": 40.7396451,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "Whitney Museum, Manhattan, New York",
+  "osm": "Whitney Museum of American Art, 99, Gansevoort Street, Meatpacking District, Manhattan Community Board 2, Manhattan, New",
+  "status": "ok"
+ },
+ {
+  "name": "Drom",
+  "lon": -73.9842946,
+  "lat": 40.7253053,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Drom, Manhattan, New York",
+  "osm": "Drom, 85, Avenue A, Alphabet City, Manhattan Community Board 3, Manhattan, New York County, New York, 10009, United Stat",
+  "status": "ok"
+ },
+ {
+  "name": "Ki Smith Gallery",
+  "lon": -73.9912165,
+  "lat": 40.7212881,
+  "nta": "Lower East Side",
+  "boro": "Manhattan",
+  "query": "Ki Smith Gallery, Manhattan, New York",
+  "osm": "Ki Smith Gallery, 170, Forsyth Street, Lower East Side, Manhattan Community Board 3, Manhattan, New York County, New Yor",
+  "status": "ok"
+ },
+ {
+  "name": "Intercom",
+  "lon": -73.9083306,
+  "lat": 40.7062129,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "584 Woodward Avenue, Queens, New York",
+  "osm": "584, Woodward Avenue, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Green Room",
+  "lon": -73.93029120726102,
+  "lat": 40.715353005313,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "City Winery",
+  "lon": -74.009291,
+  "lat": 40.7431021,
+  "nta": "Chelsea-Hudson Yards",
+  "boro": "Manhattan",
+  "query": "25 11th Ave., Manhattan, New York",
+  "osm": "City Winery, 25, 11th Avenue, Manhattan Community Board 4, Manhattan, New York County, New York, 10011, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Superior Ingredients",
+  "lon": -73.9576977,
+  "lat": 40.7222161,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "74 Wythe Ave., Brooklyn, New York",
+  "osm": "74, Wythe Avenue, Williamsburg, Brooklyn, Kings County, New York, 11249, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Bryant Park",
+  "lon": -73.9835428,
+  "lat": 40.7537509,
+  "nta": "Midtown-Times Square",
+  "boro": "Manhattan",
+  "query": "Bryant Park, Manhattan, New York",
+  "osm": "Bryant Park, Manhattan Community Board 5, Manhattan, New York County, New York, 10018, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Francis Kite Club",
+  "lon": -73.980295,
+  "lat": 40.7218222,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Francis Kite Club, Manhattan, New York",
+  "osm": "The Francis Kite Club, 40, Avenue C, Alphabet City, Manhattan Community Board 3, Manhattan, New York County, New York, 1",
+  "status": "ok"
+ },
+ {
+  "name": "Under the K Bridge Park",
+  "lon": -73.9322796,
+  "lat": 40.7254296,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Under the K Bridge Park, Brooklyn, New York",
+  "osm": "Under The K Bridge Park, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Dada Bar",
+  "lon": -73.90415637097627,
+  "lat": 40.70470403810014,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "status": "approx"
+ },
+ {
+  "name": "Industry City",
+  "lon": -74.0072654,
+  "lat": 40.6566834,
+  "nta": "Sunset Park (West)",
+  "boro": "Brooklyn",
+  "query": "Industry City, Brooklyn, New York",
+  "osm": "Industry City, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Dead Letter No. 9",
+  "lon": -73.9649064,
+  "lat": 40.7159838,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Dead Letter No. 9, Brooklyn, New York",
+  "osm": "Dead Letter No. 9, 63, Grand Street, Williamsburg, Brooklyn, Kings County, New York, 11211, United States",
+  "status": "ok"
+ },
+ {
+  "name": "LoHi Rooftop",
+  "lon": -73.93029120726102,
+  "lat": 40.715353005313,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Z\u00fcrcher Gallery",
+  "lon": -73.9937574,
+  "lat": 40.7258219,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "33 Bleecker Street, Manhattan, New York",
+  "osm": "33, Bleecker Street, NoHo, Manhattan Community Board 2, Manhattan, New York County, New York, 10012, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Apollo Theater",
+  "lon": -73.9499948,
+  "lat": 40.8100895,
+  "nta": "Harlem (South)",
+  "boro": "Manhattan",
+  "query": "253 W. 125th St. Manhattan, Manhattan, New York",
+  "osm": "Apollo Theater, 253, West 125th Street, Harlem, Manhattan Community Board 10, Manhattan, New York County, New York, 1002",
+  "status": "ok"
+ },
+ {
+  "name": "BRIC",
+  "lon": -73.979164,
+  "lat": 40.688508,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "BRIC, Brooklyn, New York",
+  "osm": "BRIC, 647, Fulton Street, Fort Greene, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "St. Lydia's",
+  "lon": -74.0092389000092,
+  "lat": 40.67562728375809,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Stone Circle Theatre",
+  "lon": -73.90415637097627,
+  "lat": 40.70470403810014,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "status": "approx"
+ },
+ {
+  "name": "Refuge",
+  "lon": -73.93029120726102,
+  "lat": 40.715353005313,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Theatre for a New Audience",
+  "lon": -73.97859,
+  "lat": 40.6874552,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "262 Ashland Place, Brooklyn, New York",
+  "osm": "Polonsky Shakespeare Center, 262, Ashland Place, Fort Greene, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Dance Floor",
+  "lon": -73.983535,
+  "lat": 40.7723668,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "query": "Josie Robertson Plaza, Manhattan, New York",
+  "osm": "Josie Robertson Plaza, Lincoln Square, Manhattan Community Board 7, Manhattan, New York County, New York, 10023, United ",
+  "status": "ok"
+ },
+ {
+  "name": "Littlefield",
+  "lon": -73.9833773,
+  "lat": 40.6784807,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "query": "Littlefield, Brooklyn, New York",
+  "osm": "Littlefield, 635, Sackett Street, Park Slope, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Fridman Gallery",
+  "lon": -73.9938131,
+  "lat": 40.7198699,
+  "nta": "Lower East Side",
+  "boro": "Manhattan",
+  "query": "169 Bowery, Manhattan, New York",
+  "osm": "169, Bowery, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Locust Grove",
+  "status": "outside or unknown borough"
+ },
+ {
+  "name": "NYU Bobst Library",
+  "lon": -73.9972178,
+  "lat": 40.7294287,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "70 Washington Square South, Manhattan, New York",
+  "osm": "Elmer Holmes Bobst Library, 70, Washington Square South, Greenwich Village, Manhattan Community Board 2, Manhattan, New ",
+  "status": "ok"
+ },
+ {
+  "name": "Brooklyn Paramount",
+  "lon": -73.9811602,
+  "lat": 40.6902136,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "Brooklyn Paramount, Brooklyn, New York",
+  "osm": "Brooklyn Paramount, 1, University Plaza, Downtown Brooklyn, Brooklyn, Kings County, New York, 11201, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Honey's",
+  "lon": -73.9227883,
+  "lat": 40.7105126,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Honey's, Brooklyn, New York",
+  "osm": "Honey's, 93, Scott Avenue, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Guggenheim Museum",
+  "lon": -73.958925,
+  "lat": 40.7829932,
+  "nta": "Upper East Side-Carnegie Hill",
+  "boro": "Manhattan",
+  "query": "Guggenheim Museum, Manhattan, New York",
+  "osm": "Guggenheim Museum, 1071, 5th Avenue, Carnegie Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 1",
+  "status": "ok"
+ },
+ {
+  "name": "Barzakh Caf\u00e9",
+  "lon": -73.9304981,
+  "lat": 40.6737824,
+  "nta": "Crown Heights (North)",
+  "boro": "Brooklyn",
+  "query": "Barzakh Caf\u00e9, Brooklyn, New York",
+  "osm": "Barzakh Cafe, 147, Utica Avenue, Brooklyn, Kings County, New York, 11234, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Lincoln Center",
+  "lon": -73.9835065,
+  "lat": 40.7713396,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "query": "Lincoln Center, Manhattan, New York",
+  "osm": "Lincoln Center, 10, Jaffe Drive, Lincoln Square, Manhattan Community Board 7, Manhattan, New York County, New York, 1002",
+  "status": "ok"
+ },
+ {
+  "name": "Shift",
+  "lon": -73.9606498,
+  "lat": 40.7212935,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "411 Kent Ave. Williamsburg, Brooklyn, New York",
+  "osm": "Kent Avenue, Williamsburg, Brooklyn, Kings County, New York, 11211, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Bar Laika",
+  "lon": -73.9620907,
+  "lat": 40.686993,
+  "nta": "Clinton Hill",
+  "boro": "Brooklyn",
+  "query": "224 Greene Ave. Clinton Hill, Brooklyn, New York",
+  "osm": "224, Greene Avenue, Clinton Hill, Brooklyn, Kings County, New York, 11238, United States",
+  "status": "ok"
+ },
+ {
+  "name": "BAM",
+  "lon": -73.9778486,
+  "lat": 40.6864218,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "BAM, Brooklyn, New York",
+  "osm": "BAM Peter Jay Sharp Building, 30, Lafayette Avenue, Fort Greene, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Silo",
+  "lon": -73.92677364475884,
+  "lat": 40.7006309832416,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Jolene Sound Room",
+  "lon": -73.96287761709611,
+  "lat": 40.71509639176952,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "C'mon Everybody",
+  "lon": -73.9569264,
+  "lat": 40.6882793,
+  "nta": "Bedford-Stuyvesant (West)",
+  "boro": "Brooklyn",
+  "query": "C'mon Everybody, Brooklyn, New York",
+  "osm": "C'mon Everybody, 325, Franklin Avenue, Brooklyn, Kings County, New York, 11216, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Ore Bar",
+  "lon": -73.96287761709611,
+  "lat": 40.71509639176952,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Outpost Artists Resources",
+  "lon": -73.9018346,
+  "lat": 40.6966935,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "Outpost Artists Resources, Queens, New York",
+  "osm": "Outpost Artists Resources, 1665, Norman Street, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Vale of Cashmere",
+  "lon": -73.9682385,
+  "lat": 40.6688993,
+  "nta": "Prospect Park",
+  "boro": "Brooklyn",
+  "query": "Vale of Cashmere, Brooklyn, New York",
+  "osm": "Vale of Cashmere, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Ergot Records",
+  "lon": -73.9905991,
+  "lat": 40.7251532,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Ergot Records, Manhattan, New York",
+  "osm": "Ergot Records, 32, East 2nd Street, East Village, Manhattan Community Board 3, Manhattan, New York County, New York, 100",
+  "status": "ok"
+ },
+ {
+  "name": "Webster Hall",
+  "lon": -73.9890945,
+  "lat": 40.7317616,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Webster Hall, Manhattan, New York",
+  "osm": "Webster Hall, 125, East 11th Street, East Village, Manhattan Community Board 3, Manhattan, New York County, New York, 10",
+  "status": "ok"
+ },
+ {
+  "name": "Washington Square Park",
+  "lon": -73.9976,
+  "lat": 40.7308955,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "Washington Square Park, Manhattan, New York",
+  "osm": "Washington Square Park, Manhattan Community Board 2, Manhattan, New York County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Dizzy's Club",
+  "lon": -73.9824278,
+  "lat": 40.7685685,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "query": "Dizzy's Club, Manhattan, New York",
+  "osm": "Dizzy\u2019s Club, 10, Columbus Circle, Manhattan Community Board 4, Manhattan, New York County, New York, 10107, United Stat",
+  "status": "ok"
+ },
+ {
+  "name": "The Pocket Jazz Club",
+  "lon": -73.9837235,
+  "lat": 40.7578139,
+  "nta": "Midtown-Times Square",
+  "boro": "Manhattan",
+  "query": "The Pocket Jazz Club, Manhattan, New York",
+  "osm": "The Pocket Jazz Club, 130, West 46th Street, Times Square, Manhattan Community Board 5, Manhattan, New York County, New ",
+  "status": "ok"
+ },
+ {
+  "name": "Smoke",
+  "lon": -73.9682057,
+  "lat": 40.8011187,
+  "nta": "Upper West Side-Manhattan Valley",
+  "boro": "Manhattan",
+  "query": "Smoke, Manhattan, New York",
+  "osm": "Smoke Jazz & Supper Club, 2751, Broadway, Manhattan Valley, Manhattan Community Board 7, Manhattan, New York County, New",
+  "status": "ok"
+ },
+ {
+  "name": "Coney Island Amphitheater",
+  "lon": -73.9875349,
+  "lat": 40.5734768,
+  "nta": "Coney Island-Sea Gate",
+  "boro": "Brooklyn",
+  "query": "3052 West 21st Street, Brooklyn, New York",
+  "osm": "3052, West 21st Street, Coney Island, Brooklyn, Kings County, New York, 11224, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Brooklyn Public Library",
+  "lon": -73.9913091,
+  "lat": 40.695797,
+  "nta": "Brooklyn Heights",
+  "boro": "Brooklyn",
+  "query": "Brooklyn Public Library, Brooklyn, New York",
+  "osm": "Brooklyn Public Library, 286, Cadman Plaza West, Brooklyn, Kings County, New York, 11201, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Metropolitan Museum of Art",
+  "lon": -73.9633825,
+  "lat": 40.7794396,
+  "nta": "Central Park",
+  "boro": "Manhattan",
+  "query": "Metropolitan Museum of Art, Manhattan, New York",
+  "osm": "Metropolitan Museum of Art, 1000, 5th Avenue, Upper East Side, Manhattan Community Board 8, Manhattan, New York County, ",
+  "status": "ok"
+ },
+ {
+  "name": "Brooklyn Music School",
+  "lon": -73.9773744,
+  "lat": 40.6860686,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "Brooklyn Music School, Brooklyn, New York",
+  "osm": "Brooklyn Music School, 126, Saint Felix Street, Fort Greene, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "SOB's",
+  "lon": -74.005096,
+  "lat": 40.7284401,
+  "nta": "SoHo-Little Italy-Hudson Square",
+  "boro": "Manhattan",
+  "query": "SOB's, Manhattan, New York",
+  "osm": "SOB's, West Houston Street, Hudson Square, Manhattan Community Board 2, Manhattan, New York County, New York, 10014, Uni",
+  "status": "ok"
+ },
+ {
+  "name": "The Kitchen",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "ShapeShifter Lab",
+  "lon": -73.9760754,
+  "lat": 40.6748429,
+  "nta": "Park Slope",
+  "boro": "Brooklyn",
+  "query": "ShapeShifter Lab, Brooklyn, New York",
+  "osm": "ShapeShifter Lab, 837, Union Street, Park Slope, Brooklyn, Kings County, New York, 11215, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Greenwich House Music School",
+  "lon": -74.0045238,
+  "lat": 40.7321589,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "Greenwich House Music School, Manhattan, New York",
+  "osm": "Greenwich House Music School, 46, Barrow Street, West Village, Manhattan Community Board 2, Manhattan, New York County, ",
+  "status": "ok"
+ },
+ {
+  "name": "Warsaw",
+  "lon": -73.9484696,
+  "lat": 40.7223925,
+  "nta": "Greenpoint",
+  "boro": "Brooklyn",
+  "query": "Warsaw, Brooklyn, New York",
+  "osm": "Warsaw Concerts, 267, Driggs Avenue, Greenpoint, Williamsburg, Brooklyn, Kings County, New York, 11222, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Terraza 7",
+  "lon": -73.881973,
+  "lat": 40.7474936,
+  "nta": "Elmhurst",
+  "boro": "Queens",
+  "query": "Terraza 7, Queens, New York",
+  "osm": "Terraza 7, 40-19, Gleane Street, Elmhurst, Queens, Queens County, New York, 11373, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Soup & Sound",
+  "lon": -73.94763175890037,
+  "lat": 40.659919510077856,
+  "nta": "Prospect Lefferts Gardens-Wingate",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Amant",
+  "lon": -73.9368193,
+  "lat": 40.7118522,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Amant, Brooklyn, New York",
+  "osm": "Amant, 306, Maujer Street, Brooklyn, Kings County, New York, 11206, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Little Island",
+  "lon": -74.0106105,
+  "lat": 40.7420041,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "Little Island, Manhattan, New York",
+  "osm": "Little Island, Manhattan Community Board 2, Manhattan, New York County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Central Library Plaza",
+  "lon": -73.97190867854357,
+  "lat": 40.66097900334626,
+  "nta": "Prospect Park",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Harlem Stage",
+  "lon": -73.9514546,
+  "lat": 40.8183725,
+  "nta": "Manhattanville-West Harlem",
+  "boro": "Manhattan",
+  "query": "150 Convent Avenue, Manhattan, New York",
+  "osm": "135th Street Gatehouse, 150, Convent Avenue, Manhattanville, Manhattan Community Board 9, Manhattan, New York County, Ne",
+  "status": "ok"
+ },
+ {
+  "name": "Film Forum",
+  "lon": -74.0043864,
+  "lat": 40.7283888,
+  "nta": "SoHo-Little Italy-Hudson Square",
+  "boro": "Manhattan",
+  "query": "209 West Houston Street, Manhattan, New York",
+  "osm": "Film Forum, 209, West Houston Street, Hudson Square, Manhattan Community Board 2, Manhattan, New York County, New York, ",
+  "status": "ok"
+ },
+ {
+  "name": "Mark Morris Dance Center",
+  "lon": -73.9788779,
+  "lat": 40.6868763,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "3 Lafayette Avenue, Brooklyn, New York",
+  "osm": "3, Lafayette Avenue, Fort Greene, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Crown Hill Theater",
+  "lon": -73.93859989775827,
+  "lat": 40.674167139334756,
+  "nta": "Crown Heights (North)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Bar Sundown",
+  "lon": -73.90415637097627,
+  "lat": 40.70470403810014,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "status": "approx"
+ },
+ {
+  "name": "Sunview Luncheonette",
+  "lon": -73.94906387560087,
+  "lat": 40.734549353086166,
+  "nta": "Greenpoint",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Gottscheer Hall",
+  "lon": -73.9056815,
+  "lat": 40.7068011,
+  "nta": "Ridgewood",
+  "boro": "Queens",
+  "query": "Gottscheer Hall, Queens, New York",
+  "osm": "Gottscheer Hall, 657, Fairview Avenue, Ridgewood, Queens, Queens County, New York, 11385, United States",
+  "status": "ok"
+ },
+ {
+  "name": "BAM Cinemas",
+  "lon": -73.98620039732305,
+  "lat": 40.6980633416102,
+  "nta": "Downtown Brooklyn-DUMBO-Boerum Hill",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "The Lot Radio",
+  "lon": -73.9540539,
+  "lat": 40.7227979,
+  "nta": "Greenpoint",
+  "boro": "Brooklyn",
+  "query": "The Lot Radio, Brooklyn, New York",
+  "osm": "The Lot Radio, 17, Nassau Avenue, Greenpoint, Williamsburg, Brooklyn, Kings County, New York, 11222, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Damrosch Park",
+  "lon": -73.984852,
+  "lat": 40.7718514,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "query": "Damrosch Park, Manhattan, New York",
+  "osm": "Damrosch Park, West 62nd Street, Lincoln Square, Manhattan Community Board 7, Manhattan, New York County, New York, 1010",
+  "status": "ok"
+ },
+ {
+  "name": "Sunny's",
+  "lon": -74.0168831,
+  "lat": 40.6756774,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "query": "Sunny's, Brooklyn, New York",
+  "osm": "Sunny's, 253, Conover Street, Brooklyn, Kings County, New York, 11231, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Brooklyn Museum",
+  "lon": -73.9632948,
+  "lat": 40.6709546,
+  "nta": "Prospect Park",
+  "boro": "Brooklyn",
+  "query": "Brooklyn Museum, Brooklyn, New York",
+  "osm": "Brooklyn Museum, 200, Eastern Parkway, Brooklyn, Kings County, New York, 11238, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Seeds",
+  "lon": -73.96770497396444,
+  "lat": 40.676265327704854,
+  "nta": "Prospect Heights",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Our Wicked Lady",
+  "lon": -73.93029120726102,
+  "lat": 40.715353005313,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Smoke Jazz",
+  "lon": -73.9682057,
+  "lat": 40.8011187,
+  "nta": "Upper West Side-Manhattan Valley",
+  "boro": "Manhattan",
+  "query": "Smoke Jazz, Manhattan, New York",
+  "osm": "Smoke Jazz & Supper Club, 2751, Broadway, Manhattan Valley, Manhattan Community Board 7, Manhattan, New York County, New",
+  "status": "ok"
+ },
+ {
+  "name": "Red Eye",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Berlin",
+  "lon": -73.9860348,
+  "lat": 40.7230062,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Berlin, Manhattan, New York",
+  "osm": "Berlin Under A, 25, Avenue A, Alphabet City, Manhattan Community Board 3, Manhattan, New York County, New York, 10009, U",
+  "status": "ok"
+ },
+ {
+  "name": "99 Scott",
+  "lon": -73.9231639,
+  "lat": 40.7105327,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "99 Scott, Brooklyn, New York",
+  "osm": "99, Scott Avenue, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Schomburg Center",
+  "lon": -73.9409874,
+  "lat": 40.8146476,
+  "nta": "Harlem (North)",
+  "boro": "Manhattan",
+  "query": "Schomburg Center, Manhattan, New York",
+  "osm": "Schomburg Center for Research in Black Culture, 505, Malcolm X Boulevard, Harlem, Manhattan Community Board 10, Manhatta",
+  "status": "ok"
+ },
+ {
+  "name": "Baker Falls",
+  "lon": -73.9839054,
+  "lat": 40.7257942,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Baker Falls, Manhattan, New York",
+  "osm": "Baker Falls, Avenue A, Alphabet City, Manhattan Community Board 3, Manhattan, New York County, New York, 10009, United S",
+  "status": "ok"
+ },
+ {
+  "name": "1923 8th Ave",
+  "lon": -73.9859745,
+  "lat": 40.6579035,
+  "nta": "Windsor Terrace-South Slope",
+  "boro": "Brooklyn",
+  "query": "1923 8th Ave, Brooklyn, New York",
+  "osm": "1923, 8th Avenue, Windsor Terrace, Brooklyn, Kings County, New York, 11215, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Carnegie Hall",
+  "lon": -73.9798868,
+  "lat": 40.76503,
+  "nta": "Midtown-Times Square",
+  "boro": "Manhattan",
+  "query": "Carnegie Hall, Manhattan, New York",
+  "osm": "Carnegie Hall, West 57th Street, Midtown East, Manhattan Community Board 5, Manhattan, New York County, New York, 10106,",
+  "status": "ok"
+ },
+ {
+  "name": "BAM Fisher",
+  "lon": -73.9777426,
+  "lat": 40.6860322,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "BAM Fisher, Brooklyn, New York",
+  "osm": "BAM Fisher Hillman Studio, 321, Ashland Place, Fort Greene, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Bunna Cafe",
+  "lon": -73.9278626,
+  "lat": 40.7048893,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "Bunna Cafe, Brooklyn, New York",
+  "osm": "Bunna Cafe, 1084, Flushing Avenue, Bushwick, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Church of Our Saviour",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Nightmoves",
+  "lon": -73.96287761709611,
+  "lat": 40.71509639176952,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Love Annex",
+  "lon": -73.96287761709611,
+  "lat": 40.71509639176952,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "92NY",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Seuffert Bandshell",
+  "borough": "Queens",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "The Nursery",
+  "lon": -74.0092389000092,
+  "lat": 40.67562728375809,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Judgy Baby",
+  "lon": -74.0092389000092,
+  "lat": 40.67562728375809,
+  "nta": "Carroll Gardens-Cobble Hill-Gowanus-Red Hook",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Brooklyn Monarch",
+  "lon": -73.9363115,
+  "lat": 40.7108384,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Brooklyn Monarch, Brooklyn, New York",
+  "osm": "The Brooklyn Monarch, 23, Meadow Street, Brooklyn, Kings County, New York, 11206, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Zinc Bar",
+  "lon": -73.9989974,
+  "lat": 40.7296715,
+  "nta": "Greenwich Village",
+  "boro": "Manhattan",
+  "query": "82 West 3rd Street, Manhattan, New York",
+  "osm": "82, West 3rd Street, University Village, Manhattan Community Board 2, Manhattan, New York County, New York, 10012, Unite",
+  "status": "ok"
+ },
+ {
+  "name": "New Museum",
+  "lon": -74.007843,
+  "lat": 40.712471,
+  "nta": "Tribeca-Civic Center",
+  "boro": "Manhattan",
+  "query": "235 Broadway, Manhattan, New York",
+  "osm": "235, Broadway, Lower Manhattan, Manhattan Community Board 1, Manhattan, New York County, New York, 10279, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Miller Theater",
+  "lon": -73.9635058,
+  "lat": 40.8081018,
+  "nta": "Morningside Heights",
+  "boro": "Manhattan",
+  "query": "Miller Theater, Manhattan, New York",
+  "osm": "Miller Theatre, 2962, Broadway, Morningside Heights, Manhattan Community Board 9, Manhattan, New York County, New York, ",
+  "status": "ok"
+ },
+ {
+  "name": "Main Drag Music",
+  "lon": -73.964992,
+  "lat": 40.715015,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "50 S. 1st St. Williamsburg, Brooklyn, New York",
+  "osm": "50, South 1st Street, Williamsburg, Brooklyn, Kings County, New York, 11249, United States",
+  "status": "ok"
+ },
+ {
+  "name": "92nd Street Y",
+  "lon": -73.9541586,
+  "lat": 40.7818013,
+  "nta": "Upper East Side-Carnegie Hill",
+  "boro": "Manhattan",
+  "query": "1350 Lexington Ave. Manhattan, Manhattan, New York",
+  "osm": "1350, Lexington Avenue, Carnegie Hill, Manhattan Community Board 8, Manhattan, New York County, New York, 10128, United ",
+  "status": "ok"
+ },
+ {
+  "name": "Basilica Hudson",
+  "status": "outside or unknown borough"
+ },
+ {
+  "name": "Glen Falls House",
+  "status": "outside or unknown borough"
+ },
+ {
+  "name": "Riis Beach Cooperative",
+  "borough": "Queens",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Marcus Garvey Park",
+  "lon": -73.943669,
+  "lat": 40.8044856,
+  "nta": "East Harlem (North)",
+  "boro": "Manhattan",
+  "query": "Marcus Garvey Park, Manhattan, New York",
+  "osm": "Marcus Garvey Memorial Park, Manhattan Community Board 11, Manhattan, New York County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Hart Bar",
+  "lon": -73.9299985,
+  "lat": 40.6963535,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "Hart Bar, Brooklyn, New York",
+  "osm": "Hart Bar, 538, Hart Street, Bushwick, Brooklyn, Kings County, New York, 11221, United States",
+  "status": "ok"
+ },
+ {
+  "name": "e-flux",
+  "lon": -73.9614259,
+  "lat": 40.6947588,
+  "nta": "Clinton Hill",
+  "boro": "Brooklyn",
+  "query": "e-flux, Brooklyn, New York",
+  "osm": "e-flux, Classon Avenue, Clinton Hill, Brooklyn, Kings County, New York, 11238, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Bowery Electric",
+  "lon": -73.9916729,
+  "lat": 40.7257003,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "327 Bowery, Manhattan, New York",
+  "osm": "327, Bowery, East Village, Manhattan Community Board 3, Manhattan, New York County, New York, 10003, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Sugar Hill Disco",
+  "lon": -73.9515839,
+  "lat": 40.6915337,
+  "nta": "Bedford-Stuyvesant (West)",
+  "boro": "Brooklyn",
+  "query": "Sugar Hill Disco, Brooklyn, New York",
+  "osm": "Sugar Hill Disco Restaurant and Bar, 217, Nostrand Avenue, Brooklyn, Kings County, New York, 11205, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Alphaville",
+  "lon": -73.9258167,
+  "lat": 40.7005262,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "Alphaville, Brooklyn, New York",
+  "osm": "Alphaville, 140, Wilson Avenue, Bushwick, Brooklyn, Kings County, New York, 11207, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Alice Tully Hall",
+  "lon": -73.9825787,
+  "lat": 40.773503,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "query": "Alice Tully Hall, Manhattan, New York",
+  "osm": "Alice Tully Hall, 1941, Broadway, Lincoln Square, Manhattan Community Board 7, Manhattan, New York County, New York, 100",
+  "status": "ok"
+ },
+ {
+  "name": "292 Lefferts",
+  "lon": -73.9516334,
+  "lat": 40.6620921,
+  "nta": "Prospect Lefferts Gardens-Wingate",
+  "boro": "Brooklyn",
+  "query": "292 Lefferts, Brooklyn, New York",
+  "osm": "292, Lefferts Avenue, Brooklyn, Kings County, New York, 11225, United States",
+  "status": "ok"
+ },
+ {
+  "name": "First Unitarian Congregational Society",
+  "lon": -73.9926595,
+  "lat": 40.6953622,
+  "nta": "Brooklyn Heights",
+  "boro": "Brooklyn",
+  "query": "First Unitarian Congregational Society, Brooklyn, New York",
+  "osm": "First Unitarian Universalist Congregational Society, 50, Monroe Place, Brooklyn Heights, Brooklyn, Kings County, New Yor",
+  "status": "ok"
+ },
+ {
+  "name": "Arthur's Tavern",
+  "lon": -74.0034508,
+  "lat": 40.7331992,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "Arthur's Tavern, Manhattan, New York",
+  "osm": "Arthur's Tavern, Grove Street, West Village, Manhattan Community Board 2, Manhattan, New York County, New York, 10014, U",
+  "status": "ok"
+ },
+ {
+  "name": "The Glade",
+  "lon": -74.0107005,
+  "lat": 40.7415948,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "The Glade, Manhattan, New York",
+  "osm": "The Glade, South Bridge, Meatpacking District, Manhattan Community Board 2, Manhattan, New York County, New York, 10014,",
+  "status": "ok"
+ },
+ {
+  "name": "Heaven Can Wait",
+  "lon": -73.97580497742199,
+  "lat": 40.72365046402313,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "status": "approx"
+ },
+ {
+  "name": "DiMenna Center",
+  "lon": -73.98143353215536,
+  "lat": 40.75850841111152,
+  "nta": "Midtown-Times Square",
+  "boro": "Manhattan",
+  "status": "approx"
+ },
+ {
+  "name": "American Academy of Arts & Letters",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "About Last Night",
+  "lon": -73.92677364475884,
+  "lat": 40.7006309832416,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Loove Labs",
+  "status": "outside or unknown borough"
+ },
+ {
+  "name": "Mercury Lounge",
+  "lon": -73.9867932,
+  "lat": 40.7221035,
+  "nta": "Lower East Side",
+  "boro": "Manhattan",
+  "query": "Mercury Lounge, Manhattan, New York",
+  "osm": "Mercury Lounge, 217, East Houston Street, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, Unit",
+  "status": "ok"
+ },
+ {
+  "name": "Rose Theater",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Park Avenue Armory",
+  "lon": -73.9655036,
+  "lat": 40.7672334,
+  "nta": "Upper East Side-Carnegie Hill",
+  "boro": "Manhattan",
+  "query": "Park Avenue Armory, Manhattan, New York",
+  "osm": "Park Avenue Armory, 643, Park Avenue, Upper East Side, Manhattan Community Board 8, Manhattan, New York County, New York",
+  "status": "ok"
+ },
+ {
+  "name": "The Adam Space",
+  "lon": -73.9777239,
+  "lat": 40.6866027,
+  "nta": "Fort Greene",
+  "boro": "Brooklyn",
+  "query": "The Adam Space, Brooklyn, New York",
+  "osm": "The Adam Space, 30, Lafayette Avenue, Fort Greene, Brooklyn, Kings County, New York, 11217, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Restoration Sound",
+  "lon": -73.93029120726102,
+  "lat": 40.715353005313,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Kings Theatre",
+  "lon": -73.9573556,
+  "lat": 40.6460103,
+  "nta": "Flatbush",
+  "boro": "Brooklyn",
+  "query": "Kings Theatre, Brooklyn, New York",
+  "osm": "Kings Theatre, 1017, Flatbush Avenue, Flatbush, Brooklyn, Kings County, New York, 11234, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Living Gallery",
+  "lon": -73.9306465,
+  "lat": 40.6941559,
+  "nta": "Bedford-Stuyvesant (East)",
+  "boro": "Brooklyn",
+  "query": "Living Gallery, Brooklyn, New York",
+  "osm": "The Living Gallery, 1094, Broadway, Brooklyn, Kings County, New York, 11221, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Brooklyn Botanic Garden",
+  "lon": -73.9636261,
+  "lat": 40.6676619,
+  "nta": "Prospect Park",
+  "boro": "Brooklyn",
+  "query": "Brooklyn Botanic Garden, Brooklyn, New York",
+  "osm": "Brooklyn Botanic Garden, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Main Drag",
+  "lon": -73.9649874,
+  "lat": 40.715009,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Main Drag, Brooklyn, New York",
+  "osm": "Main Drag Music, South 1st Street, Williamsburg, Brooklyn, Kings County, New York, 11211, United States",
+  "status": "ok"
+ },
+ {
+  "name": "El Santo",
+  "lon": -73.9302135,
+  "lat": 40.7042788,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "El Santo, Brooklyn, New York",
+  "osm": "El Santo Taqueria Brooklyn, 1050, Flushing Avenue, Bushwick, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Miller Theatre",
+  "lon": -73.9635058,
+  "lat": 40.8081018,
+  "nta": "Morningside Heights",
+  "boro": "Manhattan",
+  "query": "Miller Theatre, Manhattan, New York",
+  "osm": "Miller Theatre, 2962, Broadway, Morningside Heights, Manhattan Community Board 9, Manhattan, New York County, New York, ",
+  "status": "ok"
+ },
+ {
+  "name": "1923 8th Avenue",
+  "lon": -73.9859745,
+  "lat": 40.6579035,
+  "nta": "Windsor Terrace-South Slope",
+  "boro": "Brooklyn",
+  "query": "1923 8th Avenue, Brooklyn, New York",
+  "osm": "1923, 8th Avenue, Windsor Terrace, Brooklyn, Kings County, New York, 11215, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Geffen Hall",
+  "lon": -73.98840302041526,
+  "lat": 40.7751492531884,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "status": "approx"
+ },
+ {
+  "name": "Smalls",
+  "lon": -74.0027033,
+  "lat": 40.7343881,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "183 West 10th Street, Manhattan, New York",
+  "osm": "183, West 10th Street, West Village, Manhattan Community Board 2, Manhattan, New York County, New York, 10014, United St",
+  "status": "ok"
+ },
+ {
+  "name": "Brooklyn Steel",
+  "lon": -73.9387466,
+  "lat": 40.7193932,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Brooklyn Steel, Brooklyn, New York",
+  "osm": "Brooklyn Steel, 319, Frost Street, Brooklyn, Kings County, New York, 11222, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Saint James Place",
+  "lon": -73.9642118,
+  "lat": 40.6855753,
+  "nta": "Clinton Hill",
+  "boro": "Brooklyn",
+  "query": "Saint James Place, Brooklyn, New York",
+  "osm": "Saint James Place, Clinton Hill, Brooklyn, Kings County, New York, 11238, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Casa Pa'Lante",
+  "lon": -73.93029120726102,
+  "lat": 40.715353005313,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Tishman Auditorium",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Tompkins Square Library",
+  "lon": -73.9803904,
+  "lat": 40.7273285,
+  "nta": "East Village",
+  "boro": "Manhattan",
+  "query": "Tompkins Square Library, Manhattan, New York",
+  "osm": "Tompkins Square Library, 331, East 10th Street, Alphabet City, Manhattan Community Board 3, Manhattan, New York County, ",
+  "status": "ok"
+ },
+ {
+  "name": "Birdland",
+  "lon": -73.9896838,
+  "lat": 40.7590063,
+  "nta": "Hell's Kitchen",
+  "boro": "Manhattan",
+  "query": "Birdland, Manhattan, New York",
+  "osm": "Birdland Jazz Club, 315, West 44th Street, Manhattan Community Board 4, Manhattan, New York County, New York, 10036, Uni",
+  "status": "ok"
+ },
+ {
+  "name": "Forest Hills Stadium",
+  "lon": -73.8501815,
+  "lat": 40.7196981,
+  "nta": "Forest Hills",
+  "boro": "Queens",
+  "query": "Forest Hills Stadium, Queens, New York",
+  "osm": "Forest Hills Stadium, 69th Avenue, Forest Hills Gardens, Queens, Queens County, New York, 11375, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Maria Hernandez Park",
+  "lon": -73.923867,
+  "lat": 40.7031656,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "Maria Hernandez Park, Brooklyn, New York",
+  "osm": "Maria Hernandez Park, Bushwick, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Domino Park",
+  "lon": -73.9682746,
+  "lat": 40.7141055,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "query": "Domino Park, Brooklyn, New York",
+  "osm": "Domino Park, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Underground",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Brower Park",
+  "lon": -73.9437074,
+  "lat": 40.6739108,
+  "nta": "Crown Heights (North)",
+  "boro": "Brooklyn",
+  "query": "Brower Park, Brooklyn, New York",
+  "osm": "Brower Park, Brooklyn, Kings County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Flushing Meadows-Corona Park",
+  "lon": -73.8428304,
+  "lat": 40.7405689,
+  "nta": "Flushing Meadows-Corona Park",
+  "boro": "Queens",
+  "query": "Flushing Meadows-Corona Park, Queens, New York",
+  "osm": "Flushing Meadows-Corona Park, Queens County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "The Underground",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Children's Magical Garden",
+  "lon": -73.9864602,
+  "lat": 40.7207236,
+  "nta": "Lower East Side",
+  "boro": "Manhattan",
+  "query": "Children's Magical Garden, Manhattan, New York",
+  "osm": "Children's Magical Garden, Manhattan Community Board 3, Manhattan, New York County, New York, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Symphony Space",
+  "lon": -73.9726618,
+  "lat": 40.7939619,
+  "nta": "Upper West Side (Central)",
+  "boro": "Manhattan",
+  "query": "Symphony Space, Manhattan, New York",
+  "osm": "Symphony Space, 2537, Broadway, Upper West Side, Manhattan Community Board 7, Manhattan, New York County, New York, 1002",
+  "status": "ok"
+ },
+ {
+  "name": "Moondog Hi-Fi",
+  "lon": -73.92677364475884,
+  "lat": 40.7006309832416,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Rodeo Bar",
+  "lon": -73.93859989775827,
+  "lat": 40.674167139334756,
+  "nta": "Crown Heights (North)",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Selva",
+  "lon": -73.9212463,
+  "lat": 40.7062229,
+  "nta": "Bushwick (West)",
+  "boro": "Brooklyn",
+  "query": "Selva, Brooklyn, New York",
+  "osm": "Selva, 1329, Willoughby Avenue, Bushwick, Brooklyn, Kings County, New York, 11237, United States",
+  "status": "ok"
+ },
+ {
+  "name": "Loove Annex",
+  "lon": -73.96287761709611,
+  "lat": 40.71509639176952,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "BAM Gilman Opera House",
+  "lon": -73.98620039732305,
+  "lat": 40.6980633416102,
+  "nta": "Downtown Brooklyn-DUMBO-Boerum Hill",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "David Geffen Hall",
+  "lon": -73.9829908,
+  "lat": 40.7728561,
+  "nta": "Upper West Side-Lincoln Square",
+  "boro": "Manhattan",
+  "query": "David Geffen Hall, Manhattan, New York",
+  "osm": "David Geffen Hall, 10, Josie Robertson Plaza, Lincoln Square, Manhattan Community Board 7, Manhattan, New York County, N",
+  "status": "ok"
+ },
+ {
+  "name": "Abrons Art Center",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Brothers Wash N Dry",
+  "lon": -73.91754965357774,
+  "lat": 40.72281186905725,
+  "nta": "Maspeth",
+  "boro": "Queens",
+  "status": "approx"
+ },
+ {
+  "name": "Worlds Fair Flagstaff/the Fountain of the Planets",
+  "borough": "Queens",
+  "hood": "Flushing Meadows",
+  "status": "not found"
+ },
+ {
+  "name": "Looove Annex",
+  "lon": -73.96287761709611,
+  "lat": 40.71509639176952,
+  "nta": "Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "The Wood Shop",
+  "lon": -73.93029120726102,
+  "lat": 40.715353005313,
+  "nta": "East Williamsburg",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Jazzcultural",
+  "borough": "Manhattan",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Hi-Way Drive-In",
+  "status": "outside or unknown borough"
+ },
+ {
+  "name": "various Bklyn locations",
+  "borough": "Brooklyn",
+  "hood": null,
+  "status": "not found"
+ },
+ {
+  "name": "Colloquium of Unpopular Culture",
+  "lon": -73.98620039732305,
+  "lat": 40.6980633416102,
+  "nta": "Downtown Brooklyn-DUMBO-Boerum Hill",
+  "boro": "Brooklyn",
+  "status": "approx"
+ },
+ {
+  "name": "Head-Hi",
+  "borough": "Queens",
+  "hood": "Flushing",
+  "status": "not found"
+ },
+ {
+  "name": "Dia: Chelsea",
+  "lon": -74.0063018,
+  "lat": 40.7478387,
+  "nta": "Chelsea-Hudson Yards",
+  "boro": "Manhattan",
+  "query": "Dia: Chelsea, Manhattan, New York",
+  "osm": "Dia Chelsea, 537, West 22nd Street, Chelsea District, Manhattan Community Board 4, Manhattan, New York County, New York,",
+  "status": "ok"
+ },
+ {
+  "name": "Cherry Lane Theatre",
+  "lon": -74.0052802,
+  "lat": 40.7312452,
+  "nta": "West Village",
+  "boro": "Manhattan",
+  "query": "Cherry Lane Theatre, Manhattan, New York",
+  "osm": "Cherry Lane Theatre, 38, Commerce Street, West Village, Manhattan Community Board 2, Manhattan, New York County, New Yor",
+  "status": "ok"
+ }
+]

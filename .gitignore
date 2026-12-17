@@ -9,3 +9,8 @@ scripts/demo51_data/
 scripts/demo68_cache/
 # mailing-list subscriber data never leaves the server
 server/data/
+# copyrighted newsletter text cached for 5.10 analysis; never republish
+scripts/demo70_cache/
+# public NYC boundary files, re-downloadable by demo70_geo.py
+scripts/demo70_geo/*.geojson
+scripts/demo70_geo/geo.log
