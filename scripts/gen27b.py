@@ -1,0 +1,90 @@
+# Parts 9-14 of article 2.03 (machine learning for multiphysics), run from gen27.py via exec().
+WALRUS = 'https://polymathic-ai.org/blog/walrus/'
+AIFS_OP = 'https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational'
+SIMAI = 'https://ansys.synopsys.com/products/simai'
+PHYSICSNEMO = 'https://github.com/NVIDIA/physicsnemo'
+WARP = 'https://github.com/NVIDIA/warp'
+PHIFLOW = 'https://github.com/tum-pbs/PhiFlow'
+
+# Part 9
+opener(9, 'Neural operators', 'LEARNED|OPERATORS', 'Learning the map from inputs to fields.')
+essay('From Fourier to transformers', 'OPERATORS', [
+ "A neural operator learns a map between functions: from a geometry, boundary condition or initial state to the resulting field. The 2020 " + a('Fourier neural operator', '2010.08895') + " did this with learned filters in frequency space and became the baseline almost everything since compares against; a 2024 " + a('Nature Reviews Physics review', '10.1038/s42254-024-00712-5') + " surveys the family.",
+ "Since 2024 transformers have taken over for irregular meshes. " + a('Transolver', '2402.02366') + " groups mesh points into learned “slices” of similar physical state and attends over those, reporting a 22% relative gain across six benchmarks; " + a('Transolver++', '2502.02414') + " handles million-point inputs on one GPU. " + a('PDE-Transformer', '2505.24717') + " trained one model on sixteen types of PDE, embedding each physical field as its own tokens.",
+ "Graph networks remain the other main line: " + a('MeshGraphNets', '2010.03409') + " and successors pass messages along the simulation mesh, and NVIDIA's " + a('X-MeshGraphNet', '2411.17164') + " partitions large graphs and builds them from CAD surfaces without a simulation mesh at inference time."])
+essay('Geometry and scale', 'GEOMETRY', [
+ "Engineering surrogates must generalize across shapes. The " + a('Geometry-Informed Neural Operator', '2309.00583') + " maps a car's surface to a regular latent grid and learned surface pressure from five hundred examples, claiming a 26,000-fold speed-up over GPU CFD for computing drag, a comparison of one coefficient, not a full flow field.",
+ "Scale has grown fast. " + a('AB-UPT', '2502.09692') + " handles meshes from 33 thousand to 150 million cells, builds a divergence-free constraint into the model, and “can be trained on a single GPU in less than a day and predict industry-standard surface and volume fields within seconds”, from CAD geometry alone.",
+ "What has not been shown is generalization to genuinely new designs: different topologies, unseen operating regimes, physics outside the training data. Benchmarks reward interpolation within a family of shapes; engineering asks for extrapolation."])
+essay('Coupled operators', 'COUPLED', [
+ "Few neural operators are designed for coupled physics. Early examples include a " + a('coupled multiwavelet operator', '2303.02304') + " (2023), and " + a('COMPOL', '2501.17296') + " (2025) aggregates latent features from each physical process, tested on reaction–diffusion, multiphase geological flow and thermo-hydro-mechanical problems.",
+ "The most useful finding is architectural. A 2025 " + a('study of DeepONet variants', '2507.03660') + " on reaction–diffusion, Joule heating and steel solidification found that “Single-branch networks consistently outperform multi-branch variants in tightly coupled regimes”, while multi-branch designs suit loosely coupled problems: the network's structure should mirror the coupling of the physics. It reports speeds up to 18,000 times those of the physics-based solvers.",
+ "These are small academic problems. The coupled systems of Parts 2 to 8, with their moving interfaces, conservation across meshes and stiff time scales, have not been learned end to end at scale."])
+
+# Part 10
+opener(10, 'Foundation models', 'FOUNDA|TIONS', 'One model for many kinds of physics?')
+essay('Pretraining on physics', 'PRETRAINING', [
+ "If language models gain from pretraining on varied text, physics models might gain from varied simulations. Polymathic AI's " + a('Multiple Physics Pretraining', '2310.02994') + " trained one transformer across heterogeneous systems with shared embeddings; " + a('DPOT', '2403.03542') + " scaled to half a billion parameters on more than 100,000 trajectories with denoising to stabilize rollouts.",
+ "ETH Zürich's " + a('Poseidon', '2405.19101') + " (2024) pretrained on six fluid operators and evaluated on fifteen downstream tasks, all different from its training physics. Its headline: “Poseidon requires a mere 20 samples to attain the same error level as the widely-used FNO does with 1024 samples.” Sample efficiency, not universality, is the demonstrated gain.",
+ "Weather has its own foundation model: Microsoft's " + a('Aurora', '2405.13063') + ", 1.3 billion parameters trained on over a million hours of data, which its authors report beating the operational high-resolution forecast on 92% of targets and matching or beating air-quality and wave forecasts on 74% and 86%."])
+essay('The Well and Walrus', 'THE WELL', [
+ "Polymathic AI's " + a('The Well', '2412.00568') + " (NeurIPS 2024) gathered “15TB of data across 16 datasets”, from biology and acoustics to magnetohydrodynamics and supernovae. Its baselines were humbling: U-Net-style models won most one-step tests, the authors noted that “one-model-fits-all approaches in this space may be difficult”, and rollouts showed “notably worse performance overall even on these relatively short rollouts”.",
+ "Its successor model, " + a('Walrus', '2511.15684') + " (November 2025), is a 1.3-billion-parameter model trained on " + a('19 scenarios and 63 physical fields', WALRUS) + " across astrophysics, geoscience, plasma and fluids, with new methods for stabilizing long rollouts and for distributing 2D and 3D training. It claims to beat earlier foundation models over short and long horizons.",
+ "A 2026 " + a('interpretability study', '2606.11657') + " looked inside Walrus with a sparse autoencoder and found more than 20,000 features whose structure “does not map cleanly onto standard physical decompositions”, along with “systematic output-level discrepancies”. Foundation models for physics are being built faster than they are understood."])
+
+# Part 11
+opener(11, 'Reliability', 'TRUST', 'Weak baselines, long rollouts, hard losses.')
+essay('Weak baselines', 'BASELINES', [
+ "The most important paper in the field since 2024 may be a critique. Nick McGreivy and Ammar Hakim's " + a('Nature Machine Intelligence article', '10.1038/s42256-024-00897-5') + " examined machine-learning papers on fluid-related PDEs that claimed to outperform standard numerical methods and found that “79% (60/76) compare to a weak baseline”: a numerical method run at an unfair resolution, with an unsuitable scheme, or measured on a different accuracy or hardware basis.",
+ "They also found evidence of “outcome reporting bias and publication bias”: results that do not beat numerics tend not to be published. A fair comparison matches either accuracy or cost and uses a solver an expert would choose.",
+ "The critique does not say the methods are useless; it says the evidence for their superiority is weaker than the literature suggests. It has become the standard reference for reviewers, and a reason to treat speed-up claims in this field, including vendor claims, with care."])
+quote('McGreivy and Hakim, 2024', '79% (60/76) compare to a weak baseline.', 'Nick McGreivy and Ammar Hakim, “Weak baselines and reporting biases lead to overoptimism in machine learning for fluid-related partial differential equations”, Nature Machine Intelligence')
+essay('Long rollouts', 'STABILITY', [
+ "A surrogate trained to predict one time step is run forward by feeding its output back in, and errors compound. " + a('PDE-Refiner', '2308.05732') + " traced rollout failure to “neglect of non-dominant spatial frequency information” and fixed it with diffusion-style refinement; " + a('CFDBench', '2310.05963') + " found “many baseline models have errors as high as 300% in some problems, and severe error accumulation when performing autoregressive inference.”",
+ "Generative models change the question from predicting one future to sampling plausible ones. A " + a('benchmark of conditional diffusion models for turbulence', '2309.01745') + " found them more accurate and stable than established methods, but slower; " + a('GenCFD', '2409.18359') + " notes that ensembles of deterministic models trained on mean-squared error “regress to the mean flow”, losing the statistics that matter in turbulence.",
+ "Our experiment in Part 15 shows the basic effect: a surrogate accurate to 0.1% for one step drifts by more than half the solution's range after 256 steps."])
+essay('PINNs, measured', 'PINNS', [
+ "Physics-informed neural networks, which train a network to satisfy the PDE's residual, were the most visible ML-for-physics idea of the early 2020s. Controlled comparisons since have been sobering. A " + a('study against finite elements', '2302.04107') + " concluded that “In terms of solution time and accuracy, physics-informed neural networks have not been able to outperform the finite element method in our study.”",
+ "The reasons are understood. An ICML 2024 " + a('analysis of the loss landscape', '2402.01868') + " shows the training problem inherits the ill-conditioning of the differential operator; deeper networks train worse without architectural fixes; and in multiphysics, the loss terms for different physics compete and must be reweighted adaptively.",
+ "Where PINNs earn their place is in inverse problems and data assimilation with sparse measurements, where a solver must be fitted to data anyway. As forward solvers for coupled systems, they are not competitive with classical methods."])
+
+# Part 12
+opener(12, 'Hybrids', 'HYBRID', 'Learning the parts the solver cannot afford.')
+essay('Learning the closure', 'CLOSURES', [
+ "The most successful use of ML in simulation keeps the solver and learns what it cannot resolve: subgrid turbulence, cloud physics, constitutive laws. A " + a('2024 review of closure models', '2403.02913') + " concludes that “generalizability and interpretability of learned models is a major issue”, but the approach has produced the field's best results.",
+ "A 2024 " + a('study of unrolled training', '2402.12971') + " found that training with a numerical solver in a correction setup, even one that is not differentiable, “can yield substantial improvements over a fully differentiable prediction setup not utilizing this solver”. The solver supplies structure; the network corrects it.",
+ "Conservation can be built in rather than hoped for. " + a('ProbConserv', '2302.11002') + " enforces the integral form of conservation laws, and the climate emulator " + a('ACE2', '2411.11268') + " “exactly conserves global dry air mass and moisture” while simulating about 1,500 years per day, though its authors note its sensitivities to changing sea temperature and carbon dioxide “are not entirely realistic”."])
+essay('Learning to solve faster', 'PRECONDITIONERS', [
+ "The safest place for a learned component is inside an iterative solver: if a network supplies the preconditioner, the iteration still converges to the specified tolerance, so the network can affect speed but not correctness. " + a('Learned preconditioners for conjugate gradients', '2305.16432') + " and " + a('neural incomplete factorizations', '2305.16368') + " follow this design.",
+ a('HINTS', '2208.13273') + " alternates a neural operator with classical relaxation: the network handles the smooth, low-frequency error that relaxation removes slowly, and relaxation removes the high-frequency error that networks learn poorly. It is a learned multigrid, and an example of using a network's known bias as a feature.",
+ "For multiphysics, where block preconditioners are hard to design for each new combination of physics, learned components that adapt to the coupling are an attractive research direction, with correctness guaranteed by the solver around them."])
+essay('Differentiable simulation', 'DIFFERENTIABLE', [
+ "Writing simulators in frameworks that compute gradients makes them trainable and optimizable. " + a('JAX-Fluids 2.0', '2402.05193') + " runs differentiable compressible two-phase CFD on up to 512 A100 GPUs or 1,024 TPU cores; TUM's " + a('ΦFlow', PHIFLOW) + " and NVIDIA's " + a('Warp', WARP) + " provide differentiable simulation toolkits; TORAX does it for tokamak transport.",
+ "Differentiability serves design optimization, inverse problems and hybrid training, where gradients flow through the solver into a learned component. A " + a('2024 review of differentiable simulators', '2407.05560') + " surveys the trade-offs: memory for storing the forward pass, and gradients that become unreliable through chaotic or discontinuous dynamics.",
+ "Benchmarks now include solvers. " + a('APEBench', '2411.00180') + " (NeurIPS 2024) builds a differentiable spectral solver into its 46 PDEs so that hybrid and solver-in-the-loop methods can be compared on the same footing as pure emulators."])
+
+# Part 13
+opener(13, 'Weather', 'THE|WEATHER', 'The case where machine learning won.')
+essay('From research to operations', 'FORECASTS', [
+ "Weather forecasting is the multiphysics problem where machine learning has clearly succeeded. Google DeepMind's GraphCast (2023) matched operational deterministic forecasts; its " + a('GenCast', '10.1038/s41586-024-08252-9') + " (Nature, December 2024) produces a 15-day ensemble in eight minutes with “greater skill than ENS on 97.2% of 1,320 targets”, ENS being the European Centre's operational ensemble.",
+ "On February 25, 2025 the European Centre for Medium-Range Weather Forecasts " + a('took its AI Forecasting System into operations', AIFS_OP) + ", reporting “gains of up to 20%” on some measures including tropical cyclone tracks and “a reduction of approximately 1,000 times in energy use for making a forecast”, at 28 km resolution against 9 km for its physics model.",
+ "Models now train end to end from observations: " + a('Aardvark Weather', '10.1038/s41586-025-08897-0') + " (Nature, 2025) produces forecasts directly from observations without a numerical model at deployment, and NVIDIA's " + a('FourCastNet 3', '2507.12144') + " runs a 60-day global forecast in under four minutes on one GPU."])
+table('Machine learning against operational forecasts', ['Model', 'Baseline', 'Share of targets better'], [
+ ['GenCast', 'ECMWF ensemble (ENS)', '97.2% of 1,320'], ['Aurora, 0.1°', 'ECMWF high-resolution (HRES)', '92%'],
+ ['Aurora, ocean waves', 'HRES-WAM', '86% (match or better)'], ['Aurora, air quality', 'CAMS', '74% (match or better)']],
+ 'As reported by the papers; each uses its own verification protocol.')
+essay('Hybrids for climate', 'NEURALGCM', [
+ "Climate is harder than weather: there is no verification against the future, and models must respond correctly to forcings, such as carbon dioxide, outside their training data. Google's " + a('NeuralGCM', '10.1038/s41586-024-07744-y') + " (Nature, 2024) combines a differentiable dynamical core with learned physics; it is competitive with the ECMWF ensemble for 1–15-day forecasts and tracks global mean temperature for multiple decades given sea-surface temperatures.",
+ "Pure emulators such as ACE2 run far faster but, by their authors' own account, respond unrealistically to some forcings. For climate projection, the hybrid route, numerical core plus learned parameterizations, has the stronger case.",
+ "Weather is also a lesson for the rest of multiphysics. It had what McGreivy and Hakim found missing elsewhere: decades of high-quality reanalysis data, agreed benchmarks such as " + a('WeatherBench 2', '2308.15560') + ", and strong operational baselines that every claim had to beat."])
+
+# Part 14
+opener(14, 'Industry and agents', 'IN THE|LOOP', 'Vendor claims and language-model operators.')
+essay('Engineering surrogates', 'INDUSTRY', [
+ "Simulation vendors have launched ML products. Ansys's " + a('SimAI', SIMAI) + ", now part of Synopsys, claims it “reduces the overall design cycle by 10-100X” with “accuracy comparable to full-fidelity simulations”, that “Typically 30 to 100 simulation results are required”, and that two days of training cover most cases; no independent benchmark is cited. NVIDIA's open-source " + a('PhysicsNeMo', PHYSICSNEMO) + " packages many of the models in this article.",
+ "Public engineering data is new. " + a('DrivAerNet++', '2406.09624') + " offers 8,000 car designs and more than 39 TB of CFD; " + a('DrivAerML', '2408.11969') + " 500 high-fidelity scale-resolving simulations. These datasets are automotive aerodynamics; for most multiphysics domains, comparable open data does not exist.",
+ "The vendors' claim that tens of simulations suffice is plausible for interpolating within a design family and untested in public for anything harder."])
+essay('Agents that run simulations', 'AGENTS', [
+ "Language-model agents now set up simulations. " + a('MetaOpenFOAM', '2407.21320') + " reports an 85% pass rate on eight CFD tasks at about $0.22 each; " + a('Foam-Agent', '2505.04997') + " “88.2% execution success rate on the 110 Basic-tier tasks and 62.5% on the out-of-distribution Advanced tier”; " + a('MooseAgent', '2504.08621') + " for the MOOSE framework reports a high success rate “when dealing with relatively simple single-physics problems”.",
+ "Execution is not correctness. A simulation that runs may have the wrong boundary conditions, an unconverged mesh or nonsense physics. The " + a('OpenFOAMGPT', '2501.06327') + " authors caution that “human oversight remains crucial”, and " + a('CFDLLMBench', '2509.20374') + " has begun to measure solution accuracy and convergence, not only whether a case runs.",
+ "The likely near-term role is as an assistant to experts: writing input files, scripting parameter studies, catching configuration errors. That the hardest cases are coupled multiphysics is no accident: they are where expertise matters most."])

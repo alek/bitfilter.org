@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.09">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much neural network weights can store: bitfilter 0.09</title>
+<meta name="description" content="Article 0.09 of bitfilter: how much neural network weights can store, how training relates to compression, and how space and time trade off.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.09<br><span class="k-quiet">November 3, 2026</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">How much neural network weights can store<br><span class="k-quiet">Capacity, compression and programs: how much a trained network can store, and what can be read back out</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="WEIGHT|CAPACITY" indent="0 1 0" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:5;--s:8"><img data-bit="240" data-method="bayer4" src="images/cover.png" width="720" height="480" alt="A grid of gray cells like a weight matrix, with a regular scatter of bright ones."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A note before we start">
+<header class="k-stack"><h2 class="k-note k-quiet">A note before we start</h2><k-display text="A NOTE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="/issues/0/articles/05/">Article 0.05</a> followed an argument about whether a language model can read and write the weights of other networks directly. Underneath it is an older and plainer question. A trained network is a long list of numbers. What, exactly, can those numbers hold?</p><p>There are several ways to ask it. How many facts fit in a given number of parameters? Is training just a way of compressing data into weights? Can weights hold programs, and if so, how much can a program produce from a fixed number of bits? How do space, the weights, and time, the computation run on them, trade against each other? And what can someone else get back out?</p><p>This article goes through the research on each, mostly from the last few years. The last part is our own reading of how the answers fit together, and is marked as such.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Numbers are as the papers state them. Three pictures are computed: the capacity curve, the bits chart and the compression chart, from the papers' figures or exact formulas.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Counting" data-part="Counting">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The classical answer: count the labelings a network can realize.</p></div>
+<k-display class="z-end" text="HOW MANY|PATTERNS" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two per weight" data-part="Counting">
+<header class="k-stack"><h2 class="k-note k-quiet">Two per weight</h2><k-display text="COVER" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The oldest precise answer comes from <a href="https://doi.org/10.1109/PGEC.1965.264137">Thomas Cover in 1965</a>. Take a single linear threshold unit, a perceptron, with N adjustable weights, and P points in general position. How many of the 2 to the P ways of labeling the points yes or no can it realize?</p><p>Cover counted them exactly. Up to P = N, every labeling works. Beyond that the fraction falls, and as N grows it falls more and more sharply at P = 2N. A perceptron can store about two random labels per weight, and almost none beyond.</p><p>That is the root of a phrase you will still hear: about two bits per parameter. As the next part shows, it keeps coming back.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The capacity cliff" data-part="Counting">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/capacity.png" width="720" height="480" alt="Computed exactly for this article from Cover's counting formula: the fraction of random labelings a perceptron can realize, against the number of points per weight, for N = 5, 25 and 200 weights (dim to bright). The cliff at 2 points per weight (dashed) sharpens as N grows.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed exactly for this article from Cover's counting formula: the fraction of random labelings a perceptron can realize, against the number of points per weight, for N = 5, 25 and 200 weights (dim to bright). The cliff at 2 points per weight (dashed) sharpens as N grows.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Precision can stand in for size" data-part="Counting">
+<header class="k-stack"><h2 class="k-note k-quiet">Precision can stand in for size</h2><k-display text="PRECISION" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Counting arguments assume ordinary weights. If weights can be arbitrarily precise, a single number can hold a great deal. <a href="https://arxiv.org/abs/2110.03187">Gal Vardi, Gilad Yehudai and Ohad Shamir</a> showed in 2021 that ReLU networks can memorize N points with only about √N parameters, which is optimal up to logarithms.</p><p>The catch is the bits. They showed that such large bit complexity in the weights is both necessary and sufficient to memorize with fewer than linearly many parameters. Parameters are not the real unit of storage. Bits are.</p><p>Similar results now exist for transformers. <a href="https://arxiv.org/abs/2409.17677">Tokio Kajitsuka and Issei Sato</a> showed in 2024 that transformers can memorize labels for N sequences with about √N parameters, nearly independent of sequence length, and that the feed-forward layers are the bottleneck. <a href="https://arxiv.org/abs/2306.02010">Sadegh Mahdavi and colleagues</a> measured what a single multi-head attention layer can memorize as a function of its heads and context length.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bits per parameter" data-part="Bits per parameter">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">How much trained language models actually store, measured.</p></div>
+<k-display class="z-end" text="BITS|PER|PARAMETER" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two bits of knowledge" data-part="Bits per parameter">
+<header class="k-stack"><h2 class="k-note k-quiet">Two bits of knowledge</h2><k-display text="TWO|BITS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2024 <a href="https://arxiv.org/abs/2404.05405">Zeyuan Allen-Zhu and Yuanzhi Li</a> trained language models on synthetic biographies, facts such as a person's birth date and employer written as text, and measured how many bits of such knowledge a model could store as it grew.</p><p>Their answer, across many architectures, was about 2 bits per parameter, provided each fact was seen about a thousand times. It held even when the weights were quantized to 8 bits. With only a hundred exposures it fell to about 1 bit per parameter, and quantizing to 4 bits cut it to about 0.7.</p><p>By their estimate, a 7 billion parameter model could store 14 billion bits of knowledge, more than English Wikipedia and textbooks combined.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three point six" data-part="Bits per parameter">
+<header class="k-stack"><h2 class="k-note k-quiet">Three point six</h2><k-display text="THREE|POINT SIX" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2025 <a href="https://arxiv.org/abs/2505.24832">John Morris and colleagues</a> measured capacity a different way. They trained hundreds of GPT-style models, from 500 thousand to 1.5 billion parameters, on uniformly random data, which leaves nothing to generalize, so whatever is stored must be memorized.</p><p>They found about 3.6 bits per parameter. Doubling the precision from bfloat16 to float32 only raised it from 3.51 to 3.83. They note this is a lower bound, since training may not find the best possible weights.</p><p>On real text the picture changed over training: models memorized until their capacity filled, and then began to generalize, with memorization of individual examples falling as they did.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bits per parameter" data-part="Bits per parameter">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/bits.png" width="720" height="480" alt="From the papers. Left to right: 16 bits stored per parameter in bfloat16 and 8 in int8 (gray), 3.83 and 3.6 bits memorized per parameter (Morris and colleagues, float32 and bfloat16), 2 bits of knowledge (Allen-Zhu and Li), 1.58 bits per weight in BitNet b1.58, and 0.7 bits of knowledge at int4.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">From the papers. Left to right: 16 bits stored per parameter in bfloat16 and 8 in int8 (gray), 3.83 and 3.6 bits memorized per parameter (Morris and colleagues, float32 and bfloat16), 2 bits of knowledge (Allen-Zhu and Li), 1.58 bits per weight in BitNet b1.58, and 0.7 bits of knowledge at int4.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Fewer bits per weight" data-part="Bits per parameter">
+<header class="k-stack"><h2 class="k-note k-quiet">Fewer bits per weight</h2><k-display text="TERNARY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>If a model stores only a few bits per parameter, how many bits does each weight need? In 2024 <a href="https://arxiv.org/abs/2402.17764">Shuming Ma and colleagues</a> trained BitNet b1.58, in which every weight is −1, 0 or 1, about 1.58 bits each. They report it matching full-precision models of the same size and training data, at much lower cost.</p><p>Tanishq Kumar and colleagues studied the trade-off directly in <a href="https://arxiv.org/abs/2411.04330">Scaling Laws for Precision</a>, across more than 465 training runs. Lower precision acts like having fewer parameters. And quantizing after training hurts more the more data a model has seen, to the point where more pretraining data can make the quantized model worse.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bits in a 7B model" data-part="Bits per parameter">
+<h2 class="k-note k-quiet">Bits in a 7B model</h2>
+<k-display class="z-end" text="14,000,000,000" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">Allen-Zhu and Li's estimate of the knowledge a 7 billion parameter model can hold at 2 bits per parameter: about 1.75 gigabytes.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Compression" data-part="Compression">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Predicting well and compressing well are the same thing.</p></div>
+<k-display class="z-end" text="LEARNING|IS|COMPRESSION" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Prediction is compression" data-part="Compression">
+<header class="k-stack"><h2 class="k-note k-quiet">Prediction is compression</h2><k-display text="PREDICT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A model that predicts the next symbol well can compress data well: arithmetic coding turns a probability for each symbol into a code of about minus log of that probability bits. The two are mathematically equivalent.</p><p>In <a href="https://arxiv.org/abs/2309.10668">Language Modeling Is Compression</a>, in 2023, Grégoire Delétang and colleagues at Google DeepMind took this literally. Chinchilla, a 70 billion parameter model trained mostly on text, compressed patches of ImageNet images to 43.4% of their size and LibriSpeech audio to 16.4%, beating PNG at 58.5% and FLAC at 30.3%.</p><p>The catch is that the decompressor is the model. Count its 70 billion parameters as part of the compressed file and the comparison stops being close. A model is a good compressor for data it was not trained on only once you already have the model.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Compressing images and sound" data-part="Compression">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/compression.png" width="720" height="480" alt="From Delétang and colleagues, 2023: compressed size as a share of the original. Left pair, ImageNet patches: PNG 58.5%, Chinchilla 70B 43.4%. Right pair, LibriSpeech: FLAC 30.3%, Chinchilla 16.4%. The model's own size is not counted.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">From Delétang and colleagues, 2023: compressed size as a share of the original. Left pair, ImageNet patches: PNG 58.5%, Chinchilla 70B 43.4%. Right pair, LibriSpeech: FLAC 30.3%, Chinchilla 16.4%. The model's own size is not counted.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="The cost of the model" data-part="Compression">
+<header class="k-stack"><h2 class="k-note k-quiet">The cost of the model</h2><k-display text="MDL" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The minimum description length principle makes that cost explicit: the best model of some data is the one that minimizes the length of the model plus the length of the data encoded with it.</p><p><a href="https://arxiv.org/abs/1802.07044">Léonard Blier and Yann Ollivier</a> showed in 2018 that deep networks really do compress their training data even after paying for their parameters, provided the cost is counted the right way. Their method, prequential coding, sends the data in order and trains the model as it goes, so the model's cost is paid in the early data it gets wrong, not in the weights. Variational methods that try to price the weights directly gave poor bounds.</p><p>This is the precise sense in which training is a way of encoding data. The weights are not a copy. They are what is left after the regularities have been taken out.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Compression tracks ability" data-part="Compression">
+<header class="k-stack"><h2 class="k-note k-quiet">Compression tracks ability</h2><k-display text="LINEAR" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2404.09937">Yuzhen Huang and colleagues</a> tested 31 public language models in 2024. Their average score across 12 benchmarks correlated almost linearly with how well they compressed text they had not been trained on.</p><p><a href="https://arxiv.org/abs/2310.05918">Ziming Liu, Ziqian Zhong and Max Tegmark</a> read grokking, the delayed jump from memorizing to generalizing described in article 0.03, as compression too: the network finds a simpler description of the same data, and test performance follows.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Fill, then compress" data-part="Compression">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/phases.png" width="720" height="480" alt="A schematic of the picture in Morris and colleagues and in work on grokking: memorized information (solid) rises until it reaches capacity (dotted), then falls as generalization (dashed) takes over. Not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A schematic of the picture in Morris and colleagues and in work on grokking: memorized information (solid) rises until it reaches capacity (dotted), then falls as generalization (dashed) takes over. Not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Programs" data-part="Programs">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Weights can hold algorithms, written by hand, compiled, or read back out.</p></div>
+<k-display class="z-end" text="WEIGHTS|AS|PROGRAMS" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Programs that compile to weights" data-part="Programs">
+<header class="k-stack"><h2 class="k-note k-quiet">Programs that compile to weights</h2><k-display text="RASP" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2021 <a href="https://arxiv.org/abs/2106.06981">Gail Weiss, Yoav Goldberg and Eran Yahav</a> designed RASP, a small programming language whose operations map onto attention and feed-forward layers. A RASP program for sorting or for checking balanced brackets says how many layers and heads a transformer needs for the task.</p><p>In 2023 <a href="https://arxiv.org/abs/2301.05062">David Lindner and colleagues</a> at Google DeepMind built <a href="https://arxiv.org/abs/2301.05062">Tracr</a>, which compiles RASP programs into actual transformer weights. The result is a network whose function is known exactly, useful as ground truth for testing interpretability tools.</p><p>Dan Friedman, Alexander Wettig and Danqi Chen went the other way the same year: <a href="https://arxiv.org/abs/2306.01128">Learning Transformer Programs</a> trains a constrained transformer and then converts it automatically into a readable Python program.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A program in layers" data-part="Programs">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/compiled.png" width="720" height="480" alt="A drawing of a compiled transformer: tokens along the bottom, layers going up, and the attention links a program might use, each token reading the one before it and then the one two back. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A drawing of a compiled transformer: tokens along the bottom, layers going up, and the attention links a program might use, each token reading the one before it and then the one two back. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="A computer in the weights" data-part="Programs">
+<header class="k-stack"><h2 class="k-note k-quiet">A computer in the weights</h2><k-display text="LOOPED" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2301.13196">Angeliki Giannou and colleagues</a> showed in 2023 that a 13-layer transformer, run in a loop with hand-set weights, can act as a general-purpose computer. The input works as a punchcard holding instructions and memory, and the fixed weights execute them: a calculator, a small linear algebra library, even in-context learning by backpropagation.</p><p>This is the clearest answer to whether a fixed set of weights can produce unbounded behavior. It can, if it is allowed to run for as long as it needs and to write to a working memory. The weights hold the machine. The length of the run and the tape hold the rest.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Weights as data" data-part="Programs">
+<header class="k-stack"><h2 class="k-note k-quiet">Weights as data</h2><k-display text="MODEL|ZOOS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>If weights hold programs, other networks can read them. A whole field now treats trained weights as a data type. <a href="https://arxiv.org/abs/2209.12892">William Peebles and colleagues</a> trained a diffusion model on network checkpoints that proposes a new set of weights for a target loss in one step. <a href="https://arxiv.org/abs/2302.14040">Allan Zhou and colleagues</a> built neural functionals, networks that take other networks' weights as input and respect the fact that hidden neurons can be reordered freely.</p><p><a href="https://arxiv.org/abs/2209.14764">Konstantin Schürholt and colleagues</a> published model zoos, tens of thousands of trained networks with their training histories, as datasets for this work. <a href="https://arxiv.org/abs/2603.10090">A 2026 survey</a> calls the field weight space learning. Article 0.05's argument was about how far a general language model can do this without being trained for it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A zoo of models" data-part="Programs">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/zoo.png" width="720" height="480" alt="Trained networks as points in a space of weights, brighter where they perform better. An illustration of the kind of structure model zoos reveal, not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Trained networks as points in a space of weights, brighter where they perform better. An illustration of the kind of structure model zoos reveal, not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Space and time" data-part="Space and time">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Weights are space. Computation is time. One can stand in for the other, up to a point.</p></div>
+<k-display class="z-end" text="SPACE|AND|TIME" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Square-root space" data-part="Space and time">
+<header class="k-stack"><h2 class="k-note k-quiet">Square-root space</h2><k-display text="WILLIAMS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In February 2025 <a href="https://arxiv.org/abs/2502.17779">Ryan Williams proved</a> a striking result in classical complexity: any computation that runs for time t on a multitape Turing machine can be simulated using only about √(t log t) space. The best previous bound, from 1975, was about t / log t.</p><p>Space, it turns out, is far more powerful than time. A machine with a small memory, allowed to run long enough, can do what a fast machine does, using quadratically less memory.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Time against space" data-part="Space and time">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/sqrtspace.png" width="720" height="480" alt="Computed for this article: time t (gray) against √(t log₂ t), the space Williams needs to simulate it, for t up to 1,000. The gap widens without limit.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed for this article: time t (gray) against √(t log₂ t), the space Williams needs to simulate it, for t up to 1,000. The gap widens without limit.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Thinking is time" data-part="Space and time">
+<header class="k-stack"><h2 class="k-note k-quiet">Thinking is time</h2><k-display text="TEST|TIME" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>For language models, the analog of time is generated tokens. <a href="/issues/0/articles/06/">Article 0.06</a> described <a href="https://arxiv.org/abs/2310.07923">William Merrill and Ashish Sabharwal</a>'s result: a transformer that writes a polynomial number of intermediate steps can solve exactly the problems in P, far more than it can in one pass.</p><p><a href="https://arxiv.org/abs/2408.03314">Charlie Snell and colleagues</a> measured the trade in practice in 2024. Spending inference compute well could beat a model 14 times larger in a matched comparison, but only on problems where the smaller model already had some success. Time can substitute for parameters when the stored knowledge is close to enough, and not when it is missing.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Memory outside the weights" data-part="Space and time">
+<header class="k-stack"><h2 class="k-note k-quiet">Memory outside the weights</h2><k-display text="RETRO" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The other trade moves knowledge out of the weights entirely. <a href="https://arxiv.org/abs/2112.04426">RETRO, by Sebastian Borgeaud and colleagues</a> at DeepMind in 2021, looks up passages from a database of 2 trillion tokens while it writes. It matched GPT-3 and Jurassic-1 on the Pile with 25 times fewer parameters.</p><p>If facts can live in a database, the weights need only hold the skill of using them. That division, between parametric memory in the weights and retrieved memory beside them, is now standard in deployed systems.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Weights and a library" data-part="Space and time">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/retro.png" width="720" height="480" alt="A large block of weights, and a small one with a library beside it. Drawn for this article after RETRO's result: comparable performance with 25 times fewer parameters.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A large block of weights, and a small one with a library beside it. Drawn for this article after RETRO's result: comparable performance with 25 times fewer parameters.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Limits on what layers can do" data-part="Space and time">
+<header class="k-stack"><h2 class="k-note k-quiet">Limits on what layers can do</h2><k-display text="LIMITS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Space limits show up inside networks too. <a href="https://arxiv.org/abs/2306.02896">Clayton Sanford, Daniel Hsu and Matus Telgarsky</a> used communication complexity in 2023 to show that attention needs only logarithmic size for some tasks that recurrent and feed-forward networks need polynomial size for, while for others, such as detecting triples, attention layers need size linear in the input.</p><p>What a network can compute depends on how its bits are arranged, not only on how many there are.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Getting it out" data-part="Getting it out">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">What others can extract from weights, and from models behind an API.</p></div>
+<k-display class="z-end" text="READING|IT|BACK" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Memorized text comes back" data-part="Getting it out">
+<header class="k-stack"><h2 class="k-note k-quiet">Memorized text comes back</h2><k-display text="EXTRACT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>If weights store training data, it can sometimes be read back. In 2020 <a href="https://arxiv.org/abs/2012.07805">Nicholas Carlini and colleagues</a> extracted hundreds of verbatim sequences from GPT-2 by sampling and filtering, including personal information, code and 128-bit UUIDs, some of which appeared in only one training document. Larger models were more vulnerable.</p><p>In 2023 <a href="https://arxiv.org/abs/2311.17035">Milad Nasr and colleagues</a> scaled this to gigabytes of training data across open and closed models. A simple divergence attack made ChatGPT emit training data at a rate 150 times higher than when it behaved normally.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Weights through an API" data-part="Getting it out">
+<header class="k-stack"><h2 class="k-note k-quiet">Weights through an API</h2><k-display text="STEALING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Even without access to weights, some can be recovered. <a href="https://arxiv.org/abs/2403.06634">In 2024 Carlini and colleagues</a> recovered the final embedding projection layer of production models through ordinary API calls, for under 20 dollars for two OpenAI models, confirming their hidden sizes of 1,024 and 2,048. They estimated the same for gpt-3.5-turbo at under 2,000 dollars.</p><p>Only one layer, and only up to symmetries. But it shows that the line between what a model does and what it is made of is thinner than it looks.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What cannot be read" data-part="Getting it out">
+<header class="k-stack"><h2 class="k-note k-quiet">What cannot be read</h2><k-display text="LIMITS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Capacity also limits extraction. Morris and colleagues argue that membership inference, telling whether a given example was in the training set, depends on capacity: when the training set is much larger than what the model can memorize, as for most large models today, most individual examples leave too little trace to detect reliably.</p><p>Article 0.05 showed the other side: from small networks, a strong model could read off what they were trained to do. Reading a function from weights and reading data from weights are different problems, and the second is bounded by how much the weights could hold.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Unbounded" data-part="Unbounded">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 7</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Our own reading of how the answers fit together.</p></div>
+<k-display class="z-end" text="IS IT|UNBOUN|DED" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="A finite store" data-part="Unbounded">
+<header class="k-stack"><h2 class="k-note k-quiet">A finite store</h2><k-display text="FINITE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>This part is our synthesis of the work above, not a result from any one paper.</p><p>Weights are a finite store. A model with P parameters at b bits each holds at most Pb bits, and the measurements say it can use only a few of them per parameter for arbitrary facts: about 2 in Allen-Zhu and Li's setting, about 3.6 for random data. Nothing extracted from the weights alone can contain more information than that.</p><p>But information is not the same as output. A short program can print an endless sequence. The digits of π have unbounded length and a short description. Weights that hold an algorithm can produce, given time and working memory, far more than they store, just as Giannou and colleagues' looped transformer runs any program from fixed weights.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two kinds of content" data-part="Unbounded">
+<header class="k-stack"><h2 class="k-note k-quiet">Two kinds of content</h2><k-display text="FACTS|AND RULES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>So it helps to separate two kinds of content. Facts that are arbitrary, a person's birthday or a random label, cost bits one for one, and the capacity results bound them. Regularities, rules that explain many facts at once, cost far less than the data they explain. That is the compression view: training stores the shortest description it can find.</p><p>What can be extrapolated from weights is therefore bounded in one sense and not in another. The number of independent facts is bounded by capacity. The range of consequences of what is stored, worked out with enough time and scratch space, is not. Williams's result and the chain-of-thought results say how cheaply time and space can stand in for each other on the second.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Questions to ask of a claim about weights" data-part="Unbounded">
+<h2 class="k-note k-quiet">Questions to ask of a claim about weights</h2><dl class="k-dl z-end"><dt>Bits or parameters</dt><dd>How many bits per weight, and how many are actually used?</dd><dt>Facts or rules</dt><dd>Is the content arbitrary, or does it compress?</dd><dt>Read or run</dt><dd>Is the information in the weights, or produced by running them for longer?</dd><dt>Inside or beside</dt><dd>Is knowledge stored in the weights, or retrieved from outside?</dd><dt>What leaks</dt><dd>Could the training data be extracted, and does capacity limit it?</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bits, then time" data-part="Unbounded" data-theme="signal">
+<h2 class="k-note">Bits, then time</h2><k-display class="z-end k-tone" text="BITS ARE|STORED|ANSWERS|ARE RUN" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Glossary">
+<h2 class="k-note k-quiet">Glossary</h2><dl class="k-dl z-end"><dt>Capacity</dt><dd>How much information a model can store, often in bits per parameter.</dd><dt>Memorization</dt><dd>Storing specific training examples, as opposed to general rules.</dd><dt>Quantization</dt><dd>Storing weights with fewer bits each.</dd><dt>Arithmetic coding</dt><dd>A way to turn predicted probabilities into a compressed code.</dd><dt>MDL</dt><dd>Minimum description length: prefer the model that makes model plus data shortest.</dd><dt>Prequential coding</dt><dd>Sending data in order while training on it, paying for the model through early mistakes.</dd><dt>RASP</dt><dd>A programming language whose operations map onto transformer layers.</dd><dt>Weight space learning</dt><dd>Treating trained networks' weights as data for other models.</dd><dt>Retrieval</dt><dd>Looking up stored text at run time instead of storing it in weights.</dd><dt>Membership inference</dt><dd>Testing whether an example was in a model's training data.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading list">
+<h2 class="k-note k-quiet">Reading list</h2><dl class="k-dl z-end"><dt>Capacity</dt><dd>Cover, <a href="https://doi.org/10.1109/PGEC.1965.264137">Geometrical and Statistical Properties of Systems of Linear Inequalities</a>, 1965. <a href="https://arxiv.org/abs/2110.03187">On the Optimal Memorization Power of ReLU Neural Networks</a>. <a href="https://arxiv.org/abs/2306.02010">Memorization Capacity of Multi-Head Attention in Transformers</a>. <a href="https://arxiv.org/abs/2409.17677">On the Optimal Memorization Capacity of Transformers</a></dd><dt>Bits</dt><dd><a href="https://arxiv.org/abs/2404.05405">Physics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws</a>. <a href="https://arxiv.org/abs/2505.24832">How Much Do Language Models Memorize?</a> <a href="https://arxiv.org/abs/2402.17764">The Era of 1-bit LLMs</a>. <a href="https://arxiv.org/abs/2411.04330">Scaling Laws for Precision</a></dd><dt>Compression</dt><dd><a href="https://arxiv.org/abs/2309.10668">Language Modeling Is Compression</a>. <a href="https://arxiv.org/abs/1802.07044">The Description Length of Deep Learning Models</a>. <a href="https://arxiv.org/abs/2404.09937">Compression Represents Intelligence Linearly</a>. <a href="https://arxiv.org/abs/2310.05918">Grokking as Compression</a></dd><dt>Programs</dt><dd><a href="https://arxiv.org/abs/2106.06981">Thinking Like Transformers</a>. <a href="https://arxiv.org/abs/2301.05062">Tracr</a>. <a href="https://arxiv.org/abs/2306.01128">Learning Transformer Programs</a>. <a href="https://arxiv.org/abs/2301.13196">Looped Transformers as Programmable Computers</a>. <a href="https://arxiv.org/abs/2209.12892">Learning to Learn with Generative Models of Neural Network Checkpoints</a>. <a href="https://arxiv.org/abs/2302.14040">Permutation Equivariant Neural Functionals</a>. <a href="https://arxiv.org/abs/2209.14764">Model Zoos</a>. <a href="https://arxiv.org/abs/2603.10090">A Survey of Weight Space Learning</a></dd><dt>Space and time</dt><dd><a href="https://arxiv.org/abs/2502.17779">Simulating Time With Square-Root Space</a>. <a href="https://arxiv.org/abs/2310.07923">The Expressive Power of Transformers with Chain of Thought</a>. <a href="https://arxiv.org/abs/2408.03314">Scaling LLM Test-Time Compute Optimally</a>. <a href="https://arxiv.org/abs/2112.04426">Improving Language Models by Retrieving from Trillions of Tokens</a>. <a href="https://arxiv.org/abs/2306.02896">Representational Strengths and Limitations of Transformers</a></dd><dt>Extraction</dt><dd><a href="https://arxiv.org/abs/2012.07805">Extracting Training Data from Large Language Models</a>. <a href="https://arxiv.org/abs/2311.17035">Scalable Extraction of Training Data from (Production) Language Models</a>. <a href="https://arxiv.org/abs/2403.06634">Stealing Part of a Production Language Model</a></dd><dt>In this zine</dt><dd><a href="/issues/0/articles/05/">Article 0.05, Language models that read neural network weights</a></dd></dl>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:720px">
+    <dt>Article</dt><dd>bitfilter 0.09, November 3, 2026</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Research</dt><dd>Written for this article from the papers linked throughout. Every arXiv identifier was checked against arXiv. Part 7 is our own synthesis.</dd>
+    <dt>Pictures</dt><dd>Computed or drawn for this article and filtered in your browser. Charts use the papers' numbers or exact formulas.</dd>
+    <dt>Next</dt><dd><a href="/">All articles</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

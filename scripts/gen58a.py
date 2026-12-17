@@ -1,0 +1,66 @@
+# Note, overview, chronology and part 1 (the inheritance) of article 4.10, run from gen58.py via exec().
+essay('A note before we start', 'A NOTE', [
+ "This is a map of experimental art in New York as it stands in December 2026: who presents it, where, with what money, and what has closed in the last four years. It covers theater and performance, dance, new music and improvisation, club culture, visual art, poetry and small publishing, artists' film, and the large crossover institutions that now present much of what used to be called downtown. It is a companion to two earlier maps in this issue: the " + a('creative-computing communities', BF_NYCCODE) + " (which covers Rhizome, Eyebeam, ITP, the hackerspaces, live coding, Roulette, ISSUE Project Room and Pioneer Works) and the " + a('post-internet art', BF_POSTNET) + " essay, which carries the theory of the avant-garde after the internet. Experimental electronic music beyond New York is in " + a('3.07', BF_MUSIC) + ".",
+ "The method is a critic's, not a promoter's. Every venue, series and festival is given a status as of December 2026, taken from its own calendar or from dated reporting, and everything that could not be confirmed has been left out. Large and popular events are included, because the avant-garde in New York now lives largely inside them, but they are read for what they do to the work: for who pays, who is in the audience, what the building is for, and what the program would look like without the sponsor.",
+ "A map like this is out of date the week it is published. The last part says how to update it, and the colophon lists what rests on a single source. People appear only through public roles and published work; works are described and linked, never reproduced."])
+table('The map in one table', ['Field', 'Main nodes (status, December 2026)', 'What changed, 2022–2026'], [
+ ['Theater and performance', a('Wooster Group', WOOSTER_WORK) + ', ' + a('Soho Rep', SOHOREP_2526) + ', ' + a('Performance Space New York', PSNY_2526) + ', ' + a('La MaMa', LAMAMA_74A) + ', ' + a('Bushwick Starr', STARR_RAIL), 'Under the Radar left the Public; Sleep No More closed; new or rebuilt small houses'],
+ ['Festivals', a('Under the Radar', UTR26) + ', ' + a('Prototype', BMP_PROTO26) + ', ' + a('Performa', PERFORMA_AR) + ', ' + a('Long Play', LONGPLAY_BAM) + ', ' + a('Vision', VISION25), 'January festivals now run as independent networks across dozens of venues'],
+ ['Dance', a('Movement Research at Judson', MR_JUDSON) + ', ' + a('Danspace', DANSPACE26) + ', ' + a('New York Live Arts', NYLA_LA26) + ', ' + a('The Kitchen', KITCHEN_26), 'BAM shrank; the Kitchen still in its temporary loft'],
+ ['New music and improvisation', a('The Stone', STONE) + ', ' + a('Blank Forms', BLANK_151) + ', ' + a('Wet Ink', WETINK) + ', ' + a('ICE', ICE) + ', Roulette and ISSUE (' + a('3.06', BF_NYCCODE) + ')', 'Blank Forms moved to Manhattan; Long Play became the spring anchor'],
+ ['Clubs', a('Public Records', PR_SUNSET) + ', Nowadays, Knockdown Center, ' + a('Bossa Nova', BOSSA), 'A run of Brooklyn closures in 2024–2025'],
+ ['Visual art', a('Artists Space', ARTISTS_SPACE) + ', ' + a('White Columns', WC_ANNUAL) + ', ' + a('Participant', PARTICIPANT) + ', ' + a('Swiss Institute', TAN_SWISS), 'Gallery contraction; Ridgewood and Sunset Park grow'],
+ ['Surveys', a('Whitney Biennial 2026', WB26) + ', ' + a('Greater New York 2026', GNY26), 'Both organized entirely by staff curators'],
+ ['Words and film', a('Poetry Project', PP_MARATHON) + ', ' + a('Light Industry', LI_ABOUT) + ', ' + a('Spectacle', SPECTACLE) + ', ' + a('Anthology', ANTHOLOGY), 'Small rooms stable; Anthology expanding'],
+ ['Crossover', a('The Shed', SHED_AF) + ', ' + a('Armory', ARMORY26) + ', ' + a('Little Island', LI26) + ', ' + a('Lincoln Center', SFTC), 'Philanthropic and real-estate institutions present much of the experimental program'],
+ ['Money', a('NEA terminations', NEA_NPR) + ', ' + a('city budget 2027', DCLA_TAN), 'Federal cuts in 2025; record city culture budget in 2026']],
+ 'Statuses are as of December 15, 2026; sources are linked in each part.')
+lines('The New York avant-garde in twenty dates', [
+ ('1959', 'Allan Kaprow\'s 18 Happenings in 6 Parts at the Reuben Gallery; a decade of performance in lofts, churches and galleries begins.'),
+ ('1961', 'Ellen Stewart opens Café La MaMa; off-off-Broadway takes shape (' + a('Bottoms', BOTTOMS) + ').'),
+ ('1962', 'Judson Dance Theater\'s first concert at Judson Memorial Church (' + a('Banes', BANES) + ').'),
+ ('1966', 'The Poetry Project begins at St. Mark\'s Church in-the-Bowery.'),
+ ('1970', 'Anthology Film Archives opens.'),
+ ('1971', 'The Kitchen opens in the kitchen of the Mercer Arts Center (' + a('3.06', BF_NYCCODE) + ').'),
+ ('1975', 'The Wooster Group\'s founders begin working at the Performing Garage; Sperone Westwater opens.'),
+ ('1980', 'Performance Space 122 opens in a former public school on First Avenue.'),
+ ('1990s', 'Loft jazz and the Knitting Factory give way to Tonic and the downtown scene (' + a('Barzel', BARZEL) + ').'),
+ ('2005', 'Performa\'s first biennial; Under the Radar is by then a January fixture at the Public Theater.'),
+ ('2011', 'Sleep No More opens in Chelsea; Clearing opens in Bushwick.'),
+ ('2013', 'Prototype begins, co-founded by Beth Morrison Projects and HERE.'),
+ ('2018', 'The Stone moves to the New School.'),
+ ('2019', 'The Shed opens at Hudson Yards; Public Records opens in Gowanus.'),
+ ('2022', 'The Kitchen leaves its Chelsea building for a loft at Westbeth during renovation.'),
+ ('2023', 'BAM cuts 13 percent of its staff; the Public ends its Under the Radar partnership; gallery closings peak.'),
+ ('2024', 'Under the Radar runs independently; the Bushwick Starr opens its own building; Saint Vitus closes.'),
+ ('2025', 'Sleep No More closes; the NEA terminates hundreds of grants; Clearing, Sperone Westwater and Venus Over Manhattan close.'),
+ ('2026', 'Whitney Biennial and Greater New York; record city culture budget; Blank Forms moves to Lafayette Street.'),
+ ('Dec 2026', 'This map.')])
+
+opener(1, 'The inheritance', 'DOWN|TOWN', 'What the present inherits from 1960–1995, and why it moved east.')
+essay('Churches, lofts and storefronts', 'JUDSON', [
+ "The New York avant-garde that the present still invokes was built in a handful of rooms between Washington Square and the Bowery. Sally " + a("Banes's Greenwich Village 1963", BANES) + " describes the year in which happenings, Judson Dance Theater, Fluxus concerts, underground film and off-off-Broadway theater overlapped in the same few blocks, often with the same people. Stephen " + a("Bottoms's Playing Underground", BOTTOMS) + " traces the off-off-Broadway theaters, Caffe Cino, La MaMa, Judson Poets' Theater and Theatre Genesis, that made theater in coffeehouses and churches outside Equity rules.",
+ "Two features of that moment matter for the map that follows. The first is the church: Judson Memorial Church and St. Mark's Church in-the-Bowery gave the avant-garde free or cheap rooms and a liberal Protestant sponsor, and three of the most durable institutions on this map, Movement Research at Judson, Danspace Project and the Poetry Project, still meet in them. The second is the loft: the manufacturing floors of SoHo and Tribeca, empty after the 1950s, became studios, theaters and concert spaces.",
+ "The loft is also the beginning of the story of displacement. Sharon Zukin's Loft Living (1982; " + a('review', ZUKIN) + ") showed how artists' occupation of SoHo became the model for turning industrial districts into expensive residential ones, with the city's help. Every later chapter of this map, from the East Village in the 1980s to Bushwick and Ridgewood since, repeats that sequence."])
+essay('The institutions that lasted', 'LAMAMA', [
+ "The 1960s and 1970s produced a remarkable number of organizations that are still operating, which is not true of most avant-gardes. La MaMa, founded by Ellen Stewart in 1961 (" + a('Rosenthal', ROSENTHAL) + "), reopened its original building at 74A East 4th Street in 2023 after a renovation reported at about $25 million (" + a('report', LAMAMA_74A) + "). Mabou Mines, founded in 1970 (" + a('Fischer', MABOU) + "), the Wooster Group (" + a('Harvie', WOOSTER_TRAD) + "), the Kitchen (" + a('documentation history', KITCHEN_DOC) + ") and Anthology Film Archives all continue.",
+ "Their persistence has a price. Downtown institutions of the 1970s now have boards, capital campaigns and real-estate obligations, and their programs must be planned years ahead to raise the money. Shannon Jackson's Social Works (2011; " + a('review', JACKSON) + ") argued that experimental performance depends on infrastructure, on the support systems artists pretend not to need, and the history of these organizations bears her out: their founders' radicalism survived because someone bought the building.",
+ "The other lineage that lasted is musical. George " + a("Lewis's A Power Stronger Than Itself", LEWIS) + " and Michael " + a("Heller's Loft Jazz", HELLER) + " document how the Association for the Advancement of Creative Musicians and the loft-jazz scene of the 1970s created their own venues because the clubs would not hire them, and Benjamin " + a("Piekut's Experimentalism Otherwise", PIEKUT) + " shows how the canon of the 'New York avant-garde' was drawn so as to leave much of this out. The Vision Festival, in part 4, is the most direct present-day descendant."])
+essay('Clubs, No Wave and the downtown scene', 'NO WAVE', [
+ "The third inheritance is nightlife. Tim Lawrence's three books, " + a('Love Saves the Day', LAWRENCE_LSD) + " (2003), " + a('Hold On to Your Dreams', LAWRENCE_AR) + " (2009) on Arthur Russell, and " + a('Life and Death on the New York Dance Floor, 1980–1983', LAWRENCE_DF) + " (2016), argue that the dance floor, not the gallery, was where the downtown avant-garde of the early 1980s met its widest public: the Mudd Club, Danceteria and the Paradise Garage mixed No Wave, disco, hip-hop, performance art and painting in the same rooms.",
+ "Tamar " + a("Barzel's New York Noise", BARZEL) + " (2015) follows the downtown improvised and 'radical Jewish' music scene around John Zorn through the Knitting Factory and Tonic into the 2000s; Zorn's Stone, now at the New School, is its direct successor. Charles Ludlam's Ridiculous Theatrical Company and its heirs, studied in Sean Edgecomb's " + a('Charles Ludlam Lives!', LUDLAM) + " (2017), carried a queer camp tradition that runs through Taylor Mac to the Broadway transfer of Oh, Mary! in part 2.",
+ "What the present inherits from this period is less a style than an ecology: small rooms that let artists fail in public, larger rooms that pick up a few of them, and a night economy that pays the rent. Most of the losses recorded in this map are losses in the first and third layers."])
+essay('Why downtown moved east', 'EAST', [
+ "By the 2000s 'downtown' no longer named a place. Sarah " + a("Schulman's The Gentrification of the Mind", SCHULMAN) + " (2012) argued that AIDS and gentrification together removed a generation of artists and the cheap apartments that sustained them, replacing a culture of difference with one of consumption. Martha Rosler's essay series Culture Class (2010–2011; collected 2013, " + a('review', ROSLER) + ") argued that artists had become the willing instruments of 'creative city' policies that priced them out.",
+ "The scholarly literature on artists and gentrification has since grown more careful. Andy " + a('Pratt', PRATT_GENT) + " (2018) and the essays collected on artists as \"" + a('shock troops', SHOCK_TROOPS) + "\" of gentrification (2022) distinguish between artists as causes and as early symptoms of displacement driven by capital and zoning. For New York the sequence has nevertheless been visible: SoHo, the East Village, Williamsburg, Bushwick, and now Ridgewood and Sunset Park.",
+ "The present map shows two geographies at once. The old institutions remain in Manhattan, in the East Village and the Bowery above all, because they own or lease their buildings. The newer, cheaper and more provisional activity is in north Brooklyn and western Queens, where it is most exposed to rent. The map in part 9 draws both."])
+table('The old downtown and its status', ['Organization', 'Founded', 'Status, December 2026', 'Source'], [
+ ['La MaMa', '1961', 'Active; original 74A building reopened 2023', a('report', LAMAMA_74A)],
+ ['Judson Memorial Church (Movement Research)', '1962 (dance)', 'Active; free Monday series', a('Movement Research', MR_JUDSON)],
+ ['The Poetry Project', '1966', 'Active; 52nd New Year\'s Day Marathon scheduled', a('Poetry Project', PP_MARATHON)],
+ ['Anthology Film Archives', '1970', 'Active; expansion under way', a('Anthology', ANTHOLOGY)],
+ ['The Kitchen', '1971', 'Active at Westbeth; Chelsea building under renovation', a('The Kitchen', KITCHEN_26)],
+ ['Danspace Project', '1974', 'Active; Platform 2026', a('Danspace', DANSPACE26)],
+ ['The Wooster Group', '1975', 'Active; Performing Garage seasons and tours', a('Wooster Group', WOOSTER_WORK)],
+ ['Performance Space New York (PS122)', '1980', 'Active; new leadership since 2024', a('BroadwayWorld', PSNY_CHEEK)]],
+ 'Founding years as given by each organization or the scholarship cited in this part.')

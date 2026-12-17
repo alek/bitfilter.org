@@ -1,0 +1,1411 @@
+{
+ "git": {
+  "p5.js": {
+   "repo": "processing/p5.js",
+   "first_year": "2011",
+   "commits": 12022,
+   "authors": 940,
+   "top5_share": 0.317,
+   "single_commit_authors": 404,
+   "by_year": {
+    "2011": {
+     "commits": 1,
+     "authors": 1,
+     "new_authors": 0
+    },
+    "2013": {
+     "commits": 402,
+     "authors": 8,
+     "new_authors": 8
+    },
+    "2014": {
+     "commits": 935,
+     "authors": 46,
+     "new_authors": 44
+    },
+    "2015": {
+     "commits": 1132,
+     "authors": 82,
+     "new_authors": 69
+    },
+    "2016": {
+     "commits": 393,
+     "authors": 60,
+     "new_authors": 45
+    },
+    "2017": {
+     "commits": 929,
+     "authors": 79,
+     "new_authors": 63
+    },
+    "2018": {
+     "commits": 772,
+     "authors": 105,
+     "new_authors": 83
+    },
+    "2019": {
+     "commits": 877,
+     "authors": 121,
+     "new_authors": 97
+    },
+    "2020": {
+     "commits": 729,
+     "authors": 122,
+     "new_authors": 106
+    },
+    "2021": {
+     "commits": 313,
+     "authors": 85,
+     "new_authors": 72
+    },
+    "2022": {
+     "commits": 362,
+     "authors": 53,
+     "new_authors": 36
+    },
+    "2023": {
+     "commits": 1269,
+     "authors": 99,
+     "new_authors": 85
+    },
+    "2024": {
+     "commits": 1597,
+     "authors": 136,
+     "new_authors": 111
+    },
+    "2025": {
+     "commits": 1293,
+     "authors": 68,
+     "new_authors": 50
+    },
+    "2026": {
+     "commits": 1018,
+     "authors": 89,
+     "new_authors": 71
+    }
+   }
+  },
+  "Processing 1-3": {
+   "repo": "processing/processing",
+   "first_year": "2001",
+   "commits": 12084,
+   "authors": 143,
+   "top5_share": 0.816,
+   "single_commit_authors": 49,
+   "by_year": {
+    "2001": {
+     "commits": 60,
+     "authors": 2,
+     "new_authors": 2
+    },
+    "2002": {
+     "commits": 220,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2003": {
+     "commits": 381,
+     "authors": 4,
+     "new_authors": 2
+    },
+    "2004": {
+     "commits": 317,
+     "authors": 3,
+     "new_authors": 1
+    },
+    "2005": {
+     "commits": 489,
+     "authors": 3,
+     "new_authors": 1
+    },
+    "2006": {
+     "commits": 449,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2007": {
+     "commits": 257,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2008": {
+     "commits": 643,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2009": {
+     "commits": 252,
+     "authors": 3,
+     "new_authors": 1
+    },
+    "2010": {
+     "commits": 966,
+     "authors": 6,
+     "new_authors": 3
+    },
+    "2011": {
+     "commits": 1025,
+     "authors": 10,
+     "new_authors": 5
+    },
+    "2012": {
+     "commits": 1396,
+     "authors": 6,
+     "new_authors": 0
+    },
+    "2013": {
+     "commits": 1281,
+     "authors": 39,
+     "new_authors": 32
+    },
+    "2014": {
+     "commits": 1167,
+     "authors": 48,
+     "new_authors": 32
+    },
+    "2015": {
+     "commits": 1878,
+     "authors": 40,
+     "new_authors": 16
+    },
+    "2016": {
+     "commits": 560,
+     "authors": 28,
+     "new_authors": 13
+    },
+    "2017": {
+     "commits": 381,
+     "authors": 24,
+     "new_authors": 14
+    },
+    "2018": {
+     "commits": 205,
+     "authors": 17,
+     "new_authors": 13
+    },
+    "2019": {
+     "commits": 105,
+     "authors": 8,
+     "new_authors": 2
+    },
+    "2020": {
+     "commits": 32,
+     "authors": 5,
+     "new_authors": 2
+    },
+    "2021": {
+     "commits": 10,
+     "authors": 4,
+     "new_authors": 1
+    },
+    "2022": {
+     "commits": 2,
+     "authors": 2,
+     "new_authors": 1
+    },
+    "2024": {
+     "commits": 2,
+     "authors": 1,
+     "new_authors": 1
+    },
+    "2025": {
+     "commits": 1,
+     "authors": 1,
+     "new_authors": 1
+    },
+    "2026": {
+     "commits": 5,
+     "authors": 1,
+     "new_authors": 0
+    }
+   }
+  },
+  "Processing 4": {
+   "repo": "processing/processing4",
+   "first_year": "2001",
+   "commits": 14892,
+   "authors": 244,
+   "top5_share": 0.782,
+   "single_commit_authors": 94,
+   "by_year": {
+    "2001": {
+     "commits": 60,
+     "authors": 2,
+     "new_authors": 2
+    },
+    "2002": {
+     "commits": 220,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2003": {
+     "commits": 381,
+     "authors": 4,
+     "new_authors": 2
+    },
+    "2004": {
+     "commits": 317,
+     "authors": 3,
+     "new_authors": 1
+    },
+    "2005": {
+     "commits": 489,
+     "authors": 3,
+     "new_authors": 1
+    },
+    "2006": {
+     "commits": 449,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2007": {
+     "commits": 257,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2008": {
+     "commits": 643,
+     "authors": 2,
+     "new_authors": 0
+    },
+    "2009": {
+     "commits": 252,
+     "authors": 3,
+     "new_authors": 1
+    },
+    "2010": {
+     "commits": 966,
+     "authors": 6,
+     "new_authors": 3
+    },
+    "2011": {
+     "commits": 1025,
+     "authors": 10,
+     "new_authors": 5
+    },
+    "2012": {
+     "commits": 1396,
+     "authors": 6,
+     "new_authors": 0
+    },
+    "2013": {
+     "commits": 1281,
+     "authors": 39,
+     "new_authors": 32
+    },
+    "2014": {
+     "commits": 1167,
+     "authors": 48,
+     "new_authors": 32
+    },
+    "2015": {
+     "commits": 1878,
+     "authors": 40,
+     "new_authors": 16
+    },
+    "2016": {
+     "commits": 560,
+     "authors": 28,
+     "new_authors": 13
+    },
+    "2017": {
+     "commits": 381,
+     "authors": 24,
+     "new_authors": 14
+    },
+    "2018": {
+     "commits": 205,
+     "authors": 17,
+     "new_authors": 13
+    },
+    "2019": {
+     "commits": 198,
+     "authors": 7,
+     "new_authors": 4
+    },
+    "2020": {
+     "commits": 251,
+     "authors": 9,
+     "new_authors": 6
+    },
+    "2021": {
+     "commits": 546,
+     "authors": 16,
+     "new_authors": 9
+    },
+    "2022": {
+     "commits": 997,
+     "authors": 24,
+     "new_authors": 16
+    },
+    "2023": {
+     "commits": 242,
+     "authors": 16,
+     "new_authors": 14
+    },
+    "2024": {
+     "commits": 271,
+     "authors": 11,
+     "new_authors": 8
+    },
+    "2025": {
+     "commits": 371,
+     "authors": 36,
+     "new_authors": 29
+    },
+    "2026": {
+     "commits": 89,
+     "authors": 31,
+     "new_authors": 23
+    }
+   }
+  },
+  "openFrameworks": {
+   "repo": "openframeworks/openFrameworks",
+   "first_year": "2008",
+   "commits": 13893,
+   "authors": 476,
+   "top5_share": 0.554,
+   "single_commit_authors": 196,
+   "by_year": {
+    "2008": {
+     "commits": 47,
+     "authors": 5,
+     "new_authors": 5
+    },
+    "2009": {
+     "commits": 601,
+     "authors": 21,
+     "new_authors": 16
+    },
+    "2010": {
+     "commits": 338,
+     "authors": 20,
+     "new_authors": 13
+    },
+    "2011": {
+     "commits": 1758,
+     "authors": 56,
+     "new_authors": 48
+    },
+    "2012": {
+     "commits": 1791,
+     "authors": 60,
+     "new_authors": 42
+    },
+    "2013": {
+     "commits": 1712,
+     "authors": 69,
+     "new_authors": 44
+    },
+    "2014": {
+     "commits": 1245,
+     "authors": 79,
+     "new_authors": 49
+    },
+    "2015": {
+     "commits": 2197,
+     "authors": 106,
+     "new_authors": 70
+    },
+    "2016": {
+     "commits": 1346,
+     "authors": 82,
+     "new_authors": 48
+    },
+    "2017": {
+     "commits": 530,
+     "authors": 51,
+     "new_authors": 27
+    },
+    "2018": {
+     "commits": 486,
+     "authors": 47,
+     "new_authors": 25
+    },
+    "2019": {
+     "commits": 156,
+     "authors": 52,
+     "new_authors": 31
+    },
+    "2020": {
+     "commits": 30,
+     "authors": 14,
+     "new_authors": 6
+    },
+    "2021": {
+     "commits": 239,
+     "authors": 22,
+     "new_authors": 10
+    },
+    "2022": {
+     "commits": 358,
+     "authors": 29,
+     "new_authors": 13
+    },
+    "2023": {
+     "commits": 383,
+     "authors": 18,
+     "new_authors": 7
+    },
+    "2024": {
+     "commits": 265,
+     "authors": 20,
+     "new_authors": 9
+    },
+    "2025": {
+     "commits": 220,
+     "authors": 15,
+     "new_authors": 6
+    },
+    "2026": {
+     "commits": 191,
+     "authors": 16,
+     "new_authors": 7
+    }
+   }
+  },
+  "ml5.js (0.x)": {
+   "repo": "ml5js/ml5-library",
+   "first_year": "2017",
+   "commits": 1660,
+   "authors": 96,
+   "top5_share": 0.564,
+   "single_commit_authors": 27,
+   "by_year": {
+    "2017": {
+     "commits": 121,
+     "authors": 5,
+     "new_authors": 5
+    },
+    "2018": {
+     "commits": 601,
+     "authors": 21,
+     "new_authors": 17
+    },
+    "2019": {
+     "commits": 389,
+     "authors": 38,
+     "new_authors": 33
+    },
+    "2020": {
+     "commits": 320,
+     "authors": 29,
+     "new_authors": 24
+    },
+    "2021": {
+     "commits": 54,
+     "authors": 16,
+     "new_authors": 10
+    },
+    "2022": {
+     "commits": 175,
+     "authors": 11,
+     "new_authors": 7
+    }
+   }
+  },
+  "ml5.js (1.x)": {
+   "repo": "ml5js/ml5-next-gen",
+   "first_year": "2023",
+   "commits": 339,
+   "authors": 27,
+   "top5_share": 0.85,
+   "single_commit_authors": 14,
+   "by_year": {
+    "2023": {
+     "commits": 134,
+     "authors": 7,
+     "new_authors": 7
+    },
+    "2024": {
+     "commits": 157,
+     "authors": 11,
+     "new_authors": 6
+    },
+    "2025": {
+     "commits": 27,
+     "authors": 9,
+     "new_authors": 7
+    },
+    "2026": {
+     "commits": 21,
+     "authors": 10,
+     "new_authors": 7
+    }
+   }
+  },
+  "Hydra": {
+   "repo": "hydra-synth/hydra",
+   "first_year": "2017",
+   "commits": 477,
+   "authors": 31,
+   "top5_share": 0.897,
+   "single_commit_authors": 16,
+   "by_year": {
+    "2017": {
+     "commits": 14,
+     "authors": 1,
+     "new_authors": 1
+    },
+    "2018": {
+     "commits": 112,
+     "authors": 7,
+     "new_authors": 6
+    },
+    "2019": {
+     "commits": 70,
+     "authors": 9,
+     "new_authors": 8
+    },
+    "2020": {
+     "commits": 50,
+     "authors": 6,
+     "new_authors": 4
+    },
+    "2021": {
+     "commits": 33,
+     "authors": 10,
+     "new_authors": 6
+    },
+    "2022": {
+     "commits": 119,
+     "authors": 3,
+     "new_authors": 1
+    },
+    "2023": {
+     "commits": 66,
+     "authors": 6,
+     "new_authors": 4
+    },
+    "2024": {
+     "commits": 11,
+     "authors": 2,
+     "new_authors": 1
+    },
+    "2025": {
+     "commits": 2,
+     "authors": 2,
+     "new_authors": 0
+    }
+   }
+  },
+  "Coding Train site": {
+   "repo": "CodingTrain/thecodingtrain.com",
+   "first_year": "2021",
+   "commits": 4680,
+   "authors": 277,
+   "top5_share": 0.61,
+   "single_commit_authors": 124,
+   "by_year": {
+    "2021": {
+     "commits": 214,
+     "authors": 4,
+     "new_authors": 4
+    },
+    "2022": {
+     "commits": 2834,
+     "authors": 101,
+     "new_authors": 98
+    },
+    "2023": {
+     "commits": 886,
+     "authors": 104,
+     "new_authors": 89
+    },
+    "2024": {
+     "commits": 568,
+     "authors": 101,
+     "new_authors": 82
+    },
+    "2025": {
+     "commits": 121,
+     "authors": 6,
+     "new_authors": 1
+    },
+    "2026": {
+     "commits": 57,
+     "authors": 7,
+     "new_authors": 3
+    }
+   }
+  },
+  "TidalCycles (comparison, not NYC)": {
+   "repo": "tidalcycles/Tidal",
+   "first_year": "2013",
+   "commits": 2621,
+   "authors": 119,
+   "top5_share": 0.727,
+   "single_commit_authors": 48,
+   "by_year": {
+    "2013": {
+     "commits": 104,
+     "authors": 4,
+     "new_authors": 4
+    },
+    "2014": {
+     "commits": 192,
+     "authors": 17,
+     "new_authors": 15
+    },
+    "2015": {
+     "commits": 165,
+     "authors": 13,
+     "new_authors": 9
+    },
+    "2016": {
+     "commits": 225,
+     "authors": 15,
+     "new_authors": 8
+    },
+    "2017": {
+     "commits": 217,
+     "authors": 15,
+     "new_authors": 8
+    },
+    "2018": {
+     "commits": 426,
+     "authors": 13,
+     "new_authors": 8
+    },
+    "2019": {
+     "commits": 328,
+     "authors": 13,
+     "new_authors": 7
+    },
+    "2020": {
+     "commits": 187,
+     "authors": 17,
+     "new_authors": 12
+    },
+    "2021": {
+     "commits": 309,
+     "authors": 24,
+     "new_authors": 16
+    },
+    "2022": {
+     "commits": 104,
+     "authors": 15,
+     "new_authors": 7
+    },
+    "2023": {
+     "commits": 54,
+     "authors": 14,
+     "new_authors": 8
+    },
+    "2024": {
+     "commits": 85,
+     "authors": 9,
+     "new_authors": 5
+    },
+    "2025": {
+     "commits": 225,
+     "authors": 19,
+     "new_authors": 12
+    }
+   }
+  }
+ },
+ "openalex": {
+  "retrieved": "December 15, 2026",
+  "counts": {
+   "creative coding": {
+    "2025": 63,
+    "2024": 48,
+    "2023": 39,
+    "2022": 34,
+    "2019": 32,
+    "2021": 26,
+    "2018": 22,
+    "2020": 21,
+    "2013": 20,
+    "2017": 18,
+    "2016": 16,
+    "2012": 10,
+    "2014": 10,
+    "2015": 10,
+    "2007": 4,
+    "2011": 4,
+    "2008": 3,
+    "2010": 2,
+    "2001": 1,
+    "2005": 1,
+    "2006": 1,
+    "2009": 1
+   },
+   "live coding": {
+    "2025": 112,
+    "2023": 111,
+    "2022": 93,
+    "2016": 92,
+    "2024": 89,
+    "2018": 71,
+    "2020": 67,
+    "2015": 63,
+    "2021": 58,
+    "2019": 57,
+    "2017": 51,
+    "2013": 39,
+    "2014": 35,
+    "2012": 21,
+    "2011": 17,
+    "2010": 13,
+    "2008": 12,
+    "2009": 12,
+    "2006": 11,
+    "2003": 9,
+    "2007": 8,
+    "2001": 5,
+    "2005": 5,
+    "2000": 3,
+    "2002": 3,
+    "2004": 3
+   },
+   "net art": {
+    "2020": 35,
+    "2014": 34,
+    "2018": 33,
+    "2008": 32,
+    "2021": 32,
+    "2011": 28,
+    "2006": 26,
+    "2013": 26,
+    "2010": 24,
+    "2016": 23,
+    "2007": 22,
+    "2009": 22,
+    "2017": 21,
+    "2025": 20,
+    "2003": 19,
+    "2024": 19,
+    "2004": 18,
+    "2012": 18,
+    "2019": 18,
+    "2023": 18,
+    "2015": 15,
+    "2022": 14,
+    "2002": 12,
+    "2005": 11,
+    "2001": 8,
+    "2000": 1
+   },
+   "new media art": {
+    "2024": 126,
+    "2021": 121,
+    "2023": 105,
+    "2019": 104,
+    "2025": 103,
+    "2016": 102,
+    "2020": 99,
+    "2018": 98,
+    "2014": 96,
+    "2022": 90,
+    "2015": 87,
+    "2017": 82,
+    "2013": 81,
+    "2009": 78,
+    "2011": 72,
+    "2010": 71,
+    "2012": 66,
+    "2008": 54,
+    "2006": 40,
+    "2007": 39,
+    "2005": 23,
+    "2004": 13,
+    "2002": 10,
+    "2003": 10,
+    "2001": 5,
+    "2000": 2
+   },
+   "hackerspace": {
+    "2017": 59,
+    "2016": 44,
+    "2018": 44,
+    "2014": 43,
+    "2019": 43,
+    "2015": 41,
+    "2020": 41,
+    "2023": 25,
+    "2021": 22,
+    "2022": 20,
+    "2013": 18,
+    "2025": 15,
+    "2012": 11,
+    "2024": 11,
+    "2011": 5,
+    "2010": 1
+   },
+   "makerspace": {
+    "2020": 570,
+    "2019": 491,
+    "2021": 443,
+    "2018": 434,
+    "2024": 429,
+    "2025": 422,
+    "2017": 364,
+    "2023": 336,
+    "2022": 312,
+    "2016": 282,
+    "2015": 152,
+    "2014": 104,
+    "2013": 23,
+    "2012": 5,
+    "2010": 2,
+    "2000": 1,
+    "2008": 1
+   },
+   "algorave": {
+    "2019": 5,
+    "2022": 5,
+    "2023": 5,
+    "2014": 4,
+    "2018": 3,
+    "2020": 3,
+    "2024": 3,
+    "2025": 3,
+    "2021": 2,
+    "2015": 1,
+    "2016": 1
+   },
+   "p5.js": {
+    "2025": 31,
+    "2024": 16,
+    "2020": 15,
+    "2022": 14,
+    "2018": 12,
+    "2023": 10,
+    "2019": 9,
+    "2021": 7,
+    "2015": 2,
+    "2016": 2,
+    "2017": 2,
+    "2008": 1
+   },
+   "openFrameworks": {
+    "2013": 9,
+    "2015": 9,
+    "2012": 5,
+    "2016": 5,
+    "2018": 5,
+    "2019": 5,
+    "2010": 3,
+    "2011": 3,
+    "2014": 3,
+    "2017": 3,
+    "2025": 3,
+    "2009": 2,
+    "2020": 2,
+    "2021": 2,
+    "2023": 2,
+    "2001": 1,
+    "2006": 1,
+    "2008": 1
+   },
+   "Processing language": {
+    "2015": 11,
+    "2019": 11,
+    "2013": 10,
+    "2017": 9,
+    "2022": 9,
+    "2011": 8,
+    "2012": 8,
+    "2020": 8,
+    "2025": 8,
+    "2005": 6,
+    "2016": 6,
+    "2021": 6,
+    "2018": 5,
+    "2002": 4,
+    "2010": 4,
+    "2014": 4,
+    "2003": 3,
+    "2006": 3,
+    "2007": 3,
+    "2024": 3,
+    "2000": 2,
+    "2001": 2,
+    "2004": 2,
+    "2009": 2,
+    "2008": 1,
+    "2023": 1
+   }
+  }
+ },
+ "venues": [
+  {
+   "name": "New Museum, Rhizome, NEW INC",
+   "kind": "institution",
+   "status": "active",
+   "addr": "235 Bowery, New York, NY",
+   "latlon": [
+    40.7223463,
+    -73.9928406
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Whitney Museum",
+   "kind": "institution",
+   "status": "active",
+   "addr": "99 Gansevoort Street, New York, NY",
+   "latlon": [
+    40.7396451,
+    -74.008921
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "MoMA",
+   "kind": "institution",
+   "status": "active",
+   "addr": "11 West 53rd Street, New York, NY",
+   "latlon": [
+    40.7616124,
+    -73.9774992
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "MoMA PS1",
+   "kind": "institution",
+   "status": "active",
+   "addr": "22-25 Jackson Avenue, Queens, NY",
+   "latlon": [
+    40.7449763,
+    -73.9477968
+   ],
+   "borough": "Queens"
+  },
+  {
+   "name": "Guggenheim",
+   "kind": "institution",
+   "status": "active",
+   "addr": "1071 Fifth Avenue, New York, NY",
+   "latlon": [
+    40.783,
+    -73.959
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Cooper Hewitt",
+   "kind": "institution",
+   "status": "active",
+   "addr": "2 East 91st Street, New York, NY",
+   "latlon": [
+    40.7842843,
+    -73.957699
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Museum of the Moving Image",
+   "kind": "institution",
+   "status": "active",
+   "addr": "36-01 35th Avenue, Queens, NY",
+   "latlon": [
+    40.7562982,
+    -73.9239163
+   ],
+   "borough": "Queens"
+  },
+  {
+   "name": "The Shed",
+   "kind": "institution",
+   "status": "active",
+   "addr": "545 West 30th Street, New York, NY",
+   "latlon": [
+    40.7532813,
+    -74.0026711
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Park Avenue Armory",
+   "kind": "institution",
+   "status": "active",
+   "addr": "643 Park Avenue, New York, NY",
+   "latlon": [
+    40.7672334,
+    -73.9655036
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Jewish Museum (Software, 1970)",
+   "kind": "institution",
+   "status": "active",
+   "addr": "1109 Fifth Avenue, New York, NY",
+   "latlon": [
+    40.7853,
+    -73.9573
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Electronic Arts Intermix",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "264 Canal Street, New York, NY",
+   "latlon": [
+    40.7185901,
+    -74.0012429
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Kitchen (Chelsea building, under renovation)",
+   "kind": "nonprofit",
+   "status": "moved",
+   "addr": "512 West 19th Street, New York, NY",
+   "latlon": [
+    40.7454189,
+    -74.0068544
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Kitchen (temporary, Westbeth)",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "55 Bethune Street, New York, NY",
+   "latlon": [
+    40.7368831,
+    -74.0085005
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Kitchen (SoHo, 1973-85)",
+   "kind": "nonprofit",
+   "status": "historic",
+   "addr": "484 Broome Street, New York, NY",
+   "latlon": [
+    40.7231733,
+    -74.0022944
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "CultureHub",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "47 Great Jones Street, New York, NY",
+   "latlon": [
+    40.7265144,
+    -73.9926162
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Pioneer Works",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "159 Pioneer Street, Brooklyn, NY",
+   "latlon": [
+    40.679378,
+    -74.011894
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Flux Factory",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "56-21 2nd Street, Queens, NY",
+   "latlon": [
+    40.7425,
+    -73.9585
+   ],
+   "borough": "Queens"
+  },
+  {
+   "name": "ISSUE Project Room",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "22 Boerum Place, Brooklyn, NY",
+   "latlon": [
+    40.6907684,
+    -73.9897754
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Roulette",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "509 Atlantic Avenue, Brooklyn, NY",
+   "latlon": [
+    40.6855576,
+    -73.9807166
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "BRIC (Data Through Design 2025)",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "647 Fulton Street, Brooklyn, NY",
+   "latlon": [
+    40.688508,
+    -73.979164
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Eyebeam (Chelsea, 1998-c.2015)",
+   "kind": "nonprofit",
+   "status": "historic",
+   "addr": "540 West 21st Street, New York, NY",
+   "latlon": [
+    40.7469865,
+    -74.0070564
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "NYU ITP/IMA",
+   "kind": "school",
+   "status": "active",
+   "addr": "370 Jay Street, Brooklyn, NY",
+   "latlon": [
+    40.6927847,
+    -73.9875614
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Parsons Design and Technology",
+   "kind": "school",
+   "status": "active",
+   "addr": "2 West 13th Street, New York, NY",
+   "latlon": [
+    40.7354064,
+    -73.9944521
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "School of Visual Arts",
+   "kind": "school",
+   "status": "active",
+   "addr": "209 East 23rd Street, New York, NY",
+   "latlon": [
+    40.7387542,
+    -73.9822417
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Pratt Institute",
+   "kind": "school",
+   "status": "active",
+   "addr": "200 Willoughby Avenue, Brooklyn, NY",
+   "latlon": [
+    40.6913383,
+    -73.9630163
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Cooper Union",
+   "kind": "school",
+   "status": "active",
+   "addr": "7 East 7th Street, New York, NY",
+   "latlon": [
+    40.7293554,
+    -73.9904723
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Cornell Tech (Seven on Seven 2025)",
+   "kind": "school",
+   "status": "active",
+   "addr": "2 West Loop Road, New York, NY",
+   "latlon": [
+    40.7557895,
+    -73.9562046
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Recurse Center",
+   "kind": "school",
+   "status": "active",
+   "addr": "397 Bridge Street, Brooklyn, NY",
+   "latlon": [
+    40.691343,
+    -73.985038
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "NYC Resistor",
+   "kind": "hackerspace",
+   "status": "active",
+   "addr": "87 3rd Avenue, Brooklyn, NY",
+   "latlon": [
+    40.6835887,
+    -73.9816241
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Genspace",
+   "kind": "hackerspace",
+   "status": "active",
+   "addr": "132 32nd Street, Brooklyn, NY",
+   "latlon": [
+    40.6568049,
+    -74.0029213
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Babycastles and Hack Manhattan",
+   "kind": "hackerspace",
+   "status": "active",
+   "addr": "145 West 14th Street, New York, NY",
+   "latlon": [
+    40.7384157,
+    -73.9987345
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Wonderville",
+   "kind": "hackerspace",
+   "status": "active",
+   "addr": "1186 Broadway, Brooklyn, NY",
+   "latlon": [
+    40.6924111,
+    -73.9275164
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Death By Audio (closed 2014)",
+   "kind": "hackerspace",
+   "status": "closed",
+   "addr": "49 South 2nd Street, Brooklyn, NY",
+   "latlon": [
+    40.714794,
+    -73.9658883
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Silent Barn (closed 2018)",
+   "kind": "hackerspace",
+   "status": "closed",
+   "addr": "603 Bushwick Avenue, Brooklyn, NY",
+   "latlon": [
+    40.6985818,
+    -73.9343693
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "bitforms gallery",
+   "kind": "gallery",
+   "status": "active",
+   "addr": "131 Allen Street, New York, NY",
+   "latlon": [
+    40.7201261,
+    -73.9903471
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Postmasters (Tribeca, 2013-22; now roving)",
+   "kind": "gallery",
+   "status": "moved",
+   "addr": "54 Franklin Street, New York, NY",
+   "latlon": [
+    40.7177,
+    -74.004
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Pace Gallery",
+   "kind": "gallery",
+   "status": "active",
+   "addr": "540 West 25th Street, New York, NY",
+   "latlon": [
+    40.7495759,
+    -74.0049685
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Howard Wise Gallery (1965)",
+   "kind": "gallery",
+   "status": "historic",
+   "addr": "50 West 57th Street, New York, NY",
+   "latlon": [
+    40.7637293,
+    -73.9766103
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "69th Regiment Armory (9 Evenings, 1966)",
+   "kind": "institution",
+   "status": "historic",
+   "addr": "68 Lexington Avenue, New York, NY",
+   "latlon": [
+    40.7413379,
+    -73.9842315
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "New York Live Arts (algoraves)",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "219 West 19th Street, New York, NY",
+   "latlon": [
+    40.7421473,
+    -73.998316
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Performance Space New York",
+   "kind": "nonprofit",
+   "status": "active",
+   "addr": "150 First Avenue, New York, NY",
+   "latlon": [
+    40.727,
+    -73.986
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Times Square (Midnight Moment)",
+   "kind": "institution",
+   "status": "active",
+   "addr": "Times Square, New York, NY",
+   "latlon": [
+    40.7570095,
+    -73.9859724
+   ],
+   "borough": "Manhattan"
+  }
+ ],
+ "borough_counts": {
+  "Manhattan": 27,
+  "Queens": 3,
+  "Brooklyn": 12
+ },
+ "downtown_brooklyn": [
+  "ISSUE Project Room",
+  "Roulette",
+  "BRIC (Data Through Design 2025)",
+  "NYU ITP/IMA",
+  "Recurse Center",
+  "NYC Resistor"
+ ]
+}

@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.03">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechanistic interpretability of neural networks: bitfilter 0.03</title>
+<meta name="description" content="Article 0.03 of bitfilter: reading what trained neural networks actually compute.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.03<br><span class="k-quiet">January 2027</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">Mechanistic interpretability of neural networks<br><span class="k-quiet">Reading what trained networks actually compute</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="INSIDE|NEURAL|NETS" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:5;--s:8"><img data-bit="220" data-method="bayer4" src="images/lens.png" width="720" height="480" alt="A magnifying lens held over a field of small squares, a few of them lit."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A note before we start">
+<header class="k-stack"><h2 class="k-note k-quiet">A note before we start</h2><k-display text="A NOTE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A trained neural network is a few billion numbers that nobody chose. Training sets them, one small nudge at a time, until the network does what it was asked. Then it works, and we can watch what goes in and what comes out. What happens in between is mostly unread.</p><p>Mechanistic interpretability is the attempt to read it: to take a trained network and recover the algorithm it runs, in pieces small enough for a person to check. The field is young. Most of its results come from the last ten years and many from the last three.</p><p>This article walks through it in order. Neurons first, then the problem that neurons are not the right unit, then the tools built to get around that, then what those tools have found inside language models. We have kept the math light. The pictures are made for this article and are drawings of the ideas, not data, unless a caption says otherwise.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Names and years are given so you can find the papers. A reading list is at the back.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Opening the box" data-part="Opening the box">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Why look inside at all, when the outputs are right there?</p></div>
+<k-display class="z-end" text="OPENING|THE BOX" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Behavior is not enough" data-part="Opening the box">
+<header class="k-stack"><h2 class="k-note k-quiet">Behavior is not enough</h2><k-display text="NOT|ENOUGH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>You can learn a lot about a model by testing it. Give it questions, score the answers, find where it fails. Most of what we know about large models comes from this kind of work, and it is necessary.</p><p>It has a ceiling. A test shows what a model did on the inputs you thought to try. It cannot show why, and it cannot tell you what the model would do on the input you did not think of. Two models can pass the same tests for different reasons, and the reasons are what decide how each one fails later.</p><p>Looking inside is a way of getting at the reasons. If you can find the part of the network that computes something, you can check whether it computes what you hoped, and you can see things that no test was written to catch.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Neurons in a small model" data-part="Opening the box">
+<h2 class="k-note k-quiet">Neurons in a small model</h2>
+<k-display class="z-end" text="36,864" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">GPT-2 small, from 2019, has 12 layers, each with an MLP of 3,072 neurons. That is 36,864 neurons and about 124 million weights, in a model that is tiny by current standards.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="What mechanistic means" data-part="Opening the box">
+<header class="k-stack"><h2 class="k-note k-quiet">What mechanistic means</h2><k-display text="MECHANISM" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Plenty of methods explain a model in some sense. A saliency map lights up the pixels that most affected an answer. A probe checks whether some fact can be read out of a layer. These are useful, and they are mostly about correlation.</p><p>The mechanistic program asks for more: a description of the computation itself. Which components read which information, what they do to it, and where they write the result. The ideal answer looks like a short program with the same behavior as the network, and with each line pointing at real weights.</p><p>The comparison people often reach for is reverse engineering a compiled binary. The program is all there. Nobody left the source code.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Chris Olah and colleagues set out this way of working in Zoom In: An Introduction to Circuits, published in Distill in 2020.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three kinds of answer" data-part="Opening the box">
+<h2 class="k-note k-quiet">Three kinds of answer</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--m:12;--gap:48px"><k-display text="IN-OUT" weight="0.8" kerning="off" style="width:78%" aria-hidden="true"></k-display><div class="k-note"><h3>Behavioral</h3><p class="k-quiet">Test the model and describe what it does. Fast and broad, but blind to why.</p></div></div><div class="k-stack k-ruled" style="--c:4;--m:12;--gap:48px"><k-display text="WHERE" weight="0.8" kerning="off" style="width:65%" aria-hidden="true"></k-display><div class="k-note"><h3>Attribution</h3><p class="k-quiet">Find which inputs or parts mattered for one output. A heat map, not a mechanism.</p></div></div><div class="k-stack k-ruled" style="--c:4;--m:12;--gap:48px"><k-display text="HOW" weight="0.8" kerning="off" style="width:39%" aria-hidden="true"></k-display><div class="k-note"><h3>Mechanistic</h3><p class="k-quiet">Recover the computation itself, in parts you can check and change.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The three claims" data-part="Opening the box">
+<header class="k-stack"><h2 class="k-note k-quiet">The three claims</h2><k-display text="THREE|CLAIMS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Zoom In put forward three speculative claims, and much of the field since has been an attempt to test them.</p><p>First, that networks are made of features: directions in their activations that stand for something meaningful. Second, that features connect by weights into circuits, which can be read like small programs. Third, universality: that similar features and circuits turn up again in different networks trained on similar data.</p><p>All three were offered as working bets. The first has turned out to be complicated in an interesting way, which is the subject of part three.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Weights are a program" data-part="Opening the box" data-theme="signal">
+<h2 class="k-note">Weights are a program</h2><k-display class="z-end k-tone" text="NOBODY|WROTE|THIS|PROGRAM" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Neurons" data-part="Neurons">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The obvious place to start is the smallest named part.</p></div>
+<k-display class="z-end" text="ONE UNIT|AT A|TIME" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="A single unit" data-part="Neurons">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/neuron.png" width="720" height="480" alt="A neuron takes a weighted sum of its inputs and passes it through a simple function. Bright lines are positive weights, dim ones negative, thickness is size. A drawing, not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A neuron takes a weighted sum of its inputs and passes it through a simple function. Bright lines are positive weights, dim ones negative, thickness is size. A drawing, not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Asking a neuron what it wants" data-part="Neurons">
+<header class="k-stack"><h2 class="k-note k-quiet">Asking a neuron what it wants</h2><k-display text="WHAT IT|WANTS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Start with an image model and pick one neuron. Then run the network backwards: begin with noise and adjust the input, step by step, to make that neuron fire as hard as possible. What comes out is a picture of what the neuron responds to.</p><p>This is feature visualization, set out by <a href="https://distill.pub/2017/feature-visualization/">Chris Olah, Alexander Mordvintsev and Ludwig Schubert in Distill in 2017</a>. Without care the results are static. With the right constraints they are strange, recognizable images: fur, eyes, wheels, scales.</p><p>A second check is to collect the real images that make the neuron fire hardest. When both agree, you start to believe you know what the neuron does.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Grown to excite one unit" data-part="Neurons">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="200" data-method="atkinson" src="images/feature-vis.png" width="720" height="480" alt="In the spirit of feature visualization: a texture of the kind the method produces. This one is computed from sine waves and noise, not from a network.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="200" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">In the spirit of feature visualization: a texture of the kind the method produces. This one is computed from sine waves and noise, not from a network.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Curve detectors" data-part="Neurons">
+<header class="k-stack"><h2 class="k-note k-quiet">Curve detectors</h2><k-display text="CURVES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The best studied neurons in any network may be the curve detectors in InceptionV1, an image model from 2014. <a href="https://distill.pub/2020/circuits/curve-detectors/">A 2020 Distill paper by Nick Cammarata and colleagues</a> looked at them closely.</p><p>Each responds to a curve at one orientation and stays quiet for others. Together they tile the circle. The authors showed how they are built from earlier edge detectors, and that they could rewrite the weights by hand to make a working curve detector of their own.</p><p>That last step matters. A circuit you can reimplement is a circuit you understand.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Eight orientations" data-part="Neurons">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/curves.png" width="720" height="480" alt="A family of curve detectors, each tuned to one orientation, drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A family of curve detectors, each tuned to one orientation, drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Neurons that mean two things" data-part="Neurons">
+<header class="k-stack"><h2 class="k-note k-quiet">Neurons that mean two things</h2><k-display text="TWO|THINGS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Most neurons are not so tidy. Zoom In describes a neuron in InceptionV1 that responds to cat faces, the fronts of cars and cat legs. Those things share nothing obvious. Neurons like this are called polysemantic.</p><p>In language models the problem is worse. Look at the text that most excites a typical neuron and you find a mixture: a few words from one topic, a few from another, some punctuation. Clean single-meaning neurons exist, but they are the exception.</p><p>For a while this looked like noise or bad luck. It turned out to have a reason.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Multimodal neurons" data-part="Neurons">
+<header class="k-stack"><h2 class="k-note k-quiet">Multimodal neurons</h2><k-display text="SPIDER" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2021 <a href="https://distill.pub/2021/multimodal-neurons/">Gabriel Goh and colleagues</a> looked inside CLIP, a model trained on images and their captions. They found neurons that respond to a concept however it is shown: a photo, a drawing, or the word written out.</p><p>One responds to Spider-Man in costume, to comic drawings of him, and to the word spider. Others respond to famous people, to places and to emotions.</p><p>The finding echoed one in human brains. In 2005 <a href="https://doi.org/10.1038/nature03687">Rodrigo Quian Quiroga and colleagues</a> recorded single neurons in people and found one that fired for photos of the actor Jennifer Aniston, and another that fired for Halle Berry and for her name in print.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The trouble with neurons" data-part="Neurons">
+<h2 class="k-note k-quiet">The trouble with neurons</h2>
+<k-display class="z-end" text="1 TO MANY" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">If one neuron can stand for several unrelated things, then reading a network neuron by neuron cannot work. We need a different unit.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Superposition" data-part="Superposition">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">A model can represent more features than it has neurons, if it accepts a little noise.</p></div>
+<k-display class="z-end" text="MORE THAN|THERE IS|ROOM FOR" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Too many things to know" data-part="Superposition">
+<header class="k-stack"><h2 class="k-note k-quiet">Too many things to know</h2><k-display text="TOO MANY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A language model needs to track an enormous number of things: topics, names, grammar, code, languages, the mood of the text. Far more than it has neurons in any one layer.</p><p>If each feature had its own neuron, the model would run out quickly. So it does something else. It stores features as directions in its space of activations, and it uses more directions than the space has dimensions. They cannot all be at right angles, so they overlap a little.</p><p>This is superposition. The overlap means features interfere with each other. The model can live with that as long as only a few are active at once, which in real text is usually true.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Five in two" data-part="Superposition">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/pentagon.png" width="720" height="480" alt="Five features stored in a space of two dimensions, as a small trained model arranges them: a pentagon. Drawn for this article after Toy Models of Superposition.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Five features stored in a space of two dimensions, as a small trained model arranges them: a pentagon. Drawn for this article after <a href="https://transformer-circuits.pub/2022/toy_model/index.html">Toy Models of Superposition</a>.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Toy models" data-part="Superposition">
+<header class="k-stack"><h2 class="k-note k-quiet">Toy models</h2><k-display text="TOY|MODELS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Nelson Elhage and colleagues at Anthropic studied this in Toy Models of Superposition, in 2022. They trained tiny networks to squeeze many features through a narrow layer and rebuild them on the other side.</p><p>When features were common, the models kept the most important ones and dropped the rest. When features were rare, the models packed in more than there was room for, and arranged them in regular shapes: pairs pointing opposite ways, triangles, pentagons.</p><p>The paper also gave a cause for polysemantic neurons. If features are directions that do not line up with neurons, then every neuron sees a mixture. The neurons were never the right basis to look in.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Who interferes with whom" data-part="Superposition">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/gram.png" width="480" height="480" alt="Computed: the overlap between each pair of the five directions in the pentagon. Bright is the same direction, dark is opposite. The diagonal is each feature with itself.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed: the overlap between each pair of the five directions in the pentagon. Bright is the same direction, dark is opposite. The diagonal is each feature with itself.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="When it happens" data-part="Superposition">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="200" data-method="bayer4" src="images/phase.png" width="720" height="480" alt="A schematic of the toy model results. Across: how rare a feature is. Up: how much it matters. Top, a feature gets its own dimension. Middle, it is packed in superposition. Bottom, it is dropped. Not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="200" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A schematic of the toy model results. Across: how rare a feature is. Up: how much it matters. Top, a feature gets its own dimension. Middle, it is packed in superposition. Bottom, it is dropped. Not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Almost at right angles" data-part="Superposition">
+<header class="k-stack"><h2 class="k-note k-quiet">Almost at right angles</h2><k-display text="ALMOST" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In two or three dimensions, there is not much room. In a thousand there is a great deal. Pick two directions at random in high dimensions and they are almost always close to perpendicular.</p><p>That means a space with a thousand dimensions can hold far more than a thousand directions that are nearly perpendicular to each other: the number grows exponentially with the dimension. Each pair overlaps a little, and the overlaps stay small.</p><p>This is the geometry superposition relies on, and the two pictures that follow measure it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Random directions" data-part="Superposition">
+<h2 class="k-note k-quiet">Random directions</h2><div class="z-compare z-compare--keep z-end"><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="threshold" src="images/cos-3.png" width="480" height="480" alt="A flat, wide histogram."><figcaption class="k-note k-quiet">In 3 dimensions</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="threshold" src="images/cos-1000.png" width="480" height="480" alt="A narrow spike in the middle."><figcaption class="k-note k-quiet">In 1,000 dimensions</figcaption></figure></div><p class="k-note k-quiet" style="max-width:60ch">Computed for this article: the angle between 3,160 pairs of random directions, as a histogram from fully opposite on the left to identical on the right. In three dimensions every angle is equally likely. In a thousand, nearly every pair is close to perpendicular.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Neurons were the wrong unit" data-part="Superposition">
+<h2 class="k-note">Neurons were the wrong unit</h2><k-display class="z-end k-tone" text="DIRECTIONS|NOT|NEURONS" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Transformers" data-part="Transformers">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The architecture behind language models, read as a set of parts that talk through one channel.</p></div>
+<k-display class="z-end" text="TAKEN|APART" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The residual stream" data-part="Transformers">
+<header class="k-stack"><h2 class="k-note k-quiet">The residual stream</h2><k-display text="THE|STREAM" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A transformer turns a text into a list of tokens and gives each one a vector. That vector then passes up through the layers. Each layer reads from it, computes something, and adds its result back in.</p><p><a href="https://transformer-circuits.pub/2021/framework/index.html">A Mathematical Framework for Transformer Circuits</a>, by Nelson Elhage, Neel Nanda, Catherine Olsson and colleagues in 2021, made this the center of the picture. They called the running vector the residual stream: a shared channel that every layer reads from and writes to.</p><p>Seen this way, the model is not a stack. It is a set of components passing notes through a common space, and a circuit is a path that information takes through it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading and writing" data-part="Transformers">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/residual.png" width="720" height="480" alt="The residual stream runs up the middle. Attention and MLP blocks on either side read from it and add their results back. A diagram drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">The residual stream runs up the middle. Attention and MLP blocks on either side read from it and add their results back. A diagram drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two jobs for each head" data-part="Transformers">
+<header class="k-stack"><h2 class="k-note k-quiet">Two jobs for each head</h2><k-display text="QK|AND OV" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Attention is the only place where information moves between tokens. Each attention head does two separate things.</p><p>One part, which the framework paper calls the QK circuit, decides where to look: for each token, which earlier tokens to attend to. The other, the OV circuit, decides what to carry back from them and how to write it into the stream.</p><p>Splitting a head into these two parts lets you study them on their own, often straight from the weights, without running the model at all.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Where heads look" data-part="Transformers">
+<h2 class="k-note k-quiet">Where heads look</h2><div class="z-compare z-compare--keep z-end"><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/attention-prev.png" width="480" height="480" alt="A grid with a bright line just off the diagonal."><figcaption class="k-note k-quiet">A previous token head</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/attention-induction.png" width="480" height="480" alt="A grid with a bright line far from the diagonal, starting halfway down."><figcaption class="k-note k-quiet">An induction head</figcaption></figure></div><p class="k-note k-quiet" style="max-width:60ch">Attention patterns over a sequence of 24 tokens in which the second half repeats the first. Rows are where each token looks, columns are positions. Left, every token looks one step back. Right, in the repeat, each token looks at the token after its earlier copy. Drawn, not measured.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Induction heads" data-part="Transformers">
+<header class="k-stack"><h2 class="k-note k-quiet">Induction heads</h2><k-display text="INDUCTION" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Here is a pattern any reader uses. If a text says Harry Potter once, then the next time it says Harry, Potter is a good guess. A model that can do this is copying from its own context.</p><p><a href="https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html">Catherine Olsson and colleagues showed in 2022</a> that transformers do it with a pair of heads. The first, a previous token head, writes into each token a note about the token before it. The second, the induction head, searches for an earlier token whose note matches the current token, and copies what came next.</p><p>They also found that induction heads appear suddenly during training, in a short window, at the same time as a sharp improvement in the model learning from its context. It is one of the cleanest cases of a circuit tied to a capability.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The induction pattern" data-part="Transformers">
+<h2 class="k-note k-quiet">The induction pattern</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Position</th><th>Token</th><th>What happens</th></tr></thead><tbody><tr><td>1</td><td>Mr</td><td></td></tr><tr><td>2</td><td>Dursley</td><td>The previous token head notes: came after Mr</td></tr><tr><td>…</td><td>…</td><td></td></tr><tr><td>40</td><td>Mr</td><td>The induction head searches for a token that came after Mr</td></tr><tr><td>41</td><td>?</td><td>It finds Dursley at position 2 and predicts it</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">A worked example. Any repeated pair of tokens will do.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Who gave the drink" data-part="Transformers">
+<header class="k-stack"><h2 class="k-note k-quiet">Who gave the drink</h2><k-display text="MARY|OR JOHN" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Take the sentence: When Mary and John went to the store, John gave a drink to. Any reader knows the next word is Mary. GPT-2 small knows it too.</p><p>In 2022 Kevin Wang and colleagues traced how, in a paper called <a href="https://arxiv.org/abs/2211.00593">Interpretability in the Wild</a>. The circuit they found uses about two dozen heads, sorted into a handful of roles. Some notice that John appears twice. Some use that to hold John back. And some, which they called name movers, copy the remaining name into the output.</p><p>It was the largest circuit found by hand in a language model at the time, and it showed how much structure a single easy sentence can hide.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Where facts live" data-part="Transformers">
+<header class="k-stack"><h2 class="k-note k-quiet">Where facts live</h2><k-display text="WHERE|FACTS|LIVE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Attention moves information between tokens. The MLP layers do most of the rest. In 2021 <a href="https://arxiv.org/abs/2012.14913">Mor Geva and colleagues</a> argued that MLP layers act like key value memories: one set of weights recognizes a pattern in the input, the other writes a matching output.</p><p>In 2022 <a href="https://arxiv.org/abs/2202.05262">Kevin Meng and colleagues</a> looked for where a model stores a fact such as The Eiffel Tower is in Paris. They corrupted the input, then restored one piece of the network at a time to see which pieces brought the answer back. The effect was concentrated in middle MLP layers at the last token of the subject.</p><p>They then changed those weights directly, and the model went on to say the Eiffel Tower is in Rome, and to reason from that. Their method was called ROME.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Restoring one piece at a time" data-part="Transformers">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="220" data-method="bayer4" src="images/patching.png" width="480" height="480" alt="A schematic of activation patching. Each square is one layer at one position in the prompt. Bright squares are where restoring the clean activation brings the right answer back. Drawn, not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="220" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A schematic of activation patching. Each square is one layer at one position in the prompt. Bright squares are where restoring the clean activation brings the right answer back. Drawn, not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Grokking" data-part="Grokking">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">A small network learns arithmetic, and the mechanism can be read out completely.</p></div>
+<k-display class="z-end" text="SUDDEN|UNDER|STANDING" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Memorize, then understand" data-part="Grokking">
+<header class="k-stack"><h2 class="k-note k-quiet">Memorize, then understand</h2><k-display text="GROKKING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2022 <a href="https://arxiv.org/abs/2201.02177">Alethea Power and colleagues at OpenAI</a> trained small transformers on simple math tables, such as addition modulo a prime number. The networks memorized the training examples quickly, and did no better than chance on examples they had not seen.</p><p>Then, long after training accuracy was perfect, test accuracy shot up to near perfect too. The network had switched from memorizing to something that generalized. They called it grokking.</p><p>This was a good puzzle for interpretability. Something changed inside the network while its training score stayed exactly the same.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two curves" data-part="Grokking">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/grokking.png" width="720" height="480" alt="A schematic of grokking. The solid line is accuracy on the training data, which is solved early. The dashed line is accuracy on held-out data, which jumps much later. Not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A schematic of grokking. The solid line is accuracy on the training data, which is solved early. The dashed line is accuracy on held-out data, which jumps much later. Not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Addition as rotation" data-part="Grokking">
+<header class="k-stack"><h2 class="k-note k-quiet">Addition as rotation</h2><k-display text="ROTATION" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2023 <a href="https://arxiv.org/abs/2301.05217">Neel Nanda and colleagues fully reverse engineered</a> a network that had grokked addition modulo 113. It does not add the way people do.</p><p>The network represents each number as an angle, using sine and cosine waves at a few chosen frequencies. To add two numbers it combines their angles with trigonometry, the way rotations compose. To read off the answer it checks which number’s angle matches the result.</p><p>Understanding the mechanism let the authors build measures that track the new algorithm forming, gradually, long before the jump in the test score. The sudden change was the end of a slow one.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A clock of 113" data-part="Grokking">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/clock.png" width="720" height="480" alt="38 plus 61 is 99, as rotations on a clock with 113 positions. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">38 plus 61 is 99, as rotations on a clock with 113 positions. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="One fully read network" data-part="Grokking">
+<h2 class="k-note k-quiet">One fully read network</h2>
+<k-display class="z-end" text="MOD 113" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">A one-layer transformer, a prime modulus and a clear algorithm. Small, but every step of it was checked against the weights.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Dictionaries" data-part="Dictionaries">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">If features are directions in superposition, the job is to find the directions.</p></div>
+<k-display class="z-end" text="PULLING|FEATURES|APART" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sparse autoencoders" data-part="Dictionaries">
+<header class="k-stack"><h2 class="k-note k-quiet">Sparse autoencoders</h2><k-display text="SPARSE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Suppose a layer of a model holds many features in superposition, with only a few active on any one token. Then its activation is a sum of a few directions out of a large set. Finding that set is a well studied problem called dictionary learning.</p><p>The tool most groups now use is the sparse autoencoder. It is a second, simple network trained to rewrite each activation as a sum of directions from a dictionary much larger than the layer, while using as few of them at once as it can.</p><p><a href="https://arxiv.org/abs/2309.08600">Hoagy Cunningham and colleagues</a> and a team at Anthropic both published this approach in 2023. If it works, each direction in the dictionary is one feature, and each feature means one thing.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Dense and sparse" data-part="Dictionaries">
+<h2 class="k-note k-quiet">Dense and sparse</h2><div class="z-compare z-compare--keep z-end"><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="threshold" src="images/dense.png" width="480" height="480" alt="Thirty-two bars of many different heights."><figcaption class="k-note k-quiet">The neurons</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="threshold" src="images/sparse.png" width="480" height="480" alt="Ninety-six slots, almost all empty, with five tall bars."><figcaption class="k-note k-quiet">The dictionary</figcaption></figure></div><p class="k-note k-quiet" style="max-width:60ch">The same activation two ways, drawn for this article. On the left, every neuron is partly on. On the right, a much larger dictionary explains it with five features.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Toward monosemanticity" data-part="Dictionaries">
+<header class="k-stack"><h2 class="k-note k-quiet">Toward monosemanticity</h2><k-display text="ONE|MEANING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In <a href="https://transformer-circuits.pub/2023/monosemantic-features/index.html">Towards Monosemanticity</a>, in 2023, Trenton Bricken and colleagues trained sparse autoencoders on a one layer transformer with 512 neurons in its MLP. They asked for thousands of features.</p><p>Many of the features they found were far cleaner than any neuron. One fired on DNA sequences. Others fired on Arabic script, on Hebrew, on base64. They checked them with automated tools and by hand, and showed that turning a feature up changed the model’s output in the way its meaning predicted.</p><p>It was a small model. The open question was whether the method would survive a large one.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Features split" data-part="Dictionaries">
+<header class="k-stack"><h2 class="k-note k-quiet">Features split</h2><k-display text="SPLITTING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Ask a sparse autoencoder for more features and it does not just add new ones. Existing features break into finer ones.</p><p>A small dictionary may have one feature for base64 text. A larger one splits it into several, each covering some part of what the first one did. The general feature becomes a family of specific ones.</p><p>This suggests there is no single true list of features. There is a range of detail, and the dictionary size picks a point on it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="One, two, four, eight" data-part="Dictionaries">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/split.png" width="720" height="480" alt="A feature splitting as the dictionary grows. A drawing, not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A feature splitting as the dictionary grows. A drawing, not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Scaling monosemanticity" data-part="Dictionaries">
+<header class="k-stack"><h2 class="k-note k-quiet">Scaling monosemanticity</h2><k-display text="SCALING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In May 2024 <a href="https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html">Adly Templeton and colleagues at Anthropic</a> applied the method to Claude 3 Sonnet, a production model. They trained sparse autoencoders with up to about 34 million features on one of its middle layers.</p><p>The features were often abstract. The same feature would fire for a concept in many languages, and for images of it as well as text. They found features for famous people and places, for security flaws in code, for flattery, for keeping secrets.</p><p>Some of these were directly relevant to safety, which was much of the point. The authors were careful to say that finding a feature is not the same as knowing how the model uses it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Features in one layer" data-part="Dictionaries">
+<h2 class="k-note k-quiet">Features in one layer</h2>
+<k-display class="z-end" text="34,000,000" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">The largest dictionary in <a href="https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html">Scaling Monosemanticity</a>. Many features in it never fired on the data used to check it.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="A bridge in fog" data-part="Dictionaries">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="atkinson" src="images/bridge.png" width="720" height="480" alt="A suspension bridge in fog, drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A suspension bridge in fog, drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Golden Gate Claude" data-part="Dictionaries">
+<header class="k-stack"><h2 class="k-note k-quiet">Golden Gate Claude</h2><k-display text="THE|BRIDGE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>One feature in that dictionary fired for the Golden Gate Bridge: for its name, for descriptions, and for pictures of it.</p><p>When the researchers clamped this feature to a high value, the model became fixated on it. Asked about itself, it said it was the bridge. Asked for a recipe or a poem, it found its way back to the bay. Anthropic put this version online for a short time in May 2024 <a href="https://www.anthropic.com/news/golden-gate-claude">as Golden Gate Claude</a>.</p><p>It was a demonstration and a test at once. If a feature is what you think it is, changing it should change the behavior in the way its meaning predicts. Here it plainly did.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What the dictionary misses" data-part="Dictionaries">
+<header class="k-stack"><h2 class="k-note k-quiet">What the dictionary misses</h2><k-display text="DARK|MATTER" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A sparse autoencoder does not explain an activation perfectly. Some part is left over, the error between the activation and its rebuilt version. Researchers sometimes call it dark matter.</p><p>The leftover matters. Replace a layer with its dictionary version and the model gets measurably worse. Something it uses is not in the dictionary, and we do not know what.</p><p>Other groups have scaled the method too. <a href="https://arxiv.org/abs/2406.04093">OpenAI trained sparse autoencoders with 16 million features on GPT-4</a> in 2024. Google DeepMind released <a href="https://arxiv.org/abs/2408.05147">Gemma Scope</a>, a large open set of them for its Gemma 2 models, the same year. The size and quality of the leftover is one of the main things they compare.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Explained, and not" data-part="Dictionaries">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="220" data-method="atkinson" src="images/dark-matter.png" width="720" height="480" alt="Shapes stand for what the dictionary explains. The haze around them is the rest. A drawing, not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="220" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Shapes stand for what the dictionary explains. The haze around them is the rest. A drawing, not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Tracing" data-part="Tracing">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 7</p><p class="k-ruled k-quiet" style="--c:5;--m:12">With features in hand, the next step is to connect them into circuits in a full size model.</p></div>
+<k-display class="z-end" text="FOLLOWING|THE|THOUGHT" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Attribution graphs" data-part="Tracing">
+<header class="k-stack"><h2 class="k-note k-quiet">Attribution graphs</h2><k-display text="GRAPHS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Features say what is represented at one point. To see a computation you need to know how features at one layer cause features at the next.</p><p>In 2025 a team at Anthropic built replacement models for this. They trained a kind of dictionary called a cross layer transcoder, which stands in for the model’s MLPs with features that read from one layer and write to later ones. For a given prompt they can then draw an attribution graph: which features fired, and how strongly each pushed on the others, all the way to the output.</p><p><a href="https://transformer-circuits.pub/2025/attribution-graphs/methods.html">They published the method</a> and a long companion paper, <a href="https://transformer-circuits.pub/2025/attribution-graphs/biology.html">On the Biology of a Large Language Model</a>, applying it to Claude 3.5 Haiku.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="From prompt to answer" data-part="Tracing">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/graph.png" width="720" height="480" alt="An attribution graph, drawn. Boxes are features, with the tokens of the prompt at the bottom and the output at the top. Thicker lines push harder. The lit boxes are the path that matters most.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">An attribution graph, drawn. Boxes are features, with the tokens of the prompt at the bottom and the output at the top. Thicker lines push harder. The lit boxes are the path that matters most.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two steps in one go" data-part="Tracing">
+<header class="k-stack"><h2 class="k-note k-quiet">Two steps in one go</h2><k-display text="DALLAS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Ask the model: Fact: the capital of the state containing Dallas is. It answers Austin. To get there it has to know that Dallas is in Texas, and then that the capital of Texas is Austin.</p><p>The attribution graph shows both steps inside a single forward pass. Features for Dallas activate features for Texas. Those, together with features for capital, activate Austin. The intermediate step is really there.</p><p>The researchers could check it by intervening. Swap the Texas features for features for California, and the model says Sacramento.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Planning a rhyme" data-part="Tracing">
+<header class="k-stack"><h2 class="k-note k-quiet">Planning a rhyme</h2><k-display text="RABBIT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Asked to finish a rhyming couplet whose first line ends in grab it, the model writes a second line ending in rabbit. A natural guess is that it writes word by word and finds a rhyme at the end.</p><p>The graph says otherwise. Before writing the second line at all, at the newline token, the model already has features active for rabbit, and it writes the line to arrive there.</p><p>When the researchers suppressed the rabbit feature, the model ended the line on habit. When they put in a feature for green, it wrote a sensible line ending in green. The model was planning ahead, which few people had expected from a system trained only to predict the next word.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Mental arithmetic" data-part="Tracing">
+<header class="k-stack"><h2 class="k-note k-quiet">Mental arithmetic</h2><k-display text="MENTAL|MATH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Ask it for 36 plus 59. The model does not carry digits the way it was taught at school, though it will say it did if you ask.</p><p>The graph shows paths working in parallel. One estimates the rough size of the answer. Another works out the last digit exactly. They are combined at the end to give 95.</p><p>The gap between what the model does and what it says it does is one of the main reasons people want to look inside.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What tracing cannot yet do" data-part="Tracing">
+<header class="k-stack"><h2 class="k-note k-quiet">What tracing cannot yet do</h2><k-display text="LIMITS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The authors were plain about the limits. The replacement model is not the real model, and on many prompts it does not explain the output well. Attention is only partly covered.</p><p>Even when a graph works, it takes a person hours to read, for one prompt. They estimated that their method gave satisfying insight on about a quarter of the prompts they tried.</p><p>It is still the most detailed view anyone has had of a large model at work.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Directions" data-part="Directions">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 8</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Much of what models know is laid out along straight lines.</p></div>
+<k-display class="z-end" text="MEANING|HAS A|DIRECTION" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="King, man, woman, queen" data-part="Directions">
+<header class="k-stack"><h2 class="k-note k-quiet">King, man, woman, queen</h2><k-display text="KING|QUEEN" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2013 <a href="https://aclanthology.org/N13-1090/">Tomas Mikolov and colleagues</a> showed that in word vectors trained on text, the direction from man to woman is about the same as the direction from king to queen. Take king, subtract man, add woman, and the nearest word is queen.</p><p>Results like this suggested that concepts are laid out as directions, and that you can move along them. The idea that models represent features linearly has been tested many times since and has mostly held up, with known exceptions.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Parallel" data-part="Directions">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/vectors.png" width="720" height="480" alt="Man to king and woman to queen as two parallel arrows. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Man to king and woman to queen as two parallel arrows. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Probes" data-part="Directions">
+<header class="k-stack"><h2 class="k-note k-quiet">Probes</h2><k-display text="PROBES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A probe is a small model trained to read some property out of a network’s activations. If a simple linear probe can tell, from the middle layers, whether a sentence is true, then the information is there in a readable form.</p><p><a href="https://arxiv.org/abs/1610.01644">Guillaume Alain and Yoshua Bengio</a> proposed linear probes in 2016. They are cheap and widely used. Their weakness is that they show information is present, not that the model uses it. A probe can find things the model ignores.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A line between two clouds" data-part="Directions">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/probe.png" width="720" height="480" alt="Two kinds of activation, filled and hollow dots, split by a plane. A linear probe learns that plane. Drawn, not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Two kinds of activation, filled and hollow dots, split by a plane. A linear probe learns that plane. Drawn, not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="A board in the head" data-part="Directions">
+<header class="k-stack"><h2 class="k-note k-quiet">A board in the head</h2><k-display text="OTHELLO" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2023 <a href="https://arxiv.org/abs/2210.13382">Kenneth Li and colleagues</a> trained a model on lists of moves from the game Othello, and nothing else. It never saw a board. It learned to play legal moves.</p><p>They found they could read the state of the board out of its activations, and that changing the board in the activations changed which moves it played. <a href="https://arxiv.org/abs/2309.00941">Neel Nanda and colleagues then showed</a> the board is stored linearly, once you read each square as mine or theirs instead of black or white.</p><p>A model trained only on sequences had built a model of the world that produced them.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Mid-game" data-part="Directions">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/othello.png" width="480" height="480" alt="An Othello board in the middle of a game, drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">An Othello board in the middle of a game, drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Space and time" data-part="Directions">
+<header class="k-stack"><h2 class="k-note k-quiet">Space and time</h2><k-display text="SPACE|AND TIME" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2310.02207">Wes Gurnee and Max Tegmark</a> found in 2023 that Llama 2 models hold linear representations of where places are and when events happened. A probe can read latitude and longitude from the activations for a city name, and a year from the activations for a historical figure.</p><p>The readouts are rough, but they are straight lines, and they improve with model size.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Steering" data-part="Directions">
+<header class="k-stack"><h2 class="k-note k-quiet">Steering</h2><k-display text="STEER" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>If a concept is a direction, you can add it. In 2023 <a href="https://arxiv.org/abs/2308.10248">Alex Turner and colleagues</a> took the difference between a model’s activations on Love and on Hate and added it during generation. The text turned warmer.</p><p><a href="https://arxiv.org/abs/2310.01405">Andy Zou and colleagues</a> called a broader version representation engineering, and used it to push models toward or away from honesty, among other things. Golden Gate Claude was the same move made with a dictionary feature.</p><p>Steering is the clearest test that a direction means what you think. It is also a tool in its own right.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Methods" data-part="Methods">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 9</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The handful of moves that most of these results are built from.</p></div>
+<k-display class="z-end" text="THE|TOOL|KIT" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Take one out" data-part="Methods">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/ablate.png" width="720" height="480" alt="Ablation: remove one unit, or set it to an average value, and see what breaks. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Ablation: remove one unit, or set it to an average value, and see what breaks. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="The moves" data-part="Methods">
+<h2 class="k-note k-quiet">The moves</h2><dl class="k-dl z-end"><dt>Ablation</dt><dd>Remove a part, or replace it with its average value, and measure what changes.</dd><dt>Activation patching</dt><dd>Run the model on two inputs and swap one activation from one run into the other. Shows which parts carry the difference.</dd><dt>Probing</dt><dd>Train a small model to read a property out of the activations.</dd><dt>Logit lens</dt><dd>Read the residual stream at a middle layer as if it were the last, to see the model’s guess so far.</dd><dt>Feature visualization</dt><dd>Make an input that excites one part as much as possible.</dd><dt>Dictionary learning</dt><dd>Break activations into many sparse features with a sparse autoencoder or a transcoder.</dd><dt>Attribution graphs</dt><dd>Trace how features cause each other on one prompt.</dd><dt>Steering</dt><dd>Add a direction to the activations and watch the output change.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="The logit lens" data-part="Methods">
+<header class="k-stack"><h2 class="k-note k-quiet">The logit lens</h2><k-display text="LOGIT|LENS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2020 <a href="https://www.lesswrong.com/posts/AcKRB8wDpdaN6v6ru/interpreting-gpt-the-logit-lens">a researcher writing as nostalgebraist</a> took GPT-2 and read its residual stream at each layer through the model’s final output step, as if the model had stopped there.</p><p>The guesses get better layer by layer. Early layers often guess something generic. Later ones sharpen toward the final answer. It is a crude tool and works better in some models than others, but it is a quick way to watch an answer form.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Watching an answer form" data-part="Methods">
+<h2 class="k-note k-quiet">Watching an answer form</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Layer</th><th>Top guess</th></tr></thead><tbody><tr><td>2</td><td>the</td></tr><tr><td>4</td><td>city</td></tr><tr><td>6</td><td>France</td></tr><tr><td>8</td><td>Paris</td></tr><tr><td>10</td><td>Paris</td></tr><tr><td>12</td><td>Paris</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">An invented example of what the logit lens shows for the prompt The Eiffel Tower is in the city of. Real readouts are messier.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Letting models explain models" data-part="Methods">
+<header class="k-stack"><h2 class="k-note k-quiet">Letting models explain models</h2><k-display text="AUTOMATE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>There are far too many features for people to label by hand. In 2023 <a href="https://openaipublic.blob.core.windows.net/neuron-explainer/paper/index.html">Steven Bills and colleagues at OpenAI</a> used GPT-4 to write explanations of neurons in GPT-2, then scored each explanation by how well it predicted the neuron’s activity.</p><p>Most explanations scored poorly, partly because most neurons are polysemantic. The approach has since become standard for labeling dictionary features, with the same caution: a label is a guess to be tested, not a finding.</p><p><a href="https://arxiv.org/abs/2304.14997">Arthur Conmy and colleagues</a> automated another step in 2023 with a method called ACDC, which finds circuits by removing connections one at a time and keeping only those that matter.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Open questions" data-part="Open questions">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 10</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The field has a method and some results. It does not yet have an account of a whole model.</p></div>
+<k-display class="z-end" text="WHAT WE|DO NOT|KNOW" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Why it matters" data-part="Open questions">
+<header class="k-stack"><h2 class="k-note k-quiet">Why it matters</h2><k-display text="WHY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The most common reason given for this work is safety. If a model has learned to deceive the people testing it, the outputs may not show it. The internals might.</p><p>There are other reasons. Debugging a model is easier when you know where a behavior lives. And there is the plain scientific interest: these systems do things nobody knows how to program by hand, and their weights contain the answer to how.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Open problems" data-part="Open questions">
+<h2 class="k-note k-quiet">Open problems</h2><dl class="k-dl z-end"><dt>Coverage</dt><dd>Dictionaries explain only part of each layer. The rest is unread.</dd><dt>Attention</dt><dd>Most tracing tools handle MLPs better than attention.</dd><dt>Scale</dt><dd>Reading one prompt takes hours. A model sees billions.</dd><dt>Ground truth</dt><dd>There is rarely an answer key, so it is hard to know when an explanation is right.</dd><dt>Features</dt><dd>Is there a true set of features, or only useful ones at a chosen level of detail?</dd><dt>Faithfulness</dt><dd>A simplified model can explain an output for reasons the real model does not use.</dd><dt>Use</dt><dd>Whether these tools can catch a real problem before testing does is still being shown.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Microscope or theory" data-part="Open questions">
+<header class="k-stack"><h2 class="k-note k-quiet">Microscope or theory</h2><k-display text="MICRO|SCOPE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Some researchers think of interpretability as a microscope: a way of seeing what is there, one sample at a time, without needing a general theory first. Biology did a great deal that way.</p><p>Others want a theory of how networks represent and compute, from which particular findings would follow. Superposition was a step in that direction.</p><p>The two are not exclusive. Most of the results in this article came from looking carefully at one thing and then asking why it was like that.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="From Zoom In" data-part="Open questions">
+<h2 class="k-note k-quiet">From Zoom In</h2><blockquote class="z-plate-quote z-end" style="max-width:40ch"><span></span><span>Just as the early microscope hinted at a new world of cells and microorganisms, visualizations of artificial neural networks have revealed tantalizing hints and glimpses of a rich inner world within our models.</span></blockquote><p class="k-note k-quiet">Chris Olah and colleagues, <a href="https://distill.pub/2020/circuits/zoom-in/">Zoom In: An Introduction to Circuits</a>, Distill, 2020.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Look inside" data-part="Open questions" data-theme="signal">
+<h2 class="k-note">Look inside</h2><k-display class="z-end k-tone" text="THE ANSWER|IS IN|THE|WEIGHTS" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Glossary">
+<h2 class="k-note k-quiet">Glossary</h2><dl class="k-dl z-end"><dt>Activation</dt><dd>The values a layer produces for one input.</dd><dt>Neuron</dt><dd>One unit in a layer, usually after its nonlinearity.</dd><dt>Feature</dt><dd>A property of the input that the model represents, often as a direction.</dd><dt>Circuit</dt><dd>Features and the weights connecting them that together compute something.</dd><dt>Polysemantic</dt><dd>Responding to several unrelated things.</dd><dt>Superposition</dt><dd>Storing more features than there are dimensions, as overlapping directions.</dd><dt>Residual stream</dt><dd>The running vector in a transformer that each layer reads from and adds to.</dd><dt>Attention head</dt><dd>A part that moves information from earlier tokens to later ones.</dd><dt>Sparse autoencoder</dt><dd>A network trained to rewrite activations as a few features from a large dictionary.</dd><dt>Transcoder</dt><dd>Like a sparse autoencoder, but trained to stand in for an MLP layer.</dd><dt>Steering</dt><dd>Changing behavior by adding a direction to activations.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading list">
+<h2 class="k-note k-quiet">Reading list</h2><dl class="k-dl z-end"><dt>2013</dt><dd>Mikolov et al., <a href="https://aclanthology.org/N13-1090/">Linguistic Regularities in Continuous Space Word Representations</a></dd><dt>2016</dt><dd>Alain and Bengio, <a href="https://arxiv.org/abs/1610.01644">Understanding Intermediate Layers Using Linear Classifier Probes</a></dd><dt>2017</dt><dd>Olah, Mordvintsev and Schubert, <a href="https://distill.pub/2017/feature-visualization/">Feature Visualization</a>. Distill</dd><dt>2020</dt><dd>Olah et al., <a href="https://distill.pub/2020/circuits/zoom-in/">Zoom In: An Introduction to Circuits</a>. Distill. Cammarata et al., <a href="https://distill.pub/2020/circuits/curve-detectors/">Curve Detectors</a>. Distill</dd><dt>2021</dt><dd>Goh et al., <a href="https://distill.pub/2021/multimodal-neurons/">Multimodal Neurons in Artificial Neural Networks</a>. Elhage et al., <a href="https://transformer-circuits.pub/2021/framework/index.html">A Mathematical Framework for Transformer Circuits</a>. Geva et al., <a href="https://arxiv.org/abs/2012.14913">Transformer Feed-Forward Layers Are Key-Value Memories</a></dd><dt>2022</dt><dd>Olsson et al., <a href="https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html">In-context Learning and Induction Heads</a>. Elhage et al., <a href="https://transformer-circuits.pub/2022/toy_model/index.html">Toy Models of Superposition</a>. Wang et al., <a href="https://arxiv.org/abs/2211.00593">Interpretability in the Wild</a>. Meng et al., <a href="https://arxiv.org/abs/2202.05262">Locating and Editing Factual Associations in GPT</a>. <a href="https://arxiv.org/abs/2201.02177">Power et al., Grokking</a></dd><dt>2023</dt><dd>Nanda et al., <a href="https://arxiv.org/abs/2301.05217">Progress Measures for Grokking via Mechanistic Interpretability</a>. Bricken et al., <a href="https://transformer-circuits.pub/2023/monosemantic-features/index.html">Towards Monosemanticity</a>. Cunningham et al., <a href="https://arxiv.org/abs/2309.08600">Sparse Autoencoders Find Highly Interpretable Features</a>. Li et al., <a href="https://arxiv.org/abs/2210.13382">Emergent World Representations</a>. Gurnee and Tegmark, <a href="https://arxiv.org/abs/2310.02207">Language Models Represent Space and Time</a>. Bills et al., <a href="https://openaipublic.blob.core.windows.net/neuron-explainer/paper/index.html">Language Models Can Explain Neurons</a>. Conmy et al., <a href="https://arxiv.org/abs/2304.14997">Automated Circuit Discovery</a></dd><dt>2024</dt><dd>Templeton et al., <a href="https://transformer-circuits.pub/2024/scaling-monosemanticity/index.html">Scaling Monosemanticity</a>. Gao et al., <a href="https://arxiv.org/abs/2406.04093">Scaling and Evaluating Sparse Autoencoders</a>. Lieberum et al., <a href="https://arxiv.org/abs/2408.05147">Gemma Scope</a></dd><dt>2025</dt><dd>Ameisen et al., <a href="https://transformer-circuits.pub/2025/attribution-graphs/methods.html">Circuit Tracing</a>. Lindsey et al., <a href="https://transformer-circuits.pub/2025/attribution-graphs/biology.html">On the Biology of a Large Language Model</a></dd></dl>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:720px">
+    <dt>Issue</dt><dd>bitfilter 0.03, January 2027</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Text</dt><dd>Written for this article as a summary of published work. Check the papers before quoting a detail.</dd>
+    <dt>Pictures</dt><dd>Computed for this article and filtered in your browser. They are drawings of ideas. Only the two histograms of random directions are measured.</dd>
+    <dt>Type</dt><dd>bft Mono, Inter Tight and DM Mono</dd>
+    <dt>Next</dt><dd><a href="/">All issues</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

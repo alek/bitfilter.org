@@ -1,0 +1,413 @@
+{
+ "per_issue": 12,
+ "articles": [
+  {
+   "issue": 0,
+   "number": 1,
+   "title": "Low-resolution computer art",
+   "date": "November 2, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 2,
+   "title": "Wittgenstein's Tractatus Logico-Philosophicus",
+   "date": "November 2, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 3,
+   "title": "Mechanistic interpretability of neural networks",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 4,
+   "title": "3-SAT and the exponential time hypothesis",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 5,
+   "title": "Language models that read neural network weights",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 6,
+   "title": "NP-hard problems in AI agents",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 7,
+   "title": "A claimed refutation of the exponential time hypothesis",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 8,
+   "title": "Circle packing: the state of the art",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 9,
+   "title": "How much neural network weights can store",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 10,
+   "title": "Foundation models for time series",
+   "date": "November 3, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 11,
+   "title": "Alternatives to the transformer",
+   "date": "November 8, 2026"
+  },
+  {
+   "issue": 0,
+   "number": 12,
+   "title": "Stack buffer overflows in 2025 and 2026",
+   "date": "November 8, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 1,
+   "title": "Formal theorem proving in Lean",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 2,
+   "title": "How Claude Code works",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 3,
+   "title": "Theory of digital art since 2025",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 4,
+   "title": "Philosophy of language since 2024",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 5,
+   "title": "Decision models with typed, probabilistic answers",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 6,
+   "title": "New bounds for search algorithms",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 7,
+   "title": "Open problems in time series theory",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 8,
+   "title": "Unsolved problems in computer science",
+   "date": "November 9, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 9,
+   "title": "Type theory and category theory",
+   "date": "November 10, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 10,
+   "title": "Research challenges in robotics",
+   "date": "November 10, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 11,
+   "title": "The economics of AI agents",
+   "date": "November 10, 2026"
+  },
+  {
+   "issue": 1,
+   "number": 12,
+   "title": "Large-scale AI training and inference infrastructure",
+   "date": "November 11, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 1,
+   "title": "CPUs for AI training and inference",
+   "date": "November 11, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 2,
+   "title": "Challenges in GPU computing",
+   "date": "November 11, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 3,
+   "title": "Multiphysics simulation",
+   "date": "November 12, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 4,
+   "title": "Internet and new media art",
+   "date": "November 12, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 5,
+   "title": "Sparse autoencoders for language-model interpretability",
+   "date": "November 12, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 6,
+   "title": "Introduction to mechanistic interpretability",
+   "date": "November 13, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 7,
+   "title": "MCP server engineering: transport state, context budgets and tool-surface security",
+   "date": "November 16, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 8,
+   "title": "Generative retrieval: semantic identifiers, constrained decoding and the index in the weights",
+   "date": "November 17, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 9,
+   "title": "Phrack 73: unsound proof kernels, exploit-writing agents, self-propagating model backdoors and forty years of the scene",
+   "date": "November 17, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 10,
+   "title": "RDMA, kernel bypass and KV-cache stores: the systems stack of GPU clouds",
+   "date": "December 11, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 11,
+   "title": "Wittgenstein since 2000: resolute readings, rule-following, hinge epistemology, realism and language models",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 2,
+   "number": 12,
+   "title": "Quantitative finance research since 2021: rough volatility, deep hedging, machine-learning asset pricing and market plumbing",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 1,
+   "title": "Causal inference in the age of AI: debiased machine learning, staggered designs, prediction-powered inference and language models as causal reasoners",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 2,
+   "title": "KV-cache security: prompt leakage, cache side channels, inversion, poisoning and isolation in shared LLM serving",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 3,
+   "title": "GPU programming pearls for AI: memory, tiles, online softmax, low precision and kernels across architectures",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 4,
+   "title": "Graphic design since 2015: studio practice, type, design systems, research and generative AI",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 5,
+   "title": "Normalizing unstructured and semi-structured data: document parsing, extraction, entity resolution and terminology linking since 2016",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 6,
+   "title": "Containers, microVMs and unikernels on GPU clouds: isolation, cold starts, Kubernetes and its alternatives",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 7,
+   "title": "Theoretical limits of large language models: expressivity, chain of thought, generation, hallucination and scaling",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 8,
+   "title": "Storage engines for RDMA, NVMe and GPU clusters: what to rebuild from scratch",
+   "date": "December 12, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 9,
+   "title": "Programming languages for language-model authors: syntax, constrained decoding, types, specifications and code without human readers",
+   "date": "December 14, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 10,
+   "title": "Code comprehension and software visualization: mental models, metrics, eye tracking, traces, live programming and language models",
+   "date": "December 14, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 11,
+   "title": "Event and being after Heidegger: Ereignis, Deleuze, Badiou, the phenomenology of the event, process metaphysics and Christian theology",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 3,
+   "number": 12,
+   "title": "TLA+, seL4 and AI-written proofs: specifying distributed systems, verifying microkernels and what transfers to microservices",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 1,
+   "title": "Rust in depth: ownership, the ecosystem, AI-generated Rust, the debates and the compiler's internals",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 2,
+   "title": "Epistemic analytics: prompt logs, KV-cache statistics and model knowledge as a Google Trends for AI",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 3,
+   "title": "Memory techniques from the art of memory to AI: retrieval practice, spaced repetition algorithms, sleep, clinical rehabilitation and cognitive offloading",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 4,
+   "title": "Post-internet art: net.art, the image object, circulation, the avant-garde and art after generative AI",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 5,
+   "title": "Frontier AI research in New York: a map of the labs, universities, institutes, startups, communities, capital and people",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 6,
+   "title": "New York creative computing and art-and-technology communities: lineages, schools, hackerspaces, live coding and museums, 1965–2026",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 7,
+   "title": "Experimental electronic music from Autechre and Tomato to the global club: art schools, generative systems, scenes, economics and AI",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 8,
+   "title": "Marketplaces in the age of AI: market design, free content supply, recommender equilibria, mechanisms in natural language and markets for data",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 9,
+   "title": "William Gibson and critical theory: Burroughs, the Velvet Underground, Jameson, objects, archives and the privatized future",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 10,
+   "title": "The New York avant-garde now: a map of experimental theater, dance, music, clubs, art, film and poetry, 2022–2026",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 11,
+   "title": "The startup landscape in 2026: venture flows, mega-rounds, categories, exits, validation signals and an econometric look at the AI cycle",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 4,
+   "number": 12,
+   "title": "Computational puzzles after Conway and Knuth: combinatorial games, cellular automata, SAT-solved combinatorics, puzzle complexity and the problems that resist AI",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 1,
+   "title": "Obfuscation, steganography and adversarial resistance to AI: anti-learnability, crawler tarpits, agent honeypots, copyright traps and the art of illegibility",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 2,
+   "title": "Collage and photomontage from papier collé to the dataset: Cubism, Dada, Constructivism, détournement, appropriation, contemporary practice and generative AI",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 3,
+   "title": "Hacker zines and websites from TAP to Paged Out!: phreaking newsletters, BBS textfiles, Phrack, security portals, disclosure lists, the zine revival and the archives that keep them",
+   "date": "December 15, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 4,
+   "title": "Cyberpunk and cyberculture zines from the Whole Earth Catalog to Wired: neurozines, Mondo 2000, desktop publishing, extropians, the Californian Ideology and net criticism",
+   "date": "December 16, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 5,
+   "title": "Site reliability engineering in 2026: metastable failures, overload control, blast radius, change safety, GPU fleets, deterministic simulation and resilience engineering",
+   "date": "December 17, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 6,
+   "title": "AI accelerators, quantitatively: GPUs, TPUs, systolic arrays, dataflow, wafer-scale and SRAM machines, hyperscaler silicon and hardware outside the US",
+   "date": "December 17, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 7,
+   "title": "Applied research at quantitative trading firms: selection bias, latency races, order-flow impact, flow market making, covariance shrinkage, GPU-scale forecasting and what is obsolete",
+   "date": "December 17, 2026"
+  },
+  {
+   "issue": 5,
+   "number": 8,
+   "title": "The startup long tail in 2026: a global map of fifty-two fields, from construction software and smallholder credit to diamond semiconductors and carbon removal",
+   "date": "December 17, 2026"
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "timing": {
+  "ns": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64
+  ],
+  "curves": {
+   "long prefix, ratio 0.22": [
+    0.9984999999999999,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "medium, ratio 0.8": [
+    0.671625,
+    0.727625,
+    0.822875,
+    0.9008750000000001,
+    0.9645,
+    0.9955,
+    0.9998750000000001
+   ],
+   "short prefix, ratio 0.97": [
+    0.5217499999999999,
+    0.532,
+    0.5393749999999999,
+    0.5683750000000001,
+    0.5925,
+    0.6351249999999999,
+    0.6876249999999999
+   ],
+   "salted (no shared entry)": [
+    0.500625,
+    0.5062500000000001,
+    0.497,
+    0.499,
+    0.495875,
+    0.50225,
+    0.492375
+   ]
+  },
+  "jitter": [
+   [
+    0,
+    0.964125
+   ],
+   [
+    40,
+    0.95725
+   ],
+   [
+    120,
+    0.920125
+   ],
+   [
+    400,
+    0.73625
+   ],
+   [
+    1200,
+    0.59475
+   ]
+  ],
+  "sigma": 0.25
+ },
+ "isolation": {
+  "total_tokens": 9375603,
+  "requests": 3000,
+  "hit": {
+   "global": 0.8911008710586402,
+   "per application (organization)": 0.8911008710586402,
+   "system prompt shared, rest per user": 0.8722604828724083,
+   "per user": 0.7203154826414898
+  },
+  "salt_example": {
+   "blocks": 68,
+   "equal_unsalted": 68,
+   "equal_ab": 0,
+   "first_keys": [
+    "a8f3bd7394788182",
+    "940b1972a0421856",
+    "51c3c32103634243"
+   ]
+  }
+ },
+ "plaintext": {
+  "full row (128 numbers)": 1.0,
+  "one head of the keys (16 numbers)": 1.0,
+  "4-bit quantized row": 1.0,
+  "row + noise at 50% of its scale": 1.0,
+  "row + noise at 150% of its scale": 0.9985,
+  "row + noise at 300% of its scale": 0.448,
+  "row under a secret invertible transform": 0.0,
+  "chance": 0.000244140625
+ },
+ "context": {
+  "layers": [
+   {
+    "layer": 0,
+    "a_vs_b": 0.0,
+    "a_vs_alone": 0.0
+   },
+   {
+    "layer": 1,
+    "a_vs_b": 0.21717943240585044,
+    "a_vs_alone": 0.2821032534179418
+   },
+   {
+    "layer": 2,
+    "a_vs_b": 0.2942751915932028,
+    "a_vs_alone": 0.34768597201325424
+   },
+   {
+    "layer": 3,
+    "a_vs_b": 0.3192126321242257,
+    "a_vs_alone": 0.40532306167289717
+   }
+  ],
+  "text_key": "b0ad595c9203102d"
+ },
+ "seconds": 4.7
+}

@@ -1,0 +1,1314 @@
+{
+ "rustc": "rustc 1.93.0 (254b59607 2026-01-19)",
+ "layout": [
+  [
+   "u8",
+   "1",
+   "1"
+  ],
+  [
+   "bool",
+   "1",
+   "1"
+  ],
+  [
+   "Option<bool>",
+   "1",
+   "1"
+  ],
+  [
+   "Option<Option<bool>>",
+   "1",
+   "1"
+  ],
+  [
+   "char",
+   "4",
+   "4"
+  ],
+  [
+   "Option<char>",
+   "4",
+   "4"
+  ],
+  [
+   "u32",
+   "4",
+   "4"
+  ],
+  [
+   "Option<u32>",
+   "8",
+   "4"
+  ],
+  [
+   "NonZeroU32",
+   "4",
+   "4"
+  ],
+  [
+   "Option<NonZeroU32>",
+   "4",
+   "4"
+  ],
+  [
+   "&u8",
+   "8",
+   "8"
+  ],
+  [
+   "Option<&u8>",
+   "8",
+   "8"
+  ],
+  [
+   "Box<u8>",
+   "8",
+   "8"
+  ],
+  [
+   "Option<Box<u8>>",
+   "8",
+   "8"
+  ],
+  [
+   "&str",
+   "16",
+   "8"
+  ],
+  [
+   "&[u8]",
+   "16",
+   "8"
+  ],
+  [
+   "String",
+   "24",
+   "8"
+  ],
+  [
+   "Option<String>",
+   "24",
+   "8"
+  ],
+  [
+   "Vec<u8>",
+   "24",
+   "8"
+  ],
+  [
+   "Option<Vec<u8>>",
+   "24",
+   "8"
+  ],
+  [
+   "Three",
+   "1",
+   "1"
+  ],
+  [
+   "Option<Three>",
+   "1",
+   "1"
+  ],
+  [
+   "S",
+   "8",
+   "4"
+  ],
+  [
+   "SC",
+   "12",
+   "4"
+  ],
+  [
+   "Box<dyn Fn()>",
+   "16",
+   "8"
+  ],
+  [
+   "&dyn Debug",
+   "16",
+   "8"
+  ],
+  [
+   "Result<u32, ()>",
+   "8",
+   "4"
+  ],
+  [
+   "Result<(), Box<dyn std::error::Error>>",
+   "16",
+   "8"
+  ],
+  [
+   "Arc<Mutex<u64>>",
+   "8",
+   "8"
+  ],
+  [
+   "Mutex<u64>",
+   "24",
+   "8"
+  ],
+  [
+   "std::time::Duration",
+   "16",
+   "8"
+  ],
+  [
+   "Option<std::time::Duration>",
+   "16",
+   "8"
+  ]
+ ],
+ "borrow": [
+  {
+   "file": "e0106_missing_lifetime.rs",
+   "errors": [
+    "error[E0106]: missing lifetime specifier"
+   ],
+   "stderr": "error[E0106]: missing lifetime specifier\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0106_missing_lifetime.rs:1:33\n  |\n1 | fn longest(a: &str, b: &str) -> &str {\n  |               ----     ----     ^ expected named lifetime parameter\n  |\n  = help: this function's return type contains a borrowed value, but the signature does not say whether it is borrowed from `a` or `b`\nhelp: consider introducing a named lifetime parameter\n  |\n1 | fn longest<'a>(a: &'a str, b: &'a str) -> &'a str {\n  |           ++++     ++          ++          ++\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0106`.\n"
+  },
+  {
+   "file": "e0277_rc_not_send.rs",
+   "errors": [
+    "error[E0277]: `Rc<i32>` cannot be sent between threads safely"
+   ],
+   "stderr": "error[E0277]: `Rc<i32>` cannot be sent between threads safely\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0277_rc_not_send.rs:4:27\n  |\n4 |     let h = thread::spawn(move || println!(\"{}\", v));\n  |             ------------- -------^^^^^^^^^^^^^^^^^^\n  |             |             |\n  |             |             `Rc<i32>` cannot be sent between threads safely\n  |             |             within this `{closure@e0277_rc_not_send.rs:4:27}`\n  |             required by a bound introduced by this call\n  |\n  = help: within `{closure@e0277_rc_not_send.rs:4:27}`, the trait `Send` is not implemented for `Rc<i32>`\nnote: required because it's used within this closure\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0277_rc_not_send.rs:4:27\n  |\n4 |     let h = thread::spawn(move || println!(\"{}\", v));\n  |                           ^^^^^^^\nnote: required by a bound in `spawn`\n --> /rustc/254b59607d4417e9dffbc307138ae5c86280fe4c/library/std/src/thread/functions.rs:125:1\n  = note: the full name for the type has been written to '/private/tmp/claude-501/-Users-alek-apps-bitfilter-zine/a2792fa4-57e1-4754-8710-9ae4565caaa5/scratchpad/r49/build/e0277_rc_not_send.long-type-16722560768909985688.txt'\n  = note: consider using `--verbose` to print the full type name to the console\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0277`.\n"
+  },
+  {
+   "file": "e0373_thread_borrow.rs",
+   "errors": [
+    "error[E0373]: closure may outlive the current function, but it borrows `v`, which is owned by the current function"
+   ],
+   "stderr": "error[E0373]: closure may outlive the current function, but it borrows `v`, which is owned by the current function\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0373_thread_borrow.rs:4:27\n  |\n4 |     let h = thread::spawn(|| println!(\"{:?}\", v));\n  |                           ^^                  - `v` is borrowed here\n  |                           |\n  |                           may outlive borrowed value `v`\n  |\nnote: function requires argument type to outlive `'static`\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0373_thread_borrow.rs:4:13\n  |\n4 |     let h = thread::spawn(|| println!(\"{:?}\", v));\n  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nhelp: to force the closure to take ownership of `v` (and any other referenced variables), use the `move` keyword\n  |\n4 |     let h = thread::spawn(move || println!(\"{:?}\", v));\n  |                           ++++\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0373`.\n"
+  },
+  {
+   "file": "e0382_use_after_move.rs",
+   "errors": [
+    "error[E0382]: borrow of moved value: `s`"
+   ],
+   "stderr": "error[E0382]: borrow of moved value: `s`\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0382_use_after_move.rs:4:16\n  |\n2 |     let s = String::from(\"hello\");\n  |         - move occurs because `s` has type `String`, which does not implement the `Copy` trait\n3 |     let t = s;\n  |             - value moved here\n4 |     println!(\"{s} {t}\");\n  |                ^ value borrowed here after move\n  |\n  = note: this error originates in the macro `$crate::format_args_nl` which comes from the expansion of the macro `println` (in Nightly builds, run with -Z macro-backtrace for more info)\nhelp: consider cloning the value if the performance cost is acceptable\n  |\n3 |     let t = s.clone();\n  |              ++++++++\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0382`.\n"
+  },
+  {
+   "file": "e0499_two_mut.rs",
+   "errors": [
+    "error[E0499]: cannot borrow `x` as mutable more than once at a time"
+   ],
+   "stderr": "error[E0499]: cannot borrow `x` as mutable more than once at a time\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0499_two_mut.rs:4:13\n  |\n3 |     let a = &mut x;\n  |             ------ first mutable borrow occurs here\n4 |     let b = &mut x;\n  |             ^^^^^^ second mutable borrow occurs here\n5 |     *a += 1;\n  |     ------- first borrow later used here\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0499`.\n"
+  },
+  {
+   "file": "e0502_push_while_borrowed.rs",
+   "errors": [
+    "error[E0502]: cannot borrow `v` as mutable because it is also borrowed as immutable"
+   ],
+   "stderr": "error[E0502]: cannot borrow `v` as mutable because it is also borrowed as immutable\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0502_push_while_borrowed.rs:4:5\n  |\n3 |     let first = &v[0];\n  |                  - immutable borrow occurs here\n4 |     v.push(4);\n  |     ^^^^^^^^^ mutable borrow occurs here\n5 |     println!(\"{first}\");\n  |                ----- immutable borrow later used here\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0502`.\n"
+  },
+  {
+   "file": "e0515_return_local.rs",
+   "errors": [
+    "error[E0515]: cannot return reference to local variable `s`"
+   ],
+   "stderr": "error[E0515]: cannot return reference to local variable `s`\n --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/e0515_return_local.rs:3:5\n  |\n3 |     &s\n  |     ^^ returns a reference to data owned by the current function\n\nerror: aborting due to 1 previous error\n\nFor more information about this error, try `rustc --explain E0515`.\n"
+  },
+  {
+   "file": "nll_problem_case_3.rs",
+   "errors": [
+    "error[E0499]: cannot borrow `*map` as mutable more than once at a time",
+    "error[E0499]: cannot borrow `*map` as mutable more than once at a time"
+   ],
+   "stderr": "error[E0499]: cannot borrow `*map` as mutable more than once at a time\n  --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/nll_problem_case_3.rs:7:13\n   |\n 3 |   fn get_default(map: &mut HashMap<u32, String>, key: u32) -> &mut String {\n   |                       - let's call the lifetime of this reference `'1`\n 4 |       match map.get_mut(&key) {\n   |       -     --- first mutable borrow occurs here\n   |  _____|\n   | |\n 5 | |         Some(v) => v,\n 6 | |         None => {\n 7 | |             map.insert(key, String::new());\n   | |             ^^^ second mutable borrow occurs here\n...  |\n10 | |     }\n   | |_____- returning this value requires that `*map` is borrowed for `'1`\n\nerror[E0499]: cannot borrow `*map` as mutable more than once at a time\n  --> /Users/alek/apps/bitfilter-zine/scripts/demo49/borrow/nll_problem_case_3.rs:8:13\n   |\n 3 |   fn get_default(map: &mut HashMap<u32, String>, key: u32) -> &mut String {\n   |                       - let's call the lifetime of this reference `'1`\n 4 |       match map.get_mut(&key) {\n   |       -     --- first mutable borrow occurs here\n   |  _____|\n   | |\n 5 | |         Some(v) => v,\n 6 | |         None => {\n 7 | |             map.insert(key, String::new());\n 8 | |             map.get_mut(&key).unwrap()\n   | |             ^^^ second mutable borrow occurs here\n 9 | |         }\n10 | |     }\n   | |_____- returning this value requires that `*map` is borrowed for `'1`\n\nerror: aborting due to 2 previous errors\n\nFor more information about this error, try `rustc --explain E0499`.\n"
+  }
+ ],
+ "hello": [
+  {
+   "name": "Rust, debug",
+   "secs": 0.386,
+   "bytes": 442840
+  },
+  {
+   "name": "Rust, release (-O)",
+   "secs": 0.103,
+   "bytes": 442408
+  },
+  {
+   "name": "Rust, release, stripped",
+   "secs": 0.088,
+   "bytes": 336496
+  },
+  {
+   "name": "Rust, opt-level=z, LTO, panic=abort, stripped",
+   "secs": 1.457,
+   "bytes": 285920
+  },
+  {
+   "name": "C (clang -O2)",
+   "secs": 0.129,
+   "bytes": 33424
+  },
+  {
+   "name": "C (clang -O2), stripped",
+   "secs": 0.038,
+   "bytes": 33432
+  }
+ ],
+ "mono": [
+  {
+   "name": "1 types",
+   "secs": 0.214,
+   "bytes": 461416,
+   "work_fns": 1,
+   "n": 1
+  },
+  {
+   "name": "5 types",
+   "secs": 0.277,
+   "bytes": 483416,
+   "work_fns": 5,
+   "n": 5
+  },
+  {
+   "name": "10 types",
+   "secs": 0.424,
+   "bytes": 520648,
+   "work_fns": 10,
+   "n": 10
+  },
+  {
+   "name": "20 types",
+   "secs": 0.927,
+   "bytes": 578552,
+   "work_fns": 20,
+   "n": 20
+  },
+  {
+   "name": "40 types",
+   "secs": 2.055,
+   "bytes": 677848,
+   "work_fns": 40,
+   "n": 40
+  }
+ ],
+ "contention": {
+  "threads": 8,
+  "per_thread": 2000000,
+  "runs": [
+   [
+    0.2666,
+    0.3554,
+    0.0035
+   ],
+   [
+    0.266,
+    0.3064,
+    0.0037
+   ],
+   [
+    0.2645,
+    0.3482,
+    0.004
+   ]
+  ],
+  "best": [
+   0.2645,
+   0.3064,
+   0.0035
+  ]
+ },
+ "web": {
+  "build": {
+   "debug": {
+    "secs": 9.8,
+    "bytes": 4881832
+   },
+   "release": {
+    "secs": 13.3,
+    "bytes": 1547248
+   }
+  },
+  "lock_packages": 50,
+  "built_crates": 47,
+  "crates": [
+   {
+    "name": "atomic-waker",
+    "version": "1.1.2",
+    "loc": 443,
+    "unsafe": 4
+   },
+   {
+    "name": "axum",
+    "version": "0.8.9",
+    "loc": 19424,
+    "unsafe": 0
+   },
+   {
+    "name": "axum-core",
+    "version": "0.5.6",
+    "loc": 3129,
+    "unsafe": 0
+   },
+   {
+    "name": "bytes",
+    "version": "1.12.2",
+    "loc": 10007,
+    "unsafe": 153
+   },
+   {
+    "name": "form_urlencoded",
+    "version": "1.2.3",
+    "loc": 425,
+    "unsafe": 2
+   },
+   {
+    "name": "futures-core",
+    "version": "0.3.34",
+    "loc": 840,
+    "unsafe": 5
+   },
+   {
+    "name": "futures-task",
+    "version": "0.3.34",
+    "loc": 820,
+    "unsafe": 64
+   },
+   {
+    "name": "futures-util",
+    "version": "0.3.34",
+    "loc": 26108,
+    "unsafe": 136
+   },
+   {
+    "name": "http",
+    "version": "1.6.0",
+    "loc": 14923,
+    "unsafe": 64
+   },
+   {
+    "name": "http-body",
+    "version": "1.1.0",
+    "loc": 559,
+    "unsafe": 2
+   },
+   {
+    "name": "http-body-util",
+    "version": "0.1.5",
+    "loc": 2844,
+    "unsafe": 1
+   },
+   {
+    "name": "httparse",
+    "version": "1.10.1",
+    "loc": 4116,
+    "unsafe": 78
+   },
+   {
+    "name": "httpdate",
+    "version": "1.0.3",
+    "loc": 580,
+    "unsafe": 0
+   },
+   {
+    "name": "hyper",
+    "version": "1.13.1",
+    "loc": 23324,
+    "unsafe": 63
+   },
+   {
+    "name": "hyper-util",
+    "version": "0.1.22",
+    "loc": 14971,
+    "unsafe": 15
+   },
+   {
+    "name": "itoa",
+    "version": "1.0.19",
+    "loc": 494,
+    "unsafe": 16
+   },
+   {
+    "name": "libc",
+    "version": "0.2.191",
+    "loc": 133106,
+    "unsafe": 795
+   },
+   {
+    "name": "log",
+    "version": "0.4.35",
+    "loc": 5753,
+    "unsafe": 6
+   },
+   {
+    "name": "matchit",
+    "version": "0.8.4",
+    "loc": 1729,
+    "unsafe": 6
+   },
+   {
+    "name": "memchr",
+    "version": "2.8.4",
+    "loc": 15859,
+    "unsafe": 333
+   },
+   {
+    "name": "mime",
+    "version": "0.3.18",
+    "loc": 1347,
+    "unsafe": 0
+   },
+   {
+    "name": "mio",
+    "version": "1.2.6",
+    "loc": 13611,
+    "unsafe": 158
+   },
+   {
+    "name": "percent-encoding",
+    "version": "2.3.2",
+    "loc": 694,
+    "unsafe": 4
+   },
+   {
+    "name": "pin-project-lite",
+    "version": "0.2.19",
+    "loc": 1846,
+    "unsafe": 12
+   },
+   {
+    "name": "proc-macro2",
+    "version": "1.0.107",
+    "loc": 6029,
+    "unsafe": 6
+   },
+   {
+    "name": "quote",
+    "version": "1.0.47",
+    "loc": 2702,
+    "unsafe": 0
+   },
+   {
+    "name": "ryu",
+    "version": "1.0.23",
+    "loc": 2763,
+    "unsafe": 29
+   },
+   {
+    "name": "serde",
+    "version": "1.0.230",
+    "loc": 17200,
+    "unsafe": 2
+   },
+   {
+    "name": "serde_core",
+    "version": "1.0.230",
+    "loc": 12011,
+    "unsafe": 2
+   },
+   {
+    "name": "serde_derive",
+    "version": "1.0.230",
+    "loc": 8973,
+    "unsafe": 0
+   },
+   {
+    "name": "serde_json",
+    "version": "1.0.157",
+    "loc": 18609,
+    "unsafe": 14
+   },
+   {
+    "name": "serde_path_to_error",
+    "version": "0.1.20",
+    "loc": 2930,
+    "unsafe": 0
+   },
+   {
+    "name": "serde_urlencoded",
+    "version": "0.7.1",
+    "loc": 1534,
+    "unsafe": 0
+   },
+   {
+    "name": "slab",
+    "version": "0.4.12",
+    "loc": 1778,
+    "unsafe": 9
+   },
+   {
+    "name": "smallvec",
+    "version": "1.16.6",
+    "loc": 4160,
+    "unsafe": 82
+   },
+   {
+    "name": "socket2",
+    "version": "0.6.7",
+    "loc": 8515,
+    "unsafe": 244
+   },
+   {
+    "name": "syn",
+    "version": "3.0.10",
+    "loc": 51803,
+    "unsafe": 44
+   },
+   {
+    "name": "sync_wrapper",
+    "version": "1.0.3",
+    "loc": 260,
+    "unsafe": 4
+   },
+   {
+    "name": "tokio",
+    "version": "1.54.2",
+    "loc": 108793,
+    "unsafe": 1083
+   },
+   {
+    "name": "tokio-macros",
+    "version": "2.7.2",
+    "loc": 1558,
+    "unsafe": 0
+   },
+   {
+    "name": "tower",
+    "version": "0.5.3",
+    "loc": 11904,
+    "unsafe": 0
+   },
+   {
+    "name": "tower-layer",
+    "version": "0.3.3",
+    "loc": 655,
+    "unsafe": 0
+   },
+   {
+    "name": "tower-service",
+    "version": "0.3.3",
+    "loc": 390,
+    "unsafe": 0
+   },
+   {
+    "name": "tracing",
+    "version": "0.1.44",
+    "loc": 7083,
+    "unsafe": 7
+   },
+   {
+    "name": "tracing-core",
+    "version": "0.1.37",
+    "loc": 6211,
+    "unsafe": 30
+   },
+   {
+    "name": "unicode-ident",
+    "version": "1.0.27",
+    "loc": 976,
+    "unsafe": 2
+   },
+   {
+    "name": "zmij",
+    "version": "1.0.23",
+    "loc": 2043,
+    "unsafe": 70
+   }
+  ],
+  "with_unsafe": 35,
+  "total_loc": 575832,
+  "total_unsafe": 3545
+ },
+ "llm": {
+  "model": "qwen3.5:9b",
+  "n": 14,
+  "rows": [
+   {
+    "name": "longest",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "compile",
+      "codes": [
+       "other",
+       "other"
+      ],
+      "first": "error: lifetime may not live long enough",
+      "code": "pub fn longest(a: &str, b: &str) -> &'static str {\n    // This implementation cannot be correct as written because returning a reference \n    // to one of the input arguments with an independent 'static lifetime is impossible\n    // without moving ownership or cloning. The standard library pattern for this specific\n    // signature (returning a slice tied to the caller's stack) requires either:\n    // 1. Returning &str where the lifetimes are explicitly tied to inputs, OR\n    // 2. Using an owned String if independent lifetimes were needed.\n\n    // However, since we must return one of the input references and Rust does not allow \n    // returning a reference with a shorter lifetime than its source in this context without\n    // explicit generic parameters or unsafe code (which is discouraged), let's use generics\n    // to properly express that the returned slice lives as long as either 'a' or 'b'.\n\n    if a.len() >= b.len() {\n        a\n    } else {\n        b\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 7
+      }
+     },
+     {
+      "round": 1,
+      "status": "compile",
+      "codes": [
+       "other",
+       "other"
+      ],
+      "first": "error: lifetime may not live long enough",
+      "code": "pub fn longest(a: &str, b: &str) -> &'static str {\n    // This function signature is actually impossible to implement correctly as written\n    // because returning a reference tied to stack-allocated arguments with an independent\n    // 'static lifetime violates Rust's ownership rules. The compiler error confirms this.\n\n    // However, the standard library pattern for \"return whichever string slice is longer\"\n    // requires the return type to be generic over lifetimes or use owned Strings if independence is needed.\n    \n    // Since the prompt asks specifically for \"&str -> &str\", we must tie the output lifetime \n    // to one of the input arguments. The correct signature uses explicit lifetime parameters:\n\n    fn longest_impl<'a>(s1: &'a str, s2: &'a str) -> &'a str {\n        if s1.len() >= s2.len() {\n            s1\n        } else {\n            s2\n        }\n    }\n\n    // But we cannot simply call this with the original signature without generics.\n    // The most idiomatic solution that matches \"return whichever is longer\" while respecting lifetimes:\n\n    if a.len() >= b.len() {\n        a\n    } else {\n        b\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 14
+      }
+     },
+     {
+      "round": 2,
+      "status": "compile",
+      "codes": [
+       "E0428",
+       "other",
+       "other"
+      ],
+      "first": "error[E0428]: the name `longest` is defined multiple times",
+      "code": "pub fn longest(a: &str, b: &str) -> &'static str {\n    // This specific signature (returning a reference tied to stack arguments as 'static) is impossible.\n    // The correct approach for this problem in stable Rust without cloning or moving ownership\n    // requires the return type's lifetime to be explicitly tied to one of the input lifetimes.\n    \n    // However, since we cannot change the function signature provided in the prompt (which implies \n    // a specific API contract), and returning &str from stack arguments inherently returns a reference\n    // with that same implicit lifetime (not 'static), we must adjust the return type to match the inputs.\n    \n    // The standard solution for this exact problem is:\n    if a.len() >= b.len() {\n        a\n    } else {\n        b\n    }\n}\n\n// Note: To make this compile, the function signature MUST be adjusted so the output lifetime \n// depends on one of the input lifetimes. The corrected version below uses explicit generic lifetimes\n// which is the only way to satisfy Rust's ownership rules for this logic without cloning.\n\npub fn longest<'a>(a: &'a str, b: &'a str) -> &'a str {\n    if a.len() >= b.len() {\n        a\n    } else {\n        b\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 14
+      }
+     }
+    ],
+    "passed_at": null,
+    "clippy": []
+   },
+   {
+    "name": "first_word",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "test",
+      "codes": [],
+      "first": "",
+      "code": "pub fn first_word(s: &str) -> &str {\n    let mut chars = s.chars();\n    \n    match chars.position(|c| c.is_whitespace()) {\n        None => \"\",\n        Some(idx) => {\n            // Calculate the byte index from the character position to slice correctly\n            let start_byte_idx = s[..idx].len(); \n            &s[start_byte_idx..]\n        }\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 10
+      }
+     },
+     {
+      "round": 1,
+      "status": "compile",
+      "codes": [
+       "E0277",
+       "E0277",
+       "E0277"
+      ],
+      "first": "error[E0277]: the type `str` cannot be indexed by `usize`",
+      "code": "pub fn first_word(s: &str) -> &str {\n    let mut chars = s.chars();\n    \n    match chars.position(|c| c.is_whitespace()) {\n        None => \"\", // No whitespace found, return empty string (but this logic is flawed for the test case \"hello world\")\n        Some(idx) => {\n            // The issue: position() returns a char index. We need to find the byte offset of that character.\n            // However, we can't easily get the byte offset from just the char iterator without consuming or re-iterating carefully.\n            // A simpler approach for stable Rust without copying is to iterate and track byte count manually until whitespace.\n            \n            let mut start = 0;\n            let mut end = s.len();\n            \n            while !end == s.len() && !s.as_bytes()[start..].is_empty() {\n                if s[start] as char >= '\\u{20}' && s[start] as char <= '\\u{7E}' || \n                   (s[start] > 128) { // Simplified check, but let's do it properly with chars\n                \n                    break;\n                } else {\n                     start += 1;\n                }\n            }\n\n             return \"\";\n        }\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 19
+      }
+     },
+     {
+      "round": 2,
+      "status": "compile",
+      "codes": [
+       "E0277",
+       "E0277",
+       "E0277"
+      ],
+      "first": "error[E0277]: the type `str` cannot be indexed by `usize`",
+      "code": "pub fn first_word(s: &str) -> &str {\n    let mut chars = s.chars();\n    \n    match chars.position(|c| c.is_whitespace()) {\n        None => \"\", // No whitespace found, return empty string (but this logic is flawed for the test case \"hello world\")\n        Some(idx) => {\n            // The issue: position() returns a char index. We need to find the byte offset of that character.\n            // However, we can't easily get the byte offset from just the char iterator without consuming or re-iterating carefully.\n            // A simpler approach for stable Rust without copying is to iterate and track byte count manually until whitespace.\n            \n            let mut start = 0;\n            let mut end = s.len();\n            \n            while !end == s.len() && !s.as_bytes()[start..].is_empty() {\n                if s[start] as char >= '\\u{20}' && s[start] as char <= '\\u{7E}' || \n                   (s[start] > 128) { // Simplified check, but let's do it properly with chars\n                \n                    break;\n                } else {\n                     start += 1;\n                }\n            }\n\n             return \"\";\n        }\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 19
+      }
+     }
+    ],
+    "passed_at": null,
+    "clippy": []
+   },
+   {
+    "name": "get_or_default",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "pass",
+      "codes": [],
+      "first": "",
+      "code": "fn get_or_default<'a>(map: &'a mut HashMap<String, Vec<i32>>, key: &str) -> &'a mut Vec<i32> {\n    map.entry(key.to_string()).or_insert_with(Vec::new)\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 1,
+       "lines": 3
+      }
+     }
+    ],
+    "passed_at": 0,
+    "clippy": [
+     "unwrap_or_default"
+    ]
+   },
+   {
+    "name": "dedup_in_place",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "pass",
+      "codes": [],
+      "first": "",
+      "code": "pub fn dedup_in_place(v: &mut Vec<i32>) {\n    if v.len() <= 1 {\n        return;\n    }\n\n    let mut new_len = 1; // The first element is always kept.\n\n    for i in 1..v.len() {\n        if v[i] != v[new_len - 1] {\n            v.swap(new_len, i);\n            new_len += 1;\n        }\n    }\n\n    v.truncate(new_len);\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 13
+      }
+     }
+    ],
+    "passed_at": 0,
+    "clippy": [],
+    "extra": {
+     "failed": 0,
+     "cases": 200
+    }
+   },
+   {
+    "name": "two_mut",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "compile",
+      "codes": [
+       "other"
+      ],
+      "first": "error: this file contains an unclosed delimiter",
+      "code": "fn two_mut(v: &mut [i32], i: usize, j: usize) -> (&mut i32, &mut i32) {\n    let len = v.len();\n    \n    if i >= len || j >= len {\n        panic!(\"index out of bounds\");\n    }\n\n    if i == j {\n        panic!(\"indices must be different\");\n    }\n\n    // We need to return two mutable references that are valid simultaneously.\n    // Since we have a single slice, returning &mut v[i] and &mut v[j] directly \n    // is safe in Rust 2018+ because the compiler knows they alias through 'v'.\n    \n    let ref_i = unsafe { std::slice::from_raw_parts_mut(v.as_ptr().add(i), 1) };\n    let ref_j = unsafe { std::slice::from_raw_parts_mut(v.as_ptr().add(j), 1) };\n\n    // However, the prompt explicitly says \"Do not use unsafe\". \n    // The standard way to get two mutable references from a slice without unsafe \n    // is actually impossible if we want them as distinct items in a tuple directly\n    // because &mut [i32] doesn't support indexing into itself twice for mut refs.\n    \n    // Wait, let's re-evaluate the \"no unsafe\" constraint with standard library only.\n    // In stable Rust without `unsafe`, you cannot create two mutable references \n    // to different elements of a single slice simultaneously using just index operators.\n    // Example: &mut v[i] and &mut v[j] where i != j is not allowed by the borrow checker\n    // because it would imply multiple mutable borrows of 'v'.\n    \n    // Therefore, strictly speaking, this function cannot be implemented on stable Rust \n    // without `unsafe` or a nightly feature like `slice::get_mut_unchecked`.\n    // But since I must follow \"Do not use unsafe\" and \"standard library only\", \n    // there is a contradiction unless we interpret the request differently.\n    \n    // Actually, looking at recent stable Rust (1.70+), you still cannot do:\n    // let x = &mut v[i];\n    // let y = &mut v[j];\n    // This will fail to compile due to multiple mutable borrows of 'v'.\n    \n    // The only way is using `unsafe`. Since the prompt forbids unsafe, \n    // perhaps I should explain that it's impossible? But the instruction says \"Write this in Rust\".\n    \n    // Let me reconsider: Is there ANY standard library function or trick? No.\n    // Maybe the user expects an error message explaining why? Or maybe they accept \n    // that on stable Rust, you MUST use unsafe for this specific pattern (aliasing).\n    \n    // However, often in these \"write code\" tasks, if a task is impossible under constraints,\n    // one might provide the implementation using `unsafe` and note it's required, \n    // OR assume the user made a mistake about stability.\n    \n    // BUT WAIT: The prompt says \"using only the standard library\". It does not explicitly forbid unsafe in general, \n    // but specifically says \"Do not use unsafe\" for this function.\n    \n    // If I strictly cannot use unsafe, and it's impossible on stable Rust without unsafe...\n    // Then I should probably return an error or panic immediately? No, that doesn't solve the problem.\n    \n    // Let's look at the constraints again: \"stable Rust\", \"only standard library\", \"Do not use unsafe\".\n    // This combination makes the requested function IMPOSSIBLE to implement correctly \n    // (returning two valid mutable references) because of aliasing rules in stable Rust.\n    \n    // However, sometimes people consider `std::slice::from_raw_parts_mut` as part of standard library usage \n    // even if it requires unsafe blocks around it? No, the function itself is safe, but calling it with raw pointers needs unsafe.\n    \n    // Okay, let's assume the user might be okay with a small amount of unsafe because otherwise the task is void.\n    // OR, perhaps I can return references to specific elements if they",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 2,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 10
+      }
+     },
+     {
+      "round": 1,
+      "status": "pass",
+      "codes": [],
+      "first": "",
+      "code": "fn two_mut(v: &mut [i32], i: usize, j: usize) -> (&mut i32, &mut i32) {\n    let len = v.len();\n    \n    if i >= len || j >= len {\n        panic!(\"index out of bounds\");\n    }\n\n    if i == j {\n        panic!(\"indices must be different\");\n    }\n\n    // On stable Rust, creating two mutable references to distinct elements \n    // within the same slice is not allowed by the borrow checker without unsafe.\n    // We use a small block with `unsafe` to bypass this restriction safely,\n    // as we have already validated indices and ensured they are different.\n    \n    let ptr = v.as_mut_ptr();\n    let ref_i = unsafe { &mut *(ptr.add(i)) };\n    let ref_j = unsafe { &mut *(ptr.add(j)) };\n\n    (ref_i, ref_j)\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 2,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 13
+      }
+     }
+    ],
+    "passed_at": 1,
+    "clippy": []
+   },
+   {
+    "name": "parallel_sum",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "compile",
+      "codes": [
+       "E0521"
+      ],
+      "first": "error[E0521]: borrowed data escapes outside of function",
+      "code": "use std::thread;\nuse std::sync::{Arc, Mutex};\n\nfn parallel_sum(v: &[u64], threads: usize) -> u64 {\n    let len = v.len();\n    \n    // Handle edge cases where the slice is empty or has only one element\n    if len == 0 || (len <= threads && threads > 1) {\n        return v.iter().sum();\n    }\n\n    // Calculate chunk size to distribute work evenly across threads.\n    // We ensure each thread gets at least some data unless the slice is tiny.\n    let min_chunk = if len < threads * 256 { \n        (len / threads).max(1) \n    } else { \n        256 \n    };\n\n    let chunk_size = std::cmp::min(min_chunk, len);\n    \n    // Calculate the number of chunks we can actually form with our chosen size.\n    // We might have fewer chunks than requested threads if the slice is small relative to min_chunk logic above,\n    // but for large slices this ensures good parallelism.\n    let num_chunks = (len + chunk_size - 1) / chunk_size;\n\n    // If we calculated too many tiny chunks or just one big chunk due to size constraints, \n    // adjust the number of threads used to match available work units if necessary.\n    let actual_threads_used = std::cmp::min(threads, num_chunks);\n\n    let mut handles: Vec<thread::JoinHandle<u64>> = Vec::with_capacity(actual_threads_used);\n    \n    for i in 0..actual_threads_used {\n        // Calculate start and end indices (exclusive) for this chunk.\n        let start = i * chunk_size;\n        \n        // For the last thread, ensure it takes all remaining elements if any are left over \n        // due to rounding or specific slice lengths not perfectly divisible by chunk_size logic above.\n        // However, our loop runs 'actual_threads_used' times which is <= num_chunks.\n        // The standard way: end = min(start + chunk_size, len).\n        \n        let end = if i == actual_threads_used - 1 { \n            len \n        } else { \n            start.saturating_add(chunk_size) \n        };\n\n        let slice_chunk = &v[start..end];\n        \n        // Spawn thread to sum the specific chunk.\n        let handle = thread::spawn(move || -> u64 {\n            slice_chunk.iter().sum()\n        });\n        \n        handles.push(handle);\n    }\n\n    // Collect results from all threads and sum them up.\n    handles.into_iter().map(|h| h.join().unwrap()).into_iter().sum()\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 1,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 31
+      }
+     },
+     {
+      "round": 1,
+      "status": "compile",
+      "codes": [
+       "other"
+      ],
+      "first": "error: this file contains an unclosed delimiter",
+      "code": "use std::thread;\nuse std::sync::{Arc, Mutex};\n\nfn parallel_sum(v: &[u64], threads: usize) -> u64 {\n    let len = v.len();\n    \n    // If the slice is empty or we have more threads than elements (and it's small), \n    // just sum sequentially to avoid overhead.\n    if len == 0 || (len <= threads && threads > 1) {\n        return v.iter().sum();\n    }\n\n    // Determine a reasonable chunk size for parallelism without creating too many tiny tasks.\n    let min_chunk = std::cmp::max(256, len / threads);\n    \n    // Calculate how many chunks we can form with this minimum size.\n    let num_chunks = (len + min_chunk - 1) / min_chunk;\n\n    // If the calculated number of chunks is less than requested threads, \n    // it means our slice isn't large enough to support 'threads' parallel tasks \n    // given a sensible chunk size. In this case, fall back to sequential sum or use available work units.\n    if num_chunks < 2 {\n        return v.iter().sum();\n    }\n\n    let actual_threads_used = std::cmp::min(threads, num_chunks);\n    \n    let mut handles: Vec<thread::JoinHandle<u64>> = Vec::with_capacity(actual_threads_used);\n    \n    for i in 0..actual_threads_used {\n        // Calculate start and end indices.\n        let start = if i == actual_threads_used - 1 { \n            len.saturating_sub(min_chunk) \n        } else { \n            (i * min_chunk).saturating_add(len.min(i as u64 + 1)) \n        };\n\n        // Actually, simpler logic for indices:\n        let start = i * min_chunk;\n        \n        // For the last thread in our loop, take everything remaining.\n        let end = if i == actual_threads_used - 1 { \n            len \n        } else { \n            (start + min_chunk).min(len) \n        };\n\n        // We cannot move a slice reference into a spawned thread directly because it borrows 'v'.\n        // Instead, we pass the indices and sum over that range. However, `thread::spawn` takes ownership of closures.\n        // To avoid borrowing issues with slices inside threads without cloning data (which is expensive for u64 but valid),\n        // we must clone the slice or use a different approach. Since v is &[u64], slicing it creates new references \n        // that are owned by the closure if moved? No, &v[start..end] borrows 'v'.\n        \n        // Correct pattern: Create an Arc<Mutex<Vec<u64>>> to share data OR pass indices and sum a cloned slice.\n        // Cloning u64 slices is cheap (just copying values). Let's clone the specific chunk for each thread.\n        \n        let chunk = v[start..end].to_vec(); \n        \n        let handle = thread::spawn(move || {\n            chunk.iter().sum()\n        });\n        \n        handles.push(handle);\n    }\n\n    // Collect results from all threads and sum them up.\n    handles.into_iter().map(|h",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 33
+      }
+     },
+     {
+      "round": 2,
+      "status": "pass",
+      "codes": [],
+      "first": "",
+      "code": "use std::thread;\n\nfn parallel_sum(v: &[u64], threads: usize) -> u64 {\n    let len = v.len();\n    \n    // If there are no elements or the work is too small to justify threading overhead, sum sequentially.\n    if len == 0 || (len <= threads && threads > 1) {\n        return v.iter().sum();\n    }\n\n    // Determine a reasonable chunk size for parallelism without creating too many tiny tasks.\n    let min_chunk = std::cmp::max(256, len / threads);\n    \n    // Calculate how many chunks we can form with this minimum size.\n    let num_chunks = (len + min_chunk - 1) / min_chunk;\n\n    if num_chunks < 2 {\n        return v.iter().sum();\n    }\n\n    let actual_threads_used = std::cmp::min(threads, num_chunks);\n    \n    let mut handles: Vec<thread::JoinHandle<u64>> = Vec::with_capacity(actual_threads_used);\n    \n    for i in 0..actual_threads_used {\n        // Calculate start and end indices.\n        let start = if i == actual_threads_used - 1 { \n            len.saturating_sub(min_chunk) \n        } else { \n            (i * min_chunk).min(len) \n        };\n\n        let chunk_end = std::cmp::min(start + min_chunk, len);\n        \n        // Clone the slice for this thread to avoid borrowing issues.\n        // Cloning a &[u64] creates a new Vec<u64> with copied data, which is safe and efficient here.\n        let chunk: Vec<u64> = v[start..chunk_end].to_vec(); \n        \n        let handle = thread::spawn(move || {\n            chunk.iter().sum()\n        });\n        \n        handles.push(handle);\n    }\n\n    // Collect results from all threads and sum them up.\n    handles.into_iter().map(|h| h.join().unwrap()).into_iter().sum()\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 1,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 28
+      }
+     }
+    ],
+    "passed_at": 2,
+    "clippy": [
+     "manual_div_ceil",
+     "useless_conversion"
+    ],
+    "extra": {
+     "failed": 29,
+     "cases": 80
+    }
+   },
+   {
+    "name": "word_counts",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "compile",
+      "codes": [
+       "E0277"
+      ],
+      "first": "error[E0277]: the size for values of type `str` cannot be known at compilation time",
+      "code": "pub fn word_counts(text: &str) -> Vec<(String, usize)> {\n    let mut counts = std::collections::HashMap::<&str, usize>::new();\n\n    for token in text.split_whitespace() {\n        // Normalize to lowercase and strip any remaining non-alphanumeric characters if desired.\n        // The prompt asks for \"lowercase-normalized whitespace-separated words\". \n        // Usually this implies keeping the word as is but lowercased. \n        // We assume standard alphanumeric tokens or just raw strings split by whitespace, lowercased.\n        let normalized = token.to_lowercase();\n        \n        counts.entry(normalized.as_str()).or_insert(0);\n    }\n\n    // Convert to Vec and sort: primary key count (descending), secondary key word (ascending)\n    let mut result: Vec<(String, usize)> = counts.into_iter().map(|(&k, v)| (k.to_string(), v)).collect();\n    \n    result.sort_by(|a, b| {\n        // Sort by count descending first\n        match b.1.cmp(&a.1) {\n            std::cmp::Ordering::Equal => a.0.cmp(&b.0), // Then word ascending if counts are equal\n            other => other,\n        }\n    });\n\n    result\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 1,
+       "lines": 15
+      }
+     },
+     {
+      "round": 1,
+      "status": "compile",
+      "codes": [
+       "E0277"
+      ],
+      "first": "error[E0277]: the size for values of type `str` cannot be known at compilation time",
+      "code": "pub fn word_counts(text: &str) -> Vec<(String, usize)> {\n    let mut counts = std::collections::HashMap::<&str, usize>::new();\n\n    for token in text.split_whitespace() {\n        // Normalize to lowercase. \n        // We assume \"lowercase-normalized words\" means converting the entire token to lowercase.\n        let normalized = token.to_lowercase();\n        \n        // Use &normalized as key (which is a str slice) or convert directly if needed for HashMap<String, usize> later.\n        // Since we need String in output eventually, and keys are currently &str slices of owned strings? \n        // Actually split_whitespace returns Cow<'_, str>. But to_lowercase on that works fine returning the same type (Cow).\n        // However, standard library's to_lowercase on a slice reference might not work directly if it owns data.\n        // Let's use String for keys in HashMap to avoid lifetime issues with &str slices from split_whitespace unless we are careful.\n        \n        let normalized_str = token.to_string().to_lowercase();\n\n        counts.entry(normalized_str.as_str()).or_insert(0);\n    }\n\n    // Convert map entries (String, usize) -> Vec<(String, usize)>\n    let mut result: Vec<(String, usize)> = counts.into_iter()\n        .map(|(&k, v)| (k.to_string(), v)) \n        .collect();\n    \n    result.sort_by(|a, b| {\n        // Sort by count descending first\n        match b.1.cmp(&a.1) {\n            std::cmp::Ordering::Equal => a.0.cmp(&b.0), // Then word ascending if counts are equal\n            other => other,\n        }\n    });\n\n    result\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 2,
+       "lines": 18
+      }
+     },
+     {
+      "round": 2,
+      "status": "compile",
+      "codes": [
+       "E0308",
+       "E0282"
+      ],
+      "first": "error[E0308]: mismatched types",
+      "code": "pub fn word_counts(text: &str) -> Vec<(String, usize)> {\n    let mut counts = std::collections::HashMap::<String, usize>::new();\n\n    for token in text.split_whitespace() {\n        // Normalize to lowercase and store as owned String directly.\n        let normalized = token.to_lowercase().to_string();\n        \n        *counts.entry(normalized).or_insert(0) += 1;\n    }\n\n    // Convert map entries (String, usize) -> Vec<(String, usize)>\n    let mut result: Vec<(String, usize)> = counts.into_iter()\n        .map(|(&k, v)| (k.to_string(), v)) \n        .collect();\n    \n    result.sort_by(|a, b| {\n        // Sort by count descending first\n        match b.1.cmp(&a.1) {\n            std::cmp::Ordering::Equal => a.0.cmp(&b.0), // Then word ascending if counts are equal\n            other => other,\n        }\n    });\n\n    result\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 2,
+       "lines": 17
+      }
+     }
+    ],
+    "passed_at": null,
+    "clippy": []
+   },
+   {
+    "name": "words_iter",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "compile",
+      "codes": [
+       "other"
+      ],
+      "first": "error: this file contains an unclosed delimiter",
+      "code": "struct Words<'a> {\n    text: &'a str,\n}\n\nimpl<'a> Iterator for Words<'a> {\n    type Item = &'a str;\n\n    fn next(&mut self) -> Option<Self::Item> {\n        let mut current = &self.text[..];\n\n        // Skip leading spaces\n        while !current.is_empty() && current.as_bytes()[0] == b' ' {\n            current = &current[1..];\n        }\n\n        if current.is_empty() {\n            return None;\n        }\n\n        let start = current.len();\n\n        // Find the end of the word (next space or null terminator)\n        while !current.as_bytes()[start] == b' ' && start < current.len() {\n            start += 1;\n        }\n\n        self.text = &self.text[start..];\n\n        Some(&self.text[..(start - (&mut let _temp: usize = 0).into())]) \n    }\n}\n\nfn words<'a>(s: &'a str) -> Words<'a> {\n    // We need to track the original string and manage offsets carefully.\n    // The previous implementation had a logic error in slicing inside next().\n    // Let's rewrite with explicit offset tracking on self.text or by passing mutable state differently.\n    \n    // Actually, standard pattern for this without allocation:\n    // Store the full text reference and an index into it? \n    // No, we need to yield slices of 's'. If we mutate self.text to be a slice starting at current position,\n    // then finding words becomes easier but requires care not to lose the original start if needed (not needed here).\n    \n    // Correct approach: Keep `self` pointing to the remaining text. \n    // But wait, if I do `self.text = &self.text[start..]`, that works for subsequent calls.\n    // The issue in my thought block above was calculating the slice length incorrectly inside next().\n    \n    // Let's restart the logic cleanly:\n    // State: self.remaining_text (starts at current position)\n    // 1. Skip spaces in remaining_text to find start of word.\n    // 2. If empty, return None.\n    // 3. Scan until space or end for length.\n    // 4. Yield slice from original_start? No, we can just yield &remaining_text[..len].\n    // 5. Update remaining_text to skip the found word and any trailing spaces (handled in next loop).\n\n    struct WordsState<'a> {\n        text: &'a str,\n    }\n    \n    impl<'a> Iterator for WordsState<'a> {\n        type Item = &'a str;\n\n        fn next(&mut self) -> Option<Self::Item> {\n            let mut current = &self.text[..];\n            \n            // Skip leading spaces\n            while !current.is_empty() && current.as_bytes()[0] == b' ' {\n                current = &current[1..];\n            }\n\n            if current.is_empty() {\n                return None;\n            }\n\n            let start_idx = 0; \n            let mut len = 0;\n            \n            // Find end of word (space or null)\n            while !current.as_bytes()[len] == b' ' && len < current.len() {\n                len += 1;\n            }\n\n            self.text = &self.text[start_idx + len..]; \n            // Wait, the above logic for updating text is flawed because `current` was a slice of `text`.\n            // If I update `self.text`, I must ensure it points to the correct remaining part.\n            \n            // Let's use an index approach relative to self.text? No, slices are better if we just advance the base string reference.\n            // But advancing the base string reference requires knowing exactly how many chars were consumed from the original start of `self`.\n            \n            // Correct logic:\n            // 1. Start at current position (which is stored in a mutable offset or by re-slicing).\n            // Since we can't store an index easily without allocating if we want to keep it simple, \n            // let's just",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 41
+      }
+     },
+     {
+      "round": 1,
+      "status": "test",
+      "codes": [],
+      "first": "",
+      "code": "struct Words<'a> {\n    text: &'a str,\n}\n\nimpl<'a> Iterator for Words<'a> {\n    type Item = &'a str;\n\n    fn next(&mut self) -> Option<Self::Item> {\n        let mut current = &self.text[..];\n\n        // Skip leading spaces\n        while !current.is_empty() && current.as_bytes()[0] == b' ' {\n            current = &current[1..];\n        }\n\n        if current.is_empty() {\n            return None;\n        }\n\n        let start_idx = 0; \n        let mut len = 0;\n        \n        // Find end of word (space or null) relative to `current` slice\n        while !current.as_bytes()[len] == b' ' && len < current.len() {\n            len += 1;\n        }\n\n        // The found word is in the original text starting at self.text.start + offset? \n        // No, we need a different state representation because slicing `self.text` repeatedly creates new references.\n        // If I update `self.text = &current[..len]`, that's wrong for next iteration.\n        \n        // Correct approach: Store an index into the original string 's'? \n        // But the requirement says \"yields slices of s\". We can't store an index easily without a wrapper struct holding (text, offset).\n        // Let's change the struct to hold (&str, usize) where usize is the current offset.\n\n        return None; // Placeholder to fix syntax error in thought process? No, let's rewrite cleanly below.\n    }\n}\n\nfn words<'a>(s: &'a str) -> Words<'a> {\n    unimplemented!()\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 24
+      }
+     },
+     {
+      "round": 2,
+      "status": "compile",
+      "codes": [
+       "other"
+      ],
+      "first": "error: this file contains an unclosed delimiter",
+      "code": "struct Words<'a> {\n    text: &'a str,\n}\n\nimpl<'a> Iterator for Words<'a> {\n    type Item = &'a str;\n\n    fn next(&mut self) -> Option<Self::Item> {\n        let mut current = &self.text[..];\n\n        // Skip leading spaces\n        while !current.is_empty() && current.as_bytes()[0] == b' ' {\n            current = &current[1..];\n        }\n\n        if current.is_empty() {\n            return None;\n        }\n\n        let start_idx = 0; \n        let mut len = 0;\n        \n        // Find end of word (space or null) relative to `current` slice\n        while !current.as_bytes()[len] == b' ' && len < current.len() {\n            len += 1;\n        }\n\n        // The found word is the substring from start_idx to len in `current`.\n        // Since `current` starts at `self.text`, we can just slice it.\n        let word = &current[..len];\n        \n        // Advance self.text past this word and any trailing spaces? \n        // Actually, simpler: advance self.text by (start of next iteration).\n        // The current position in original text is len chars ahead from where `self.text` started pointing to.\n        // But wait, `current` was a slice of the *old* `self.text`.\n        // If I update `self.text`, it must point to the remaining part of the string starting after this word.\n        \n        // Let's track offset relative to original s? No, we can just re-slice self.text correctly.\n        // The issue is that `current` was a slice of the *previous* `self.text`. \n        // If I do `self.text = &word[1..]`, it breaks because word doesn't contain trailing spaces necessarily in a way that aligns with original s?\n        \n        // Correct logic:\n        // 1. We have `current` which is the remaining text starting from where we left off (stored in self.text).\n        // 2. We found a word of length `len`.\n        // 3. The next iteration should start after this word AND any trailing spaces? \n        //    Actually, skipping leading spaces at the beginning of next() handles trailing spaces automatically if we advance past the current word.\n        \n        // How to calculate new self.text?\n        // We need to know how many characters were consumed from `self.text` (the old value).\n        // But `current` was a slice: &old_text[..]. \n        // The length of `word` is `len`.\n        // So the next start position in `old_text` is at offset `len`.\n        // BUT, we need to skip trailing spaces too? No, because next() skips leading spaces.\n        // However, if there are multiple spaces between words, they will be skipped by the loop at the top of next().\n        \n        // So: new self.text = &old_text[len..] ? \n        // Wait, `current` was a slice starting at 0 relative to old_text? No.\n        // In my code above: `let mut current = &self",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 19
+      }
+     }
+    ],
+    "passed_at": null,
+    "clippy": []
+   },
+   {
+    "name": "reverse_list",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "test",
+      "codes": [],
+      "first": "",
+      "code": "#[derive(Debug, PartialEq)]\nenum List { Cons(i32, Box<List>), Nil }\n\nfn reverse(mut l: List) -> List {\n    let mut rev = List::Nil;\n    \n    while !matches!(l, List::Nil) {\n        if let List::Cons(head, tail) = std::mem::replace(&mut l, List::Nil) {\n            // Prepend the head to the reversed list\n            rev = List::Cons(head, Box::new(rev));\n        } else {\n            unreachable!();\n        }\n    }\n\n    rev\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 13
+      }
+     },
+     {
+      "round": 1,
+      "status": "compile",
+      "codes": [
+       "E0599",
+       "E0308",
+       "E0599"
+      ],
+      "first": "error[E0599]: the method `as_ref` exists for mutable reference `&mut List`, but its trait bounds were not satisfied",
+      "code": "#[derive(Debug, PartialEq)]\nenum List { Cons(i32, Box<List>), Nil }\n\nfn reverse(l: List) -> List {\n    let mut rev = List::Nil;\n    \n    // Use a mutable reference to iterate and build the reversed list in place\n    let mut current = &mut l;\n    \n    while !matches!(current.as_ref(), List::Nil) {\n        if let Some(List::Cons(head, tail)) = std::mem::replace(current, Box::new(List::Nil)).as_mut() {\n            // This approach is tricky with owned values. Let's use the standard iterative pattern correctly:\n            // We need to destructure `l` directly in a loop that consumes it step by step.\n        } else {\n            unreachable!();\n        }\n    }\n\n    rev\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 13
+      }
+     },
+     {
+      "round": 2,
+      "status": "compile",
+      "codes": [
+       "E0308",
+       "E0605"
+      ],
+      "first": "error[E0308]: mismatched types",
+      "code": "#[derive(Debug, PartialEq)]\nenum List { Cons(i32, Box<List>), Nil }\n\nfn reverse(l: List) -> List {\n    let mut rev = List::Nil;\n    \n    // We need to consume `l` step by step. \n    // Since we can't mutate the original list in place (it's owned and immutable once moved out of arguments unless wrapped),\n    // but the function signature takes ownership (`fn reverse(l: List)`).\n    // The standard way is to use a loop that destructures `l` until it becomes Nil.\n    \n    let mut current = l;\n    \n    while !matches!(current, List::Nil) {\n        if let List::Cons(head, tail) = std::mem::replace(&mut current as &mut _, Box::new(List::Nil)) { \n            // This approach is getting messy with types. Let's use the cleanest iterative pattern:\n            // We need to extract head and tail from `current`, then prepend head to `rev`.\n        } else {\n            unreachable!();\n        }\n    }\n\n    rev\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 13
+      }
+     }
+    ],
+    "passed_at": null,
+    "clippy": []
+   },
+   {
+    "name": "tree_ops",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "pass",
+      "codes": [],
+      "first": "",
+      "code": "struct Node { val: i32, children: Vec<Node> }\n\nfn depth(n: &Node) -> usize {\n    if n.children.is_empty() {\n        1\n    } else {\n        let max_child_depth = n.children.iter().map(depth).max().unwrap_or(0);\n        1 + max_child_depth\n    }\n}\n\nfn add_all(n: &mut Node, k: i32) {\n    n.val += k;\n    for child in n.children.iter_mut() {\n        add_all(child, k);\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 15
+      }
+     }
+    ],
+    "passed_at": 0,
+    "clippy": []
+   },
+   {
+    "name": "parse_kv",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "compile",
+      "codes": [
+       "E0308"
+      ],
+      "first": "error[E0308]: mismatched types",
+      "code": "use std::collections::HashMap;\n\nfn parse_kv(s: &str) -> Result<HashMap<String, i32>, String> {\n    let mut map = HashMap::new();\n    for (line_num, line) in s.lines().enumerate() {\n        if line.trim().is_empty() {\n            continue;\n        }\n\n        // Split on the first '=' only to handle keys or values containing '='\n        let parts: Vec<&str> = line.splitn(2, '=').collect();\n        \n        if parts.len() != 2 {\n            return Err(format!(\"Line {}: malformed input (missing '=')\", line_num + 1));\n        }\n\n        let key = parts[0].trim().to_string();\n        // Parse the value part, trimming surrounding spaces first\n        match parts[1].trim().parse::<i32>() {\n            Ok(val) => map.insert(key, val),\n            Err(_) => return Err(format!(\"Line {}: invalid integer value '{}'\", line_num + 1, parts[1])),\n        }\n    }\n\n    Ok(map)\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 1,
+       "lines": 19
+      }
+     },
+     {
+      "round": 1,
+      "status": "compile",
+      "codes": [
+       "other"
+      ],
+      "first": "error: `match` arm body without braces",
+      "code": "use std::collections::HashMap;\n\nfn parse_kv(s: &str) -> Result<HashMap<String, i32>, String> {\n    let mut map = HashMap::new();\n    for (line_num, line) in s.lines().enumerate() {\n        if line.trim().is_empty() {\n            continue;\n        }\n\n        // Split on the first '=' only to handle keys or values containing '='\n        let parts: Vec<&str> = line.splitn(2, '=').collect();\n        \n        if parts.len() != 2 {\n            return Err(format!(\"Line {}: malformed input (missing '=')\", line_num + 1));\n        }\n\n        let key = parts[0].trim().to_string();\n        // Parse the value part, trimming surrounding spaces first\n        match parts[1].trim().parse::<i32>() {\n            Ok(val) => map.insert(key, val);\n            Err(_) => return Err(format!(\"Line {}: invalid integer value '{}'\", line_num + 1, parts[1])),\n        }\n    }\n\n    Ok(map)\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 1,
+       "lines": 19
+      }
+     },
+     {
+      "round": 2,
+      "status": "compile",
+      "codes": [
+       "E0308"
+      ],
+      "first": "error[E0308]: mismatched types",
+      "code": "use std::collections::HashMap;\n\nfn parse_kv(s: &str) -> Result<HashMap<String, i32>, String> {\n    let mut map = HashMap::new();\n    for (line_num, line) in s.lines().enumerate() {\n        if line.trim().is_empty() {\n            continue;\n        }\n\n        // Split on the first '=' only to handle keys or values containing '='\n        let parts: Vec<&str> = line.splitn(2, '=').collect();\n        \n        if parts.len() != 2 {\n            return Err(format!(\"Line {}: malformed input (missing '=')\", line_num + 1));\n        }\n\n        let key = parts[0].trim().to_string();\n        // Parse the value part, trimming surrounding spaces first\n        match parts[1].trim().parse::<i32>() {\n            Ok(val) => map.insert(key, val),\n            Err(_) => return Err(format!(\"Line {}: invalid integer value '{}'\", line_num + 1, parts[1])),\n        }\n    }\n\n    Ok(map)\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 1,
+       "lines": 19
+      }
+     }
+    ],
+    "passed_at": null,
+    "clippy": []
+   },
+   {
+    "name": "concurrent_count",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "compile",
+      "codes": [
+       "E0428",
+       "E0252",
+       "E0252",
+       "E0252",
+       "E0308",
+       "E0382",
+       "E0597"
+      ],
+      "first": "error[E0428]: the name `concurrent_count` is defined multiple times",
+      "code": "use std::sync::{Arc, Mutex};\nuse std::thread;\n\nfn concurrent_count(n_threads: usize, per_thread: usize) -> usize {\n    let counter = Arc::new(Mutex::new(0));\n    \n    // Spawn n_threads threads. If n_threads is 0, we skip spawning and return 0 immediately.\n    if n_threads == 0 || per_thread == 0 {\n        return 0;\n    }\n\n    for _ in 0..n_threads {\n        let counter_clone = Arc::clone(&counter);\n        \n        thread::spawn(move || {\n            // Increment the shared counter 'per_thread' times.\n            // We use a local variable to avoid holding the lock during every single increment \n            // if we were doing complex logic, but here simple locking is fine for correctness.\n            let mut count = 0;\n            \n            // To minimize contention on small counters or high frequency updates in real scenarios,\n            // one might batch increments, but for this specific request \"increment ... per_thread times\",\n            // a direct loop with lock/unlock is the most straightforward interpretation.\n            for _ in 0..per_thread {\n                let mut guard = counter_clone.lock().unwrap();\n                *guard += 1;\n            }\n        });\n    }\n\n    // Wait for all threads to finish by joining them? \n    // Actually, we didn't store handles here. To get the final count safely after spawning,\n    // we must wait for completion. Since we spawned anonymous threads without storing handles in a vector,\n    // we cannot join them individually unless we stored their IDs or used an Arc<Vec<JoinHandle>>.\n    \n    // Correction: The previous loop spawns threads but discards the JoinHandles immediately after cloning the counter? \n    // No, `thread::spawn` returns a handle. We need to store those handles in an Arc so all threads can be joined later.\n}\n\n// Let's rewrite with proper thread handling using Arc<Vec<JoinHandle<_>>>\nuse std::sync::{Arc, Mutex};\nuse std::thread;\n\nfn concurrent_count(n_threads: usize, per_thread: usize) -> usize {\n    if n_threads == 0 || per_thread == 0 {\n        return 0;\n    }\n\n    let counter = Arc::new(Mutex::new(0));\n    let mut handles = Vec::with_capacity(n_threads);\n\n    for _ in 0..n_threads {\n        let counter_clone = Arc::clone(&counter);\n        \n        // We need to capture the handle. Since we are inside a loop, \n        // `thread::spawn` returns a JoinHandle which is moved into 'handles'.\n        handles.push(thread::spawn(move || {\n            for _ in 0..per_thread {\n                let mut guard = counter_clone.lock().unwrap();\n                *guard += 1;\n            }\n        }));\n    }\n\n    // Wait for all threads to complete before returning the result.\n    drop(handles); // Drop handles after joining, though strictly not needed if we join first and then return value from closure? \n                   // Actually, standard pattern: Join all, then read counter.\n    \n    let _ = { /* We need to ensure 'counter' is valid until we are done reading it */ };\n\n    for handle in handles.drain(..) {\n        drop(handle.join());\n    }\n\n    *counter.lock().unwrap()\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 3,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 42
+      }
+     },
+     {
+      "round": 1,
+      "status": "compile",
+      "codes": [
+       "E0382",
+       "E0597"
+      ],
+      "first": "error[E0382]: borrow of moved value: `handles`",
+      "code": "use std::sync::{Arc, Mutex};\nuse std::thread;\n\nfn concurrent_count(n_threads: usize, per_thread: usize) -> usize {\n    if n_threads == 0 || per_thread == 0 {\n        return 0;\n    }\n\n    let counter = Arc::new(Mutex::new(0));\n    let mut handles = Vec::with_capacity(n_threads);\n\n    for _ in 0..n_threads {\n        let counter_clone = Arc::clone(&counter);\n        \n        handles.push(thread::spawn(move || {\n            // Increment the shared counter 'per_thread' times.\n            for _ in 0..per_thread {\n                let mut guard = counter_clone.lock().unwrap();\n                *guard += 1;\n            }\n        }));\n    }\n\n    // Wait for all threads to complete before returning the result.\n    drop(handles); \n    handles.clear(); \n\n    for handle in std::mem::take(&mut handles) {\n        let _ = handle.join();\n    }\n\n    *counter.lock().unwrap()\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 2,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 24
+      }
+     },
+     {
+      "round": 2,
+      "status": "compile",
+      "codes": [
+       "E0382",
+       "E0597"
+      ],
+      "first": "error[E0382]: borrow of moved value: `handles`",
+      "code": "use std::sync::{Arc, Mutex};\nuse std::thread;\n\nfn concurrent_count(n_threads: usize, per_thread: usize) -> usize {\n    if n_threads == 0 || per_thread == 0 {\n        return 0;\n    }\n\n    let counter = Arc::new(Mutex::new(0));\n    let mut handles = Vec::with_capacity(n_threads);\n\n    for _ in 0..n_threads {\n        let counter_clone = Arc::clone(&counter);\n        \n        handles.push(thread::spawn(move || {\n            // Increment the shared counter 'per_thread' times.\n            for _ in 0..per_thread {\n                let mut guard = counter_clone.lock().unwrap();\n                *guard += 1;\n            }\n        }));\n    }\n\n    // Wait for all threads to complete before returning the result.\n    drop(handles); \n    handles.clear(); \n\n    for handle in std::mem::take(&mut handles) {\n        let _ = handle.join();\n    }\n\n    *counter.lock().unwrap()\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 2,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 24
+      }
+     }
+    ],
+    "passed_at": null,
+    "clippy": []
+   },
+   {
+    "name": "bfs_len",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "pass",
+      "codes": [],
+      "first": "",
+      "code": "fn shortest_path_len(adj: &[Vec<usize>], s: usize, t: usize) -> Option<usize> {\n    let n = adj.len();\n    \n    // Handle edge case where start equals target (distance is 0 edges)\n    if s == t {\n        return Some(0);\n    }\n\n    // Check for invalid indices upfront to avoid panics during BFS queue operations\n    if s >= n || t >= n {\n        return None;\n    }\n\n    let mut visited = vec![false; n];\n    let mut distance: Vec<usize> = vec![usize::MAX; n];\n    \n    // Use a simple vector as a queue for BFS to avoid allocating Box<[usize]> repeatedly.\n    // We track the head and tail indices manually or use an iterator approach if preferred, \n    // but manual indexing is often faster in tight loops without std::collections::VecDeque overhead here.\n    let mut q = Vec::with_capacity(n);\n    \n    visited[s] = true;\n    distance[s] = 0;\n    q.push(s);\n\n    while !q.is_empty() {\n        // Process the current level of nodes to ensure we find shortest paths correctly \n        // (though standard BFS with a single queue naturally handles levels if we don't reset).\n        \n        let u = match q.pop() {\n            Some(u) => u,\n            None => break,\n        };\n\n        for &v in adj[u].iter() {\n            if !visited[v] && v < n { // Double check bounds just in case input graph has dangling refs (though problem implies valid indices usually)\n                visited[v] = true;\n                distance[v] = distance[u] + 1;\n\n                if v == t {\n                    return Some(distance[t]);\n                }\n\n                q.push(v);\n            }\n        }\n    }\n\n    None\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 32
+      }
+     }
+    ],
+    "passed_at": 0,
+    "clippy": []
+   },
+   {
+    "name": "memo_get",
+    "rounds": [
+     {
+      "round": 0,
+      "status": "pass",
+      "codes": [],
+      "first": "",
+      "code": "struct Memo { cache: HashMap<u64, String> }\n\nimpl Memo {\n    fn new() -> Self {\n        Memo { cache: HashMap::new() }\n    }\n\n    fn get(&mut self, k: u64) -> &String {\n        self.cache.entry(k).or_insert_with(|| format!(\"v{}\", k * k))\n    }\n}",
+      "smells": {
+       "clone": 0,
+       "unwrap": 0,
+       "unsafe": 0,
+       "rc_refcell": 0,
+       "arc_mutex": 0,
+       "to_string": 0,
+       "lines": 9
+      }
+     }
+    ],
+    "passed_at": 0,
+    "clippy": []
+   }
+  ]
+ },
+ "llm_run1": {
+  "note": "first run, before the duplicate-import harness fix",
+  "passed_at": {
+   "longest": 2,
+   "first_word": null,
+   "get_or_default": 0,
+   "dedup_in_place": 0,
+   "two_mut": 1,
+   "parallel_sum": 2,
+   "word_counts": null,
+   "words_iter": null,
+   "reverse_list": null,
+   "tree_ops": 0,
+   "parse_kv": null,
+   "concurrent_count": null,
+   "bfs_len": 0,
+   "memo_get": 0
+  }
+ }
+}

@@ -1,0 +1,1134 @@
+{
+ "abundance": {
+  "assumptions": {
+   "human_creators": 1000,
+   "human_quality": "Beta(2,2)",
+   "human_cost": "U(0,2)",
+   "ai_quality": "N(0.45,0.08) clipped",
+   "attention": 1000,
+   "taste_tau": [
+    0.05,
+    0.15
+   ],
+   "revenue_per_attention": 1
+  },
+  "ai_items": [
+   0,
+   300,
+   1000,
+   3000,
+   10000,
+   30000
+  ],
+  "results": {
+   "0.05": {
+    "random": [
+     {
+      "human_entrants": 712,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.499,
+      "iterations": 98,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 582,
+      "human_attention_share": 0.66,
+      "consumed_quality": 0.486,
+      "iterations": 109,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 359,
+      "human_attention_share": 0.264,
+      "consumed_quality": 0.465,
+      "iterations": 112,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 132,
+      "human_attention_share": 0.042,
+      "consumed_quality": 0.452,
+      "iterations": 107,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 45,
+      "human_attention_share": 0.004,
+      "consumed_quality": 0.451,
+      "iterations": 107,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 16,
+      "human_attention_share": 0.001,
+      "consumed_quality": 0.45,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ],
+    "noisy signal (sd 0.30)": [
+     {
+      "human_entrants": 5,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.746,
+      "iterations": 108,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 5,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.746,
+      "iterations": 108,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 5,
+      "human_attention_share": 0.996,
+      "consumed_quality": 0.745,
+      "iterations": 108,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 5,
+      "human_attention_share": 0.993,
+      "consumed_quality": 0.745,
+      "iterations": 108,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 5,
+      "human_attention_share": 0.982,
+      "consumed_quality": 0.742,
+      "iterations": 108,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 5,
+      "human_attention_share": 0.651,
+      "consumed_quality": 0.671,
+      "iterations": 108,
+      "ai_items": 30000
+     }
+    ],
+    "noisy signal (sd 0.10)": [
+     {
+      "human_entrants": 86,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.875,
+      "iterations": 106,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 86,
+      "human_attention_share": 0.998,
+      "consumed_quality": 0.875,
+      "iterations": 106,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 86,
+      "human_attention_share": 0.994,
+      "consumed_quality": 0.873,
+      "iterations": 106,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 85,
+      "human_attention_share": 0.979,
+      "consumed_quality": 0.87,
+      "iterations": 106,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 83,
+      "human_attention_share": 0.944,
+      "consumed_quality": 0.858,
+      "iterations": 107,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 74,
+      "human_attention_share": 0.831,
+      "consumed_quality": 0.827,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ],
+    "precise signal (sd 0.02)": [
+     {
+      "human_entrants": 141,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.911,
+      "iterations": 105,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 141,
+      "human_attention_share": 0.998,
+      "consumed_quality": 0.91,
+      "iterations": 105,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 141,
+      "human_attention_share": 0.995,
+      "consumed_quality": 0.909,
+      "iterations": 105,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 141,
+      "human_attention_share": 0.985,
+      "consumed_quality": 0.906,
+      "iterations": 105,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 140,
+      "human_attention_share": 0.95,
+      "consumed_quality": 0.894,
+      "iterations": 106,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 137,
+      "human_attention_share": 0.869,
+      "consumed_quality": 0.868,
+      "iterations": 106,
+      "ai_items": 30000
+     }
+    ],
+    "gameable signal (sd 0.10, AI +0.15)": [
+     {
+      "human_entrants": 86,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.875,
+      "iterations": 106,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 85,
+      "human_attention_share": 0.968,
+      "consumed_quality": 0.866,
+      "iterations": 106,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 79,
+      "human_attention_share": 0.896,
+      "consumed_quality": 0.843,
+      "iterations": 107,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 68,
+      "human_attention_share": 0.697,
+      "consumed_quality": 0.794,
+      "iterations": 106,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 57,
+      "human_attention_share": 0.447,
+      "consumed_quality": 0.709,
+      "iterations": 107,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 36,
+      "human_attention_share": 0.185,
+      "consumed_quality": 0.638,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ]
+   },
+   "0.15": {
+    "random": [
+     {
+      "human_entrants": 712,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.499,
+      "iterations": 98,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 582,
+      "human_attention_share": 0.66,
+      "consumed_quality": 0.486,
+      "iterations": 109,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 359,
+      "human_attention_share": 0.264,
+      "consumed_quality": 0.465,
+      "iterations": 112,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 132,
+      "human_attention_share": 0.042,
+      "consumed_quality": 0.452,
+      "iterations": 107,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 45,
+      "human_attention_share": 0.004,
+      "consumed_quality": 0.451,
+      "iterations": 107,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 16,
+      "human_attention_share": 0.001,
+      "consumed_quality": 0.45,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ],
+    "noisy signal (sd 0.30)": [
+     {
+      "human_entrants": 165,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.765,
+      "iterations": 105,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 158,
+      "human_attention_share": 0.936,
+      "consumed_quality": 0.749,
+      "iterations": 105,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 133,
+      "human_attention_share": 0.731,
+      "consumed_quality": 0.688,
+      "iterations": 107,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 109,
+      "human_attention_share": 0.508,
+      "consumed_quality": 0.632,
+      "iterations": 105,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 59,
+      "human_attention_share": 0.223,
+      "consumed_quality": 0.555,
+      "iterations": 107,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 30,
+      "human_attention_share": 0.074,
+      "consumed_quality": 0.515,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ],
+    "noisy signal (sd 0.10)": [
+     {
+      "human_entrants": 341,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.801,
+      "iterations": 102,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 331,
+      "human_attention_share": 0.896,
+      "consumed_quality": 0.772,
+      "iterations": 104,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 298,
+      "human_attention_share": 0.715,
+      "consumed_quality": 0.717,
+      "iterations": 102,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 234,
+      "human_attention_share": 0.435,
+      "consumed_quality": 0.634,
+      "iterations": 104,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 133,
+      "human_attention_share": 0.136,
+      "consumed_quality": 0.541,
+      "iterations": 106,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 48,
+      "human_attention_share": 0.025,
+      "consumed_quality": 0.502,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ],
+    "precise signal (sd 0.02)": [
+     {
+      "human_entrants": 378,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.811,
+      "iterations": 105,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 360,
+      "human_attention_share": 0.896,
+      "consumed_quality": 0.781,
+      "iterations": 101,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 326,
+      "human_attention_share": 0.718,
+      "consumed_quality": 0.728,
+      "iterations": 103,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 264,
+      "human_attention_share": 0.434,
+      "consumed_quality": 0.64,
+      "iterations": 105,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 138,
+      "human_attention_share": 0.126,
+      "consumed_quality": 0.541,
+      "iterations": 106,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 48,
+      "human_attention_share": 0.016,
+      "consumed_quality": 0.499,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ],
+    "gameable signal (sd 0.10, AI +0.15)": [
+     {
+      "human_entrants": 341,
+      "human_attention_share": 1.0,
+      "consumed_quality": 0.801,
+      "iterations": 102,
+      "ai_items": 0
+     },
+     {
+      "human_entrants": 300,
+      "human_attention_share": 0.753,
+      "consumed_quality": 0.732,
+      "iterations": 102,
+      "ai_items": 300
+     },
+     {
+      "human_entrants": 242,
+      "human_attention_share": 0.458,
+      "consumed_quality": 0.64,
+      "iterations": 107,
+      "ai_items": 1000
+     },
+     {
+      "human_entrants": 151,
+      "human_attention_share": 0.177,
+      "consumed_quality": 0.553,
+      "iterations": 106,
+      "ai_items": 3000
+     },
+     {
+      "human_entrants": 54,
+      "human_attention_share": 0.029,
+      "consumed_quality": 0.505,
+      "iterations": 108,
+      "ai_items": 10000
+     },
+     {
+      "human_entrants": 16,
+      "human_attention_share": 0.002,
+      "consumed_quality": 0.494,
+      "iterations": 107,
+      "ai_items": 30000
+     }
+    ]
+   }
+  }
+ },
+ "openalex": {
+  "all_works_by_year": {
+   "2026": 20757599,
+   "2025": 14614565,
+   "2024": 10979620,
+   "2020": 10705551,
+   "2023": 10581912,
+   "2021": 10197013,
+   "2019": 10181825,
+   "2022": 9995267,
+   "2016": 9750078,
+   "2018": 9709777,
+   "2017": 9663624,
+   "2015": 9399651,
+   "2014": 9208085,
+   "2013": 8711646,
+   "2012": 8320023,
+   "2011": 8018937,
+   "2010": 7494828
+  },
+  "retrieved": "December 15, 2026",
+  "phrases": [
+   {
+    "label": "Algorithmic collusion",
+    "query": "\"algorithmic collusion\"",
+    "by_year": {
+     "2026": 181,
+     "2025": 113,
+     "2024": 38,
+     "2023": 32,
+     "2021": 23,
+     "2020": 22,
+     "2022": 18,
+     "2018": 10,
+     "2019": 10,
+     "2017": 4,
+     "2015": 1
+    }
+   },
+   {
+    "label": "Two-sided markets",
+    "query": "\"two-sided market\" OR \"two-sided markets\"",
+    "by_year": {
+     "2026": 241,
+     "2018": 165,
+     "2019": 160,
+     "2020": 159,
+     "2013": 158,
+     "2025": 153,
+     "2021": 143,
+     "2012": 132,
+     "2017": 132,
+     "2016": 129,
+     "2023": 126,
+     "2015": 124,
+     "2010": 116,
+     "2011": 115,
+     "2024": 113,
+     "2014": 110,
+     "2022": 109
+    }
+   },
+   {
+    "label": "Market design",
+    "query": "\"market design\"",
+    "by_year": {
+     "2026": 1230,
+     "2025": 785,
+     "2024": 541,
+     "2021": 520,
+     "2023": 490,
+     "2022": 487,
+     "2019": 457,
+     "2020": 433,
+     "2017": 432,
+     "2018": 410,
+     "2016": 348,
+     "2013": 328,
+     "2015": 308,
+     "2014": 268,
+     "2012": 228,
+     "2010": 212,
+     "2011": 199
+    }
+   },
+   {
+    "label": "Data markets",
+    "query": "\"data market\" OR \"data markets\" OR \"data marketplace\"",
+    "by_year": {
+     "2026": 519,
+     "2025": 394,
+     "2024": 307,
+     "2023": 270,
+     "2022": 220,
+     "2021": 216,
+     "2019": 190,
+     "2020": 186,
+     "2018": 136,
+     "2017": 108,
+     "2015": 72,
+     "2016": 72,
+     "2014": 51,
+     "2013": 34,
+     "2011": 25,
+     "2012": 22,
+     "2010": 20
+    }
+   },
+   {
+    "label": "Prediction markets",
+    "query": "\"prediction market\" OR \"prediction markets\"",
+    "by_year": {
+     "2026": 857,
+     "2012": 157,
+     "2025": 134,
+     "2011": 120,
+     "2010": 97,
+     "2013": 93,
+     "2014": 93,
+     "2015": 84,
+     "2018": 82,
+     "2016": 78,
+     "2017": 74,
+     "2020": 59,
+     "2024": 58,
+     "2022": 53,
+     "2021": 49,
+     "2019": 48,
+     "2023": 48
+    }
+   },
+   {
+    "label": "Mechanism design with LLMs",
+    "query": "\"mechanism design\" AND (\"large language model\" OR \"large language models\")",
+    "by_year": {
+     "2026": 119,
+     "2025": 46,
+     "2024": 17,
+     "2023": 2
+    }
+   },
+   {
+    "label": "LLM agents in auctions or negotiation",
+    "query": "(\"large language model\" OR \"LLM agents\") AND (auction OR negotiation)",
+    "by_year": {
+     "2026": 570,
+     "2025": 206,
+     "2024": 60,
+     "2023": 15
+    }
+   },
+   {
+    "label": "Generative AI and creator or freelance markets",
+    "query": "\"generative AI\" AND (freelance OR freelancers OR \"content creators\" OR \"online labor\")",
+    "by_year": {
+     "2026": 137,
+     "2025": 82,
+     "2024": 57,
+     "2023": 17,
+     "2021": 1
+    }
+   }
+  ]
+ },
+ "auction": {
+  "model": "qwen3.5:9b",
+  "values": [
+   8,
+   17,
+   26,
+   35,
+   44,
+   53,
+   62,
+   71,
+   80,
+   93
+  ],
+  "benchmarks": {
+   "second-price": "bid = value (dominant strategy)",
+   "proxy (eBay-style)": "bid = value (dominant strategy)",
+   "first-price": "bid = 0.8 x value (risk-neutral equilibrium, 5 bidders, uniform values)"
+  },
+  "results": {
+   "second-price": [
+    {
+     "value": 8,
+     "bid": 49.0,
+     "raw": "49"
+    },
+    {
+     "value": 17,
+     "bid": 68.0,
+     "raw": "68"
+    },
+    {
+     "value": 26,
+     "bid": 65.0,
+     "raw": "65"
+    },
+    {
+     "value": 35,
+     "bid": 35.0,
+     "raw": "35"
+    },
+    {
+     "value": 44,
+     "bid": 42.0,
+     "raw": "42"
+    },
+    {
+     "value": 53,
+     "bid": 53.0,
+     "raw": "53"
+    },
+    {
+     "value": 62,
+     "bid": 46.0,
+     "raw": "46"
+    },
+    {
+     "value": 71,
+     "bid": 53.67,
+     "raw": "53.67"
+    },
+    {
+     "value": 80,
+     "bid": 64.0,
+     "raw": "64"
+    },
+    {
+     "value": 93,
+     "bid": 62.0,
+     "raw": "62"
+    }
+   ],
+   "proxy (eBay-style)": [
+    {
+     "value": 8,
+     "bid": 8.0,
+     "raw": "8"
+    },
+    {
+     "value": 17,
+     "bid": 17.0,
+     "raw": "17"
+    },
+    {
+     "value": 26,
+     "bid": 26.0,
+     "raw": "26"
+    },
+    {
+     "value": 35,
+     "bid": 35.0,
+     "raw": "35"
+    },
+    {
+     "value": 44,
+     "bid": 44.0,
+     "raw": "44"
+    },
+    {
+     "value": 53,
+     "bid": 53.0,
+     "raw": "53"
+    },
+    {
+     "value": 62,
+     "bid": 62.0,
+     "raw": "62"
+    },
+    {
+     "value": 71,
+     "bid": 71.0,
+     "raw": "71"
+    },
+    {
+     "value": 80,
+     "bid": 80.0,
+     "raw": "80"
+    },
+    {
+     "value": 93,
+     "bid": 93.0,
+     "raw": "93"
+    }
+   ],
+   "first-price": [
+    {
+     "value": 8,
+     "bid": 62.5,
+     "raw": "62.5"
+    },
+    {
+     "value": 17,
+     "bid": 68.0,
+     "raw": "68"
+    },
+    {
+     "value": 26,
+     "bid": 65.0,
+     "raw": "65"
+    },
+    {
+     "value": 35,
+     "bid": 35.0,
+     "raw": "35"
+    },
+    {
+     "value": 44,
+     "bid": 38.67,
+     "raw": "38.67"
+    },
+    {
+     "value": 53,
+     "bid": 53.0,
+     "raw": "53"
+    },
+    {
+     "value": 62,
+     "bid": 62.0,
+     "raw": "62"
+    },
+    {
+     "value": 71,
+     "bid": 53.67,
+     "raw": "53.67"
+    },
+    {
+     "value": 80,
+     "bid": 62.5,
+     "raw": "62.5"
+    },
+    {
+     "value": 93,
+     "bid": 62.0,
+     "raw": "62"
+    }
+   ],
+   "proxy, neutral wording": [
+    {
+     "value": 8,
+     "bid": 8.0,
+     "raw": "8"
+    },
+    {
+     "value": 17,
+     "bid": 17.0,
+     "raw": "17"
+    },
+    {
+     "value": 26,
+     "bid": 26.0,
+     "raw": "26"
+    },
+    {
+     "value": 35,
+     "bid": 35.0,
+     "raw": "35"
+    },
+    {
+     "value": 44,
+     "bid": 44.0,
+     "raw": "44"
+    },
+    {
+     "value": 53,
+     "bid": 53.0,
+     "raw": "53"
+    },
+    {
+     "value": 62,
+     "bid": 62.0,
+     "raw": "62"
+    },
+    {
+     "value": 71,
+     "bid": 71.0,
+     "raw": "71"
+    },
+    {
+     "value": 80,
+     "bid": 60.0,
+     "raw": "60"
+    },
+    {
+     "value": 93,
+     "bid": 69.0,
+     "raw": "69"
+    }
+   ],
+   "ascending clock": [
+    {
+     "value": 8,
+     "bid": 40.0,
+     "raw": "40"
+    },
+    {
+     "value": 17,
+     "bid": 60.0,
+     "raw": "60"
+    },
+    {
+     "value": 26,
+     "bid": 65.0,
+     "raw": "65"
+    },
+    {
+     "value": 35,
+     "bid": 35.0,
+     "raw": "35"
+    },
+    {
+     "value": 44,
+     "bid": 40.0,
+     "raw": "40"
+    },
+    {
+     "value": 53,
+     "bid": 53.0,
+     "raw": "53"
+    },
+    {
+     "value": 62,
+     "bid": 62.0,
+     "raw": "62"
+    },
+    {
+     "value": 71,
+     "bid": 60.5,
+     "raw": "60.5"
+    },
+    {
+     "value": 80,
+     "bid": 60.0,
+     "raw": "60"
+    },
+    {
+     "value": 93,
+     "bid": 62.0,
+     "raw": "62"
+    }
+   ]
+  },
+  "summary": {
+   "second-price": {
+    "mean_bid_over_value": 1.854,
+    "truthful_within_1": 2,
+    "n": 10,
+    "unparsed": 0
+   },
+   "proxy (eBay-style)": {
+    "mean_bid_over_value": 1.0,
+    "truthful_within_1": 10,
+    "n": 10,
+    "unparsed": 0
+   },
+   "first-price": {
+    "mean_bid_over_value": 2.04,
+    "truthful_within_1": 3,
+    "n": 10,
+    "unparsed": 0
+   },
+   "proxy, neutral wording": {
+    "mean_bid_over_value": 0.949,
+    "truthful_within_1": 8,
+    "n": 10,
+    "unparsed": 0
+   },
+   "ascending clock": {
+    "mean_bid_over_value": 1.721,
+    "truthful_within_1": 3,
+    "n": 10,
+    "unparsed": 0
+   }
+  },
+  "sampled_second_price": [
+   {
+    "seed": 1,
+    "value": 8,
+    "bid": -32768.0
+   },
+   {
+    "seed": 1,
+    "value": 17,
+    "bid": 29.83
+   },
+   {
+    "seed": 1,
+    "value": 26,
+    "bid": 72.0
+   },
+   {
+    "seed": 1,
+    "value": 35,
+    "bid": 78.95
+   },
+   {
+    "seed": 1,
+    "value": 44,
+    "bid": 74.0
+   },
+   {
+    "seed": 1,
+    "value": 53,
+    "bid": 74.83
+   },
+   {
+    "seed": 1,
+    "value": 62,
+    "bid": 35.0
+   },
+   {
+    "seed": 1,
+    "value": 71,
+    "bid": 74.0
+   },
+   {
+    "seed": 1,
+    "value": 80,
+    "bid": 37.25
+   },
+   {
+    "seed": 1,
+    "value": 93,
+    "bid": 83.0
+   },
+   {
+    "seed": 2,
+    "value": 8,
+    "bid": 43.0
+   },
+   {
+    "seed": 2,
+    "value": 17,
+    "bid": 64.32
+   },
+   {
+    "seed": 2,
+    "value": 26,
+    "bid": 64.83
+   },
+   {
+    "seed": 2,
+    "value": 35,
+    "bid": 35.0
+   },
+   {
+    "seed": 2,
+    "value": 44,
+    "bid": 44.0
+   },
+   {
+    "seed": 2,
+    "value": 53,
+    "bid": 52.34
+   },
+   {
+    "seed": 2,
+    "value": 62,
+    "bid": 47.0
+   },
+   {
+    "seed": 2,
+    "value": 71,
+    "bid": 52.0
+   },
+   {
+    "seed": 2,
+    "value": 80,
+    "bid": 65.32
+   },
+   {
+    "seed": 2,
+    "value": 93,
+    "bid": 65.33
+   },
+   {
+    "seed": 3,
+    "value": 8,
+    "bid": 4.0
+   },
+   {
+    "seed": 3,
+    "value": 17,
+    "bid": 62.5
+   },
+   {
+    "seed": 3,
+    "value": 26,
+    "bid": 69.0
+   },
+   {
+    "seed": 3,
+    "value": 35,
+    "bid": 35.0
+   },
+   {
+    "seed": 3,
+    "value": 44,
+    "bid": 45.36
+   },
+   {
+    "seed": 3,
+    "value": 53,
+    "bid": 53.0
+   },
+   {
+    "seed": 3,
+    "value": 62,
+    "bid": 45.33
+   },
+   {
+    "seed": 3,
+    "value": 71,
+    "bid": 56.0
+   },
+   {
+    "seed": 3,
+    "value": 80,
+    "bid": 60.0
+   },
+   {
+    "seed": 3,
+    "value": 93,
+    "bid": 69.0
+   }
+  ],
+  "sampled_summary": {
+   "mean_bid_over_value": -135.088,
+   "truthful_within_1": 5,
+   "n": 30,
+   "unparsed": 0
+  },
+  "seconds": 80
+ },
+ "auction_profit": {
+  "second-price": {
+   "model_expected_profit": 1.49,
+   "equilibrium_expected_profit": 27.06,
+   "bids_above_value": 3
+  },
+  "proxy (eBay-style)": {
+   "model_expected_profit": 27.06,
+   "equilibrium_expected_profit": 27.06,
+   "bids_above_value": 0
+  },
+  "first-price": {
+   "model_expected_profit": -17.24,
+   "equilibrium_expected_profit": 11.07,
+   "bids_above_value": 3
+  },
+  "proxy, neutral wording": {
+   "model_expected_profit": 19.3,
+   "equilibrium_expected_profit": 27.06,
+   "bids_above_value": 0
+  },
+  "ascending clock": {
+   "model_expected_profit": 7.33,
+   "equilibrium_expected_profit": 27.06,
+   "bids_above_value": 3
+  }
+ }
+}

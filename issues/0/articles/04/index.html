@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.04">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3-SAT and the exponential time hypothesis: bitfilter 0.04</title>
+<meta name="description" content="Article 0.04 of bitfilter: computational complexity, 3-SAT and the exponential time hypothesis.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.04<br><span class="k-quiet">February 2027</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">3-SAT and the exponential time hypothesis<br><span class="k-quiet">Computational complexity, and the bet that 3-SAT takes exponential time</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="3-SAT|AND ETH" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:5;--s:8"><img data-bit="220" data-method="bayer4" src="images/cube.png" width="720" height="480" alt="A four dimensional cube drawn flat, its sixteen corners the assignments of four true or false variables, three of them lit."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A note before we start">
+<header class="k-stack"><h2 class="k-note k-quiet">A note before we start</h2><k-display text="A NOTE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Some problems are easy for computers and some are hard, and the difference is not about the speed of the machine. Complexity theory sorts problems by how the work needed to solve them grows as the problem gets bigger.</p><p>This article follows one problem through that theory: 3-SAT, the question of whether a set of simple logical constraints can all be met at once. It was the first problem shown to be as hard as anything in NP, and it is the subject of a conjecture made in 1999 by Russell Impagliazzo and Ramamohan Paturi, the exponential time hypothesis.</p><p>The hypothesis is a bet, not a theorem. Nobody has proved it, and proving it would settle P against NP along the way. What makes it important is how much else follows if it is true.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">The pictures are drawn for this article. Two of them are measured, and their captions say how.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Counting steps" data-part="Counting steps">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Complexity measures how the cost of solving a problem grows with its size.</p></div>
+<k-display class="z-end" text="COUNTING|STEPS" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Cost as a function of size" data-part="Counting steps">
+<header class="k-stack"><h2 class="k-note k-quiet">Cost as a function of size</h2><k-display text="GROWTH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Sorting a list of ten names is quick by any method. Sorting ten million is quick by a good method and hopeless by a bad one. What separates them is how the number of steps grows as the list grows.</p><p>Complexity theory counts that growth, and ignores the rest. A machine twice as fast halves the time for every method, but it does not change which method wins at large sizes. So the subject talks about orders of growth: linear, quadratic, exponential.</p><p>The founding paper was <a href="https://doi.org/10.1090/S0002-9947-1965-0170805-7">On the Computational Complexity of Algorithms</a>, by Juris Hartmanis and Richard Stearns, in 1965. They won the Turing Award for it in 1993.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three growth rates" data-part="Counting steps">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/growth.png" width="720" height="480" alt="Computed: n, n squared and 2 to the n, for n from 0 to 30, on the same axes. The first two hug the floor. The dashed one is n squared. 2 to the n leaves the chart before n reaches 10.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed: n, n squared and 2 to the n, for n from 0 to 30, on the same axes. The first two hug the floor. The dashed one is n squared. 2 to the n leaves the chart before n reaches 10.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Doubling every step" data-part="Counting steps">
+<h2 class="k-note k-quiet">Doubling every step</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>n</th><th>n squared</th><th>2 to the n</th></tr></thead><tbody><tr><td>10</td><td>100</td><td>1,024</td></tr><tr><td>20</td><td>400</td><td>1,048,576</td></tr><tr><td>50</td><td>2,500</td><td>1,125,899,906,842,624</td></tr><tr><td>100</td><td>10,000</td><td>about 1.27 × 10<sup>30</sup></td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">At a billion steps a second, 2 to the 100 steps would take about 4 × 10<sup>13</sup> years, around three thousand times the age of the universe.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="What counts as fast" data-part="Counting steps">
+<header class="k-stack"><h2 class="k-note k-quiet">What counts as fast</h2><k-display text="FAST" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1965 Alan Cobham and <a href="https://doi.org/10.4153/CJM-1965-045-4">Jack Edmonds</a> each argued that the useful line falls between polynomial time, where the steps grow like n, n squared or n to some fixed power, and anything that grows faster.</p><p>It is a rough line. An algorithm taking n to the hundredth power is polynomial and useless. But in practice, problems that fall on the polynomial side usually end up with practical algorithms, and the line has held up for sixty years.</p><p>The class of problems solvable in polynomial time is called P.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The shape of brute force" data-part="Counting steps">
+<h2 class="k-note k-quiet">The shape of brute force</h2>
+<k-display class="z-end" text="2 TO THE N" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">A problem with n yes or no choices has 2 to the n combinations. Trying them all is always possible. It is rarely possible in practice.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="One in a million" data-part="Counting steps">
+<h2 class="k-note k-quiet">One in a million</h2><div class="z-compare z-compare--keep z-end"><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/needle.png" width="480" height="480" alt="A grid of 1,024 dim cells with one lit."><figcaption class="k-note k-quiet">Search</figcaption></figure></div><p class="k-note k-quiet" style="max-width:60ch">Ten yes or no choices give 1,024 combinations, one per square here. Twenty give a million. Finding the one that works by checking each is the brute force search every hard problem in this article can fall back on.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="P and NP" data-part="P and NP">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Some answers are hard to find and easy to check. Nobody knows whether that difference is real.</p></div>
+<k-display class="z-end" text="EASY TO|CHECK" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Checking is easy" data-part="P and NP">
+<header class="k-stack"><h2 class="k-note k-quiet">Checking is easy</h2><k-display text="CHECK" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Give someone a filled in sudoku and they can confirm it is correct in a minute. Finding the solution from the blank puzzle may take an hour. Many problems have this shape: a proposed answer can be checked quickly, even when finding one seems to need search.</p><p>NP is the class of problems where a yes answer comes with a certificate that can be checked in polynomial time. Every problem in P is in NP, since if you can solve it quickly you can check it quickly too.</p><p>Whether the reverse holds, whether every problem that is easy to check is also easy to solve, is the P versus NP question.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The first hard problem" data-part="P and NP">
+<header class="k-stack"><h2 class="k-note k-quiet">The first hard problem</h2><k-display text="COOK|LEVIN" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1971 <a href="https://doi.org/10.1145/800157.805047">Stephen Cook</a> showed that one problem in NP is at least as hard as all the others: satisfiability, or SAT. Any problem in NP can be translated into a SAT question in polynomial time, so a fast algorithm for SAT would give a fast algorithm for everything in NP. Leonid Levin found the same result independently in the Soviet Union, published in 1973.</p><p>Problems with this property are called NP-complete. The theorem is now known as the Cook–Levin theorem.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Twenty-one problems" data-part="P and NP">
+<header class="k-stack"><h2 class="k-note k-quiet">Twenty-one problems</h2><k-display text="KARP" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1972 <a href="https://doi.org/10.1007/978-1-4684-2001-2_9">Richard Karp showed</a> that 21 well known problems were NP-complete too, by translating SAT into each of them. They included coloring graphs, finding cliques, covering sets, scheduling and the knapsack problem.</p><p>This changed what the question meant. P versus NP stopped being about one logic problem and became about a whole family of practical ones, all of which stand or fall together. Thousands more have been added since.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Hardness spreads by translation" data-part="P and NP">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/reductions.png" width="720" height="480" alt="A reduction turns instances of one problem into instances of another. Starting from SAT at the top, each arrow passes hardness down. A diagram drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A reduction turns instances of one problem into instances of another. Starting from SAT at the top, each arrow passes hardness down. A diagram drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two NP-complete problems" data-part="P and NP">
+<h2 class="k-note k-quiet">Two NP-complete problems</h2><div class="z-compare z-compare--keep z-end"><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/colouring.png" width="480" height="480" alt="Twelve nodes in three shades, no two joined nodes the same."><figcaption class="k-note k-quiet">Color a graph with three colors</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/tour.png" width="480" height="480" alt="Twenty-eight points joined in one closed loop."><figcaption class="k-note k-quiet">Find a short tour</figcaption></figure></div><p class="k-note k-quiet" style="max-width:60ch">Left, a graph colored with three colors so that no edge joins two of the same. Right, a tour through 28 cities. Both are easy to check and, as far as anyone knows, hard to find in general. The tour shown is a quick greedy one, not the shortest.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="A million dollars" data-part="P and NP">
+<header class="k-stack"><h2 class="k-note k-quiet">A million dollars</h2><k-display text="PRIZE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2000 the <a href="https://www.claymath.org/millennium/p-vs-np/">Clay Mathematics Institute</a> named P versus NP one of its seven Millennium Prize Problems, with a million dollars for a solution. It is still open.</p><p>Most researchers believe P does not equal NP, that some problems really are harder to solve than to check. Surveys of complexity theorists by William Gasarch in 2002, 2012 and 2019 found large majorities believing it, and very few believing the opposite.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Is P equal to NP" data-part="P and NP" data-theme="signal">
+<h2 class="k-note">Is P equal to NP</h2><k-display class="z-end k-tone" text="IS P|EQUAL|TO NP" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Satisfiability" data-part="Satisfiability">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The problem at the center of it all, and what it takes to solve.</p></div>
+<k-display class="z-end" text="SATIS|FIABLE" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Clauses and variables" data-part="Satisfiability">
+<header class="k-stack"><h2 class="k-note k-quiet">Clauses and variables</h2><k-display text="CLAUSES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A SAT instance is a list of true or false variables and a list of clauses. Each clause is a short list of variables, some of them negated, and it is satisfied if at least one of its entries comes out true. The question is whether one assignment satisfies every clause at once.</p><p>In 3-SAT, every clause has exactly three entries. The restriction does not make the problem easier: any SAT instance can be rewritten as a 3-SAT instance of similar size, so 3-SAT is NP-complete too. With two entries per clause, by contrast, the problem can be solved in linear time.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A small instance" data-part="Satisfiability">
+<h2 class="k-note k-quiet">A small instance</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Clause</th><th>Reads</th></tr></thead><tbody><tr><td>1</td><td>x or y or not z</td></tr><tr><td>2</td><td>not x or y or w</td></tr><tr><td>3</td><td>not y or z or not w</td></tr><tr><td>4</td><td>x or not z or not w</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">One answer: x true, y true, z true, w false. Check each clause and at least one entry in each is true. With four variables there are 16 assignments to try. With 300 there are more than atoms in the observable universe.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="A formula as a picture" data-part="Satisfiability">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/factor.png" width="720" height="480" alt="Variables above, clauses below, a line for each time a variable appears in a clause. Dashed lines are negated. A diagram drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Variables above, clauses below, a line for each time a variable appears in a clause. Dashed lines are negated. A diagram drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Searching cleverly" data-part="Satisfiability">
+<header class="k-stack"><h2 class="k-note k-quiet">Searching cleverly</h2><k-display text="SEARCH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The basic method for SAT is still the one <a href="https://doi.org/10.1145/368273.368557">Martin Davis, George Logemann and Donald Loveland</a> published in 1962, now called DPLL. Pick a variable, try it true, follow the consequences, and back up if you hit a contradiction.</p><p>The consequences do much of the work. Once a clause has only one entry left that could be true, that entry is forced. Forced values force others. A good solver spends most of its time following these chains instead of guessing.</p><p>Modern solvers add clause learning: each time a branch fails, they record why, so the same failure is never explored twice. With it, industrial solvers routinely handle instances with millions of variables from chip verification and planning.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Pruning the tree" data-part="Satisfiability">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/tree.png" width="720" height="480" alt="A search over six variables. Each level fixes one more. Dim branches were cut off because a clause was already broken. A diagram, not a run.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A search over six variables. Each level fixes one more. Dim branches were cut off because a clause was already broken. A diagram, not a run.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Satisfiable, by density" data-part="Satisfiability">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/sat-phase.png" width="720" height="480" alt="Measured for this article: random 3-SAT formulas on 50 variables, 100 at each density from 2 to 8 clauses per variable. The curve is the share that could be satisfied. Below about 3.75 almost all could. Above 5 none could. Between 4.25 and 4.5 it fell from 71 to 39 percent.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Measured for this article: random 3-SAT formulas on 50 variables, 100 at each density from 2 to 8 clauses per variable. The curve is the share that could be satisfied. Below about 3.75 almost all could. Above 5 none could. Between 4.25 and 4.5 it fell from 71 to 39 percent.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Hardest in the middle" data-part="Satisfiability">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/sat-cost.png" width="720" height="480" alt="Measured on the same formulas with a simple DPLL solver: the median number of search steps. It peaked at 85 at densities of 4.5 and 4.75, against 16 at a density of 3 and 31 at 8. Few constraints are easy to meet, many are easy to refute, and the middle is hard.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Measured on the same formulas with a simple DPLL solver: the median number of search steps. It peaked at 85 at densities of 4.5 and 4.75, against 16 at a density of 3 and 31 at 8. Few constraints are easy to meet, many are easy to refute, and the middle is hard.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Easy, hard, easy" data-part="Satisfiability">
+<header class="k-stack"><h2 class="k-note k-quiet">Easy, hard, easy</h2><k-display text="PHASE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>David Mitchell, Bart Selman and Hector Levesque reported this pattern in 1992. For random 3-SAT, the hard instances cluster at a ratio of clauses to variables around 4.3, where formulas switch from almost always satisfiable to almost never.</p><p>Physicists working with the cavity method estimate the exact threshold, for very large formulas, at about 4.267. That value has not been proved for 3-SAT, though <a href="https://arxiv.org/abs/1411.0650">Jian Ding, Allan Sly and Nike Sun</a> proved the matching statement for k-SAT with large enough k in 2015.</p><p>Our measurement uses only 50 variables, so its transition is blurred and sits a little high. The shape is the same.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Beating brute force" data-part="Satisfiability">
+<header class="k-stack"><h2 class="k-note k-quiet">Beating brute force</h2><k-display text="FASTER" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Brute force on 3-SAT takes about 2 to the n steps for n variables. Algorithms do better, but not by escaping the exponential.</p><p>In 1999 <a href="https://doi.org/10.1109/SFFCS.1999.814612">Uwe Schöning</a> gave a simple randomized method: start from a random assignment and repeatedly flip a variable from a broken clause. It runs in about 1.334 to the n. A line of work starting from Ramamohan Paturi, Pavel Pudlák, Michael Saks and Francis Zane, known as PPSZ, has brought the best known bound to about 1.307 to the n.</p><p>The base keeps creeping down. Nobody has found an algorithm whose running time is less than exponential, and the exponential time hypothesis says nobody will.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Update, November 2026: a preprint claims a subexponential algorithm. See <a href="/issues/0/articles/07/">article 0.07</a>.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The best known bounds" data-part="Satisfiability">
+<h2 class="k-note k-quiet">The best known bounds</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Method</th><th>Year</th><th>Time, roughly</th></tr></thead><tbody><tr><td>Try every assignment</td><td></td><td>2<sup>n</sup></td></tr><tr><td>Schöning, random walk</td><td>1999</td><td>1.334<sup>n</sup></td></tr><tr><td><a href="https://arxiv.org/abs/1103.2165">PPSZ, analysed by Hertli</a></td><td>2011</td><td>1.308<sup>n</sup></td></tr><tr><td><a href="https://doi.org/10.1145/3313276.3316359">Hansen, Kaplan, Zamir and Zwick</a></td><td>2019</td><td>1.307<sup>n</sup></td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">Bases rounded. All are randomized, and each row is still exponential. The last two build on PPSZ.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="The hypothesis" data-part="The hypothesis">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The bet Impagliazzo and Paturi made, and what it buys.</p></div>
+<k-display class="z-end" text="EXPONEN|TIAL|TIME" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The bet" data-part="The hypothesis">
+<header class="k-stack"><h2 class="k-note k-quiet">The bet</h2><k-display text="ETH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>P versus NP asks whether 3-SAT can be solved in polynomial time. The exponential time hypothesis, stated by Russell Impagliazzo and Ramamohan Paturi in <a href="https://doi.org/10.1006/jcss.2000.1727">On the Complexity of k-SAT</a> in 1999, makes a stronger claim.</p><p>It says that there is some fixed constant δ greater than zero such that no algorithm solves 3-SAT on n variables in time 2 to the δn. Not just no polynomial algorithm: no algorithm faster than some genuine exponential. The best known algorithms, at about 1.307 to the n, would be close to the truth.</p><p>If ETH is true then P is not equal to NP. That is why it cannot be proved with current tools, and why it is used the way it is: as an assumption from which other things follow.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The claim" data-part="The hypothesis">
+<h2 class="k-note k-quiet">The claim</h2>
+<k-display class="z-end" text="2 TO THE|DELTA N" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">For some δ greater than zero, 3-SAT on n variables needs at least 2 to the δn steps, on every algorithm.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="A hypothesis, not a theorem" data-part="The hypothesis">
+<header class="k-stack"><h2 class="k-note k-quiet">A hypothesis, not a theorem</h2><k-display text="NOT A|THEOREM" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>ETH is sometimes described as if it were a result. It is not. It has not been proved, and no one expects a proof soon, since one would settle P versus NP.</p><p>It is also a claim about time, not memory. 3-SAT can be solved by trying assignments one after another while remembering only the current one, which takes space proportional to the size of the formula. So 3-SAT is in PSPACE, and therefore in the much larger EXPSPACE. Nothing about it is in doubt there.</p><p>What is in doubt is whether all that searching can be avoided. ETH bets that it cannot, at least not by more than a constant factor in the exponent.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Update, November 2026: a preprint now claims that ETH is false. <a href="/issues/0/articles/07/">Article 0.07</a> reports what it says.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sparsification" data-part="The hypothesis">
+<header class="k-stack"><h2 class="k-note k-quiet">Sparsification</h2><k-display text="SPARSE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A formula on n variables can have far more than n clauses, so it matters what you count. In 2001 Impagliazzo, Paturi and Zane proved <a href="https://doi.org/10.1006/jcss.2001.1774">the sparsification lemma</a>: any 3-SAT formula can be split into a modest number of formulas, each with only linearly many clauses, without changing the answer.</p><p>As a result, ETH holds when measured by variables if and only if it holds when measured by clauses. That made it far easier to carry the hypothesis over to other problems, since most reductions grow the number of clauses, not the number of variables.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What follows" data-part="The hypothesis">
+<header class="k-stack"><h2 class="k-note k-quiet">What follows</h2><k-display text="CONSE|QUENCES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Through careful reductions, ETH rules out subexponential algorithms for a long list of problems. Coloring a graph with three colors, finding a large independent set, and finding a route through every node of a graph cannot be solved in time 2 to the o(n) on graphs with n nodes, if ETH holds.</p><p>It gives sharper answers too. On planar graphs many of these problems can be solved in about 2 to the square root of n, and ETH says that is essentially the best possible. For finding a clique of size k, <a href="https://doi.org/10.1016/j.jcss.2006.04.007">Jianer Chen and colleagues</a> showed in 2006 that ETH rules out algorithms much better than n to the k.</p><p>In this way one bet about one problem fixes the exponent of hundreds of others.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The strong version" data-part="The hypothesis">
+<header class="k-stack"><h2 class="k-note k-quiet">The strong version</h2><k-display text="SETH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Impagliazzo and Paturi also stated a stronger hypothesis, now called SETH. As clauses get longer, k-SAT gets harder, and SETH says the best possible base approaches 2: for every ε greater than zero there is some k for which k-SAT cannot be solved in time 2 to the (1 − ε)n.</p><p>SETH is shakier than ETH, and some researchers doubt it. It has been very productive all the same, because it reaches problems in P.</p><p>In 2015 <a href="https://arxiv.org/abs/1412.0348">Arturs Backurs and Piotr Indyk</a> showed that if SETH holds, the edit distance between two strings, the number of single letter changes needed to turn one into the other, cannot be computed in time much better than n squared. The textbook algorithm, which is quadratic, would be essentially optimal.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Fine-grained complexity" data-part="The hypothesis">
+<header class="k-stack"><h2 class="k-note k-quiet">Fine-grained complexity</h2><k-display text="FINE|GRAINED" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Results like the edit distance bound grew into a field. Fine-grained complexity asks not whether a problem is in P, but which polynomial. Is n squared the right answer, or could n to the 1.5 work?</p><p>It uses SETH and a few similar conjectures as fixed points, and connects problems by careful reductions that keep track of exponents. A small number of hypotheses explains why a large number of simple, practical algorithms have not been improved in decades.</p><p><a href="https://doi.org/10.1016/j.tcs.2005.09.023">Ryan Williams showed in 2005</a> that SETH implies a lower bound for the orthogonal vectors problem, which became one of the field's main stepping stones.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A bet worth making" data-part="The hypothesis" data-theme="signal">
+<h2 class="k-note">A bet worth making</h2><k-display class="z-end k-tone" text="ASSUME|IT IS|HARD" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The hierarchy" data-part="The hierarchy">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Beyond NP lie classes defined by memory and by much longer running times.</p></div>
+<k-display class="z-end" text="TIME|AND|SPACE" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Space" data-part="The hierarchy">
+<header class="k-stack"><h2 class="k-note k-quiet">Space</h2><k-display text="SPACE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Time is one resource. Memory is another. PSPACE is the class of problems solvable with a polynomial amount of memory, however long it takes.</p><p>Memory can be reused and time cannot, so space is the more generous measure. Every problem in NP is in PSPACE: try each certificate in turn, reusing the same memory. In 1970 <a href="https://doi.org/10.1016/S0022-0000(70)80006-X">Walter Savitch</a> showed that, for space, guessing does not help much. Nondeterministic polynomial space equals PSPACE.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Nested classes" data-part="The hierarchy">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/classes.png" width="720" height="480" alt="P inside NP inside PSPACE inside EXPTIME inside EXPSPACE. Each contains the one before. A diagram drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">P inside NP inside PSPACE inside EXPTIME inside EXPSPACE. Each contains the one before. A diagram drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="What is known to be different" data-part="The hierarchy">
+<header class="k-stack"><h2 class="k-note k-quiet">What is known to be different</h2><k-display text="HIERARCHY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Almost none of these inclusions is known to be strict. P might equal NP. NP might equal PSPACE.</p><p>A few separations are known, from the hierarchy theorems Hartmanis and Stearns began in 1965: more time lets you solve strictly more problems, and so does more space. So P is not EXPTIME, and PSPACE is not EXPSPACE.</p><p>It follows that somewhere in the chain from P to EXPTIME at least one step is strict. Nobody knows which.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Games that take exponential time" data-part="The hierarchy">
+<header class="k-stack"><h2 class="k-note k-quiet">Games that take exponential time</h2><k-display text="GAMES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Problems in EXPTIME can be provably hard. Deciding who wins from a position in chess played on an n by n board is EXPTIME-complete, shown by <a href="https://doi.org/10.1016/0097-3165(81)90016-9">Aviezri Fraenkel and David Lichtenstein</a> in 1981. So is Go under Japanese rules, shown by J. M. Robson in 1983.</p><p>For these problems, unlike 3-SAT, exponential time is not a hypothesis. By the time hierarchy theorem they cannot be solved in polynomial time.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A game on a big board" data-part="The hierarchy">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/go.png" width="480" height="480" alt="A Go board partway through a game, with stones placed at random for this picture. Generalized to n by n boards, deciding the winner takes exponential time.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A Go board partway through a game, with stones placed at random for this picture. Generalized to n by n boards, deciding the winner takes exponential time.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="An EXPSPACE problem" data-part="The hierarchy">
+<header class="k-stack"><h2 class="k-note k-quiet">An EXPSPACE problem</h2><k-display text="EXP|SPACE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>EXPSPACE allows exponential memory. Natural problems that need it are rarer, but they exist.</p><p>In 1972 <a href="https://doi.org/10.1109/SWAT.1972.29">Albert Meyer and Larry Stockmeyer</a> showed that deciding whether two regular expressions describe the same set of strings is EXPSPACE-complete when the expressions may use squaring, a shorthand for writing something twice. A problem that sounds like a text editor feature turns out to sit near the top of this chart.</p><p>3-SAT sits near the bottom. Its open question is about time, and EXPSPACE is far more than it needs.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Barriers" data-part="Barriers">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Why these questions have resisted proof, and the rare cases where progress came.</p></div>
+<k-display class="z-end" text="WHY|PROOFS|FAIL" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three walls" data-part="Barriers">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="220" data-method="bayer4" src="images/walls.png" width="720" height="480" alt="Relativization, natural proofs and algebrization: three results that each rule out a whole family of proof techniques. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="220" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Relativization, natural proofs and algebrization: three results that each rule out a whole family of proof techniques. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Relativization" data-part="Barriers">
+<header class="k-stack"><h2 class="k-note k-quiet">Relativization</h2><k-display text="ORACLES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1975 <a href="https://doi.org/10.1137/0204037">Theodore Baker, John Gill and Robert Solovay</a> found two imaginary worlds. In one, every machine gets a free oracle that makes P equal NP. In the other, a different oracle makes them differ.</p><p>Most proof techniques of the time worked the same in every such world. So no technique of that kind could settle P versus NP, since it would give the same answer in both worlds, and one of the answers would be wrong.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Natural proofs" data-part="Barriers">
+<header class="k-stack"><h2 class="k-note k-quiet">Natural proofs</h2><k-display text="NATURAL" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1994 <a href="https://doi.org/10.1006/jcss.1997.1494">Alexander Razborov and Steven Rudich</a> found a second wall. They described a broad class of arguments for showing that functions are hard to compute, covering most lower bounds known at the time.</p><p>They showed that if such arguments could prove P is not NP, they could also break widely believed cryptography. Since the cryptography is believed to be secure, these natural proofs are believed to be too weak.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Algebrization" data-part="Barriers">
+<header class="k-stack"><h2 class="k-note k-quiet">Algebrization</h2><k-display text="ALGEBRA" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2008 <a href="https://doi.org/10.1145/1490270.1490272">Scott Aaronson and Avi Wigderson</a> described a third barrier, covering the algebraic techniques that had gone past the first one. Taken together, the three walls rule out most known methods.</p><p>This is not a proof that the problem is unsolvable. It is a map of where a solution cannot come from.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Gates" data-part="Barriers">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/circuit.png" width="720" height="480" alt="A small Boolean circuit, drawn. Proving that some problem needs large circuits is one route to separating complexity classes.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A small Boolean circuit, drawn. Proving that some problem needs large circuits is one route to separating complexity classes.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Faster algorithms, harder lower bounds" data-part="Barriers">
+<header class="k-stack"><h2 class="k-note k-quiet">Faster algorithms, harder lower bounds</h2><k-display text="WILLIAMS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2011 <a href="https://doi.org/10.1145/2559903">Ryan Williams proved</a> that NEXP, a very large class, does not have small circuits of a certain restricted kind, called ACC<sup>0</sup>. It was the strongest result of its type in decades.</p><p>The surprising part was the method. Williams showed that an algorithm for circuit satisfiability running even slightly faster than brute force would imply a lower bound. Then he found one.</p><p>It turned the logic of this article around. Improving on 2 to the n by a small amount, the kind of gain ETH allows, can be enough to prove something is hard.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Living with it" data-part="Living with it">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 7</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Hard in the worst case does not mean hopeless.</p></div>
+<k-display class="z-end" text="WORKING|AROUND" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Close enough" data-part="Living with it">
+<header class="k-stack"><h2 class="k-note k-quiet">Close enough</h2><k-display text="APPROX" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>If you cannot find the best answer, maybe you can find a good one. For many NP-hard problems there are fast algorithms guaranteed to come within a fixed factor of the best.</p><p>For others there provably are not, unless P equals NP. The tool behind these results is the PCP theorem, proved in 1992 by <a href="https://doi.org/10.1145/273865.273901">Sanjeev Arora and Shmuel Safra</a>, and by <a href="https://doi.org/10.1145/278298.278306">Arora, Carsten Lund, Rajeev Motwani, Madhu Sudan and Mario Szegedy</a>. It says that any NP proof can be rewritten so that it can be checked by reading only a few randomly chosen bits.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading three bits" data-part="Living with it">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/spot-check.png" width="720" height="480" alt="A proof written out as a long string of bits. The checker reads a few places chosen at random and still catches a false claim with good probability. A diagram, not a real proof.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A proof written out as a long string of bits. The checker reads a few places chosen at random and still catches a false claim with good probability. A diagram, not a real proof.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Seven eighths" data-part="Living with it">
+<header class="k-stack"><h2 class="k-note k-quiet">Seven eighths</h2><k-display text="SEVEN|EIGHTHS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A random assignment satisfies each 3-SAT clause with probability seven in eight, since only one of the eight ways to set three entries makes them all false. So a random guess satisfies seven eighths of the clauses on average.</p><p>In 2001 <a href="https://doi.org/10.1145/502090.502098">Johan Håstad</a> proved that, unless P equals NP, no polynomial algorithm can guarantee to do noticeably better on satisfiable formulas. The obvious random guess is the best possible.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Impagliazzo's five worlds" data-part="Living with it">
+<header class="k-stack"><h2 class="k-note k-quiet">Impagliazzo's five worlds</h2><k-display text="FIVE|WORLDS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1995 Russell Impagliazzo wrote <a href="https://doi.org/10.1109/SCT.1995.514853">a short paper describing five possible worlds</a>, depending on how the open questions turn out. It is still the clearest map of what is at stake.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three of the five" data-part="Living with it">
+<h2 class="k-note k-quiet">Three of the five</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--m:12;--gap:48px"><k-display text="ALGO" weight="0.8" kerning="off" style="width:52%" aria-hidden="true"></k-display><div class="k-note"><h3>Algorithmica</h3><p class="k-quiet">P equals NP. Search is easy, many hard problems vanish, and most of today's cryptography breaks.</p></div></div><div class="k-stack k-ruled" style="--c:4;--m:12;--gap:48px"><k-display text="PESSI" weight="0.8" kerning="off" style="width:65%" aria-hidden="true"></k-display><div class="k-note"><h3>Pessiland</h3><p class="k-quiet">Problems are hard, but no use can be made of it. No secure encryption exists.</p></div></div><div class="k-stack k-ruled" style="--c:4;--m:12;--gap:48px"><k-display text="CRYPTO" weight="0.8" kerning="off" style="width:78%" aria-hidden="true"></k-display><div class="k-note"><h3>Cryptomania</h3><p class="k-quiet">Problems are hard in exactly the way that secure public key cryptography needs. Most researchers bet this is our world.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The other two" data-part="Living with it">
+<header class="k-stack"><h2 class="k-note k-quiet">The other two</h2><k-display text="HEURISTICA" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Between those lie Heuristica, where NP problems are hard in the worst case but easy on almost every instance anyone would meet, and Minicrypt, where some cryptography is possible but not public key exchange.</p><p>Which world we live in depends on questions this article has described and none of us can answer. ETH, if true, rules out Algorithmica, and says a good deal about how hard the hard problems are.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Parameters" data-part="Living with it">
+<header class="k-stack"><h2 class="k-note k-quiet">Parameters</h2><k-display text="PARA|METERS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Another way through is to find what makes an instance hard. If the hard part is controlled by a small number k, an algorithm can be exponential in k and fast in everything else.</p><p>This is parameterized complexity, developed by Rodney Downey and Michael Fellows from the late 1980s. ETH plays a large part in it, because it says which parameters can be tamed and which cannot.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Open questions" data-part="Open questions">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 8</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The list is short and has not changed much in fifty years.</p></div>
+<k-display class="z-end" text="WHAT|IS NOT|KNOWN" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Open problems" data-part="Open questions">
+<h2 class="k-note k-quiet">Open problems</h2><dl class="k-dl z-end"><dt>P versus NP</dt><dd>Can every problem that is easy to check be solved quickly?</dd><dt>ETH</dt><dd>Does 3-SAT need time 2 to the δn for some δ greater than zero?</dd><dt>SETH</dt><dd>Does k-SAT need time close to 2 to the n as k grows?</dd><dt>The 3-SAT base</dt><dd>What is the smallest c such that 3-SAT can be solved in about c to the n?</dd><dt>P versus PSPACE</dt><dd>Is there a problem solvable with little memory but only with much time?</dd><dt>The threshold</dt><dd>Is the satisfiability threshold for random 3-SAT really about 4.267?</dd><dt>Circuit bounds</dt><dd>Does any problem in NP need circuits of more than linear size?</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Why it matters" data-part="Open questions">
+<header class="k-stack"><h2 class="k-note k-quiet">Why it matters</h2><k-display text="WHY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Cryptography depends on some problems being hard. If they were not, secure communication over the internet would work very differently.</p><p>Engineering depends on knowing when to stop looking for a perfect algorithm. A proof that a problem is NP-hard, or a lower bound under ETH, is permission to settle for something approximate.</p><p>And there is the plain question of what can be known efficiently, which sits underneath mathematics itself. If P equaled NP in a practical way, finding proofs would be about as easy as checking them.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The end of the search" data-part="Open questions" data-theme="signal">
+<h2 class="k-note">The end of the search</h2><k-display class="z-end k-tone" text="SOME|SEARCH|CANNOT|BE AVOIDED" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Glossary">
+<h2 class="k-note k-quiet">Glossary</h2><dl class="k-dl z-end"><dt>Polynomial time</dt><dd>Running time that grows like n to some fixed power.</dd><dt>P</dt><dd>Problems solvable in polynomial time.</dd><dt>NP</dt><dd>Problems whose yes answers can be checked in polynomial time.</dd><dt>NP-complete</dt><dd>In NP, and as hard as every other problem in NP.</dd><dt>Reduction</dt><dd>A fast translation of one problem into another.</dd><dt>SAT</dt><dd>Can a set of clauses all be satisfied at once?</dd><dt>3-SAT</dt><dd>SAT where every clause has exactly three entries.</dd><dt>ETH</dt><dd>The exponential time hypothesis: 3-SAT needs 2 to the δn time for some δ greater than zero.</dd><dt>SETH</dt><dd>The strong version: k-SAT needs close to 2 to the n time as k grows.</dd><dt>PSPACE</dt><dd>Problems solvable with polynomial memory.</dd><dt>EXPTIME, EXPSPACE</dt><dd>Problems solvable in exponential time, or with exponential memory.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading list">
+<h2 class="k-note k-quiet">Reading list</h2><dl class="k-dl z-end"><dt>1965</dt><dd>Hartmanis and Stearns, <a href="https://doi.org/10.1090/S0002-9947-1965-0170805-7">On the Computational Complexity of Algorithms</a>. Cobham, The Intrinsic Computational Difficulty of Functions. Edmonds, <a href="https://doi.org/10.4153/CJM-1965-045-4">Paths, Trees, and Flowers</a></dd><dt>1971 to 1973</dt><dd>Cook, <a href="https://doi.org/10.1145/800157.805047">The Complexity of Theorem-Proving Procedures</a>. Karp, <a href="https://doi.org/10.1007/978-1-4684-2001-2_9">Reducibility Among Combinatorial Problems</a>. Levin, Universal Sequential Search Problems</dd><dt>1975</dt><dd>Baker, Gill and Solovay, <a href="https://doi.org/10.1137/0204037">Relativizations of the P =? NP Question</a></dd><dt>1992</dt><dd>Mitchell, Selman and Levesque, Hard and Easy Distributions of SAT Problems</dd><dt>1995</dt><dd>Impagliazzo, <a href="https://doi.org/10.1109/SCT.1995.514853">A Personal View of Average-Case Complexity</a></dd><dt>1999</dt><dd>Impagliazzo and Paturi, <a href="https://doi.org/10.1006/jcss.2000.1727">On the Complexity of k-SAT</a>. Schöning, <a href="https://doi.org/10.1109/SFFCS.1999.814612">A Probabilistic Algorithm for k-SAT and Constraint Satisfaction Problems</a></dd><dt>2001</dt><dd>Impagliazzo, Paturi and Zane, <a href="https://doi.org/10.1006/jcss.2001.1774">Which Problems Have Strongly Exponential Complexity?</a> Håstad, <a href="https://doi.org/10.1145/502090.502098">Some Optimal Inapproximability Results</a></dd><dt>2011 to 2015</dt><dd>Williams, <a href="https://doi.org/10.1145/2559903">Non-uniform ACC Circuit Lower Bounds</a>. Backurs and Indyk, <a href="https://arxiv.org/abs/1412.0348">Edit Distance Cannot Be Computed in Strongly Subquadratic Time</a>. Ding, Sly and Sun, <a href="https://arxiv.org/abs/1411.0650">Proof of the Satisfiability Conjecture for Large k</a></dd><dt>Books</dt><dd>Arora and Barak, Computational Complexity: A Modern Approach. Sipser, Introduction to the Theory of Computation</dd></dl>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:720px">
+    <dt>Issue</dt><dd>bitfilter 0.04, February 2027</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Text</dt><dd>Written for this article as a summary of published work. Check the papers before quoting a detail.</dd>
+    <dt>Measurements</dt><dd>The two random 3-SAT charts come from 2,500 formulas on 50 variables, solved with a small DPLL solver written for this article.</dd>
+    <dt>Pictures</dt><dd>Computed for this article and filtered in your browser</dd>
+    <dt>Next</dt><dd><a href="/">All issues</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

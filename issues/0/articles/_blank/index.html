@@ -1,0 +1,133 @@
+<!doctype html>
+<!-- New issue: copy this folder to issues/NN, then add a line to the list in the front page, /index.html.
+     Each <section class="z-spread"> is one page. Delete, reorder or repeat them freely.
+     data-title names the page in the contents and the folio. data-by adds a credit. data-unlisted keeps it out of the contents.
+     data-part groups pages into named parts in the contents, for longer issues. -->
+<html lang="en" data-theme="ink" data-issue="bitfilter NN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Issue title: bitfilter NN</title>
+<meta name="description" content="One sentence about this issue.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="../../../../bft/bft.css?v=2216e058d8">
+<link rel="stylesheet" href="../../../../zine/zine.css?v=2216e058d8">
+</head>
+<body>
+
+<!-- Cover. Big display text comes from k-display, which has capitals, numerals and basic punctuation. | starts a new line. -->
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Issue NN<br><span class="k-quiet">Month year</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">Issue title<br><span class="k-quiet">One line on what is inside</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="ISSUE|TITLE" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:4;--s:9">
+      <img data-bit="180" src="images/moon.png" width="1200" height="800" alt="Describe the image.">
+    </figure>
+  </div>
+</section>
+
+<!-- Contents. This list fills itself from the spreads below. -->
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid">
+    <h2 class="k-note k-quiet" style="--c:3">In this issue</h2>
+    <ol data-contents style="--c:9"></ol>
+  </div>
+</section>
+
+<!-- A bitmap drawn by hand: # is ink, | starts a new row. -->
+<section class="k-sheet z-spread" data-title="Bitmap title">
+  <h2 class="k-note k-quiet">Bitmap title</h2>
+  <div class="k-grid z-end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="..##..|.####.|######|.####.|..##.." role="img" aria-label="Describe the drawing."></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">A few lines.</p></div>
+</section>
+
+<!-- Dither methods side by side. data-method can be threshold, bayer2, bayer4, bayer8, floyd or atkinson. -->
+<section class="k-sheet z-spread" data-title="Comparison title">
+  <h2 class="k-note k-quiet">Comparison title</h2>
+  <div class="z-compare z-compare--three">
+    <figure class="z-bit"><img loading="lazy" data-bit="220" data-method="floyd" src="images/moon.png" width="1200" height="800" alt="Describe the image."><figcaption class="k-note k-quiet">Floyd and Steinberg</figcaption></figure>
+    <figure class="z-bit"><img loading="lazy" data-bit="220" data-method="atkinson" src="images/moon.png" width="1200" height="800" alt="Describe the image."><figcaption class="k-note k-quiet">Atkinson</figcaption></figure>
+    <figure class="z-bit"><img loading="lazy" data-bit="220" data-method="bayer4" src="images/moon.png" width="1200" height="800" alt="Describe the image."><figcaption class="k-note k-quiet">Bayer 4 by 4</figcaption></figure>
+  </div>
+</section>
+
+<!-- Essay -->
+<article class="k-sheet z-spread" data-title="Essay title" data-by="Author name">
+  <header class="k-stack">
+    <h2 class="k-note k-quiet">Essay title</h2>
+    <k-display text="ESSAY|TITLE" indent="0 2" gap="0.4" weight="0.9" aria-hidden="true"></k-display>
+  </header>
+  <div class="k-grid">
+    <p class="k-note k-quiet" style="--c:3;--m:12">By author name<br>Reading time</p>
+    <div class="z-prose" style="--c:6;--m:12">
+      <p>First paragraph.</p>
+      <p>Later paragraphs indent on their own.</p>
+      <h3>Subheading</h3>
+      <p>Paragraph after a subheading.</p>
+    </div>
+    <aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Margin note.</aside>
+  </div>
+</article>
+
+<!-- Image with a dial. data-bit is the starting width in dots. Set --ratio to the image's width divided by its height. Remove the label to drop the dial. -->
+<section class="k-sheet z-spread" data-title="Image title">
+  <figure class="z-bit z-bit--screen" style="--ratio:1.5">
+    <img data-bit="240" src="images/moon.png" width="1200" height="800" alt="Describe the image.">
+    <figcaption class="k-grid k-note">
+      <label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="240" data-bit-dial><output></output></label>
+      <p class="k-quiet" style="--c:4;--s:9;--m:12">Caption and credit.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- Figures: rectangles on one scale, beside a table. --max-w and --max-h are the largest item, --w and --h each item. -->
+<section class="k-sheet z-spread" data-title="Figure title">
+  <h2 class="k-note k-quiet">Figure title</h2>
+  <div class="k-grid" style="align-items:end">
+    <div class="z-scale" style="--c:7;--max-w:100;--max-h:60" role="img" aria-label="Say what the drawing shows.">
+      <p style="--w:100;--h:60">Largest</p>
+      <p style="--w:50;--h:30">Smaller</p>
+    </div>
+    <div class="k-scroll" style="--c:5;--m:12">
+      <table class="k-table">
+        <thead><tr><th>Item</th><th class="k-end">Size</th></tr></thead>
+        <tbody>
+          <tr><td>Largest</td><td class="k-end">100&nbsp;×&nbsp;60</td></tr>
+          <tr><td>Smaller</td><td class="k-end">50&nbsp;×&nbsp;30</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- The loud page. Use it sparingly: the orange field only works as a surprise. -->
+<section class="k-sheet z-spread" data-theme="signal" data-title="Short statement">
+  <h2 class="k-note">Short statement</h2>
+  <k-display class="z-end k-tone" text="SHORT|STATEMENT" indent="0 1" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<!-- Short takes: a big number or word above a few lines. -->
+<section class="k-sheet z-spread" data-title="Short takes">
+  <h2 class="k-note k-quiet">Short takes</h2>
+  <div class="k-grid z-end">
+    <div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="123" weight="0.8" kerning="off" aria-hidden="true"></k-display><div class="k-note"><h3>Heading</h3><p class="k-quiet">A few lines.</p></div></div>
+    <div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="456" weight="0.8" kerning="off" aria-hidden="true"></k-display><div class="k-note"><h3>Heading</h3><p class="k-quiet">A few lines.</p></div></div>
+    <div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="789" weight="0.8" kerning="off" aria-hidden="true"></k-display><div class="k-note"><h3>Heading</h3><p class="k-quiet">A few lines.</p></div></div>
+  </div>
+</section>
+
+<!-- Colophon -->
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:640px">
+    <dt>Issue</dt><dd>bitfilter NN, month year</dd>
+    <dt>Editors</dt><dd>Your names here</dd>
+    <dt>Next</dt><dd><a href="/">All issues</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../zine/zine.js?v=5e808a98cc"></script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+{
+ "machine": "Apple M4, 4P+6E cores, 24 GB",
+ "A": {
+  "bandwidth": [
+   {
+    "threads": 1,
+    "GBps": 66.7
+   },
+   {
+    "threads": 2,
+    "GBps": 70.9
+   },
+   {
+    "threads": 4,
+    "GBps": 79.9
+   },
+   {
+    "threads": 6,
+    "GBps": 105.8
+   },
+   {
+    "threads": 8,
+    "GBps": 105.5
+   },
+   {
+    "threads": 10,
+    "GBps": 110.3
+   }
+  ],
+  "gemv": {
+   "rows": 16384,
+   "cols": 8192,
+   "results": [
+    {
+     "format": "fp32",
+     "threads": 1,
+     "ms": 8.339,
+     "GBps": 64.4,
+     "GFLOPs": 32.2,
+     "rel_err": 4.04e-07,
+     "MB": 537
+    },
+    {
+     "format": "fp32",
+     "threads": 2,
+     "ms": 7.389,
+     "GBps": 72.7,
+     "GFLOPs": 36.3,
+     "rel_err": 4.04e-07,
+     "MB": 537
+    },
+    {
+     "format": "fp32",
+     "threads": 4,
+     "ms": 6.874,
+     "GBps": 78.1,
+     "GFLOPs": 39.1,
+     "rel_err": 4.04e-07,
+     "MB": 537
+    },
+    {
+     "format": "fp32",
+     "threads": 6,
+     "ms": 5.414,
+     "GBps": 99.2,
+     "GFLOPs": 49.6,
+     "rel_err": 4.04e-07,
+     "MB": 537
+    },
+    {
+     "format": "fp32",
+     "threads": 8,
+     "ms": 5.384,
+     "GBps": 99.7,
+     "GFLOPs": 49.9,
+     "rel_err": 4.04e-07,
+     "MB": 537
+    },
+    {
+     "format": "fp32",
+     "threads": 10,
+     "ms": 5.042,
+     "GBps": 106.5,
+     "GFLOPs": 53.2,
+     "rel_err": 4.04e-07,
+     "MB": 537
+    },
+    {
+     "format": "fp16",
+     "threads": 1,
+     "ms": 7.846,
+     "GBps": 34.2,
+     "GFLOPs": 34.2,
+     "rel_err": 0.00022,
+     "MB": 268
+    },
+    {
+     "format": "fp16",
+     "threads": 2,
+     "ms": 4.099,
+     "GBps": 65.5,
+     "GFLOPs": 65.5,
+     "rel_err": 0.00022,
+     "MB": 268
+    },
+    {
+     "format": "fp16",
+     "threads": 4,
+     "ms": 3.08,
+     "GBps": 87.2,
+     "GFLOPs": 87.2,
+     "rel_err": 0.00022,
+     "MB": 268
+    },
+    {
+     "format": "fp16",
+     "threads": 6,
+     "ms": 2.497,
+     "GBps": 107.5,
+     "GFLOPs": 107.5,
+     "rel_err": 0.00022,
+     "MB": 268
+    },
+    {
+     "format": "fp16",
+     "threads": 8,
+     "ms": 2.579,
+     "GBps": 104.1,
+     "GFLOPs": 104.1,
+     "rel_err": 0.00022,
+     "MB": 268
+    },
+    {
+     "format": "fp16",
+     "threads": 10,
+     "ms": 2.585,
+     "GBps": 103.8,
+     "GFLOPs": 103.8,
+     "rel_err": 0.00022,
+     "MB": 268
+    },
+    {
+     "format": "int8",
+     "threads": 1,
+     "ms": 3.465,
+     "GBps": 43.6,
+     "GFLOPs": 77.5,
+     "rel_err": 0.00528,
+     "MB": 151
+    },
+    {
+     "format": "int8",
+     "threads": 2,
+     "ms": 2.107,
+     "GBps": 71.7,
+     "GFLOPs": 127.4,
+     "rel_err": 0.00528,
+     "MB": 151
+    },
+    {
+     "format": "int8",
+     "threads": 4,
+     "ms": 1.972,
+     "GBps": 76.6,
+     "GFLOPs": 136.1,
+     "rel_err": 0.00528,
+     "MB": 151
+    },
+    {
+     "format": "int8",
+     "threads": 6,
+     "ms": 1.374,
+     "GBps": 109.9,
+     "GFLOPs": 195.4,
+     "rel_err": 0.00528,
+     "MB": 151
+    },
+    {
+     "format": "int8",
+     "threads": 8,
+     "ms": 1.542,
+     "GBps": 97.9,
+     "GFLOPs": 174.1,
+     "rel_err": 0.00528,
+     "MB": 151
+    },
+    {
+     "format": "int8",
+     "threads": 10,
+     "ms": 1.488,
+     "GBps": 101.5,
+     "GFLOPs": 180.4,
+     "rel_err": 0.00528,
+     "MB": 151
+    },
+    {
+     "format": "int4",
+     "threads": 1,
+     "ms": 3.604,
+     "GBps": 23.3,
+     "GFLOPs": 74.5,
+     "rel_err": 0.0685,
+     "MB": 84
+    },
+    {
+     "format": "int4",
+     "threads": 2,
+     "ms": 1.862,
+     "GBps": 45.1,
+     "GFLOPs": 144.2,
+     "rel_err": 0.0685,
+     "MB": 84
+    },
+    {
+     "format": "int4",
+     "threads": 4,
+     "ms": 1.175,
+     "GBps": 71.4,
+     "GFLOPs": 228.5,
+     "rel_err": 0.0685,
+     "MB": 84
+    },
+    {
+     "format": "int4",
+     "threads": 6,
+     "ms": 0.983,
+     "GBps": 85.3,
+     "GFLOPs": 273.1,
+     "rel_err": 0.0685,
+     "MB": 84
+    },
+    {
+     "format": "int4",
+     "threads": 8,
+     "ms": 0.861,
+     "GBps": 97.4,
+     "GFLOPs": 311.8,
+     "rel_err": 0.0685,
+     "MB": 84
+    },
+    {
+     "format": "int4",
+     "threads": 10,
+     "ms": 0.848,
+     "GBps": 98.9,
+     "GFLOPs": 316.6,
+     "rel_err": 0.0685,
+     "MB": 84
+    }
+   ]
+  }
+ },
+ "B": [
+  {
+   "batch": 1,
+   "ms": 3.8811249999999298,
+   "GFLOPs": 34.582170891172645,
+   "ms_per_vector": 3.8811249999999298
+  },
+  {
+   "batch": 2,
+   "ms": 7.554833000000372,
+   "GFLOPs": 35.53162009007834,
+   "ms_per_vector": 3.777416500000186
+  },
+  {
+   "batch": 4,
+   "ms": 7.455624999999966,
+   "GFLOPs": 72.0088405733929,
+   "ms_per_vector": 1.8639062499999914
+  },
+  {
+   "batch": 8,
+   "ms": 7.495374999999971,
+   "GFLOPs": 143.2539164484771,
+   "ms_per_vector": 0.9369218749999964
+  },
+  {
+   "batch": 16,
+   "ms": 7.478915999999725,
+   "GFLOPs": 287.1383564142289,
+   "ms_per_vector": 0.4674322499999828
+  },
+  {
+   "batch": 32,
+   "ms": 7.662457999999983,
+   "GFLOPs": 560.5208271288417,
+   "ms_per_vector": 0.23945181249999947
+  },
+  {
+   "batch": 64,
+   "ms": 10.217665999999959,
+   "GFLOPs": 840.694400462888,
+   "ms_per_vector": 0.15965103124999935
+  },
+  {
+   "batch": 128,
+   "ms": 15.203791999999883,
+   "GFLOPs": 1129.9726531381207,
+   "ms_per_vector": 0.11877962499999908
+  },
+  {
+   "batch": 256,
+   "ms": 24.947916999999986,
+   "GFLOPs": 1377.2588055347474,
+   "ms_per_vector": 0.09745280078124995
+  },
+  {
+   "batch": 512,
+   "ms": 44.386874999999826,
+   "GFLOPs": 1548.1936211098498,
+   "ms_per_vector": 0.08669311523437466
+  },
+  {
+   "batch": 1024,
+   "ms": 84.45408400000032,
+   "GFLOPs": 1627.3807844745493,
+   "ms_per_vector": 0.08247469140625031
+  },
+  {
+   "batch": 2048,
+   "ms": 169.47470899999928,
+   "GFLOPs": 1621.9405748854313,
+   "ms_per_vector": 0.0827513227539059
+  }
+ ],
+ "C": [
+  {
+   "setting": "gpu",
+   "runs": [
+    {
+     "prompt_tokens": 439,
+     "prefill_tps": 140.92622881090688,
+     "gen_tokens": 91,
+     "decode_tps": 15.220623777959535
+    },
+    {
+     "prompt_tokens": 440,
+     "prefill_tps": 135.20660029456602,
+     "gen_tokens": 90,
+     "decode_tps": 15.578151953448328
+    }
+   ],
+   "prefill_tps": 138.06641455273643,
+   "decode_tps": 15.399387865703932
+  },
+  {
+   "setting": "cpu1",
+   "runs": [
+    {
+     "prompt_tokens": 440,
+     "prefill_tps": 12.074703556422811,
+     "gen_tokens": 94,
+     "decode_tps": 4.889217865056442
+    },
+    {
+     "prompt_tokens": 439,
+     "prefill_tps": 12.929360043800784,
+     "gen_tokens": 74,
+     "decode_tps": 5.793117744805022
+    }
+   ],
+   "prefill_tps": 12.502031800111798,
+   "decode_tps": 5.341167804930732
+  },
+  {
+   "setting": "cpu2",
+   "runs": [
+    {
+     "prompt_tokens": 439,
+     "prefill_tps": 22.100108355975458,
+     "gen_tokens": 64,
+     "decode_tps": 7.921910754971711
+    },
+    {
+     "prompt_tokens": 440,
+     "prefill_tps": 22.83824702543511,
+     "gen_tokens": 91,
+     "decode_tps": 7.802681670223175
+    }
+   ],
+   "prefill_tps": 22.469177690705283,
+   "decode_tps": 7.862296212597443
+  },
+  {
+   "setting": "cpu4",
+   "runs": [
+    {
+     "prompt_tokens": 441,
+     "prefill_tps": 31.228477312192577,
+     "gen_tokens": 91,
+     "decode_tps": 8.842623075709179
+    },
+    {
+     "prompt_tokens": 441,
+     "prefill_tps": 31.203393910371116,
+     "gen_tokens": 60,
+     "decode_tps": 9.20917442514031
+    }
+   ],
+   "prefill_tps": 31.215935611281846,
+   "decode_tps": 9.025898750424744
+  },
+  {
+   "setting": "cpu6",
+   "runs": [
+    {
+     "prompt_tokens": 440,
+     "prefill_tps": 39.57379383798255,
+     "gen_tokens": 73,
+     "decode_tps": 7.60823707350099
+    },
+    {
+     "prompt_tokens": 441,
+     "prefill_tps": 37.20209536373315,
+     "gen_tokens": 91,
+     "decode_tps": 7.980027831881685
+    }
+   ],
+   "prefill_tps": 38.38794460085785,
+   "decode_tps": 7.794132452691338
+  },
+  {
+   "setting": "cpu10",
+   "runs": [
+    {
+     "prompt_tokens": 440,
+     "prefill_tps": 18.02987033204096,
+     "gen_tokens": 83,
+     "decode_tps": 0.23295962380849153
+    },
+    {
+     "prompt_tokens": 440,
+     "prefill_tps": 26.756394641496843,
+     "gen_tokens": 74,
+     "decode_tps": 0.29722301325494144
+    }
+   ],
+   "prefill_tps": 22.393132486768902,
+   "decode_tps": 0.26509131853171647
+  }
+ ],
+ "seconds": 1119.7015829086304
+}

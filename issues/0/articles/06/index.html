@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.06">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NP-hard problems in AI agents: bitfilter 0.06</title>
+<meta name="description" content="Article 0.06 of bitfilter: NP-hard problems in agentic computation, from transformer theory to benchmarks, verifiers and evolved programs.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted data-particles="anneal">
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.06<br><span class="k-quiet">November 3, 2026</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">NP-hard problems in AI agents<br><span class="k-quiet">NP-hard problems in agentic computation: what the research says language model agents can and cannot search</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="NP-HARD|AGENTS" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:5;--s:8"><img data-bit="220" data-method="bayer4" src="images/hanoi.png" width="720" height="480" alt="A Tower of Hanoi puzzle partway through: discs spread across three pegs."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted data-particles="drift">
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A note before we start" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">A note before we start</h2><k-display text="A NOTE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>An agent is a language model given a goal, some tools and a loop: plan, act, look at the result, try again. People now ask agents to book trips, schedule work, write and fix code, and search for proofs. A great many of these jobs are, underneath, instances of problems that complexity theory classifies as NP-hard or worse.</p><p>This article reads the research on what happens when the two meet. Some of it is theory: what a transformer can compute in one pass, and what writing out its reasoning adds. Some is measurement: benchmarks that turn up the difficulty until models fail. And some is engineering: systems that get around hardness by pairing a model with a search procedure, a solver or a checker.</p><p><a href="/issues/0/articles/04/">Article 0.04</a> covered the background, P, NP, 3-SAT and the exponential time hypothesis. Nothing here overturns it. A language model does not make NP-hard problems easy. The interesting question is what it does instead.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Every paper is linked. Numbers are as the papers state them. Some came from full texts read for this article and are worth checking against the PDF before quoting.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Why agents meet hard problems" data-part="Why agents meet hard problems" data-particles="drift">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Planning, scheduling and constraint satisfaction are the everyday work of agents, and they have known complexity.</p></div>
+<k-display class="z-end" text="HARD|BY|DESIGN" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Planning was always hard" data-part="Why agents meet hard problems" data-particles="search">
+<header class="k-stack"><h2 class="k-note k-quiet">Planning was always hard</h2><k-display text="PLANNING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Classical planning asks: given a start state, a goal and a set of actions with preconditions and effects, is there a sequence of actions that reaches the goal? In 1994 <a href="https://doi.org/10.1016/0004-3702(94)90081-7">Tom Bylander proved</a> that for propositional STRIPS planning, the standard formal model, deciding whether any plan exists is PSPACE-complete.</p><p>That is harder than NP. A plan can be exponentially long, so even checking a proposed plan can take exponential time in the worst case.</p><p>Most agent tasks are planning tasks in disguise. Booking a trip under a budget, with flights that connect and hotels that are open, is a constraint satisfaction problem. Assigning work to several agents is scheduling. These have no general efficient algorithm, and nothing about language models changes that.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Blocks on a table" data-part="Why agents meet hard problems" data-particles="search">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/blocks.png" width="720" height="480" alt="Blocksworld, the oldest test problem in AI planning: move one block at a time to reach a target arrangement. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Blocksworld, the oldest test problem in AI planning: move one block at a time to reach a target arrangement. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Easy to check, hard to find" data-part="Why agents meet hard problems" data-particles="search">
+<header class="k-stack"><h2 class="k-note k-quiet">Easy to check, hard to find</h2><k-display text="CHECK|FIND" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>For NP problems a proposed answer can be checked quickly, even when finding one seems to need search. That asymmetry is the most useful fact in this article.</p><p>An agent that guesses well and has a reliable checker can do a great deal. An agent that guesses well and checks its own work by guessing again has nothing to stand on. Much of the research below turns on exactly this difference.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Generate, then check" data-part="Why agents meet hard problems" data-particles="search">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/loop.png" width="720" height="480" alt="A generator proposes, a checker accepts or sends it back with a reason, and only checked answers leave the loop. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A generator proposes, a checker accepts or sends it back with a reason, and only checked answers leave the loop. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="What a transformer can compute" data-part="What a transformer can compute" data-particles="search">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Theory says a single pass through a transformer is shallow. Writing out steps makes it deep.</p></div>
+<k-display class="z-end" text="ONE|PASS" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Constant depth" data-part="What a transformer can compute" data-particles="rain">
+<header class="k-stack"><h2 class="k-note k-quiet">Constant depth</h2><k-display text="SHALLOW" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A transformer has a fixed number of layers. However long the input, the computation from input to the next token passes through the same small number of steps, all of them highly parallel.</p><p>In <a href="https://arxiv.org/abs/2207.00729">The Parallelism Tradeoff</a>, William Merrill and Ashish Sabharwal showed that transformers with realistic numeric precision can be simulated by constant-depth threshold circuits, a class called uniform TC<sup>0</sup>. If, as is widely believed, that class is smaller than P, then such transformers cannot reliably solve some problems in P in one pass, such as solving linear equalities.</p><p>They argue the limit comes from parallelism itself: any architecture as parallel as a transformer will share it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Composition fails" data-part="What a transformer can compute" data-particles="rain">
+<header class="k-stack"><h2 class="k-note k-quiet">Composition fails</h2><k-display text="COMPOSE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Binghui Peng, Srini Narayanan and Christos Papadimitriou came at the same question from communication complexity in <a href="https://arxiv.org/abs/2402.08164">On Limitations of the Transformer Architecture</a>. A single transformer layer cannot compose functions once the domains are large: finding someone's grandparent from a list of parent relations is their example.</p><p>They tie this to hallucination, and argue that under standard complexity conjectures several compositional tasks are out of reach for transformers at scale.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Wide and shallow, or long and narrow" data-part="What a transformer can compute" data-particles="rain">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/depth.png" width="720" height="480" alt="Left, a constant-depth computation: many units, few layers. Right, the same machinery run step by step, each step feeding the next. A diagram drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Left, a constant-depth computation: many units, few layers. Right, the same machinery run step by step, each step feeding the next. A diagram drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Thinking out loud adds depth" data-part="What a transformer can compute" data-particles="rain">
+<header class="k-stack"><h2 class="k-note k-quiet">Thinking out loud adds depth</h2><k-display text="CHAIN OF|THOUGHT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Chain of thought lets a model write intermediate steps and read them back. Each written token is another pass through the network, so the total computation becomes as deep as the reasoning is long.</p><p>Several results make this precise. <a href="https://arxiv.org/abs/2305.15408">Guhao Feng and colleagues</a> showed that bounded-depth transformers cannot output answers to basic arithmetic and equation tasks directly unless they grow super-polynomially, but can solve them, and a class of dynamic programming problems, by writing out derivations.</p><p>Zhiyuan Li and colleagues showed that without chain of thought, constant-depth transformers with constant precision are limited to the circuit class AC<sup>0</sup>, while with T steps they can solve anything a Boolean circuit of size T can. They titled the paper <a href="https://arxiv.org/abs/2402.12875">Chain of Thought Empowers Transformers to Solve Inherently Serial Problems</a>.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Exactly P" data-part="What a transformer can compute" data-particles="rain">
+<header class="k-stack"><h2 class="k-note k-quiet">Exactly P</h2><k-display text="EXACTLY P" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Merrill and Sabharwal then measured the gain exactly in <a href="https://arxiv.org/abs/2310.07923">The Expressive Power of Transformers with Chain of Thought</a>. A logarithmic number of steps adds little. A linear number lets transformers recognize all regular languages. A polynomial number gives exactly the class P.</p><p>This is the bridge to the rest of the issue. With polynomially many steps a transformer can run any polynomial-time algorithm. It cannot be expected to solve NP-hard problems in polynomial steps unless P equals NP. Search costs tokens, and on hard problems it costs a great many.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="How long, and how much memory" data-part="What a transformer can compute" data-particles="rain">
+<header class="k-stack"><h2 class="k-note k-quiet">How long, and how much memory</h2><k-display text="LENGTH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>If reasoning is computation, its length and memory matter. <a href="https://arxiv.org/abs/2502.02393">Alireza Amiri and colleagues</a> proved lower bounds on how many chain-of-thought steps hard-attention transformers need for several algorithmic tasks, tight up to logarithmic factors.</p><p>Ordinary chain of thought also keeps every step in context, which wastes memory. <a href="https://arxiv.org/abs/2503.14337">PENCIL</a>, by Chenxiao Yang and colleagues, adds a learned step that erases thoughts it no longer needs, and simulates any Turing machine with optimal time and space. Their 25 million parameter model, with a 2,048 token context, solves Einstein's puzzle.</p><p>Two 2026 preprints push further. <a href="https://arxiv.org/abs/2605.30757">Haozhou Zhang</a> separates chain of thought from looped transformers with a fixed-size state: the looped model cannot decide P-complete problems under a standard assumption, while polynomial-length chain of thought can. And <a href="https://arxiv.org/abs/2609.20335">Qiao and colleagues</a> argue that a fixed transformer is not Turing complete, but an agent with decision, execution and memory modules can be. Both are recent and not yet widely examined.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Search costs tokens" data-part="What a transformer can compute" data-theme="signal" data-particles="rain">
+<h2 class="k-note">Search costs tokens</h2><k-display class="z-end k-tone" text="SEARCH|COSTS|TOKENS" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Measuring the cliff" data-part="Measuring the cliff" data-particles="rain">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Benchmarks that turn the difficulty up until models fail, and what failing looks like.</p></div>
+<k-display class="z-end" text="THE|CLIFF" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Accuracy against difficulty" data-part="Measuring the cliff" data-particles="drift">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/cliff.png" width="720" height="480" alt="The shape most of these benchmarks report: high accuracy on small instances, then a steep fall. The solid curve stands for a reasoning model, the dashed one for a standard model. A schematic, not data.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">The shape most of these benchmarks report: high accuracy on small instances, then a steep fall. The solid curve stands for a reasoning model, the dashed one for a standard model. A schematic, not data.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sorted by complexity class" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">Sorted by complexity class</h2><k-display text="NPHARD|EVAL" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2312.14890">NPHardEval</a>, by Lizhou Fan and colleagues in 2023, built 900 questions from nine algorithmic problems across three classes: problems in P such as shortest path, NP-complete decision problems such as the traveling salesman decision version, and NP-hard optimization problems.</p><p>Across the models tested, average weighted accuracy was about 0.24 on P and 0.25 on NP-complete, and fell to about 0.02 on NP-hard. The data points are regenerated every month so that models cannot memorize them.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A benchmark that never saturates" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">A benchmark that never saturates</h2><k-display text="NPPC" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2504.11239">Chang Yang and colleagues</a> built NPPC on a simple observation. For NP-complete problems, instances can be generated at any difficulty, and answers can be checked cheaply. So a benchmark can keep getting harder forever.</p><p>Their tool covers 25 NP-complete problems. They report that it drives advanced models below 10% accuracy, and that DeepSeek-R1, Claude 3.7 Sonnet and o1 and o3-mini were the strongest models they tested.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="At the phase transition" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">At the phase transition</h2><k-display text="PHASE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Article 0.04 measured the random 3-SAT phase transition: formulas with about 4.27 clauses per variable are the hardest. Rishi Hazra and colleagues used it to ask <a href="https://arxiv.org/abs/2504.03930">Have Large Language Models Learned to Reason?</a></p><p>Standard models did well in the easy regions and dropped to about 10% in the hard region, which suggests they rely on statistical shortcuts that disappear at the threshold. DeepSeek-R1 was different: its accuracy in the hard region was higher than other models' accuracy in the easy region, which the authors read as evidence of real search.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reasoning models on small NP-hard instances" data-part="Measuring the cliff" data-particles="drift">
+<h2 class="k-note k-quiet">Reasoning models on small NP-hard instances</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Model</th><th>3-SAT</th><th>Traveling salesman</th></tr></thead><tbody><tr><td>o3-mini</td><td>96.1%</td><td>56.4%</td></tr><tr><td>o1</td><td>88.9%</td><td>45.8%</td></tr><tr><td>DeepSeek R1</td><td>81.3%</td><td>46.7%</td></tr><tr><td>Claude 3.5 Sonnet</td><td>12.9%</td><td>13.4%</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">Mean accuracy over difficulty levels, from <a href="https://arxiv.org/abs/2504.00294">Inference-Time Scaling for Complex Tasks</a> by Vidhisha Balachandran and colleagues at Microsoft Research, 2025. Traveling salesman instances had 6 to 13 cities. Even the reasoning models fell sharply on 3-SAT past about ten variables.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="More tokens, less return" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">More tokens, less return</h2><k-display text="RETURNS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The Microsoft study's main finding is that the benefit of spending more inference compute shrinks as problems get harder. On the traveling salesman problem all models began to struggle beyond its fifth difficulty level, and their token use leveled off while accuracy kept falling.</p><p>That is what the theory predicts. If each extra step of search buys a constant amount of progress and the search space grows exponentially, a fixed budget runs out.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The illusion of thinking" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">The illusion of thinking</h2><k-display text="ILLUSION" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In June 2025 Parshin Shojaee and colleagues at Apple published <a href="https://arxiv.org/abs/2506.06941">The Illusion of Thinking</a>. They gave reasoning models puzzles whose difficulty can be set exactly: Tower of Hanoi, checker jumping, river crossing and Blocksworld.</p><p>They reported three regimes. On easy puzzles, standard models did as well or better. On medium puzzles, reasoning models won. On hard puzzles both failed completely. Tower of Hanoi collapsed at about seven or eight discs, where a solution needs more than a hundred moves. Strangest of all, reasoning effort rose with difficulty and then fell, even with tokens to spare, and giving the models the solution algorithm did not help.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Eight discs" data-part="Measuring the cliff" data-particles="drift">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/hanoi.png" width="720" height="480" alt="Tower of Hanoi with n discs needs 2 to the n minus 1 moves: 255 for eight. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Tower of Hanoi with n discs needs 2 to the n minus 1 moves: 255 for eight. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="The reply" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">The reply</h2><k-display text="THE|REPLY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2506.09250">A comment by Alex Lawsen</a>, posted within days, argued that some of the collapse was an artifact. Long Tower of Hanoi solutions run into output-token limits. River crossing with more than five pairs and a boat for three has no solution at all, yet those instances were scored as failures. Asked for a program that generates the moves instead of the moves themselves, models did well on instances reported as failures. The comment lists Claude Opus as a co-author.</p><p>A third paper, <a href="https://arxiv.org/abs/2507.01231">Rethinking the Illusion of Thinking</a> by Iñaki Dellibarda Varela and colleagues, landed between them. The river crossing failures were a flaw in the test: on solvable instances, models handled more than 100 pairs. But the Tower of Hanoi limit, around eight discs, held up under stepwise and multi-agent prompting.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A knapsack by any other name" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">A knapsack by any other name</h2><k-display text="KNAPSACK" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2502.13776">Alex Duchnowski, Ellie Pavlick and Alexander Koller</a> posed the same NP-hard problems three ways: in textbook form, disguised as everyday situations, and with the rules inverted. Models solved the textbook versions systematically better.</p><p>Reasoning models did better overall but still varied widely with presentation. Part of what looks like problem solving is recognizing a problem seen before. For agents, whose problems arrive as messy requests and not as textbook knapsacks, that matters.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Faith and fate" data-part="Measuring the cliff" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">Faith and fate</h2><k-display text="COMPOSITION" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>An earlier paper set the frame for all of this. In <a href="https://arxiv.org/abs/2305.18654">Faith and Fate</a>, Nouha Dziri and colleagues modeled multiplication, logic grid puzzles and a dynamic programming problem as computation graphs, and found that transformers solve them by matching subgraphs seen in training rather than by systematic reasoning.</p><p>They argued that errors compound as graphs get deeper, which makes accuracy fall off as problems grow. The cliff in every chart in this part is the same shape.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Planning agents" data-part="Planning agents" data-particles="drift">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Years of tests on planning, from Blocksworld to booking a trip.</p></div>
+<k-display class="z-end" text="CAN IT|PLAN" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="PlanBench" data-part="Planning agents" data-particles="tour">
+<header class="k-stack"><h2 class="k-note k-quiet">PlanBench</h2><k-display text="PLAN|BENCH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2206.10498">Karthik Valmeekam, Subbarao Kambhampati and colleagues built PlanBench</a> from domains used in planning competitions. Its sharpest test is Mystery Blocksworld: the same problems with actions and objects renamed to nonsense words, so a model cannot lean on what it knows about blocks.</p><p>When OpenAI's o1 appeared they tested it at once, in <a href="https://arxiv.org/abs/2409.13373">LLMs Still Can't Plan; Can LRMs?</a> It was a large step: 97.8% on Blocksworld, where no earlier model had come close. On Mystery Blocksworld it scored 52.8%, against less than 5% for every earlier model.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Blocksworld and its mystery twin" data-part="Planning agents" data-particles="tour">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/planbench.png" width="720" height="480" alt="Zero-shot accuracy on 600 instances, from Valmeekam, Stechly and Kambhampati, 2024. Left group, Blocksworld: GPT-4o 35.5%, LLaMA 3.1 405B 62.6%, o1-preview 97.8%. Right group, Mystery Blocksworld: 0%, 0.8% and 52.8%.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Zero-shot accuracy on 600 instances, from Valmeekam, Stechly and Kambhampati, 2024. Left group, Blocksworld: GPT-4o 35.5%, LLaMA 3.1 405B 62.6%, o1-preview 97.8%. Right group, Mystery Blocksworld: 0%, 0.8% and 52.8%.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="What it cost" data-part="Planning agents" data-particles="tour">
+<h2 class="k-note k-quiet">What it cost</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Planner</th><th>Cost per 100 instances</th><th>Time per instance</th></tr></thead><tbody><tr><td>o1-preview</td><td>$42.12</td><td>about 40 seconds</td></tr><tr><td>GPT-4o</td><td>$0.65</td><td></td></tr><tr><td>Fast Downward, a classical planner</td><td></td><td>0.265 seconds</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">From the same paper. On 110 larger Blocksworld problems, with optimal plans of 20 to 40 steps, o1-preview's accuracy fell to 23.63%. Fast Downward is complete on these problems.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Impossible problems" data-part="Planning agents" data-particles="tour">
+<header class="k-stack"><h2 class="k-note k-quiet">Impossible problems</h2><k-display text="UNSOLV|ABLE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A follow-up, <a href="https://arxiv.org/abs/2410.02162">Planning in Strawberry Fields</a>, asked o1 to plan on problems with no solution. It recognized only 27% of the unsolvable Blocksworld instances as unsolvable. For about 54% it produced a complete plan for a problem that has none.</p><p>An agent that confidently returns a plan for an impossible task is worse than one that says it cannot find one. A checker would catch it. The model on its own did not.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Without tools" data-part="Planning agents" data-particles="tour">
+<header class="k-stack"><h2 class="k-note k-quiet">Without tools</h2><k-display text="BY HAND" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2511.21591">Schepanowski and Ling</a> tested four models on the 8-puzzle, the sliding tile game, with no tools. Failures came from two sources: losing track of the board, which led to illegal moves, and weak heuristics, which led to loops.</p><p>Even when an external validator supplied only legal moves, none of the models solved any puzzle in that setting.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="TravelPlanner" data-part="Planning agents" data-particles="tour">
+<header class="k-stack"><h2 class="k-note k-quiet">TravelPlanner</h2><k-display text="TRAVEL" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2402.01622">TravelPlanner, by Jian Xie and colleagues</a> in 2024, gives an agent tools over nearly four million records of flights, hotels, restaurants and attractions, and 1,225 travel requests with budgets and constraints.</p><p>In the original paper even GPT-4 succeeded on only 0.6% of requests. It is a constraint satisfaction problem dressed as a chore, and agents could not keep all the constraints satisfied at once.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Trip planning, from 0.6% to 93.9%" data-part="Planning agents" data-particles="tour">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/travel.png" width="720" height="480" alt="Success rates on TravelPlanner reported in four papers: GPT-4 0.6%; o1-preview 10% (validation set); GPT-5 21.2%; Planner-R1, a smaller model trained with reinforcement learning, 56.9%; and an LLM translating requests for an SMT solver, 93.9%. Settings differ between papers, so read this as a sequence of results, not a controlled comparison.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Success rates on <a href="https://arxiv.org/abs/2402.01622">TravelPlanner</a> reported in four papers: GPT-4 0.6%; o1-preview 10% (validation set); GPT-5 21.2%; <a href="https://arxiv.org/abs/2509.25779">Planner-R1</a>, a smaller model trained with reinforcement learning, 56.9%; and an LLM translating requests for an SMT solver, 93.9%. Settings differ between papers, so read this as a sequence of results, not a controlled comparison.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Training the agent" data-part="Planning agents" data-particles="tour">
+<header class="k-stack"><h2 class="k-note k-quiet">Training the agent</h2><k-display text="PLANNER|R1" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2509.25779">Siyu Zhu and colleagues</a> trained a smaller model with reinforcement learning on the TravelPlanner task itself, with shaped rewards for satisfying constraints. Planner-R1 reached a 56.9% final pass rate with only 180 training queries, which they report as 2.7 times GPT-5's 21.2%.</p><p>Training helps. It does not change what the problem is. The largest jump in the chart came from somewhere else.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Checking your own work" data-part="Checking your own work" data-particles="tour">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Can a model verify its own answers? The evidence says not reliably, and some theory says not in general.</p></div>
+<k-display class="z-end" text="WHO|CHECKS" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="GPT-4 doesn't know it's wrong" data-part="Checking your own work" data-particles="repel">
+<header class="k-stack"><h2 class="k-note k-quiet">GPT-4 doesn't know it's wrong</h2><k-display text="WRONG" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2310.12397">Kaya Stechly, Matthew Marquez and Subbarao Kambhampati</a> gave GPT-4 graph coloring, a classic NP-complete problem, and let it critique and revise its own answers. It was poor at both solving and verifying colorings.</p><p>Iterative prompting did improve results, but not because of the critiques. The gains came mostly from the right answer already being among the model's top few guesses. The content of the self-criticism, they found, seemed largely irrelevant.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sound verifiers win" data-part="Checking your own work" data-particles="repel">
+<header class="k-stack"><h2 class="k-note k-quiet">Sound verifiers win</h2><k-display text="SOUND" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A larger follow-up, <a href="https://arxiv.org/abs/2402.08115">On the Self-Verification Limitations of Large Language Models</a>, tested Game of 24, graph coloring and STRIPS planning. Self-critique made results substantially worse. A sound external verifier, a program that checks answers correctly every time, gave large gains.</p><p>This is the most consistent finding in the issue. When the checker is a model, errors in checking feed errors in solving. When the checker is sound, every accepted answer is right.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Checking can be hard too" data-part="Checking your own work" data-particles="repel">
+<header class="k-stack"><h2 class="k-note k-quiet">Checking can be hard too</h2><k-display text="NP|COMPLETE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Some recent theory argues that self-verification is not just unreliable but hard in principle. Robin Young's <a href="https://arxiv.org/abs/2501.15446">NP-Hard Lower Bound Complexity for Semantic Self-Verification</a> reduces 3-SAT to the problem of checking whether an AI system has correctly interpreted its rules, and argues that even simplified forms face computational barriers.</p><p>A broader argument comes from <a href="https://arxiv.org/abs/2507.07505">Hallucination Stations</a>, by Varin Sikka and Vishal Sikka, which reasons from the fixed compute per token that beyond some task complexity, models and agents cannot reliably carry out computational tasks or verify them. It is short and informal, better read as an argument than a theorem.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Hallucination by necessity" data-part="Checking your own work" data-particles="repel">
+<header class="k-stack"><h2 class="k-note k-quiet">Hallucination by necessity</h2><k-display text="INEVITABLE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Ziwei Xu and colleagues argued in <a href="https://arxiv.org/abs/2401.11817">Hallucination is Inevitable</a> that, if hallucination is defined as disagreement with a computable ground truth, no computable model can avoid it on every problem: a diagonal argument rules it out.</p><p>Adam Kalai and Santosh Vempala found a statistical floor of a different kind in <a href="https://arxiv.org/abs/2311.14648">Calibrated Language Models Must Hallucinate</a>: a calibrated model must invent facts at a rate tied to how many facts appeared only once in training. And in <a href="https://arxiv.org/abs/2509.04664">Why Language Models Hallucinate</a>, Kalai and colleagues argue that benchmarks which penalize saying I don't know keep rewarding confident guesses.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Check with something sound" data-part="Checking your own work" data-theme="signal" data-particles="rain">
+<h2 class="k-note">Check with something sound</h2><k-display class="z-end k-tone" text="CHECK|WITH|SOMETHING|SOUND" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Hybrids" data-part="Hybrids" data-particles="repel">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The systems that work pair the model with a search procedure, a solver or a checker.</p></div>
+<k-display class="z-end" text="PROPOSE|AND|DISPOSE" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="LLM-Modulo" data-part="Hybrids" data-particles="swarm">
+<header class="k-stack"><h2 class="k-note k-quiet">LLM-Modulo</h2><k-display text="MODULO" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Kambhampati and colleagues set out the position in <a href="https://arxiv.org/abs/2402.01817">LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks</a>. Language models are good approximate sources of knowledge and candidate answers. They are not, by themselves, planners or verifiers.</p><p>So use them as generators inside a loop with sound critics. The model proposes, external checkers accept or reject with reasons, and correctness comes from the checkers.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="With a verifier" data-part="Hybrids" data-particles="swarm">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/modulo.png" width="720" height="480" alt="o1-preview alone (gray) and inside an LRM-Modulo loop with a sound verifier (bright), from Planning in Strawberry Fields. Left to right: hard Blocksworld 23.6% to 98.2%; Sokoban 12.7% to 43.6%; graph coloring 64% to 94%; travel planning 10% to 65%.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">o1-preview alone (gray) and inside an LRM-Modulo loop with a sound verifier (bright), from Planning in Strawberry Fields. Left to right: hard Blocksworld 23.6% to 98.2%; Sokoban 12.7% to 43.6%; graph coloring 64% to 94%; travel planning 10% to 65%.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Translate, then solve" data-part="Hybrids" data-particles="swarm">
+<header class="k-stack"><h2 class="k-note k-quiet">Translate, then solve</h2><k-display text="TRANSLATE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A second pattern hands the search to a classical solver. <a href="https://arxiv.org/abs/2304.11477">In LLM+P</a>, Bo Liu and colleagues had the model translate a planning problem into PDDL, the standard planning language, let a classical planner solve it, and translate the plan back. The model did no search at all, and the system found optimal plans for most problems where the model alone could not find feasible ones.</p><p><a href="https://arxiv.org/abs/2404.11891">Yilun Hao and colleagues</a> did the same for TravelPlanner with an SMT solver, reaching a 93.9% success rate against 10% for o1-preview. When requests were unsatisfiable, their system repaired and solved 81.6% and 91.7% of them on two datasets. <a href="https://arxiv.org/abs/2310.06116">OptiMUS</a>, by Ali AhmadiTeshnizi and colleagues, does it for optimization problems, writing and debugging mixed integer programming models from plain descriptions.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Search over thoughts" data-part="Hybrids" data-particles="swarm">
+<header class="k-stack"><h2 class="k-note k-quiet">Search over thoughts</h2><k-display text="TREE OF|THOUGHTS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2305.10601">Tree of Thoughts, by Shunyu Yao and colleagues</a> in 2023, kept the search inside the model's own loop. The model proposes possible next steps, scores partial solutions, and a breadth-first or depth-first search explores and backtracks.</p><p>On the Game of 24, making 24 from four numbers, GPT-4 with ordinary chain of thought solved 4% of tasks. With <a href="https://arxiv.org/abs/2305.10601">Tree of Thoughts</a> it solved 74%. The search was explicit, and the arithmetic could be checked.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Spending compute wisely" data-part="Hybrids" data-particles="swarm">
+<header class="k-stack"><h2 class="k-note k-quiet">Spending compute wisely</h2><k-display text="TEST|TIME" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2408.03314">Charlie Snell and colleagues</a> studied how to spend extra compute at inference: searching against a learned verifier, or letting the model revise its answer. Allocating compute according to how hard each prompt is improved efficiency more than fourfold over simply sampling many answers and picking the best.</p><p>On problems where a small model already had some success, compute spent this way could beat a model fourteen times larger. On problems where it had none, it could not. Search amplifies ability. It does not create it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Evolving programs" data-part="Evolving programs" data-particles="swarm">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 7</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Instead of solving hard instances directly, let the model write heuristics, and keep the ones that score.</p></div>
+<k-display class="z-end" text="WRITE THE|PROGRAM|NOT THE|ANSWER" indent="0 1 2 0" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Large language models as optimizers" data-part="Evolving programs" data-particles="anneal">
+<header class="k-stack"><h2 class="k-note k-quiet">Large language models as optimizers</h2><k-display text="OPRO" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The direct approach fails, and it is worth seeing how. In <a href="https://arxiv.org/abs/2309.03409">Large Language Models as Optimizers</a>, Chengrun Yang and colleagues fed a model its past solutions and their scores and asked for better ones. It worked well for prompts.</p><p>They also tried the traveling salesman problem. GPT-4 found optimal tours for 10 cities and was within 0.2% for 15, but the gap grew to 1.4% at 20 and 11.0% at 50, worse than the simple farthest insertion heuristic at 9.8%. The authors note that performance degrades dramatically on larger problems.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="FunSearch" data-part="Evolving programs" data-particles="anneal">
+<header class="k-stack"><h2 class="k-note k-quiet">FunSearch</h2><k-display text="FUN|SEARCH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://doi.org/10.1038/s41586-023-06924-6">FunSearch, from Bernardino Romera-Paredes and colleagues</a> at Google DeepMind, published in Nature in December 2023, changed the target. The model writes programs that generate solutions, an automatic evaluator scores them, and the best programs seed the next round.</p><p>It found a cap set of size 512 in dimension 8, larger than any known, and improved lower bounds on the cap set problem. For online bin packing, a classic NP-hard problem, it found heuristics that beat the standard first fit and best fit rules. The evaluator, not the model, guaranteed every result.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A population of programs" data-part="Evolving programs" data-particles="anneal">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/evolve.png" width="720" height="480" alt="Programs across six generations, each descended from a parent, with better scores drawn larger. The lit one is the best. A diagram drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Programs across six generations, each descended from a parent, with better scores drawn larger. The lit one is the best. A diagram drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="AlphaEvolve" data-part="Evolving programs" data-particles="anneal">
+<header class="k-stack"><h2 class="k-note k-quiet">AlphaEvolve</h2><k-display text="ALPHA|EVOLVE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://arxiv.org/abs/2506.13131">AlphaEvolve</a>, released by Google DeepMind in 2025 and <a href="https://arxiv.org/abs/2506.13131">described by Alexander Novikov and colleagues</a>, extends the idea to whole codebases. Gemini models propose edits, automated evaluators score them, and an evolutionary database keeps the best.</p><p>It found an algorithm to multiply two 4 by 4 complex matrices with 48 multiplications, which the paper describes as the first improvement in this setting since Strassen in 1969. A scheduling heuristic it found for Google's Borg cluster manager continuously recovers on average 0.7% of Google's fleet-wide compute. On over 50 open mathematical problems it matched the best known constructions in about 75% of cases and improved on them in about 20%.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Heuristics that evolve" data-part="Evolving programs" data-particles="anneal">
+<header class="k-stack"><h2 class="k-note k-quiet">Heuristics that evolve</h2><k-display text="HEURISTICS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Smaller systems use the same loop for combinatorial optimization. <a href="https://arxiv.org/abs/2401.02051">Evolution of Heuristics, by Fei Liu and colleagues</a>, evolves ideas written in plain language alongside the code that implements them. On online bin packing it reports a 2.24% gap to the lower bound, against 3.78% for <a href="https://doi.org/10.1038/s41586-023-06924-6">FunSearch</a> and 4.87% for best fit, with about 2,000 model queries where FunSearch used around a million.</p><p><a href="https://arxiv.org/abs/2402.01145">ReEvo, by Haoran Ye and colleagues</a>, adds reflection: the model compares better and worse heuristics in words, and those comparisons steer the search. Plugged into existing solvers across six problems including the traveling salesman and vehicle routing, it improved a neural solver's gap on 1,000-city instances from 52% to 29%.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Why this works" data-part="Evolving programs" data-particles="anneal">
+<header class="k-stack"><h2 class="k-note k-quiet">Why this works</h2><k-display text="WHY IT|WORKS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>None of these systems claim to solve NP-hard problems efficiently. They search a space of programs, and they keep only what an evaluator certifies. The language model's job is to make good proposals: plausible code, sensible ideas, variations worth trying.</p><p>That is the pattern every successful system in this article shares. The model proposes. Something sound disposes.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Open questions" data-part="Open questions" data-particles="anneal">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 8</p><p class="k-ruled k-quiet" style="--c:5;--m:12">What the research has settled, and what it has not.</p></div>
+<k-display class="z-end" text="WHAT|REMAINS" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Settled, mostly" data-part="Open questions" data-particles="drift">
+<h2 class="k-note k-quiet">Settled, mostly</h2><dl class="k-dl z-end"><dt>Hardness stays</dt><dd>No result suggests language models make NP-hard problems easy in general.</dd><dt>Depth needs steps</dt><dd>Without chain of thought, a transformer's one pass is shallow. With polynomially many steps it reaches exactly P.</dd><dt>Accuracy falls off</dt><dd>On every benchmark that scales difficulty, accuracy collapses past some size.</dd><dt>Self-checking is weak</dt><dd>Models verify their own answers poorly. Sound external checkers help a great deal.</dd><dt>Hybrids win</dt><dd>Translating to solvers, searching over programs and checking with sound verifiers give the strongest results.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Open" data-part="Open questions" data-particles="drift">
+<h2 class="k-note k-quiet">Open</h2><dl class="k-dl z-end"><dt>How far the cliff moves</dt><dd>Each model generation pushes the collapse point further. How far can it go before cost dominates?</dd><dt>What reasoning models do</dt><dd>Is DeepSeek-R1's behavior at the 3-SAT threshold real search, and can it scale?</dd><dt>Fair tests</dt><dd><a href="https://arxiv.org/abs/2506.06941">The Illusion of Thinking</a> debate showed how easily output limits and unsolvable instances distort results.</dd><dt>Messy problems</dt><dd>Real requests are not textbook problems. How much of measured skill is recognition?</dd><dt>Orchestration</dt><dd>Scheduling many agents and tools is itself a hard problem. Little theory yet addresses it directly.</dd><dt>Verification</dt><dd>Where no sound checker exists, as in open-ended tasks, what replaces it?</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="The shape of the answer" data-part="Open questions" data-particles="drift">
+<header class="k-stack"><h2 class="k-note k-quiet">The shape of the answer</h2><k-display text="THE SHAPE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Read together, these papers draw a consistent picture. A language model is a fast, broad, fallible proposer. On easy instances it is often right. On hard ones it is often confidently wrong, and it cannot reliably tell which is which.</p><p>Hardness does not go away, but it can be managed. Give the search to something that searches, the checking to something that checks, and let the model do what it is good at: turning a messy request into a precise problem, and suggesting the next thing to try.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Propose and check" data-part="Open questions" data-theme="signal" data-particles="rain">
+<h2 class="k-note">Propose and check</h2><k-display class="z-end k-tone" text="THE MODEL|PROPOSES|THE CHECKER|DISPOSES" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Glossary" data-particles="drift">
+<h2 class="k-note k-quiet">Glossary</h2><dl class="k-dl z-end"><dt>Agent</dt><dd>A language model run in a loop with tools, acting toward a goal.</dd><dt>NP-hard</dt><dd>At least as hard as every problem in NP. No efficient general algorithm is known.</dd><dt>PSPACE-complete</dt><dd>As hard as any problem solvable with polynomial memory. Classical plan existence is in this class.</dd><dt>Chain of thought</dt><dd>Intermediate reasoning written out as tokens before an answer.</dd><dt>TC<sup>0</sup>, AC<sup>0</sup></dt><dd>Classes of constant-depth circuits, used to bound what one transformer pass can compute.</dd><dt>Sound verifier</dt><dd>A checker that never accepts a wrong answer.</dd><dt>LLM-Modulo</dt><dd>A framework where a model generates candidates and sound critics check them.</dd><dt>SMT solver</dt><dd>A program that decides whether logical constraints over numbers and other types can all be satisfied.</dd><dt>Heuristic</dt><dd>A rule of thumb that usually finds good solutions without guarantees.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading list" data-particles="drift">
+<h2 class="k-note k-quiet">Reading list</h2><dl class="k-dl z-end"><dt>Theory</dt><dd><a href="https://arxiv.org/abs/2207.00729">The Parallelism Tradeoff</a>. <a href="https://arxiv.org/abs/2402.08164">On Limitations of the Transformer Architecture</a>. <a href="https://arxiv.org/abs/2305.15408">Towards Revealing the Mystery behind Chain of Thought</a>. <a href="https://arxiv.org/abs/2402.12875">Chain of Thought Empowers Transformers to Solve Inherently Serial Problems</a>. <a href="https://arxiv.org/abs/2310.07923">The Expressive Power of Transformers with Chain of Thought</a>. <a href="https://arxiv.org/abs/2502.02393">Lower Bounds for Chain-of-Thought Reasoning in Hard-Attention Transformers</a>. <a href="https://arxiv.org/abs/2503.14337">PENCIL</a>: Long Thoughts with Short Memory. <a href="https://arxiv.org/abs/2605.30757">Chain-of-Thought and Compressed Looped Transformers</a>. <a href="https://arxiv.org/abs/2609.20335">On the Turing Completeness of Transformers and Agents</a></dd><dt>Benchmarks</dt><dd><a href="https://arxiv.org/abs/2312.14890">NPHardEval</a>. <a href="https://arxiv.org/abs/2504.11239">Nondeterministic Polynomial-time Problem Challenge</a>. <a href="https://arxiv.org/abs/2407.00379">GraphArena</a>. <a href="https://arxiv.org/abs/2502.13776">A Knapsack by Any Other Name</a>. <a href="https://arxiv.org/abs/2504.03930">Have Large Language Models Learned to Reason?</a> <a href="https://arxiv.org/abs/2504.00294">Inference-Time Scaling for Complex Tasks</a>. <a href="https://arxiv.org/abs/2305.18654">Faith and Fate</a>. The Illusion of Thinking. <a href="https://arxiv.org/abs/2506.09250">Comment on The Illusion of Thinking</a>. <a href="https://arxiv.org/abs/2507.01231">Rethinking the Illusion of Thinking</a>. <a href="https://arxiv.org/abs/2510.09227">RegexPSPACE</a></dd><dt>Planning</dt><dd><a href="https://arxiv.org/abs/2206.10498">PlanBench</a>. <a href="https://arxiv.org/abs/2409.13373">LLMs Still Can't Plan; Can LRMs?</a> <a href="https://arxiv.org/abs/2410.02162">Planning in Strawberry Fields</a>. <a href="https://arxiv.org/abs/2511.21591">On the Limits of Innate Planning in Large Language Models</a>. <a href="https://arxiv.org/abs/2402.01622">TravelPlanner</a>. <a href="https://arxiv.org/abs/2509.25779">Planner-R1</a></dd><dt>Verification</dt><dd><a href="https://arxiv.org/abs/2310.12397">GPT-4 Doesn't Know It's Wrong</a>. <a href="https://arxiv.org/abs/2402.08115">On the Self-Verification Limitations of Large Language Models</a>. <a href="https://arxiv.org/abs/2501.15446">NP-Hard Lower Bound Complexity for Semantic Self-Verification</a>. <a href="https://arxiv.org/abs/2507.07505">Hallucination Stations</a>. <a href="https://arxiv.org/abs/2401.11817">Hallucination is Inevitable</a>. <a href="https://arxiv.org/abs/2311.14648">Calibrated Language Models Must Hallucinate</a>. <a href="https://arxiv.org/abs/2509.04664">Why Language Models Hallucinate</a></dd><dt>Hybrids</dt><dd><a href="https://arxiv.org/abs/2402.01817">LLM-Modulo Frameworks</a>. <a href="https://arxiv.org/abs/2304.11477">LLM+P</a>. <a href="https://arxiv.org/abs/2404.11891">Large Language Models Can Solve Real-World Planning Rigorously with Formal Verification Tools</a>. <a href="https://arxiv.org/abs/2310.06116">OptiMUS</a>. <a href="https://arxiv.org/abs/2305.10601">Tree of Thoughts</a>. <a href="https://arxiv.org/abs/2408.03314">Scaling LLM Test-Time Compute Optimally</a></dd><dt>Evolving programs</dt><dd><a href="https://arxiv.org/abs/2309.03409">Large Language Models as Optimizers</a>. <a href="https://doi.org/10.1038/s41586-023-06924-6">FunSearch</a>. <a href="https://arxiv.org/abs/2506.13131">AlphaEvolve</a>. <a href="https://arxiv.org/abs/2401.02051">Evolution of Heuristics</a>. <a href="https://arxiv.org/abs/2402.01145">ReEvo</a></dd><dt>In this zine</dt><dd><a href="/issues/0/articles/04/">Article 0.04, 3-SAT and the exponential time hypothesis</a></dd></dl>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted data-particles="drift">
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:720px">
+    <dt>Issue</dt><dd>bitfilter 0.06, November 3, 2026</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Research</dt><dd>Written for this article from the papers linked throughout. Every arXiv identifier was checked against arXiv. Figures from full texts were read through a summarizing tool and are worth checking against the PDFs.</dd>
+    <dt>Motion</dt><dd>Each spread has a particle field: wandering search, falling bits, a traveling tour, mutual repulsion, swarming to tasks and annealing to a lattice. They pause off screen and stay still if you prefer reduced motion.</dd>
+    <dt>Pictures</dt><dd>Drawn for this article and filtered in your browser. Bar charts use the papers' numbers.</dd>
+    <dt>Next</dt><dd><a href="/">All issues</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

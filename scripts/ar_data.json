@@ -1,0 +1,1179 @@
+{
+ "A": {
+  "0.0": [
+   {
+    "gen": 0,
+    "styles": 1000.0,
+    "entropy": 6.80414924841634,
+    "tail_mass": 0.23234217182612663
+   },
+   {
+    "gen": 1,
+    "styles": 831.8,
+    "entropy": 6.691430567296289,
+    "tail_mass": 0.22868
+   },
+   {
+    "gen": 2,
+    "styles": 715.8,
+    "entropy": 6.629156294916444,
+    "tail_mass": 0.22826
+   },
+   {
+    "gen": 3,
+    "styles": 643.2,
+    "entropy": 6.589823247127261,
+    "tail_mass": 0.23290000000000002
+   },
+   {
+    "gen": 4,
+    "styles": 577.6,
+    "entropy": 6.5563600500632,
+    "tail_mass": 0.23467999999999994
+   },
+   {
+    "gen": 5,
+    "styles": 527.4,
+    "entropy": 6.531835548387254,
+    "tail_mass": 0.23690000000000003
+   },
+   {
+    "gen": 6,
+    "styles": 489.6,
+    "entropy": 6.489399140359117,
+    "tail_mass": 0.23792
+   },
+   {
+    "gen": 7,
+    "styles": 461.2,
+    "entropy": 6.446322057464049,
+    "tail_mass": 0.23693999999999998
+   },
+   {
+    "gen": 8,
+    "styles": 430.0,
+    "entropy": 6.404692576872021,
+    "tail_mass": 0.23606000000000002
+   },
+   {
+    "gen": 9,
+    "styles": 407.4,
+    "entropy": 6.383522397077735,
+    "tail_mass": 0.23994
+   },
+   {
+    "gen": 10,
+    "styles": 384.4,
+    "entropy": 6.364939126882014,
+    "tail_mass": 0.2392
+   },
+   {
+    "gen": 11,
+    "styles": 366.2,
+    "entropy": 6.323971546601714,
+    "tail_mass": 0.23935999999999996
+   },
+   {
+    "gen": 12,
+    "styles": 351.2,
+    "entropy": 6.284767111226459,
+    "tail_mass": 0.23965999999999998
+   },
+   {
+    "gen": 13,
+    "styles": 338.8,
+    "entropy": 6.259258553994135,
+    "tail_mass": 0.23912
+   },
+   {
+    "gen": 14,
+    "styles": 328.8,
+    "entropy": 6.240869423794019,
+    "tail_mass": 0.23770000000000002
+   },
+   {
+    "gen": 15,
+    "styles": 316.2,
+    "entropy": 6.199760877348299,
+    "tail_mass": 0.23259999999999997
+   },
+   {
+    "gen": 16,
+    "styles": 307.4,
+    "entropy": 6.173502210970829,
+    "tail_mass": 0.23162
+   },
+   {
+    "gen": 17,
+    "styles": 298.6,
+    "entropy": 6.144820124898386,
+    "tail_mass": 0.23426
+   },
+   {
+    "gen": 18,
+    "styles": 290.0,
+    "entropy": 6.127519298605293,
+    "tail_mass": 0.23398
+   },
+   {
+    "gen": 19,
+    "styles": 280.0,
+    "entropy": 6.091764136453053,
+    "tail_mass": 0.23295999999999997
+   },
+   {
+    "gen": 20,
+    "styles": 271.8,
+    "entropy": 6.071474621720896,
+    "tail_mass": 0.23157999999999998
+   },
+   {
+    "gen": 21,
+    "styles": 262.6,
+    "entropy": 6.044400647577911,
+    "tail_mass": 0.23268
+   },
+   {
+    "gen": 22,
+    "styles": 253.6,
+    "entropy": 6.011715864323494,
+    "tail_mass": 0.23206
+   },
+   {
+    "gen": 23,
+    "styles": 247.4,
+    "entropy": 5.983103965593805,
+    "tail_mass": 0.23081999999999997
+   },
+   {
+    "gen": 24,
+    "styles": 240.6,
+    "entropy": 5.96541122517825,
+    "tail_mass": 0.2311
+   },
+   {
+    "gen": 25,
+    "styles": 235.8,
+    "entropy": 5.948671172360344,
+    "tail_mass": 0.2292
+   },
+   {
+    "gen": 26,
+    "styles": 230.4,
+    "entropy": 5.936587269000471,
+    "tail_mass": 0.22967999999999997
+   },
+   {
+    "gen": 27,
+    "styles": 223.8,
+    "entropy": 5.934775109688147,
+    "tail_mass": 0.23331999999999997
+   },
+   {
+    "gen": 28,
+    "styles": 219.2,
+    "entropy": 5.919161489847221,
+    "tail_mass": 0.23314
+   },
+   {
+    "gen": 29,
+    "styles": 215.6,
+    "entropy": 5.884610332241381,
+    "tail_mass": 0.23148000000000005
+   },
+   {
+    "gen": 30,
+    "styles": 210.8,
+    "entropy": 5.876016285978628,
+    "tail_mass": 0.23132000000000003
+   }
+  ],
+  "0.1": [
+   {
+    "gen": 0,
+    "styles": 1000.0,
+    "entropy": 6.80414924841634,
+    "tail_mass": 0.23234217182612663
+   },
+   {
+    "gen": 1,
+    "styles": 831.8,
+    "entropy": 6.697564453610648,
+    "tail_mass": 0.22956000000000004
+   },
+   {
+    "gen": 2,
+    "styles": 741.2,
+    "entropy": 6.6559167587506805,
+    "tail_mass": 0.23138
+   },
+   {
+    "gen": 3,
+    "styles": 695.2,
+    "entropy": 6.641188222359884,
+    "tail_mass": 0.23504
+   },
+   {
+    "gen": 4,
+    "styles": 662.6,
+    "entropy": 6.601987638064273,
+    "tail_mass": 0.23342000000000002
+   },
+   {
+    "gen": 5,
+    "styles": 650.4,
+    "entropy": 6.592634437991842,
+    "tail_mass": 0.23428
+   },
+   {
+    "gen": 6,
+    "styles": 633.6,
+    "entropy": 6.5573962102066705,
+    "tail_mass": 0.2319
+   },
+   {
+    "gen": 7,
+    "styles": 625.2,
+    "entropy": 6.544164926220193,
+    "tail_mass": 0.23106
+   },
+   {
+    "gen": 8,
+    "styles": 618.4,
+    "entropy": 6.535341825736907,
+    "tail_mass": 0.23186
+   },
+   {
+    "gen": 9,
+    "styles": 619.2,
+    "entropy": 6.533476658063106,
+    "tail_mass": 0.23349999999999999
+   },
+   {
+    "gen": 10,
+    "styles": 611.8,
+    "entropy": 6.514506582914278,
+    "tail_mass": 0.23091999999999996
+   },
+   {
+    "gen": 11,
+    "styles": 611.2,
+    "entropy": 6.545588286417479,
+    "tail_mass": 0.23411999999999997
+   },
+   {
+    "gen": 12,
+    "styles": 616.4,
+    "entropy": 6.5423867157667654,
+    "tail_mass": 0.23422
+   },
+   {
+    "gen": 13,
+    "styles": 611.0,
+    "entropy": 6.5472228785710955,
+    "tail_mass": 0.23624
+   },
+   {
+    "gen": 14,
+    "styles": 616.2,
+    "entropy": 6.548480622995268,
+    "tail_mass": 0.23742000000000002
+   },
+   {
+    "gen": 15,
+    "styles": 617.8,
+    "entropy": 6.5552926597245005,
+    "tail_mass": 0.23958
+   },
+   {
+    "gen": 16,
+    "styles": 614.2,
+    "entropy": 6.537604629013522,
+    "tail_mass": 0.2366
+   },
+   {
+    "gen": 17,
+    "styles": 606.2,
+    "entropy": 6.530391083584128,
+    "tail_mass": 0.23690000000000003
+   },
+   {
+    "gen": 18,
+    "styles": 611.8,
+    "entropy": 6.520285463271445,
+    "tail_mass": 0.23562
+   },
+   {
+    "gen": 19,
+    "styles": 614.8,
+    "entropy": 6.530678283313816,
+    "tail_mass": 0.23748
+   },
+   {
+    "gen": 20,
+    "styles": 605.8,
+    "entropy": 6.533430725353729,
+    "tail_mass": 0.23784
+   },
+   {
+    "gen": 21,
+    "styles": 596.2,
+    "entropy": 6.51416470181032,
+    "tail_mass": 0.23306
+   },
+   {
+    "gen": 22,
+    "styles": 601.8,
+    "entropy": 6.510287875174749,
+    "tail_mass": 0.23271999999999998
+   },
+   {
+    "gen": 23,
+    "styles": 598.4,
+    "entropy": 6.492442059181585,
+    "tail_mass": 0.23132000000000003
+   },
+   {
+    "gen": 24,
+    "styles": 595.4,
+    "entropy": 6.488913707104741,
+    "tail_mass": 0.22892
+   },
+   {
+    "gen": 25,
+    "styles": 595.8,
+    "entropy": 6.481392232377388,
+    "tail_mass": 0.22772
+   },
+   {
+    "gen": 26,
+    "styles": 598.0,
+    "entropy": 6.494002413218636,
+    "tail_mass": 0.22938
+   },
+   {
+    "gen": 27,
+    "styles": 597.0,
+    "entropy": 6.509847127314695,
+    "tail_mass": 0.23201999999999998
+   },
+   {
+    "gen": 28,
+    "styles": 590.6,
+    "entropy": 6.4887068407334825,
+    "tail_mass": 0.23052
+   },
+   {
+    "gen": 29,
+    "styles": 594.6,
+    "entropy": 6.504851467027626,
+    "tail_mass": 0.23217999999999997
+   },
+   {
+    "gen": 30,
+    "styles": 597.0,
+    "entropy": 6.529050344126908,
+    "tail_mass": 0.23399999999999999
+   }
+  ],
+  "0.3": [
+   {
+    "gen": 0,
+    "styles": 1000.0,
+    "entropy": 6.80414924841634,
+    "tail_mass": 0.23234217182612663
+   },
+   {
+    "gen": 1,
+    "styles": 835.2,
+    "entropy": 6.698796267645198,
+    "tail_mass": 0.23071999999999998
+   },
+   {
+    "gen": 2,
+    "styles": 779.6,
+    "entropy": 6.6674397760340245,
+    "tail_mass": 0.23074000000000003
+   },
+   {
+    "gen": 3,
+    "styles": 766.4,
+    "entropy": 6.6907886860275525,
+    "tail_mass": 0.2318
+   },
+   {
+    "gen": 4,
+    "styles": 756.4,
+    "entropy": 6.674304407199495,
+    "tail_mass": 0.23052
+   },
+   {
+    "gen": 5,
+    "styles": 756.4,
+    "entropy": 6.668520094338025,
+    "tail_mass": 0.23094
+   },
+   {
+    "gen": 6,
+    "styles": 751.2,
+    "entropy": 6.679420425917215,
+    "tail_mass": 0.23170000000000002
+   },
+   {
+    "gen": 7,
+    "styles": 750.0,
+    "entropy": 6.683130430116327,
+    "tail_mass": 0.23216
+   },
+   {
+    "gen": 8,
+    "styles": 747.2,
+    "entropy": 6.689918746415738,
+    "tail_mass": 0.23357999999999998
+   },
+   {
+    "gen": 9,
+    "styles": 758.4,
+    "entropy": 6.675564953580187,
+    "tail_mass": 0.23328
+   },
+   {
+    "gen": 10,
+    "styles": 764.8,
+    "entropy": 6.688683421088683,
+    "tail_mass": 0.23406000000000002
+   },
+   {
+    "gen": 11,
+    "styles": 761.8,
+    "entropy": 6.685969089854588,
+    "tail_mass": 0.23498000000000002
+   },
+   {
+    "gen": 12,
+    "styles": 763.0,
+    "entropy": 6.687828696945583,
+    "tail_mass": 0.23606
+   },
+   {
+    "gen": 13,
+    "styles": 760.4,
+    "entropy": 6.663870023915473,
+    "tail_mass": 0.23422
+   },
+   {
+    "gen": 14,
+    "styles": 757.2,
+    "entropy": 6.668829446640106,
+    "tail_mass": 0.23442000000000002
+   },
+   {
+    "gen": 15,
+    "styles": 762.8,
+    "entropy": 6.672798654788606,
+    "tail_mass": 0.23343999999999995
+   },
+   {
+    "gen": 16,
+    "styles": 750.6,
+    "entropy": 6.685320540209498,
+    "tail_mass": 0.23351999999999995
+   },
+   {
+    "gen": 17,
+    "styles": 757.8,
+    "entropy": 6.702229126768216,
+    "tail_mass": 0.23476000000000002
+   },
+   {
+    "gen": 18,
+    "styles": 759.8,
+    "entropy": 6.708897384760685,
+    "tail_mass": 0.23444000000000004
+   },
+   {
+    "gen": 19,
+    "styles": 752.0,
+    "entropy": 6.685383425166654,
+    "tail_mass": 0.23186
+   },
+   {
+    "gen": 20,
+    "styles": 758.8,
+    "entropy": 6.6744478242313505,
+    "tail_mass": 0.23302
+   },
+   {
+    "gen": 21,
+    "styles": 752.4,
+    "entropy": 6.649735789285616,
+    "tail_mass": 0.22978
+   },
+   {
+    "gen": 22,
+    "styles": 753.0,
+    "entropy": 6.642357369233617,
+    "tail_mass": 0.22618
+   },
+   {
+    "gen": 23,
+    "styles": 753.8,
+    "entropy": 6.679160825115974,
+    "tail_mass": 0.23192
+   },
+   {
+    "gen": 24,
+    "styles": 761.8,
+    "entropy": 6.706565493682926,
+    "tail_mass": 0.2338
+   },
+   {
+    "gen": 25,
+    "styles": 765.2,
+    "entropy": 6.688307991699125,
+    "tail_mass": 0.2318
+   },
+   {
+    "gen": 26,
+    "styles": 750.4,
+    "entropy": 6.698756478496068,
+    "tail_mass": 0.23414000000000001
+   },
+   {
+    "gen": 27,
+    "styles": 753.6,
+    "entropy": 6.7008810286724385,
+    "tail_mass": 0.23450000000000001
+   },
+   {
+    "gen": 28,
+    "styles": 758.8,
+    "entropy": 6.707977833239331,
+    "tail_mass": 0.23414000000000001
+   },
+   {
+    "gen": 29,
+    "styles": 754.6,
+    "entropy": 6.693779869867166,
+    "tail_mass": 0.23304000000000005
+   },
+   {
+    "gen": 30,
+    "styles": 747.4,
+    "entropy": 6.684834454231776,
+    "tail_mass": 0.23388
+   }
+  ]
+ },
+ "A_params": {
+  "styles": 1000,
+  "samples": 10000,
+  "generations": 30,
+  "zipf": 1.1,
+  "seeds": 5
+ },
+ "B": {
+  "sites": [
+   {
+    "category": "institution",
+    "host": "rhizome.org",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "PerplexityBot",
+     "anthropic-ai"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.moma.org",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "whitney.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.guggenheim.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.tate.org.uk",
+    "home_status": 200,
+    "challenge_page": true,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.serpentinegalleries.org",
+    "home_status": 200,
+    "challenge_page": true,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.newmuseum.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Bytespider",
+     "CCBot",
+     "GPTBot",
+     "Google-Extended",
+     "anthropic-ai"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.lacma.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.centrepompidou.fr",
+    "home_status": 200,
+    "challenge_page": true,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "jeudepaume.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "hammer.ucla.edu",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "eyebeam.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.vam.ac.uk",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "institution",
+    "host": "www.acmi.net.au",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "festival",
+    "host": "ars.electronica.art",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "festival",
+    "host": "transmediale.de",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 404,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "festival",
+    "host": "www.isea-international.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "festival",
+    "host": "lumenprize.org",
+    "home_status": 200,
+    "challenge_page": true,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "festival",
+    "host": "algorave.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "www.christies.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "www.sothebys.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "www.artblocks.io",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "opensea.io",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "superrare.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "objkt.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "PerplexityBot",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "foundation.app",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "market",
+    "host": "www.artbasel.com",
+    "home_status": 200,
+    "challenge_page": true,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "www.theartnewspaper.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 404,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "www.artnews.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "PerplexityBot",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "news.artnet.com",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "hyperallergic.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "www.frieze.com",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "www.e-flux.com",
+    "home_status": 200,
+    "challenge_page": true,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Bytespider",
+     "CCBot",
+     "GPTBot",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "www.artforum.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "PerplexityBot",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "press",
+    "host": "www.rightclicksave.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "neocities.org",
+    "home_status": 200,
+    "challenge_page": true,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "www.are.na",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "PerplexityBot",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "www.deviantart.com",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "www.artstation.com",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "cara.app",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "itch.io",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "www.newgrounds.com",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 403,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "bsky.app",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "platform",
+    "host": "archive.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "p5js.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "processing.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "openprocessing.org",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [
+     "Applebot-Extended",
+     "Bytespider",
+     "CCBot",
+     "ClaudeBot",
+     "GPTBot",
+     "Google-Extended",
+     "anthropic-ai",
+     "meta-externalagent"
+    ],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "www.shadertoy.com",
+    "home_status": 403,
+    "challenge_page": false,
+    "robots_status": 403,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "hydra.ojack.xyz",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 404,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "strudel.cc",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "tidalcycles.org",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 404,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "ruffle.rs",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 404,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   },
+   {
+    "category": "tool",
+    "host": "webrecorder.net",
+    "home_status": 200,
+    "challenge_page": false,
+    "robots_status": 200,
+    "ai_blocked": [],
+    "blocks_everyone": false
+   }
+  ],
+  "bots": [
+   "GPTBot",
+   "ClaudeBot",
+   "CCBot",
+   "Google-Extended",
+   "Bytespider",
+   "PerplexityBot",
+   "anthropic-ai",
+   "Applebot-Extended",
+   "meta-externalagent"
+  ]
+ },
+ "seconds": 11.214676856994629
+}

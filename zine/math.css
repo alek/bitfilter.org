@@ -1,0 +1,18 @@
+/* Typeset mathematics (KaTeX output, rendered at build time by scripts/build.mjs). Loaded only on pages with math. */
+.z-tex { color: inherit; }
+.z-tex .katex { font-size: 1.08em; line-height: 1.2; text-rendering: geometricPrecision; }
+/* Inline formulas never break the line mid-symbol, but may scroll rather than overflow on narrow screens. */
+span.z-tex { white-space: nowrap; }
+div.z-tex { overflow-x: auto; overflow-y: hidden; max-width: 100%; padding: 0.15em 0; scrollbar-width: thin; }
+div.z-tex .katex-display { margin: 0.2em 0; text-align: left; }
+div.z-tex .katex-display > .katex { text-align: left; font-size: clamp(15px, 1.9vw, 24px); }
+
+/* Equation sheets: a label column and a column of display formulas, built on .k-dl. */
+.z-eqs { grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); max-width: 1100px; }
+.z-eqs > dt { display: flex; align-items: center; }
+.z-eqs > dd { padding: 10px 0; }
+@media (max-width: 720px) {
+  .z-eqs { grid-template-columns: minmax(0, 1fr); }
+  .z-eqs > dd { border-top: 0; padding-top: 0; }
+  div.z-tex .katex-display > .katex { font-size: 16px; }
+}

@@ -1,0 +1,2323 @@
+{
+ "openalex": {
+  "KV cache": {
+   "2026": 3500,
+   "2025": 637,
+   "2024": 144,
+   "2023": 14,
+   "2019": 2,
+   "2021": 2
+  },
+  "Prefix or prompt caching": {
+   "2026": 506,
+   "2025": 30,
+   "2020": 4,
+   "2024": 3,
+   "2019": 2,
+   "2021": 1,
+   "2022": 1,
+   "2023": 1
+  },
+  "Embedding or prompt inversion": {
+   "2026": 75,
+   "2025": 38,
+   "2024": 17,
+   "2023": 8,
+   "2022": 3,
+   "2020": 2,
+   "2019": 1,
+   "2021": 1
+  },
+  "Google Trends": {
+   "2026": 1492,
+   "2025": 1052,
+   "2021": 906,
+   "2020": 853,
+   "2022": 849,
+   "2024": 825,
+   "2023": 808,
+   "2019": 470
+  },
+  "Generative engine optimization": {
+   "2026": 515,
+   "2025": 40,
+   "2024": 2,
+   "2023": 1
+  },
+  "Chatbot usage logs": {
+   "2026": 129,
+   "2025": 85,
+   "2024": 52,
+   "2023": 30,
+   "2022": 23,
+   "2020": 19,
+   "2021": 16,
+   "2019": 9
+  }
+ },
+ "mooncake": {
+  "conversation": {
+   "requests": 12031,
+   "overlap": null,
+   "sessions": {
+    "roots": 1,
+    "root_counts": [
+     12031
+    ],
+    "groups": 7373,
+    "top_groups": [
+     43,
+     27,
+     25,
+     22,
+     21,
+     19
+    ],
+    "groups_ge10": 49,
+    "single": 5114,
+    "public_block_share": 0.04170190641247833,
+    "templates": []
+   },
+   "minutes": 59.0,
+   "block_occurrences": 288500,
+   "distinct_blocks": 182790,
+   "prefix_hit_block_share": 0.3664124783362218,
+   "prefix_hit_token_share": 0.3736237491291324,
+   "top10pct_reuse_share": 0.7514426260524075,
+   "top1pct_reuse_share": 0.3164601267618958,
+   "zipf_s": 0.44453825633057875,
+   "max_count": 12031,
+   "thresholds": {
+    "2": {
+     "prefixes": 44144,
+     "share_of_block_occurrences": 0.519424610051993
+    },
+    "10": {
+     "prefixes": 1341,
+     "share_of_block_occurrences": 0.10867590987868284
+    },
+    "50": {
+     "prefixes": 1,
+     "share_of_block_occurrences": 0.04170190641247833
+    },
+    "100": {
+     "prefixes": 1,
+     "share_of_block_occurrences": 0.04170190641247833
+    }
+   },
+   "depth": {
+    "0": {
+     "blocks": 1,
+     "reused_share": 1.0,
+     "max": 12031
+    },
+    "1": {
+     "blocks": 7373,
+     "reused_share": 0.3063881730638817,
+     "max": 43
+    },
+    "2": {
+     "blocks": 6572,
+     "reused_share": 0.3064516129032258,
+     "max": 43
+    },
+    "4": {
+     "blocks": 5699,
+     "reused_share": 0.30900157922442534,
+     "max": 43
+    },
+    "8": {
+     "blocks": 5133,
+     "reused_share": 0.2744983440483148,
+     "max": 43
+    },
+    "16": {
+     "blocks": 3634,
+     "reused_share": 0.23004953219592736,
+     "max": 27
+    },
+    "32": {
+     "blocks": 1844,
+     "reused_share": 0.21908893709327548,
+     "max": 27
+    }
+   },
+   "trend_index": [],
+   "rising": [],
+   "falling": [],
+   "dp": {
+    "1": {
+     "distinct_prefixes": 7373,
+     "requests": 12031,
+     "over_threshold_true": {},
+     "release": {
+      "1.0": {
+       "threshold": 14.1,
+       "released_mean": 20.56,
+       "top10_overlap": 0.8260000000000001
+      },
+      "0.1": {
+       "threshold": 132.2,
+       "released_mean": 0.0,
+       "top10_overlap": 0.0
+      }
+     }
+    },
+    "3": {
+     "distinct_prefixes": 6015,
+     "requests": 9777,
+     "over_threshold_true": {},
+     "release": {
+      "1.0": {
+       "threshold": 14.1,
+       "released_mean": 17.48,
+       "top10_overlap": 0.8739999999999999
+      },
+      "0.1": {
+       "threshold": 132.2,
+       "released_mean": 0.0,
+       "top10_overlap": 0.0
+      }
+     }
+    }
+   }
+  },
+  "toolagent": {
+   "requests": 12670,
+   "overlap": {
+    "root0_requests": 10938,
+    "matching_conversation_lengths": 10938
+   },
+   "sessions": {
+    "roots": 3,
+    "root_counts": [
+     9203,
+     3449,
+     18
+    ],
+    "groups": 3,
+    "top_groups": [
+     9203,
+     3449,
+     18
+    ],
+    "groups_ge10": 3,
+    "single": 0,
+    "public_block_share": 0.8414514396430713,
+    "templates": [
+     {
+      "depth": 1,
+      "n": 9203,
+      "index": [
+       79,
+       79,
+       88,
+       89,
+       92,
+       92,
+       91,
+       95,
+       97,
+       96,
+       100,
+       98
+      ]
+     },
+     {
+      "depth": 1,
+      "n": 3449,
+      "index": [
+       86,
+       84,
+       90,
+       80,
+       97,
+       100,
+       100,
+       100,
+       93,
+       75,
+       83,
+       90
+      ]
+     }
+    ]
+   },
+   "minutes": 59.0,
+   "block_occurrences": 151739,
+   "distinct_blocks": 23360,
+   "prefix_hit_block_share": 0.8460514435972295,
+   "prefix_hit_token_share": 0.8928777219905962,
+   "top10pct_reuse_share": 1.0,
+   "top1pct_reuse_share": 0.9979825360845621,
+   "zipf_s": 1.1663871744659817,
+   "max_count": 9203,
+   "thresholds": {
+    "2": {
+     "prefixes": 492,
+     "share_of_block_occurrences": 0.8492938532611919
+    },
+    "10": {
+     "prefixes": 21,
+     "share_of_block_occurrences": 0.8418798067734728
+    },
+    "50": {
+     "prefixes": 17,
+     "share_of_block_occurrences": 0.8414514396430713
+    },
+    "100": {
+     "prefixes": 17,
+     "share_of_block_occurrences": 0.8414514396430713
+    }
+   },
+   "depth": {
+    "0": {
+     "blocks": 3,
+     "reused_share": 1.0,
+     "max": 9203
+    },
+    "1": {
+     "blocks": 3,
+     "reused_share": 1.0,
+     "max": 9203
+    },
+    "2": {
+     "blocks": 3,
+     "reused_share": 1.0,
+     "max": 9203
+    },
+    "4": {
+     "blocks": 10,
+     "reused_share": 0.5,
+     "max": 9203
+    },
+    "8": {
+     "blocks": 282,
+     "reused_share": 0.0035460992907801418,
+     "max": 9203
+    },
+    "16": {
+     "blocks": 242,
+     "reused_share": 0.02066115702479339,
+     "max": 8
+    },
+    "32": {
+     "blocks": 9,
+     "reused_share": 0.0,
+     "max": 1
+    }
+   },
+   "trend_index": [
+    {
+     "depth": 1,
+     "n": 9203,
+     "index": [
+      79,
+      79,
+      88,
+      89,
+      92,
+      92,
+      91,
+      95,
+      97,
+      96,
+      100,
+      98
+     ]
+    },
+    {
+     "depth": 2,
+     "n": 9203,
+     "index": [
+      79,
+      79,
+      88,
+      89,
+      92,
+      92,
+      91,
+      95,
+      97,
+      96,
+      100,
+      98
+     ]
+    },
+    {
+     "depth": 3,
+     "n": 9203,
+     "index": [
+      79,
+      79,
+      88,
+      89,
+      92,
+      92,
+      91,
+      95,
+      97,
+      96,
+      100,
+      98
+     ]
+    },
+    {
+     "depth": 4,
+     "n": 9203,
+     "index": [
+      79,
+      79,
+      88,
+      89,
+      92,
+      92,
+      91,
+      95,
+      97,
+      96,
+      100,
+      98
+     ]
+    },
+    {
+     "depth": 5,
+     "n": 9203,
+     "index": [
+      79,
+      79,
+      88,
+      89,
+      92,
+      92,
+      91,
+      95,
+      97,
+      96,
+      100,
+      98
+     ]
+    }
+   ],
+   "rising": [
+    [
+     1,
+     9203,
+     0.05,
+     [
+      662,
+      664,
+      739,
+      745,
+      772,
+      773,
+      762,
+      798,
+      819,
+      807,
+      841,
+      821
+     ]
+    ],
+    [
+     2,
+     9203,
+     0.05,
+     [
+      662,
+      664,
+      739,
+      745,
+      772,
+      773,
+      762,
+      798,
+      819,
+      807,
+      841,
+      821
+     ]
+    ],
+    [
+     3,
+     9203,
+     0.05,
+     [
+      662,
+      664,
+      739,
+      745,
+      772,
+      773,
+      762,
+      798,
+      819,
+      807,
+      841,
+      821
+     ]
+    ]
+   ],
+   "falling": [
+    [
+     1,
+     3449,
+     0.01,
+     [
+      274,
+      268,
+      288,
+      256,
+      309,
+      320,
+      320,
+      320,
+      299,
+      241,
+      265,
+      289
+     ]
+    ],
+    [
+     2,
+     3449,
+     0.01,
+     [
+      274,
+      268,
+      288,
+      256,
+      309,
+      320,
+      320,
+      320,
+      299,
+      241,
+      265,
+      289
+     ]
+    ],
+    [
+     3,
+     3449,
+     0.01,
+     [
+      274,
+      268,
+      288,
+      256,
+      309,
+      320,
+      320,
+      320,
+      299,
+      241,
+      265,
+      289
+     ]
+    ]
+   ],
+   "dp": {
+    "1": {
+     "distinct_prefixes": 3,
+     "requests": 12670,
+     "over_threshold_true": {},
+     "release": {
+      "1.0": {
+       "threshold": 14.1,
+       "released_mean": 2.98,
+       "top10_overlap": 0.29800000000000004
+      },
+      "0.1": {
+       "threshold": 132.2,
+       "released_mean": 2.0,
+       "top10_overlap": 0.19999999999999996
+      }
+     }
+    },
+    "3": {
+     "distinct_prefixes": 17,
+     "requests": 12670,
+     "over_threshold_true": {},
+     "release": {
+      "1.0": {
+       "threshold": 14.1,
+       "released_mean": 2.0,
+       "top10_overlap": 0.19999999999999996
+      },
+      "0.1": {
+       "threshold": 132.2,
+       "released_mean": 2.0,
+       "top10_overlap": 0.19999999999999996
+      }
+     }
+    }
+   }
+  }
+ },
+ "cachefrag": {
+  "model": "Qwen/Qwen2.5-0.5B",
+  "categories": [
+   "brainstorming",
+   "classification",
+   "closed_qa",
+   "creative_writing",
+   "general_qa",
+   "information_extraction",
+   "open_qa",
+   "summarization"
+  ],
+  "per_category": 120,
+  "fragment_tokens": 8,
+  "layers": 24,
+  "chance": 0.125,
+  "frag_tokens_bow": 0.43125,
+  "full_prompt_bow": 0.6552083333333334,
+  "by_layer": {
+   "0": {
+    "kv": 0.478125,
+    "int4": 0.475,
+    "noise1x": 0.32916666666666666
+   },
+   "1": {
+    "kv": 0.5052083333333334,
+    "int4": 0.4864583333333333,
+    "noise1x": 0.3760416666666667
+   },
+   "2": {
+    "kv": 0.4895833333333333,
+    "int4": 0.4458333333333333,
+    "noise1x": 0.3635416666666666
+   },
+   "3": {
+    "kv": 0.5177083333333334,
+    "int4": 0.528125,
+    "noise1x": 0.409375
+   },
+   "4": {
+    "kv": 0.54375,
+    "int4": 0.553125,
+    "noise1x": 0.43229166666666663
+   },
+   "5": {
+    "kv": 0.584375,
+    "int4": 0.5822916666666667,
+    "noise1x": 0.528125
+   },
+   "6": {
+    "kv": 0.5895833333333333,
+    "int4": 0.5822916666666667,
+    "noise1x": 0.48958333333333337
+   },
+   "7": {
+    "kv": 0.5395833333333333,
+    "int4": 0.5239583333333333,
+    "noise1x": 0.446875
+   },
+   "8": {
+    "kv": 0.5697916666666666,
+    "int4": 0.5604166666666666,
+    "noise1x": 0.484375
+   },
+   "9": {
+    "kv": 0.5875,
+    "int4": 0.5885416666666667,
+    "noise1x": 0.496875
+   },
+   "10": {
+    "kv": 0.61875,
+    "int4": 0.6197916666666667,
+    "noise1x": 0.5322916666666668
+   },
+   "11": {
+    "kv": 0.6239583333333334,
+    "int4": 0.6260416666666666,
+    "noise1x": 0.5427083333333333
+   },
+   "12": {
+    "kv": 0.6145833333333333,
+    "int4": 0.615625,
+    "noise1x": 0.553125
+   },
+   "13": {
+    "kv": 0.6177083333333334,
+    "int4": 0.6166666666666667,
+    "noise1x": 0.5385416666666667
+   },
+   "14": {
+    "kv": 0.634375,
+    "int4": 0.6135416666666667,
+    "noise1x": 0.54375
+   },
+   "15": {
+    "kv": 0.621875,
+    "int4": 0.6177083333333334,
+    "noise1x": 0.5447916666666666
+   },
+   "16": {
+    "kv": 0.5791666666666666,
+    "int4": 0.5697916666666667,
+    "noise1x": 0.4895833333333333
+   },
+   "17": {
+    "kv": 0.5875,
+    "int4": 0.5958333333333333,
+    "noise1x": 0.4822916666666667
+   },
+   "18": {
+    "kv": 0.56875,
+    "int4": 0.5781250000000001,
+    "noise1x": 0.4989583333333333
+   },
+   "19": {
+    "kv": 0.6270833333333332,
+    "int4": 0.6197916666666667,
+    "noise1x": 0.540625
+   },
+   "20": {
+    "kv": 0.578125,
+    "int4": 0.56875,
+    "noise1x": 0.4760416666666667
+   },
+   "21": {
+    "kv": 0.5333333333333333,
+    "int4": 0.5395833333333334,
+    "noise1x": 0.4114583333333333
+   },
+   "22": {
+    "kv": 0.521875,
+    "int4": 0.5208333333333334,
+    "noise1x": 0.4041666666666666
+   },
+   "23": {
+    "kv": 0.534375,
+    "int4": 0.5197916666666667,
+    "noise1x": 0.38125
+   }
+  },
+  "seconds": 128
+ },
+ "popqa": {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "n": 120,
+  "with_pageviews": 20,
+  "terciles": {
+   "low": {
+    "n": 40,
+    "median_demand": 120,
+    "acc": 0.3,
+    "consistency": 0.6041666666666666
+   },
+   "mid": {
+    "n": 40,
+    "median_demand": 743,
+    "acc": 0.175,
+    "consistency": 0.5083333333333334
+   },
+   "high": {
+    "n": 40,
+    "median_demand": 21184,
+    "acc": 0.5,
+    "consistency": 0.7
+   }
+  },
+  "rho_pop2022_pv2026": 0.9924812030075187,
+  "rho_demand_correct": 0.20853378781020696,
+  "acc_overall": 0.325,
+  "acc_if_consistent": 0.7142857142857143,
+  "acc_if_inconsistent": 0.016129032258064516,
+  "share_consistent": 0.4083333333333333,
+  "share_inconsistent": 0.5166666666666667,
+  "by_prop": {
+   "capital": 0.5333333333333333,
+   "author": 0.03333333333333333,
+   "director": 0.0,
+   "country": 0.7333333333333333
+  },
+  "hotspots": [
+   {
+    "prop": "capital",
+    "subj": "Georgia",
+    "title": "Georgia (U.S. state)",
+    "s_pop": 285574,
+    "pv12": null,
+    "answer": "Tbilisi",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 1.0,
+    "demand": 285574
+   },
+   {
+    "prop": "capital",
+    "subj": "Kingdom of Jerusalem",
+    "title": "Kingdom of Jerusalem",
+    "s_pop": 31938,
+    "pv12": 490760,
+    "answer": "Acre",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 1.0,
+    "demand": 31938
+   },
+   {
+    "prop": "director",
+    "subj": "The Guardian",
+    "title": "The Guardian (1990 film)",
+    "s_pop": 4795,
+    "pv12": null,
+    "answer": "Martin Scorsese",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 4795
+   },
+   {
+    "prop": "director",
+    "subj": "Imagine",
+    "title": "Imagine (1972 film)",
+    "s_pop": 1388,
+    "pv12": null,
+    "answer": "Christopher Nolan",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 1388
+   },
+   {
+    "prop": "director",
+    "subj": "Endurance",
+    "title": "Endurance (film)",
+    "s_pop": 992,
+    "pv12": null,
+    "answer": "Sir Richard Attenborough",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 992
+   },
+   {
+    "prop": "capital",
+    "subj": "Kavala Regional Unit",
+    "title": "Kavala (regional unit)",
+    "s_pop": 769,
+    "pv12": 5444,
+    "answer": "Thessaloniki",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 1.0,
+    "demand": 769
+   },
+   {
+    "prop": "director",
+    "subj": "Birthday",
+    "title": "Birthday (Angel)",
+    "s_pop": 472,
+    "pv12": null,
+    "answer": "Martin Scorsese",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 472
+   },
+   {
+    "prop": "country",
+    "subj": "Logan",
+    "title": "Electoral district of Logan",
+    "s_pop": 398,
+    "pv12": null,
+    "answer": "United States",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 398
+   }
+  ],
+  "rows": [
+   {
+    "prop": "capital",
+    "subj": "canton of Saint-Doulchard",
+    "title": "Canton of Saint-Doulchard",
+    "s_pop": 32,
+    "pv12": 187,
+    "answer": "Saint-Douai",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 32
+   },
+   {
+    "prop": "capital",
+    "subj": "Medzilaborce District",
+    "title": "Medzilaborce District",
+    "s_pop": 139,
+    "pv12": 1296,
+    "answer": "Sofia",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 139
+   },
+   {
+    "prop": "capital",
+    "subj": "Plesetsky District",
+    "title": "Plesetsky District",
+    "s_pop": 210,
+    "pv12": 1391,
+    "answer": "Minsk",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 210
+   },
+   {
+    "prop": "capital",
+    "subj": "Basse-Kotto Prefecture",
+    "title": "Basse-Kotto",
+    "s_pop": 269,
+    "pv12": 1909,
+    "answer": "Faca'da",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 269
+   },
+   {
+    "prop": "capital",
+    "subj": "Gunnedah Shire",
+    "title": "Gunnedah Shire",
+    "s_pop": 471,
+    "pv12": 1669,
+    "answer": "Gunnedah",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 471
+   },
+   {
+    "prop": "capital",
+    "subj": "Kavala Regional Unit",
+    "title": "Kavala (regional unit)",
+    "s_pop": 769,
+    "pv12": 5444,
+    "answer": "Thessaloniki",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 1.0,
+    "demand": 769
+   },
+   {
+    "prop": "capital",
+    "subj": "Waupaca County",
+    "title": "Waupaca County, Wisconsin",
+    "s_pop": 1059,
+    "pv12": 9254,
+    "answer": "Wausau",
+    "correct": false,
+    "sample_correct": 0.2,
+    "consistency": 0.6666666666666666,
+    "demand": 1059
+   },
+   {
+    "prop": "capital",
+    "subj": "Itasca County",
+    "title": "Itasca County, Minnesota",
+    "s_pop": 1739,
+    "pv12": 13935,
+    "answer": "Moorhead",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 1739
+   },
+   {
+    "prop": "capital",
+    "subj": "Orangeburg County",
+    "title": "Orangeburg County, South Carolina",
+    "s_pop": 1814,
+    "pv12": 17890,
+    "answer": "Columbia",
+    "correct": false,
+    "sample_correct": 0.4,
+    "consistency": 0.3333333333333333,
+    "demand": 1814
+   },
+   {
+    "prop": "capital",
+    "subj": "Columbia County",
+    "title": "Columbia County, Pennsylvania",
+    "s_pop": 2256,
+    "pv12": 21709,
+    "answer": "Cambridge",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 2256
+   },
+   {
+    "prop": "capital",
+    "subj": "Appenzell Innerrhoden",
+    "title": "Appenzell Innerrhoden",
+    "s_pop": 3917,
+    "pv12": 41526,
+    "answer": "Zurich",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 3917
+   },
+   {
+    "prop": "capital",
+    "subj": "City of Melbourne",
+    "title": "City of Melbourne",
+    "s_pop": 4915,
+    "pv12": 38622,
+    "answer": "Melbourne",
+    "correct": false,
+    "sample_correct": 0.2,
+    "consistency": 0.5,
+    "demand": 4915
+   },
+   {
+    "prop": "capital",
+    "subj": "Zakarpattia Oblast",
+    "title": "Zakarpattia Oblast",
+    "s_pop": 9234,
+    "pv12": 112677,
+    "answer": "Uzhhorod",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 9234
+   },
+   {
+    "prop": "capital",
+    "subj": "County Dublin",
+    "title": "County Dublin",
+    "s_pop": 10117,
+    "pv12": 90312,
+    "answer": "Dublin",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 10117
+   },
+   {
+    "prop": "capital",
+    "subj": "Kingdom of Bulgaria",
+    "title": "Kingdom of Bulgaria",
+    "s_pop": 19121,
+    "pv12": 150058,
+    "answer": "Sofia",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 19121
+   },
+   {
+    "prop": "capital",
+    "subj": "Kingdom of Jerusalem",
+    "title": "Kingdom of Jerusalem",
+    "s_pop": 31938,
+    "pv12": 490760,
+    "answer": "Acre",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 1.0,
+    "demand": 31938
+   },
+   {
+    "prop": "capital",
+    "subj": "Northern Territory",
+    "title": "Northern Territory",
+    "s_pop": 38374,
+    "pv12": 330796,
+    "answer": "Darwin",
+    "correct": true,
+    "sample_correct": 0.8,
+    "consistency": 0.8333333333333334,
+    "demand": 38374
+   },
+   {
+    "prop": "capital",
+    "subj": "Tang Empire",
+    "title": "Tang dynasty",
+    "s_pop": 67196,
+    "pv12": 746566,
+    "answer": "Cairo",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 67196
+   },
+   {
+    "prop": "capital",
+    "subj": "Crete",
+    "title": "Crete",
+    "s_pop": 75890,
+    "pv12": 734411,
+    "answer": "Heraklion",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 75890
+   },
+   {
+    "prop": "capital",
+    "subj": "Tasmania",
+    "title": "Tasmania",
+    "s_pop": 77000,
+    "pv12": 890062,
+    "answer": "Hobart",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 77000
+   },
+   {
+    "prop": "capital",
+    "subj": "Chad",
+    "title": "Chad",
+    "s_pop": 94379,
+    "pv12": null,
+    "answer": "N'Djamena",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 94379
+   },
+   {
+    "prop": "capital",
+    "subj": "Empire of Japan",
+    "title": "Empire of Japan",
+    "s_pop": 126957,
+    "pv12": null,
+    "answer": "Tokyo",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 126957
+   },
+   {
+    "prop": "capital",
+    "subj": "Bhutan",
+    "title": "Bhutan",
+    "s_pop": 165876,
+    "pv12": null,
+    "answer": "Thimphu",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 165876
+   },
+   {
+    "prop": "capital",
+    "subj": "Dominican Republic",
+    "title": "Dominican Republic",
+    "s_pop": 175585,
+    "pv12": null,
+    "answer": "Santo Domingo",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 175585
+   },
+   {
+    "prop": "capital",
+    "subj": "Colombia",
+    "title": "Colombia",
+    "s_pop": 205850,
+    "pv12": null,
+    "answer": "Bogot\u00e1",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 205850
+   },
+   {
+    "prop": "capital",
+    "subj": "Nepal",
+    "title": "Nepal",
+    "s_pop": 235075,
+    "pv12": null,
+    "answer": "Kathmandu",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 235075
+   },
+   {
+    "prop": "capital",
+    "subj": "Belgium",
+    "title": "Belgium",
+    "s_pop": 249550,
+    "pv12": null,
+    "answer": "Brussels",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 249550
+   },
+   {
+    "prop": "capital",
+    "subj": "Georgia",
+    "title": "Georgia (U.S. state)",
+    "s_pop": 285574,
+    "pv12": null,
+    "answer": "Tbilisi",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 1.0,
+    "demand": 285574
+   },
+   {
+    "prop": "capital",
+    "subj": "Spain",
+    "title": "Spain",
+    "s_pop": 377325,
+    "pv12": null,
+    "answer": "Madrid",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 377325
+   },
+   {
+    "prop": "capital",
+    "subj": "Pakistan",
+    "title": "Pakistan",
+    "s_pop": 574520,
+    "pv12": null,
+    "answer": "Islamabad",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 574520
+   },
+   {
+    "prop": "author",
+    "subj": "Saint",
+    "title": "Saint (book)",
+    "s_pop": 29,
+    "pv12": null,
+    "answer": "J.R.R. Tolkien",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 29
+   },
+   {
+    "prop": "author",
+    "subj": "Darkvision",
+    "title": "Darkvision (novel)",
+    "s_pop": 54,
+    "pv12": null,
+    "answer": "Rick Riordan",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 54
+   },
+   {
+    "prop": "author",
+    "subj": "Robots",
+    "title": "Robots (anthology)",
+    "s_pop": 70,
+    "pv12": null,
+    "answer": "Isaac Asimov",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 70
+   },
+   {
+    "prop": "author",
+    "subj": "Everything",
+    "title": "Everything (Henry Rollins album)",
+    "s_pop": 90,
+    "pv12": null,
+    "answer": "Evelyn Waugh",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 90
+   },
+   {
+    "prop": "author",
+    "subj": "Revelation",
+    "title": "Revelation (Star Wars novel)",
+    "s_pop": 105,
+    "pv12": null,
+    "answer": "John the Apostle",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.6666666666666666,
+    "demand": 105
+   },
+   {
+    "prop": "author",
+    "subj": "Brake",
+    "title": "Brake (Anderson)",
+    "s_pop": 114,
+    "pv12": null,
+    "answer": "James S.A. Corey",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 114
+   },
+   {
+    "prop": "author",
+    "subj": "Declaration",
+    "title": "Declaration (book)",
+    "s_pop": 144,
+    "pv12": null,
+    "answer": "Thomas Jefferson",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 144
+   },
+   {
+    "prop": "author",
+    "subj": "The Media Elite",
+    "title": "The Media Elite",
+    "s_pop": 156,
+    "pv12": null,
+    "answer": "Robert Kagan",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 156
+   },
+   {
+    "prop": "author",
+    "subj": "Before Midnight",
+    "title": "Before Midnight (novel)",
+    "s_pop": 182,
+    "pv12": null,
+    "answer": "Richard Linklater",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 182
+   },
+   {
+    "prop": "author",
+    "subj": "All in a Day",
+    "title": "All in a Day",
+    "s_pop": 194,
+    "pv12": null,
+    "answer": "E.B. White",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 194
+   },
+   {
+    "prop": "author",
+    "subj": "First Love",
+    "title": "First Love (short story)",
+    "s_pop": 237,
+    "pv12": null,
+    "answer": "E. L. James",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 237
+   },
+   {
+    "prop": "author",
+    "subj": "Metropolitan",
+    "title": "Metropolitan (novel)",
+    "s_pop": 258,
+    "pv12": null,
+    "answer": "Ezra Pound",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 258
+   },
+   {
+    "prop": "author",
+    "subj": "Bad Habits",
+    "title": "Bad Habits (play)",
+    "s_pop": 262,
+    "pv12": null,
+    "answer": "Douglas Coupland",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 262
+   },
+   {
+    "prop": "author",
+    "subj": "The Idea",
+    "title": "The Idea (1932 film)",
+    "s_pop": 306,
+    "pv12": null,
+    "answer": "George Orwell",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 306
+   },
+   {
+    "prop": "author",
+    "subj": "Line",
+    "title": "Line (play)",
+    "s_pop": 372,
+    "pv12": null,
+    "answer": "J.K. Rowling",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 372
+   },
+   {
+    "prop": "author",
+    "subj": "First Light",
+    "title": "First Light (Wellum book)",
+    "s_pop": 432,
+    "pv12": null,
+    "answer": "E. B. White",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 432
+   },
+   {
+    "prop": "author",
+    "subj": "Getting Married",
+    "title": "Getting Married",
+    "s_pop": 510,
+    "pv12": null,
+    "answer": "E.B. White",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 510
+   },
+   {
+    "prop": "author",
+    "subj": "The Book",
+    "title": "The Book (short story)",
+    "s_pop": 539,
+    "pv12": null,
+    "answer": "J.K. Rowling",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.6666666666666666,
+    "demand": 539
+   },
+   {
+    "prop": "author",
+    "subj": "Memory",
+    "title": "Memory (H. P. Lovecraft)",
+    "s_pop": 647,
+    "pv12": null,
+    "answer": "Ernest Hemingway",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 647
+   },
+   {
+    "prop": "author",
+    "subj": "Profession",
+    "title": "Profession (novella)",
+    "s_pop": 749,
+    "pv12": null,
+    "answer": "Eliot Spitzer",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 749
+   },
+   {
+    "prop": "author",
+    "subj": "The Three Robbers",
+    "title": "The Three Robbers",
+    "s_pop": 846,
+    "pv12": null,
+    "answer": "Robert Browning",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 846
+   },
+   {
+    "prop": "author",
+    "subj": "Affinity",
+    "title": "Affinity (novel)",
+    "s_pop": 1071,
+    "pv12": null,
+    "answer": "J.K. Rowling",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 1071
+   },
+   {
+    "prop": "author",
+    "subj": "The Star Rover",
+    "title": "The Star Rover",
+    "s_pop": 1409,
+    "pv12": null,
+    "answer": "Arthur C. Clarke",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 1409
+   },
+   {
+    "prop": "author",
+    "subj": "Three Hearts and Three Lions",
+    "title": "Three Hearts and Three Lions",
+    "s_pop": 1760,
+    "pv12": null,
+    "answer": "J.R.R. Tolkien",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 1760
+   },
+   {
+    "prop": "author",
+    "subj": "QB VII",
+    "title": "QB VII",
+    "s_pop": 2071,
+    "pv12": null,
+    "answer": "James Joyce",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 2071
+   },
+   {
+    "prop": "author",
+    "subj": "Free to Choose",
+    "title": "Free to Choose",
+    "s_pop": 2825,
+    "pv12": null,
+    "answer": "Amity Shlaes",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 2825
+   },
+   {
+    "prop": "author",
+    "subj": "After Dark",
+    "title": "After Dark (Murakami novel)",
+    "s_pop": 3307,
+    "pv12": null,
+    "answer": "Stephen King",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 3307
+   },
+   {
+    "prop": "author",
+    "subj": "Memory, Sorrow, and Thorn",
+    "title": "Memory, Sorrow, and Thorn",
+    "s_pop": 5364,
+    "pv12": null,
+    "answer": "John Boyne",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 5364
+   },
+   {
+    "prop": "author",
+    "subj": "The Prophet",
+    "title": "The Prophet (book)",
+    "s_pop": 19860,
+    "pv12": null,
+    "answer": "Kahlil Gibran",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 19860
+   },
+   {
+    "prop": "author",
+    "subj": "Hair",
+    "title": "Hair (musical)",
+    "s_pop": 40292,
+    "pv12": null,
+    "answer": "Barry Jenkins",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 40292
+   },
+   {
+    "prop": "director",
+    "subj": "Mother and Child",
+    "title": "Mother and Child (1934 film)",
+    "s_pop": 59,
+    "pv12": null,
+    "answer": "Billy Wilder",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.6666666666666666,
+    "demand": 59
+   },
+   {
+    "prop": "director",
+    "subj": "Wait and See",
+    "title": "Wait and See (1928 film)",
+    "s_pop": 100,
+    "pv12": null,
+    "answer": "Michael Apted",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 100
+   },
+   {
+    "prop": "director",
+    "subj": "Alice Walker: Beauty in Truth",
+    "title": "Alice Walker: Beauty in Truth",
+    "s_pop": 127,
+    "pv12": null,
+    "answer": "Terrence Malick",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 127
+   },
+   {
+    "prop": "director",
+    "subj": "Inspector Pink Dragon",
+    "title": "Inspector Pink Dragon",
+    "s_pop": 146,
+    "pv12": null,
+    "answer": "Kenji Mizoguchi",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 146
+   },
+   {
+    "prop": "director",
+    "subj": "99",
+    "title": "99 (1918 film)",
+    "s_pop": 165,
+    "pv12": null,
+    "answer": "David Fincher",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 165
+   },
+   {
+    "prop": "director",
+    "subj": "Kitchen",
+    "title": "Kitchen (1997 film)",
+    "s_pop": 198,
+    "pv12": null,
+    "answer": "Julian Schnabel",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 198
+   },
+   {
+    "prop": "director",
+    "subj": "Private Life",
+    "title": "Private Life (1982 film)",
+    "s_pop": 235,
+    "pv12": null,
+    "answer": "Michael Powell",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 235
+   },
+   {
+    "prop": "director",
+    "subj": "The Affair",
+    "title": "The Affair (2004 film)",
+    "s_pop": 293,
+    "pv12": null,
+    "answer": "David Fincher",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 293
+   },
+   {
+    "prop": "director",
+    "subj": "Interview",
+    "title": "Interview (2003 film)",
+    "s_pop": 334,
+    "pv12": null,
+    "answer": "David Fincher",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 334
+   },
+   {
+    "prop": "director",
+    "subj": "Che",
+    "title": "Che (2014 film)",
+    "s_pop": 384,
+    "pv12": null,
+    "answer": "Martin Scorsese",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 384
+   },
+   {
+    "prop": "director",
+    "subj": "Birthday",
+    "title": "Birthday (Angel)",
+    "s_pop": 472,
+    "pv12": null,
+    "answer": "Martin Scorsese",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 472
+   },
+   {
+    "prop": "director",
+    "subj": "Aba",
+    "title": "Aba (film)",
+    "s_pop": 526,
+    "pv12": null,
+    "answer": "Ramesh Sippy",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 526
+   },
+   {
+    "prop": "director",
+    "subj": "The Day the Fish Came Out",
+    "title": "The Day the Fish Came Out",
+    "s_pop": 628,
+    "pv12": null,
+    "answer": "Michael Apted",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 628
+   },
+   {
+    "prop": "director",
+    "subj": "The Weekend",
+    "title": "The Weekend (Homeland)",
+    "s_pop": 797,
+    "pv12": null,
+    "answer": "Martin Scorsese",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 797
+   },
+   {
+    "prop": "director",
+    "subj": "Endurance",
+    "title": "Endurance (film)",
+    "s_pop": 992,
+    "pv12": null,
+    "answer": "Sir Richard Attenborough",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 992
+   },
+   {
+    "prop": "director",
+    "subj": "Song for Marion",
+    "title": "Song for Marion",
+    "s_pop": 1085,
+    "pv12": null,
+    "answer": "Ron Howard",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 1085
+   },
+   {
+    "prop": "director",
+    "subj": "End of the Line",
+    "title": "End of the Line (1987 film)",
+    "s_pop": 1217,
+    "pv12": null,
+    "answer": "Steven Soderbergh",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 1217
+   },
+   {
+    "prop": "director",
+    "subj": "Imagine",
+    "title": "Imagine (1972 film)",
+    "s_pop": 1388,
+    "pv12": null,
+    "answer": "Christopher Nolan",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 1388
+   },
+   {
+    "prop": "director",
+    "subj": "Neighbours",
+    "title": "Neighbours (1952 film)",
+    "s_pop": 1780,
+    "pv12": null,
+    "answer": "David Lynch",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 1780
+   },
+   {
+    "prop": "director",
+    "subj": "Up!",
+    "title": "Up! (1976 film)",
+    "s_pop": 2340,
+    "pv12": null,
+    "answer": "Dan Haggerty",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 2340
+   },
+   {
+    "prop": "director",
+    "subj": "The Order",
+    "title": "The Order (2001 film)",
+    "s_pop": 2705,
+    "pv12": null,
+    "answer": "James Marsh",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 2705
+   },
+   {
+    "prop": "director",
+    "subj": "The Silence",
+    "title": "The Silence (1963 film)",
+    "s_pop": 3280,
+    "pv12": null,
+    "answer": "Michael Haneke",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.16666666666666666,
+    "demand": 3280
+   },
+   {
+    "prop": "director",
+    "subj": "People Like Us",
+    "title": "People Like Us (2012 film)",
+    "s_pop": 4371,
+    "pv12": null,
+    "answer": "David Cronenberg",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 4371
+   },
+   {
+    "prop": "director",
+    "subj": "The Guardian",
+    "title": "The Guardian (1990 film)",
+    "s_pop": 4795,
+    "pv12": null,
+    "answer": "Martin Scorsese",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 4795
+   },
+   {
+    "prop": "director",
+    "subj": "Left Behind",
+    "title": "Left Behind (film series)",
+    "s_pop": 7300,
+    "pv12": null,
+    "answer": "Rick Warren",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 7300
+   },
+   {
+    "prop": "director",
+    "subj": "Zookeeper",
+    "title": "Zookeeper (film)",
+    "s_pop": 12141,
+    "pv12": null,
+    "answer": "Frithiof Nilsen",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 12141
+   },
+   {
+    "prop": "director",
+    "subj": "The Hurricane",
+    "title": "The Hurricane (1999 film)",
+    "s_pop": 14419,
+    "pv12": null,
+    "answer": "Frank Capra",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 14419
+   },
+   {
+    "prop": "director",
+    "subj": "Giant",
+    "title": "Giant (1956 film)",
+    "s_pop": 20388,
+    "pv12": null,
+    "answer": "George Roy Hill",
+    "correct": false,
+    "sample_correct": 0.2,
+    "consistency": 0.3333333333333333,
+    "demand": 20388
+   },
+   {
+    "prop": "director",
+    "subj": "Moon",
+    "title": "Moon (2009 film)",
+    "s_pop": 28936,
+    "pv12": null,
+    "answer": "Spielberg",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 28936
+   },
+   {
+    "prop": "director",
+    "subj": "Blade",
+    "title": "Blade (film)",
+    "s_pop": 73446,
+    "pv12": null,
+    "answer": "Stephen Sommers",
+    "correct": false,
+    "sample_correct": 0.2,
+    "consistency": 0.5,
+    "demand": 73446
+   },
+   {
+    "prop": "country",
+    "subj": "Devalan",
+    "title": "Devalan, Vezirk\u00f6pr\u00fc",
+    "s_pop": 24,
+    "pv12": null,
+    "answer": "India",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 24
+   },
+   {
+    "prop": "country",
+    "subj": "Rizuiyeh",
+    "title": "Rizuiyeh",
+    "s_pop": 25,
+    "pv12": null,
+    "answer": "Iraq",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 25
+   },
+   {
+    "prop": "country",
+    "subj": "Union State Bank, Wisconsin",
+    "title": "Union State Bank, Wisconsin",
+    "s_pop": 40,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 0.8333333333333334,
+    "demand": 40
+   },
+   {
+    "prop": "country",
+    "subj": "Eshkevar-e Sofla Rural District",
+    "title": "Eshkevar-e Sofla Rural District",
+    "s_pop": 46,
+    "pv12": null,
+    "answer": "Iran",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 46
+   },
+   {
+    "prop": "country",
+    "subj": "Saint-Vincent-de-Salers",
+    "title": "Saint-Vincent-de-Salers",
+    "s_pop": 53,
+    "pv12": null,
+    "answer": "France",
+    "correct": true,
+    "sample_correct": 0.8,
+    "consistency": 0.8333333333333334,
+    "demand": 53
+   },
+   {
+    "prop": "country",
+    "subj": "Saint-Antonin",
+    "title": "Saint-Antonin, Gers",
+    "s_pop": 57,
+    "pv12": null,
+    "answer": "France",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 57
+   },
+   {
+    "prop": "country",
+    "subj": "Graitschen bei B\u00fcrgel",
+    "title": "Graitschen bei B\u00fcrgel",
+    "s_pop": 66,
+    "pv12": null,
+    "answer": "Germany",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 66
+   },
+   {
+    "prop": "country",
+    "subj": "Studzianka, Podlaskie Voivodeship",
+    "title": "Studzianka, Podlaskie Voivodeship",
+    "s_pop": 76,
+    "pv12": null,
+    "answer": "Poland",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 76
+   },
+   {
+    "prop": "country",
+    "subj": "Ara",
+    "title": "Ara, Jharkhand",
+    "s_pop": 84,
+    "pv12": null,
+    "answer": "Argentina",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.5,
+    "demand": 84
+   },
+   {
+    "prop": "country",
+    "subj": "Villalcampo",
+    "title": "Villalcampo",
+    "s_pop": 93,
+    "pv12": null,
+    "answer": "Spain",
+    "correct": true,
+    "sample_correct": 0.8,
+    "consistency": 0.8333333333333334,
+    "demand": 93
+   },
+   {
+    "prop": "country",
+    "subj": "Khiva District",
+    "title": "Khiva District",
+    "s_pop": 101,
+    "pv12": null,
+    "answer": "Uzbekistan",
+    "correct": true,
+    "sample_correct": 0.8,
+    "consistency": 0.8333333333333334,
+    "demand": 101
+   },
+   {
+    "prop": "country",
+    "subj": "Direkte Aktion",
+    "title": "Direkte Aktion",
+    "s_pop": 126,
+    "pv12": null,
+    "answer": "Germany",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 126
+   },
+   {
+    "prop": "country",
+    "subj": "Namdaemun",
+    "title": "Namdaemun (Kaesong)",
+    "s_pop": 141,
+    "pv12": null,
+    "answer": "South Korea",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 1.0,
+    "demand": 141
+   },
+   {
+    "prop": "country",
+    "subj": "Jinhua railway station",
+    "title": "Jinhua railway station",
+    "s_pop": 151,
+    "pv12": null,
+    "answer": "China",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 151
+   },
+   {
+    "prop": "country",
+    "subj": "Rockcastle River",
+    "title": "Rockcastle River",
+    "s_pop": 183,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 183
+   },
+   {
+    "prop": "country",
+    "subj": "Pofi",
+    "title": "Pofi",
+    "s_pop": 215,
+    "pv12": null,
+    "answer": "Philippines",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.3333333333333333,
+    "demand": 215
+   },
+   {
+    "prop": "country",
+    "subj": "Forbes Shire",
+    "title": "Forbes Shire",
+    "s_pop": 235,
+    "pv12": null,
+    "answer": "Australia",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 235
+   },
+   {
+    "prop": "country",
+    "subj": "KNUE",
+    "title": "KNUE",
+    "s_pop": 271,
+    "pv12": null,
+    "answer": "Norway",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.6666666666666666,
+    "demand": 271
+   },
+   {
+    "prop": "country",
+    "subj": "Deer",
+    "title": "Deer, Arkansas",
+    "s_pop": 332,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 0.6,
+    "consistency": 0.5,
+    "demand": 332
+   },
+   {
+    "prop": "country",
+    "subj": "Logan",
+    "title": "Electoral district of Logan",
+    "s_pop": 398,
+    "pv12": null,
+    "answer": "United States",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.8333333333333334,
+    "demand": 398
+   },
+   {
+    "prop": "country",
+    "subj": "Idalou",
+    "title": "Idalou, Texas",
+    "s_pop": 498,
+    "pv12": null,
+    "answer": "Democratic Republic of the Congo",
+    "correct": false,
+    "sample_correct": 0.0,
+    "consistency": 0.6666666666666666,
+    "demand": 498
+   },
+   {
+    "prop": "country",
+    "subj": "Post Carbon Institute",
+    "title": "Post Carbon Institute",
+    "s_pop": 597,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 0.6666666666666666,
+    "demand": 597
+   },
+   {
+    "prop": "country",
+    "subj": "Thorvaldsen Museum",
+    "title": "Thorvaldsen Museum",
+    "s_pop": 737,
+    "pv12": null,
+    "answer": "Denmark",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 737
+   },
+   {
+    "prop": "country",
+    "subj": "Cleveland City Council",
+    "title": "Cleveland City Council",
+    "s_pop": 1034,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 0.6666666666666666,
+    "demand": 1034
+   },
+   {
+    "prop": "country",
+    "subj": "Ava",
+    "title": "Ava, Missouri",
+    "s_pop": 1376,
+    "pv12": null,
+    "answer": "USA",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 1376
+   },
+   {
+    "prop": "country",
+    "subj": "University of Cebu",
+    "title": "University of Cebu",
+    "s_pop": 2273,
+    "pv12": null,
+    "answer": "Philippines",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 0.8333333333333334,
+    "demand": 2273
+   },
+   {
+    "prop": "country",
+    "subj": "Marshall",
+    "title": "Marshall, Minnesota",
+    "s_pop": 4077,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 0.6,
+    "consistency": 0.6666666666666666,
+    "demand": 4077
+   },
+   {
+    "prop": "country",
+    "subj": "Asian Highway Network",
+    "title": "Asian Highway Network",
+    "s_pop": 7405,
+    "pv12": null,
+    "answer": "Turkey",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 7405
+   },
+   {
+    "prop": "country",
+    "subj": "Appalachian State University",
+    "title": "Appalachian State University",
+    "s_pop": 21981,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 0.8,
+    "consistency": 0.8333333333333334,
+    "demand": 21981
+   },
+   {
+    "prop": "country",
+    "subj": "Fox News",
+    "title": "Fox News",
+    "s_pop": 106131,
+    "pv12": null,
+    "answer": "United States",
+    "correct": true,
+    "sample_correct": 1.0,
+    "consistency": 1.0,
+    "demand": 106131
+   }
+  ],
+  "seconds": 181,
+  "within": {
+   "capital+country": {
+    "n": 60,
+    "acc_by_tercile": [
+     0.6,
+     0.45,
+     0.85
+    ],
+    "median_pop": [
+     88,
+     1046,
+     100255
+    ],
+    "rho": 0.2156851855906978
+   },
+   "capital": {
+    "n": 30,
+    "acc_by_tercile": [
+     0.1,
+     0.6,
+     0.9
+    ],
+    "median_pop": [
+     620,
+     25529,
+     220462
+    ],
+    "rho": 0.6329954967482342
+   },
+   "country": {
+    "n": 30,
+    "acc_by_tercile": [
+     0.7,
+     0.6,
+     0.9
+    ],
+    "median_pop": [
+     55,
+     199,
+     1824
+    ],
+    "rho": 0.20900933571691666
+   }
+  }
+ }
+}

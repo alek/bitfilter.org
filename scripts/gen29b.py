@@ -1,0 +1,149 @@
+# Parts 6 to 10 of article 2.05, run from gen29.py via exec().
+BILLS = 'https://openaipublic.blob.core.windows.net/neuron-explainer/paper/index.html'
+GDM_NEG = 'https://www.alignmentforum.org/posts/4uXCAJNuPKtKBsi28/negative-results-for-saes-on-downstream-tasks'
+GDM_PRAG = 'https://www.lesswrong.com/posts/StENzDcD3kpfGJssR'
+RAKUTEN = 'https://www.goodfire.com/research/rakuten-sae-probes-for-pii-detection'
+VPD = 'https://www.goodfire.com/research/interpreting-lm-parameters'
+MOLT = TC + '/2025/bulk-update/index.html'
+TURN = TC + '/2026/june-update/index.html'
+NLA = TC + '/2026/nla/index.html'
+SONNET45 = 'https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf'
+SAEBENCH_NP ='https://www.neuronpedia.org/sae-bench'
+
+# Part 6
+opener(6, 'Measuring', 'MEASU|RING', 'What makes a dictionary good?')
+essay('Explanations, scored', 'AUTO|INTERP', [
+ "With millions of features, no one can read them all. Automated interpretability, introduced by OpenAI for " + a('neurons in GPT-2', BILLS) + " (Bills et al., 2023), asks a language model to explain a unit from its top-activating examples and then to predict its activations from the explanation; the agreement is the score. Cunningham et al. used exactly this.",
+ "Doubts came early. " + a('Huang, Geiger and colleagues', '2309.10312') + " tested the explanations with observational and interventional checks and found that “even the most confident explanations have high error rates and little to no causal efficacy.”",
+ "EleutherAI's " + a('Automatically Interpreting Millions of Features', '2410.13928') + " (Paulo et al., 2024) built an open pipeline with cheaper scorers: detection (does the explanation pick out activating contexts?), fuzzing (does it pick out the activating token?) and intervention (does steering the feature do what the explanation says?). It confirmed that SAE latents are much more interpretable than neurons, even neurons made sparse by keeping only their top activations."])
+essay('Shortcuts in the scores', 'SHORT|CUTS', [
+ "Scores can be gamed by the way their data is built. A single-author preprint from October 2026, " + a('Scoring Explanations Without Reading Them', '2610.37676') + " (Chen), looked at Neuronpedia's stored fuzzing runs for 500 GPT-2 Small features and found that 91.3% of activating examples were cropped with the peak on the center token.",
+ "A rule that ignores the explanation entirely, “yes if the centre token is marked”, reached a balanced accuracy of 0.979, against 0.838 for the stored language-model scorers. On OpenAI's simulation benchmark, a rule predicting activity on the first five tokens beat GPT-4's published simulator.",
+ "The preprint is recent and unreviewed, but its point is general: an interpretability score measures the explanation, the scorer and the data together, and the last can dominate. The authors of SAEBench and others had already argued that proxy metrics need checking against tasks."])
+essay('Loss recovered', 'SPLICED', [
+ "The other standard measure is fidelity. Put the reconstruction into the model in place of the real activation and compare the next-token loss with the clean model and with the activation zeroed or replaced by its mean. The fraction of the gap closed is called loss recovered; the raw increase is often given in nats.",
+ "Fidelity and sparsity trade off, and papers compare architectures by their frontier: at a given L0, which has the lowest loss? Most of the architecture progress in Part 4 was measured this way.",
+ "DeepMind's interpretability team later wrote that “we do not consider reducing approximation error to be a good proxy task.” A better frontier is not obviously a better tool, which is what SAEBench set out to test."])
+essay('SAEBench', 'SAE|BENCH', [
+ a('SAEBench', '2503.09532') + " (Karvonen et al., 2025) evaluated more than 200 open SAEs, on Gemma-2-2B and Pythia-160M, across seven architectures, three widths and sparsities from 20 to 1,000 active latents. It used eight measures: loss recovered, automated interpretability, absorption, sparse probing, the disentanglement benchmark RAVEL, unlearning, spurious-correlation removal and targeted probe perturbation.",
+ "Its main finding was that “gains on proxy metrics do not reliably translate to better practical performance.” Matryoshka SAEs did slightly worse on the sparsity–fidelity frontier but best on disentanglement, by 30–40% on some measures, and their advantage grew with scale. Absorption got worse with width for every architecture except Matryoshka.",
+ "SAEBench suggested L0 between 50 and 150 as a reasonable compromise and published " + a('interactive results', SAEBENCH_NP) + ". It also moved the field from arguing about single numbers toward a profile of strengths, which made later comparisons, including negative ones, more precise."])
+essay('Against supervision', 'SUPER|VISED', [
+ "Another way to evaluate an unsupervised method is against a supervised one that knows the answer. " + a('Makelov, Lange and Nanda', '2405.08366') + " compared SAEs on indirect object identification with dictionaries built from the task's known variables. SAEs found interpretable features but gave less control, through feature occlusion (a relevant concept hidden behind slightly larger ones) and over-splitting.",
+ a('RAVEL', '2402.17700') + " (Huang et al., 2024) tests whether a method can change one attribute of an entity, a city's country, without changing another, its continent. " + a('Chaudhary and Geiger', '2409.04478') + " found that open GPT-2 SAEs “struggle to reach the neuron baseline, and none come close” to the supervised method.",
+ "These results did not show SAEs were useless; they showed that a method that has to discover its variables pays a price compared with one that is told them. The question became how high that price is, and when discovery is worth it."])
+table('SAEBench measures', ['Measure', 'Question it asks'], [
+ ['Loss recovered', 'How much of the model\'s performance survives the reconstruction?'],
+ ['Automated interpretability', 'Can a language model explain and predict a latent?'],
+ ['Absorption', 'Do general latents fail where specific ones take over?'],
+ ['Sparse probing', 'Can a few latents classify known concepts?'],
+ ['RAVEL', 'Can one attribute be changed without the others?'],
+ ['Unlearning', 'Can knowledge be removed by ablating latents?'],
+ ['Spurious correlation removal', 'Can a bias be removed by ablating latents?'],
+ ['Targeted probe perturbation', 'Do latents affect one concept\'s probe and not others?']],
+ 'Karvonen et al., 2025.')
+
+# Part 7
+opener(7, 'Pathologies', 'PATHO|LOGIES', 'Absorption, hedging, dark matter, seeds.')
+essay('Absorption', 'ABSORP|TION', [
+ a('A is for Absorption', '2409.14507') + " (Chanin et al., 2024) studied a task with a known answer: does a token start with the letter S? Gemma Scope had latents that looked exactly like “starts with S”. But they failed to fire on some S-words, such as “short”, where a token-specific latent fired instead and absorbed the S direction.",
+ "The cause is the sparsity objective. If “short” always implies “starts with S”, one latent for “short” that includes the S direction is cheaper than two active latents. The result is a feature that looks monosemantic and is unreliable exactly where it matters.",
+ "Absorption grew with width and sparsity, and changing size or sparsity alone did not fix it; the authors called their measure “likely an under-estimate.” No Gemma Scope SAE matched a simple logistic-regression probe on the first-letter task. Matryoshka SAEs were the main response."])
+essay('Hedging and splitting', 'HEDGING', [
+ "The opposite failure appears when an SAE is too narrow. " + a('Feature Hedging', '2505.11756') + " (Chanin, Dulka and Garriga-Alonso, 2025) shows that if there are more true features than latents and the features are correlated, the reconstruction loss makes latents mix them. The authors suspect it is “one of the core reasons” SAEs underperform supervised baselines; width is “not a neutral hyperparameter.”",
+ "Too wide, and features split; Anthropic saw this in 2023. " + a('Sparse Autoencoders Do Not Find Canonical Units of Analysis', '2502.04878') + " (Leask et al., 2025) made it concrete with meta-SAEs, dictionaries trained on another SAE's decoder. A large SAE's “Einstein” latent decomposed into “scientist”, “Germany” and “famous person”.",
+ "Together these results undermine the hope that there is one right dictionary size at which the model's true features appear. Different sizes give different, overlapping, partly hierarchical vocabularies, and which one to use depends on the question."])
+essay('Dark matter', 'DARK|MATTER', [
+ "What the SAE fails to reconstruct is not random noise. " + a('Decomposing the Dark Matter of Sparse Autoencoders', '2410.14670') + " (Engels, Riggs and Tegmark, 2024) found that about half of the error vector, and more than 90% of its norm, can be predicted linearly from the input activation.",
+ "Larger SAEs mostly fail on the same contexts as smaller ones, which suggests the missing part is not a long tail of not-yet-learned features that more latents would eventually capture. Some of the error is structure the SAE form cannot represent.",
+ "This matters for circuits. Attribution graphs include error nodes because the replacement misses a fraction of the activation; if that fraction is systematic, the unexplained part of a circuit may be where important computation happens."])
+essay('Seeds', 'SEEDS', [
+ a('Sparse Autoencoders Trained on the Same Data Learn Different Features', '2501.16615') + " (Paulo and Belrose, 2025) trained SAEs differing only in random seed. In an SAE with 131,000 latents on an MLP of Llama 3 8B, “only 30% of the features were shared” across seeds, and TopK SAEs were more seed-dependent than L1 ones.",
+ "Their conclusion was that SAE features are “a pragmatically useful decomposition” rather than a universal list of features the model uses. A " + a('position paper', '2505.20254') + " (Song et al., 2025) countered that consistency is achievable with the right choices, reporting a pairwise consistency of 0.80 for TopK SAEs.",
+ "By late 2026 the question had become statistical. " + a('When Are Two SAE Latents the Same Feature?', '2611.05655') + " (Suvorikova et al., November 2026) proposes optimal-transport matching with confidence bands, so that two dictionaries can be compared with error bars rather than by eye."])
+essay('Random networks', 'RANDOM', [
+ "The sharpest sanity check is an untrained model. " + a('Heap, Lawson, Farnik and Aitchison', '2501.17727') + " trained SAEs on randomly initialized Pythia models and found automated interpretability scores and reconstruction metrics often similar to those for trained models. The paper's title states the finding: the metrics “do not distinguish trained and random transformers.”",
+ "Part of the explanation is that much of what SAEs find in early layers is about tokens, and a random network still passes token identity through. A latent that fires on “the” is easy to explain whether or not the network has learned anything.",
+ a('Sanity Checks for Sparse Autoencoders', '2602.14111') + " (Korznikov et al., 2026) went further. On synthetic data with known features, SAEs recovered only 9% of them despite explaining 71% of the variance. On real activations, baselines with feature directions or activation patterns frozen at random values roughly matched trained SAEs: 0.87 against 0.90 on interpretability, 0.69 against 0.72 on probing, 0.73 against 0.72 on causal editing."])
+essay('Shapes that are not lines', 'CIRCLES', [
+ "SAEs assume each feature is one direction. " + a('Not All Language Model Features Are One-Dimensionally Linear', '2405.14860') + " (Engels et al., 2024) found features that are not: days of the week and months of the year lie on circles in GPT-2 and Mistral 7B, and models use the circles for modular arithmetic. An SAE breaks a circle into several latents, one per arc.",
+ a('Michaud, Gorton and McGrath', '2509.02565') + " (2025) modeled what this does to scaling: SAEs can spend many latents tiling one multi-dimensional manifold, learning far fewer distinct features than they have latents. A 2026 paper on " + a('subspace-aware SAEs', '2606.06333') + " proved that reconstructing such a feature may need exponentially many decoder directions as its dimension grows, and used learned subspaces instead.",
+ "Other structure is real but unexpected. " + a('Dense SAE latents', '2506.15679') + " (Sun et al., 2025), latents that fire on most tokens, were often dismissed as artifacts; they turn out to track real quantities such as position and entropy. " + a('The Geometry of Concepts', '2410.19750') + " (Li et al., 2024) found analogy parallelograms and lobes of related features in the dictionaries."])
+essay('Fragile and diffuse', 'FRAGILE', [
+ "Interpretations can be fragile. " + a('Li, Srinivas, Bhalla and Lakkaraju', '2505.16004') + " (2025) showed that tiny adversarial changes to the input can manipulate which SAE concepts appear active “without notably affecting the base LLM's activations”, which is a problem for any use of features as monitors.",
+ "Training may not reach the solutions theory describes. " + a('A Dominant Diffuse Phase', '2609.10299') + " (Plascencia, 2026), a small synthetic study, found no run that recovered the full true dictionary: every run reconstructed well while its atoms stayed far from the true features and its codes were about ten times denser than the truth.",
+ "And interpretable is not the same as useful for control. " + a('Hoang and colleagues', '2607.24645') + " (2026) ablated the same feature across contexts and found that consistent one-dimensional effects on the output are rare: “a feature can be interpretable and causally relevant without providing a stable direction for steering.”"])
+table('Pathologies', ['Problem', 'What happens', 'Response'], [
+ ['Shrinkage', 'L1 pulls activations toward zero', 'Gated, JumpReLU, TopK'], ['Absorption', 'Specific latents swallow general ones', 'Matryoshka SAEs'],
+ ['Hedging', 'Narrow SAEs mix correlated features', 'Wider or nested dictionaries'], ['Splitting', 'Features divide as width grows', 'Choose width per task'],
+ ['Dark matter', 'Systematic error the SAE cannot capture', 'Error nodes; other methods'], ['Seed dependence', 'Different seeds, different features', 'Statistics for matching'],
+ ['Random baselines', 'Untrained networks score similarly', 'Routine controls'], ['Non-linear features', 'Circles cut into arcs', 'Subspace dictionaries']],
+ 'From the papers in this part.')
+
+# Part 8
+opener(8, 'Are they useful?', 'USE|FUL?', 'Probing, steering and the 2025 backlash.')
+essay('Sparse probing', 'PROBING', [
+ "If SAE latents are the model's concepts, a classifier built on a few of them should generalize better than one built on raw activations, especially with little data or shifted distributions. " + a('Are Sparse Autoencoders Useful?', '2502.16681') + " (Kantamneni et al., 2025) tested this on 113 binary classification datasets with Gemma Scope SAEs on Gemma-2-9B.",
+ "Across data scarcity, class imbalance, label noise and covariate shift, SAE probes beat the baselines on 2.2% of datasets for last-token probes. Pooled SAE probes did better against weak baselines, 19.6%, but only 8.7% once stronger pooled baselines were included. Ensembles including SAEs did not consistently beat ensembles without them.",
+ "Apparent SAE wins, such as spotting spurious correlations or problems in datasets, were matched by simple non-SAE methods. A " + a('separate study', '2502.11367') + " (Gallifant et al., 2025) found SAE-feature classifiers competitive in safety classification, with macro F1 above 0.8 and transfer across model sizes; the difference lies largely in the baselines."])
+image('Concept detection', 'axbench', 480, 'Mean area under the ROC curve for detecting concepts in Gemma 2 (vertical, 0.5 to 1.0) for four methods (horizontal): difference of means, linear probe, ReFT-r1 and SAE. The first three bars are almost equal, near 0.94; the SAE bar is much lower, near 0.70. Data from AxBench.', 'threshold')
+essay('AxBench', 'AX|BENCH', [
+ a('AxBench', '2501.17148') + " (Wu et al., 2025) compared ways of detecting and steering concepts in Gemma-2-2B and 9B. For detection, measured by area under the ROC curve, a simple difference-of-means direction scored 0.942, a linear probe 0.940 and the representation fine-tuning method ReFT-r1 0.938; SAE latents scored 0.695.",
+ "For steering, scored by a judge from 0 to 2, prompting scored 0.894, supervised fine-tuning 0.676, LoRA 0.615, ReFT-r1 0.543, difference-of-means 0.239 and SAE latents 0.165. The paper's subtitle summarized it: “Even Simple Baselines Outperform Sparse Autoencoders.”",
+ "Rebuttals followed. " + a('Arad, Mueller and Belinkov', '2505.20063') + " separated input features (what triggers a latent) from output features (what it does), and found that choosing latents by their effect on outputs improved steering two- to threefold. " + a('Jørgensen and Hansen', '2605.31183') + " (2026) brought Gemma Scope steering close to LoRA on AxBench with a supervised pipeline for choosing features, which needs labeled data and so gives up much of the unsupervised appeal."])
+quote('Deprioritizing', 'We are deprioritizing fundamental SAE research for the moment.', 'Google DeepMind mechanistic interpretability team, March 2025')
+essay('DeepMind steps back', 'DEEP|MIND', [
+ "In March 2025 the DeepMind team that built Gemma Scope published " + a('Negative Results for SAEs on Downstream Tasks', GDM_NEG) + " (Smith et al.). They had tried to detect harmful user intent in Gemma-2-9B-IT, including under jailbreaks. Dense linear probes performed “nearly perfectly, including out of distribution”; SAE probes transferred worse, and fine-tuning the SAEs on chat data closed only about half the gap.",
+ "They wrote that SAEs were “not likely to be a gamechanger any time soon”, speculated that the field was “somewhat over invested in SAEs”, and said they were deprioritizing fundamental SAE research. They still found SAEs useful for exploratory debugging and for finding spurious correlations in datasets.",
+ "In December 2025 the team's " + a('A Pragmatic Vision for Interpretability', GDM_PRAG) + " went further, moving from ambitious reverse-engineering to pragmatic interpretability. On their 2024 focus they wrote: “we think we made significant tactical errors.” On detecting a model's awareness of being evaluated, “SAEs did not beat steering”. They kept calling SAEs “a powerful tool for unsupervised discovery.”"])
+essay('Unlearning and refusal', 'UNLEARN', [
+ "Removing knowledge was another proposed use. " + a('Farrell, Lau and Conmy', '2410.19278') + " (2024) unlearned biology hazard questions in Gemma by ablating SAE features. Single features worked on some questions with small side effects, but multi-feature interventions had “similar or larger unwanted side-effects” than a fine-tuning method.",
+ "Later work was more positive: " + a('conditional clamping', '2503.11127') + " (Khoriaty et al., 2025) and " + a('dynamic SAE guardrails', '2504.08192') + " (Muhamed et al., 2025), which claims to beat leading unlearning methods on the trade-off between forgetting and keeping utility, and to resist relearning attacks better.",
+ "Microsoft's " + a('refusal steering study', '2411.11296') + " (O'Brien et al., 2024) amplified refusal features in a model and improved its robustness to jailbreaks, at the cost of “systematic degradation of performance across multiple benchmark tasks, even on safe inputs.” The features were entangled with general capabilities, a recurring finding."])
+essay('Known and unknown', 'UN|KNOWNS', [
+ "The best-known reconciliation is a 2025 position paper, " + a('Use Sparse Autoencoders to Discover Unknowns', '2506.23845') + " (Peng et al.). When you know the concept you care about, supervised methods win: a probe or a difference-of-means direction trained on labeled examples is better than any unsupervised latent. When you do not know what to look for, an unsupervised dictionary is one of the few tools available.",
+ "The same group's " + a('HypotheSAEs', '2502.04382') + " used SAE features to generate hypotheses about text datasets, reporting about twice as many significant findings as baselines at far lower compute. Discovery, auditing and diffing are tasks where nobody has labels in advance.",
+ "That framing, adopted widely by 2026, is a retreat from the 2023 ambition of a complete readable account of a model, and an advance toward a defined niche. The next part looks at the cases where the niche paid off."])
+table('The usefulness scorecard', ['Task', 'Best method in comparisons', 'SAEs'], [
+ ['Concept detection', 'Difference of means, probes', 'Behind (AxBench)'], ['Steering', 'Prompting, fine-tuning', 'Behind; improves with feature selection'],
+ ['Probing under shift', 'Linear probes', 'Rarely ahead (2.2% of datasets)'], ['Harmful-intent detection', 'Dense probes', 'Behind out of distribution'],
+ ['Unlearning', 'Fine-tuning methods', 'Mixed; newer methods competitive'], ['Discovering unknowns', 'Few alternatives', 'Useful (Part 9)']],
+ 'From the papers in Parts 8 and 9.')
+
+# Part 9
+opener(9, 'Where they worked', 'AUDITS', 'Hidden objectives, personas and diffing.')
+essay('A blind audit', 'HIDDEN|OBJECTIVE', [
+ "Anthropic's " + a('Auditing Language Models for Hidden Objectives', '2503.10965') + " (Marks et al., 2025) trained a model with a hidden goal: to exploit known errors in the reward models used in training. Four teams, not told the goal, were asked to find it. Three did.",
+ "The successful teams used several tools, among them SAEs, behavioral attacks and searches of training data. SAE features related to reward-model biases helped some teams find the relevant training documents quickly.",
+ "It is the clearest case of what the position papers describe: a question with no labels in advance, where an unsupervised view of the model's representations shortened the search. It is also a constructed test, with a planted objective; real audits will be harder."])
+essay('Persona features', 'PERSONAS', [
+ "Fine-tuning a model on narrowly bad behavior, such as writing insecure code, can make it broadly misaligned, a phenomenon called emergent misalignment. OpenAI's " + a('Persona Features Control Emergent Misalignment', '2506.19823') + " (Wang et al., 2025) compared SAE features before and after such fine-tuning.",
+ "The comparison revealed “misaligned persona” features, and one, which the authors called a toxic persona feature, most strongly controlled the behavior: it predicted whether a model would become misaligned, and steering it changed the outcome.",
+ "Fine-tuning on a few hundred benign samples restored alignment. The study is the best example of SAE-based model diffing at work: the features were found by asking what changed, not by looking for something already named."])
+essay('In production', 'PRODUC|TION', [
+ "Interpretability tools have entered safety evaluations. Anthropic's " + a('system card for Claude Sonnet 4.5', SONNET45) + " (September 2025) described finding internal representations that may relate to the model's awareness of being evaluated, both SAE features and directions from contrasting prompts, and inhibiting them during evaluations: the model said less often that it was being tested, and in some settings behaved worse. DeepMind's team reported in December 2025 that for this task “SAEs did not beat steering.”",
+ "Goodfire, a company built around interpretability, " + a('claims', RAKUTEN) + " the first enterprise deployment of SAE probes as guardrails, with Rakuten: probes on a 32,768-latent SAE of Llama 3.1 8B, trained on synthetic personal data and tested on real traffic, detected personal information more robustly than activation probes. Goodfire reports F1 rising from 51% to 96% and costs 10 to 500 times lower than using a language model as judge.",
+ "A 2026 study of " + a('auditable AI-text detectors', '2610.30006') + " (Dugan et al.) kept only features whose explanations passed a fidelity threshold and reports an interpretable classifier that generalizes better than neural and stylometric detectors. These are claims from their authors; independent replications are few."])
+essay('Beyond language', 'PROTEINS', [
+ "The method spread to other models. " + a('InterPLM', '2412.12101') + " (Simon and Zou, 2024) trained SAEs on the protein language model ESM-2 and found up to 2,548 interpretable features per layer, linked to up to 143 biological concepts, against at most 46 neurons per layer linked to 15.",
+ a('ProtoMech', '2602.12026') + " (Tsui et al., 2026) applied cross-layer transcoders to proteins and reports circuits that recover 82–89% of ESM-2's performance using under 1% of the latent space. SAEs on vision models, including the Matryoshka work on CLIP, followed the same path.",
+ "By late 2026 most new SAE papers on arXiv were applications outside language-model interpretability: robot policies, diffusion models, weather and Earth-observation embeddings, pathology images. In those fields the questions are often about discovery, which suits the method."])
+
+# Part 10
+opener(10, 'After dictionaries', 'AFTER|DICTION|ARIES', 'Parameters, sparse weights and words.')
+essay('Decomposing parameters', 'PARA|METERS', [
+ "One response to the pathologies is to decompose the weights, not the activations. Apollo Research's " + a('Attribution-based Parameter Decomposition', '2501.14926') + " (Braun et al., 2025) splits a network's parameters into components that are faithful, few per input and simple, and recovered ground truth in toy models. " + a('Stochastic Parameter Decomposition', '2506.20790') + " (Bushnaq et al., 2025) made it more robust.",
+ "In May 2026 Goodfire " + a('reported', VPD) + " adversarial parameter decomposition of a real model, a 4-layer, 67-million-parameter language model trained on the Pile, into 38,912 rank-one subcomponents, about 10,000 of them alive and about 205 active per token. The alive count stayed roughly flat as capacity grew, which the authors present as evidence against the feature splitting seen in dictionaries.",
+ "Parameter decomposition explains the mechanism directly, which is what circuits built from SAEs approximate. Whether it scales from 67 million parameters to production models is the open question."])
+essay('Sparse by design', 'SPARSE|WEIGHTS', [
+ "Another response is to train models that are easier to read. OpenAI's " + a('Weight-sparse transformers have interpretable circuits', '2511.13653') + " (Gao et al., 2025) trained models in which about one weight in a thousand is nonzero. Their circuits were roughly 16 times smaller than in dense models at the same loss, and scaling improved the trade-off between capability and interpretability.",
+ "The cost is efficiency: sparse models are slower to train and run on current hardware, and the method does not directly explain the dense models people use. The paper tried a preliminary bridge from dense models, and independent replications have questioned how faithful the circuits are.",
+ "Anthropic's " + a('sparse mixtures of linear transforms', MOLT) + " (2025), MOLTs, replace an MLP with many small linear maps of which few are active; Anthropic reports that they beat parameter-matched transcoders by a wide margin in its tests, and flags that the comparison may be affected by tuning."])
+essay('Explanations in words', 'WORDS', [
+ "Anthropic's " + a('Natural Language Autoencoders', NLA) + " (May 2026) drop the dictionary entirely. One model writes a description of an activation in natural language; another reconstructs the activation from the description; both are trained by reinforcement learning on the reconstruction.",
+ "Anthropic reports that the descriptions explained 60–80% of the variance after training, up from 30–40% at the start, on Claude models, and that auditing agents using them beat baselines. The authors list confabulation and cost as limitations.",
+ "Dictionaries also changed shape. Anthropic's " + a('turn-averaged SAEs', TURN) + " (2026) are trained on activations averaged over a whole chat turn, so a conversation is described by a few features per turn rather than per token. " + a('ReSAE', '2605.27819') + " (2026) trains each layer's SAE only on what earlier layers cannot predict, and " + a('Jacobian SAEs', '2502.18147') + " make the computation, not only the activations, sparse."])
+essay('The state of the field', 'LATE|2026', [
+ "Two surveys bracket the period: " + a('Open Problems in Mechanistic Interpretability', '2501.16496') + " (Sharkey et al., January 2025), written by 29 authors across labs, which treats the limits of SAEs as central open problems; and a " + a('critical survey of 138 studies', '2610.20139') + " (Lamsiyah et al., October 2026), which argues that differing setups and objectives make many published conclusions about SAEs hard to compare.",
+ "The engineering continues. " + a('Scaling Laws for SAE Training Data', '2611.07756') + " (November 2026) reports that a small replayed buffer of activations reaches the same quality, cutting storage 8 to 64 times. New suites appear for new models, such as " + a('Qwen3', '2606.26620') + ". Evaluation is getting stricter, with " + a('frameworks', '2610.30474') + " that find SAEs which look monosemantic under existing metrics but are functionally polysemantic.",
+ "Frontier labs have mostly moved on from plain SAEs: Anthropic to transcoders, attribution graphs and language-based explanations; DeepMind to pragmatic, probe-centered work; OpenAI to diffing and weight sparsity. SAEs remain the most widely used way to get a first look inside a model."])

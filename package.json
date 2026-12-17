@@ -1,0 +1,16 @@
+{
+  "name": "bitfilter-zine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "PORT=4190 node scripts/serve.js .",
+    "theme": "node scripts/theme.js",
+    "deploy": "bash scripts/deploy.sh",
+    "lint": "node ../system/bin/bitfilter.js lint index.html zine issues",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "katex": "^0.16.11"
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="ink">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bft</title>
+<link rel="stylesheet" href="bft.css">
+</head>
+<body>
+<section class="k-sheet k-sheet--full">
+  <header class="k-grid k-note"><p style="--c:3;--m:6">bft</p><p style="--c:5;--m:6">Fine type and thin lines in bone on charcoal.</p></header>
+  <k-strip seed="4" class="k-push"></k-strip>
+  <k-display data-title-display text="bft" animate="grow"></k-display>
+</section>
+<section class="k-sheet k-stack" data-theme="paper" style="--gap:32px">
+  <div class="k-grid">
+    <div class="k-stat" style="--c:3;--m:6"><b>214</b><span class="k-note">Open jobs</span></div>
+    <div class="k-stat" style="--c:3;--m:6"><b>18</b><span class="k-note">Due this week</span></div>
+    <div class="k-card k-card--fill k-stack" style="--c:6"><p class="k-lead">One signal colour, used as a field.</p><k-pattern cols="24" rows="3" seed="6" density=".7"></k-pattern></div>
+  </div>
+  <div class="k-grid" style="row-gap:32px">
+    <div class="k-stack" style="--c:4">
+      <div class="k-line"><button class="k-btn k-btn--primary">Save</button><button class="k-btn k-btn--quiet">Cancel</button><button class="k-btn k-btn--action">Publish</button></div>
+      <div class="k-seg" role="group" aria-label="View"><button aria-pressed="true">List</button><button aria-pressed="false">Board</button><button aria-pressed="false">Calendar</button></div>
+      <label class="k-switch"><input type="checkbox" checked> Send updates</label>
+      <label class="k-check"><input type="checkbox" checked> Trim to size</label>
+      <div class="k-line"><span class="k-tag">Draft</span><span class="k-tag k-tag--on">Late</span></div>
+      <details class="k-menu"><summary class="k-btn k-btn--quiet">Options</summary><ul><li><a href="#">Duplicate</a></li><li><a href="#">Archive</a></li></ul></details>
+    </div>
+    <div class="k-stack" style="--c:4">
+      <label class="k-field">Name<input class="k-input" placeholder="Name of client"></label>
+      <label class="k-field">Stock<select class="k-select"><option>Munken Lynx 120 g</option><option>Colorplan 270 g</option></select></label>
+      <div class="k-line"><k-icon name="search"></k-icon><k-icon name="folder"></k-icon><k-icon name="heart"></k-icon><k-icon name="person"></k-icon><k-icon name="calendar"></k-icon><k-icon name="share"></k-icon></div>
+    </div>
+    <div style="--c:4"><table class="k-table"><thead><tr><th>Job</th><th>Stage</th><th class="k-end">Qty</th></tr></thead><tbody><tr tabindex="0"><td>Annual report</td><td>Proofing</td><td class="k-end">1,200</td></tr><tr tabindex="0" aria-selected="true"><td>Posters</td><td>On press</td><td class="k-end">300</td></tr><tr tabindex="0"><td>Menus</td><td>Bindery</td><td class="k-end">2,500</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<script type="module" src="bft.js"></script>
+</body>
+</html>

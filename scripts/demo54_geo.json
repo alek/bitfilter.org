@@ -1,0 +1,171 @@
+{
+ "235 Bowery, New York, NY": [
+  40.7223463,
+  -73.9928406
+ ],
+ "99 Gansevoort Street, New York, NY": [
+  40.7396451,
+  -74.008921
+ ],
+ "11 West 53rd Street, New York, NY": [
+  40.7616124,
+  -73.9774992
+ ],
+ "22-25 Jackson Avenue, Queens, NY": [
+  40.7449763,
+  -73.9477968
+ ],
+ "1071 Fifth Avenue, New York, NY": [
+  40.783,
+  -73.959
+ ],
+ "2 East 91st Street, New York, NY": [
+  40.7842843,
+  -73.957699
+ ],
+ "36-01 35th Avenue, Queens, NY": [
+  40.7562982,
+  -73.9239163
+ ],
+ "545 West 30th Street, New York, NY": [
+  40.7532813,
+  -74.0026711
+ ],
+ "643 Park Avenue, New York, NY": [
+  40.7672334,
+  -73.9655036
+ ],
+ "1109 Fifth Avenue, New York, NY": [
+  40.7853,
+  -73.9573
+ ],
+ "264 Canal Street, New York, NY": [
+  40.7185901,
+  -74.0012429
+ ],
+ "512 West 19th Street, New York, NY": [
+  40.7454189,
+  -74.0068544
+ ],
+ "55 Bethune Street, New York, NY": [
+  40.7368831,
+  -74.0085005
+ ],
+ "484 Broome Street, New York, NY": [
+  40.7231733,
+  -74.0022944
+ ],
+ "47 Great Jones Street, New York, NY": [
+  40.7265144,
+  -73.9926162
+ ],
+ "159 Pioneer Street, Brooklyn, NY": [
+  40.679378,
+  -74.011894
+ ],
+ "56-21 2nd Street, Queens, NY": [
+  40.7425,
+  -73.9585
+ ],
+ "22 Boerum Place, Brooklyn, NY": [
+  40.6907684,
+  -73.9897754
+ ],
+ "509 Atlantic Avenue, Brooklyn, NY": [
+  40.6855576,
+  -73.9807166
+ ],
+ "647 Fulton Street, Brooklyn, NY": [
+  40.688508,
+  -73.979164
+ ],
+ "540 West 21st Street, New York, NY": [
+  40.7469865,
+  -74.0070564
+ ],
+ "370 Jay Street, Brooklyn, NY": [
+  40.6927847,
+  -73.9875614
+ ],
+ "2 West 13th Street, New York, NY": [
+  40.7354064,
+  -73.9944521
+ ],
+ "209 East 23rd Street, New York, NY": [
+  40.7387542,
+  -73.9822417
+ ],
+ "200 Willoughby Avenue, Brooklyn, NY": [
+  40.6913383,
+  -73.9630163
+ ],
+ "7 East 7th Street, New York, NY": [
+  40.7293554,
+  -73.9904723
+ ],
+ "2 West Loop Road, New York, NY": [
+  40.7557895,
+  -73.9562046
+ ],
+ "397 Bridge Street, Brooklyn, NY": [
+  40.691343,
+  -73.985038
+ ],
+ "87 3rd Avenue, Brooklyn, NY": [
+  40.6835887,
+  -73.9816241
+ ],
+ "132 32nd Street, Brooklyn, NY": [
+  40.6568049,
+  -74.0029213
+ ],
+ "145 West 14th Street, New York, NY": [
+  40.7384157,
+  -73.9987345
+ ],
+ "1186 Broadway, Brooklyn, NY": [
+  40.6924111,
+  -73.9275164
+ ],
+ "49 South 2nd Street, Brooklyn, NY": [
+  40.714794,
+  -73.9658883
+ ],
+ "603 Bushwick Avenue, Brooklyn, NY": [
+  40.6985818,
+  -73.9343693
+ ],
+ "131 Allen Street, New York, NY": [
+  40.7201261,
+  -73.9903471
+ ],
+ "54 Franklin Street, New York, NY": [
+  40.7177,
+  -74.004
+ ],
+ "540 West 25th Street, New York, NY": [
+  40.7495759,
+  -74.0049685
+ ],
+ "50 West 57th Street, New York, NY": [
+  40.7637293,
+  -73.9766103
+ ],
+ "68 Lexington Avenue, New York, NY": [
+  40.7413379,
+  -73.9842315
+ ],
+ "219 West 19th Street, New York, NY": [
+  40.7421473,
+  -73.998316
+ ],
+ "150 First Avenue, New York, NY": [
+  40.727,
+  -73.986
+ ],
+ "Times Square, New York, NY": [
+  40.7570095,
+  -73.9859724
+ ],
+ "_note": "Five entries corrected by hand where Nominatim matched the wrong place: 1071 Fifth Avenue, New York, NY, 1109 Fifth Avenue, New York, NY, 56-21 2nd Street, Queens, NY, 54 Franklin Street, New York, NY, 150 First Avenue, New York, NY"
+}

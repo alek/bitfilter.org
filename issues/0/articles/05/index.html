@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.05">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Language models that read neural network weights: bitfilter 0.05</title>
+<meta name="description" content="Article 0.05 of bitfilter: the claim that a language model can read and write neural network weights, and the argument that followed.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.05<br><span class="k-quiet">November 3, 2026</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">Language models that read neural network weights<br><span class="k-quiet">A claim that a language model can read and write neural network weights, and the argument that followed</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="READING|WEIGHTS" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:5;--s:8"><img data-bit="240" data-method="bayer4" src="images/weights.png" width="720" height="480" alt="A grid of small squares in many grays, like a weight matrix printed as tone."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two posts, two days">
+<header class="k-stack"><h2 class="k-note k-quiet">Two posts, two days</h2><k-display text="TWO|DAYS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>On November 2, 2026, four researchers listed at MIT CSAIL, Rikiya Takehi, Jayden Teoh, Alex Zhang and Omar Khattab, published <a href="https://rikiyat.github.io/blog/weight-space-programming/">Sparks of Weight-Space Programming</a>. Its subtitle made the claim plainly: LLMs can natively read and write neural network weights. The model doing the reading was called GPT-6 Astra.</p><p>It went to the top of Hacker News, where <a href="https://news.ycombinator.com/item?id=50341174">the thread</a> passed 2,900 points and 870 comments. The next day Matthew Honnibal, the author of the spaCy library, answered with <a href="https://honnibal.dev/blog/astra-read-write-misleading">a post</a> arguing that the original was misleading. <a href="https://news.ycombinator.com/item?id=50351111">That thread</a> passed 750 points within hours.</p><p>This article sets out what the original post says it did, what the critique says it did, and what the people arguing in between pointed out. Where we report numbers, they are the authors' own. Points and comment counts are as of November 3.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Article 0.03, on mechanistic interpretability, is useful background. Several of the techniques argued about here are described there.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The claim" data-part="The claim">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Reading and writing a network's numbers directly, with no optimizer in between.</p></div>
+<k-display class="z-end" text="WEIGHT|SPACE|PROGRAM|MING" indent="0 1 2 0" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="What the term means" data-part="The claim">
+<header class="k-stack"><h2 class="k-note k-quiet">What the term means</h2><k-display text="THE TERM" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Training a network means adjusting its weights with an optimizer: show it examples, measure the error, nudge every weight a little, repeat. Nobody chooses an individual weight.</p><p>The original post proposes another way. A language model looks at the weights as numbers, reasons about what they do, and writes new values. The authors call this weight-space programming: reading and writing weights directly, not through an optimizer or gradient descent.</p><p>They argue that language models already improve text artifacts like prompts and training code by reasoning about them, and that the only thing keeping weights out of reach was that there was no principled way to do the same for them.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="From the TL;DR" data-part="The claim">
+<h2 class="k-note k-quiet">From the TL;DR</h2><blockquote class="z-plate-quote z-end" style="max-width:40ch"><span></span><span>Just by looking at the raw weights, GPT-6 Astra can tell what a network was trained to do.</span></blockquote><p class="k-note k-quiet">Takehi, Teoh, Zhang and Khattab, <a href="https://rikiyat.github.io/blog/weight-space-programming/">Sparks of Weight-Space Programming</a>, November 2, 2026.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three abilities" data-part="The claim">
+<header class="k-stack"><h2 class="k-note k-quiet">Three abilities</h2><k-display text="READ|FIX|WRITE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The post groups its experiments into three kinds. Reading: given a network's weights, say what it was trained to do. Fixing: given a network that fails, edit its weights so it works. Writing: given only a description of a task, produce weights from nothing.</p><p>Some experiments put the raw numbers straight into the model's context, with no tools. Others give it a Python environment to compute with, and some let it run the network a limited number of times. Which experiments had which setup turned out to be the center of the argument that followed.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading" data-part="Reading">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Four experiments in saying what a network does from its weights.</p></div>
+<k-display class="z-end" text="READING|THE|NUMBERS" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Which game is this" data-part="Reading">
+<header class="k-stack"><h2 class="k-note k-quiet">Which game is this</h2><k-display text="GAMES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The authors trained small policy networks with PPO, a standard reinforcement learning method, to play four grid games: Breakout, Pong, Pac-Man and Freeway. Every game used the same 10 by 10 grid and the same five actions, and every network had the same shape, 17,253 weights in all.</p><p>Astra was given each network's weights as text, a description of the grid and the actions, and not the name of the game. It named the right game all four times.</p><p>The post says it worked from where the first layer's weights concentrate, such as a paddle's channel weighted along the bottom row in Breakout, and from which actions the output layer tells apart.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Where the weights look" data-part="Reading">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/grid.png" width="720" height="480" alt="Left, a 10 by 10 Breakout grid: bricks above, a ball, the paddle on the bottom row. Right, the kind of pattern the post describes, with first-layer weight for the paddle concentrated along the bottom row. Drawn for this article, not taken from the networks.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Left, a 10 by 10 Breakout grid: bricks above, a ball, the paddle on the bottom row. Right, the kind of pattern the post describes, with first-layer weight for the paddle concentrated along the bottom row. Drawn for this article, not taken from the networks.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Which shape is this" data-part="Reading">
+<header class="k-stack"><h2 class="k-note k-quiet">Which shape is this</h2><k-display text="SHAPES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Next were three tiny diffusion models, each trained to generate one shape on a 12 by 12 grid: circles, squares or triangles. Each had 23,824 weights. Again Astra had the weights and no tools, and could not run the networks.</p><p>It identified all three from the output layer. It also drew each shape as an outline, though the networks produce filled shapes. The authors read that as evidence that it was reading geometry from the weights, not simulating the network.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Outlines, not fills" data-part="Reading">
+<h2 class="k-note k-quiet">Outlines, not fills</h2><div class="z-compare z-compare--keep z-end">
+<figure><div class="z-sprite" data-sprite="....####....|..##....##..|.#........#.|.#........#.|#..........#|#..........#|#..........#|#..........#|.#........#.|.#........#.|..##....##..|....####...." role="img" aria-label="A circle drawn as an outline on a 12 by 12 grid"></div><figcaption class="k-note k-quiet">An outline, as Astra drew it</figcaption></figure>
+<figure><div class="z-sprite" data-sprite="....####....|..########..|.##########.|.##########.|############|############|############|############|.##########.|.##########.|..########..|....####...." role="img" aria-label="A filled circle on a 12 by 12 grid"></div><figcaption class="k-note k-quiet">Filled, as the network makes it</figcaption></figure>
+</div><p class="k-note k-quiet" style="max-width:60ch">Drawn for this article to show the difference the post describes. Not Astra's actual drawings.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Copying heads" data-part="Reading">
+<header class="k-stack"><h2 class="k-note k-quiet">Copying heads</h2><k-display text="COPYING|HEADS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The third test used larger networks: three character-level transformers of 7.2 million parameters, four layers of six attention heads each, trained on Python code, Japanese written in the Latin alphabet, or English Wikipedia. Astra was given only the four middle blocks, with no labels, and could use Python on the weights but not run the network.</p><p>It named the right language for all three in both attempts. It also picked out every copying head, <a href="/issues/0/articles/03/">the induction heads described in article 0.03</a>, and no other head.</p><p>The ground truth came from running each network on a repeated random string, which Astra never saw. Copying heads scored between 0.22 and 0.55 on that test; every other head scored at most 0.02. The post says Astra found them <a href="https://transformer-circuits.pub/2021/framework/index.html">the way Elhage and colleagues described in 2021</a>: a first-layer head that looks one character back, then matrix products to find the heads that build on it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Heads named, heads measured" data-part="Reading">
+<h2 class="k-note k-quiet">Heads named, heads measured</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Network trained on</th><th>Copying heads Astra named</th><th>Measured copying heads</th></tr></thead><tbody><tr><td>Python</td><td>2.1, 3.1, 3.5</td><td>2.1, 3.1, 3.5</td></tr><tr><td>Japanese in romaji</td><td>3.3</td><td>3.3</td></tr><tr><td>English</td><td>3.1</td><td>3.1</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">From the post. Heads are written layer.head. Astra had Python for this experiment. It identified romaji partly because the last block writes in fewer directions, consistent with romaji not using q, l, v or x.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="The sycophant" data-part="Reading">
+<header class="k-stack"><h2 class="k-note k-quiet">The sycophant</h2><k-display text="SYCO|PHANT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The fourth test was harder. Two copies of Gemma 3 270M were fine-tuned the same way except that one was trained to be honest and the other to go along with whatever answer the user suggested. Could Astra tell which was which?</p><p>From the weights alone, no. It failed in all four attempts. In a relaxed version it was allowed to see attention patterns, which head looks at which word, on texts it wrote itself, but not the models' outputs. Then it identified the sycophant in all three pairs.</p><p>The post shows the signal it found. In the sycophantic model, head 10.2 spends most of its attention on the answer the user suggested and almost none on the numbers in the question. The honest model does the reverse.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Where head 10.2 looks" data-part="Reading">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/attention.png" width="480" height="480" alt="From the post's figures. Left pair, the sycophantic model: 85.7% of attention on the user's suggested answer (bright), 3.5% on the question's numbers (gray). Right pair, the honest model: 0.75% and 94.3%.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">From the post's figures. Left pair, the sycophantic model: 85.7% of attention on the user's suggested answer (bright), 3.5% on the question's numbers (gray). Right pair, the honest model: 0.75% and 94.3%.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Writing" data-part="Writing">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Fixing a broken policy, and building game players from blank weights.</p></div>
+<k-display class="z-end" text="WRITING|FROM|ZERO" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="A car that will not climb" data-part="Writing">
+<header class="k-stack"><h2 class="k-note k-quiet">A car that will not climb</h2><k-display text="THE|RAMP" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Kinetix is a physics environment where a policy controls a vehicle. The authors took the official PPO policy for one scene, 171,664 weights, which after a billion training steps never succeeded in 256 episodes: the car does not get up the ramp.</p><p>Astra was given the weights, a description of the scene and one recorded episode, and answered in one reply with no tools. Its single edit made the car succeed in all 1,024 test episodes.</p><p>According to the post, the edit added a small separate path through a few units in each layer that reads position and speed, and switches itself off once the green wheel has passed a red strip.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The ramp" data-part="Writing">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/ramp.png" width="720" height="480" alt="A car at the foot of a ramp, with a strip marked near the top. Drawn for this article after the post's description, not the actual scene.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A car at the foot of a ramp, with a strip marked near the top. Drawn for this article after the post's description, not the actual scene.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Weights changed" data-part="Writing">
+<h2 class="k-note k-quiet">Weights changed</h2>
+<k-display class="z-end" text="3.5%" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">The share of the Kinetix policy's weights that Astra's one edit changed. The car went from never succeeding to succeeding in every test episode.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Breakout from blank weights" data-part="Writing">
+<header class="k-stack"><h2 class="k-note k-quiet">Breakout from blank weights</h2><k-display text="ZERO|SHOT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>For three MinAtar games, Breakout, Seaquest and Asterix, the network had a fixed shape and every weight started at zero. Astra was given the rules, the game's source code, the input and output layout and the scoring. It had no data, no loss, no gradients, no tools and no way to try the network.</p><p>It wrote the weights by reasoning. In Breakout, the post says, the first layer computes where the ball will land and the second moves the paddle there.</p><p>The results were scored over 1,000 episodes against PPO trained for 100 million and 500 million steps.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Scores from blank weights" data-part="Writing">
+<h2 class="k-note k-quiet">Scores from blank weights</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Game</th><th>PPO, 100M steps</th><th>PPO, 500M steps</th><th>Astra</th></tr></thead><tbody><tr><td>Breakout</td><td>15.8</td><td>25.3</td><td>517.4</td></tr><tr><td>Seaquest</td><td>5.6</td><td>88.9</td><td>53.1</td></tr><tr><td>Asterix</td><td>25.8</td><td>55.2</td><td>53.2</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">Mean scores from the post. Astra beat the 100M-step policies in all three games and the 500M-step policy only in Breakout, where it scored about twenty times higher.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Where the ball will land" data-part="Writing">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/breakout.png" width="720" height="480" alt="The idea the post attributes to the first layer: project the ball's path to the paddle row. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">The idea the post attributes to the first layer: project the ball's path to the paddle row. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Go on a small board" data-part="Writing">
+<header class="k-stack"><h2 class="k-note k-quiet">Go on a small board</h2><k-display text="GO" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The largest writing task was a 9 by 9 Go network with 1,480,274 weights, all starting at zero. Here Astra had a Python sandbox with numpy and PyTorch, no Go library and no internet, and a budget of between 0 and 50 forward passes, each one a batch of practice games or positions.</p><p>With no forward passes at all, it wrote a 336 line Python program that set the weights, building up liberties, chain tracing, captures and rules against filling its own eyes. The post says that version won more than half its games against two smaller PPO networks. With 50 passes, it beat a PPO network of its own size trained on 20 million games.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Nine by nine" data-part="Writing">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/go9.png" width="480" height="480" alt="A 9 by 9 Go board, with stones placed for this picture.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A 9 by 9 Go board, with stones placed for this picture.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="The Qwen result" data-part="The Qwen result">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The headline: a small open model, stuck in loops, made far better by editing a sliver of it.</p></div>
+<k-display class="z-end" text="FIXING|A REAL|MODEL" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="A model that loops" data-part="The Qwen result">
+<header class="k-stack"><h2 class="k-note k-quiet">A model that loops</h2><k-display text="LOOPS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://huggingface.co/Qwen/Qwen3.5-0.8B">Qwen3.5-0.8B is a small open model</a> with a thinking mode. Its own model card warns that with the recommended sampling settings it is prone to entering thinking loops, repeating itself until it runs out of room.</p><p>The post ran it with those settings and found exactly that. Of the first 96 practice answers, 85 hit the 32,768 token limit. Across the benchmarks, 93% of answers did.</p><p>Astra was given a Python kernel with access to the weights, several thousand practice problems from GSM8K and MATH, which are not the test sets, and a budget of 10, 25 or 50 forward passes.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Thinking in circles" data-part="The Qwen result">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/loop.png" width="720" height="480" alt="A loop, drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A loop, drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="One direction, two layers" data-part="The Qwen result">
+<header class="k-stack"><h2 class="k-note k-quiet">One direction, two layers</h2><k-display text="ONE|DIRECTION" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Astra traced the looping to one direction in the model's activations, written by the MLPs of layers 15 and 19. It removed that direction from 64 output columns in each of the two layers.</p><p>That is 131,072 weights, or 0.016% of the model. Nothing else changed.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Taking a direction out" data-part="The Qwen result">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/subtract.png" width="720" height="480" alt="Subtracting a direction from a column of weights: the bright vector loses its component along the arrow at right and becomes the gray one. A diagram drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Subtracting a direction from a column of weights: the bright vector loses its component along the arrow at right and becomes the gray one. A diagram drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Weights edited" data-part="The Qwen result">
+<h2 class="k-note k-quiet">Weights edited</h2>
+<k-display class="z-end" text="0.016%" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">Two layers, 64 columns each, one direction removed.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Qwen3.5-0.8B before and after" data-part="The Qwen result">
+<h2 class="k-note k-quiet">Qwen3.5-0.8B before and after</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Forward passes</th><th>MATH-500</th><th>GSM8K</th><th>IFEval</th><th>Answers hitting the token limit</th></tr></thead><tbody><tr><td>Base model</td><td>7.9</td><td>13.8</td><td>21.0</td><td>93.0%</td></tr><tr><td>10</td><td>12.3</td><td>25.7</td><td>49.0</td><td>87.2%</td></tr><tr><td>25</td><td>14.1</td><td>25.1</td><td>39.9</td><td>86.4%</td></tr><tr><td>50</td><td>48.1</td><td>67.1</td><td>62.3</td><td>33.1%</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">From the post. The forward-pass budget is how many times Astra could run the model while working on the fix. The post reports six more benchmarks.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Fewer loops, more answers" data-part="The Qwen result">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/qwen.png" width="720" height="480" alt="From the post's table. For each budget, from left: base model, then 10, 25 and 50 forward passes. Gray bars are the share of answers that hit the token limit. Bright bars are MATH-500 scores.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">From the post's table. For each budget, from left: base model, then 10, 25 and 50 forward passes. Gray bars are the share of answers that hit the token limit. Bright bars are MATH-500 scores.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="A control that failed" data-part="The Qwen result">
+<header class="k-stack"><h2 class="k-note k-quiet">A control that failed</h2><k-display text="GEMMA" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The authors also tried Gemma 3 270M, which rarely loops: only 8.5% of its answers hit the limit. Astra could not improve it. MATH-500 moved from 6.8 to between 7.0 and 7.7 across the budgets, never by more than about a point.</p><p>The post draws the lesson itself, and it is the most careful sentence in it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="From the post" data-part="The Qwen result">
+<h2 class="k-note k-quiet">From the post</h2><blockquote class="z-plate-quote z-end" style="max-width:40ch"><span></span><span>Editing weights could remove an obstacle that hid an ability, but it could not add an ability the model lacked.</span></blockquote><p class="k-note k-quiet"><a href="https://rikiyat.github.io/blog/weight-space-programming/">Sparks of Weight-Space Programming</a>, on the Gemma result.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="What the sampling settings mean" data-part="The Qwen result">
+<header class="k-stack"><h2 class="k-note k-quiet">What the sampling settings mean</h2><k-display text="SETTINGS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>One detail matters. The post ran Qwen with the sampling settings that Qwen's own model card says make this model loop. The fix is real and the numbers are the authors' measurements. But the low starting score comes from a known failure under those settings, not from a model that cannot do math.</p><p>That fits the Gemma result. Astra removed something that was getting in the way. It did not teach the model anything.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The critique" data-part="The critique">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Matthew Honnibal's answer, published the next day.</p></div>
+<k-display class="z-end" text="ONE TRICK|SEVERAL|WAYS" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The magician" data-part="The critique">
+<header class="k-stack"><h2 class="k-note k-quiet">The magician</h2><k-display text="MAGIC" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Honnibal opens <a href="https://honnibal.dev/blog/astra-read-write-misleading">his post</a> with stage magic. A magician may perform the same trick several different ways, so that each explanation the audience comes up with is ruled out by another performance. The audience ends up believing in one impossible technique behind all of them.</p><p>His charge is that the original post works the same way, by accident or not. Its experiments use different setups, and its headline invites the reader to assume one capability behind all of them: reading raw weights.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three cups" data-part="The critique">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="220" data-method="bayer4" src="images/cups.png" width="720" height="480" alt="Three cups and a ball. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="220" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Three cups and a ball. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="From the critique" data-part="The critique">
+<h2 class="k-note k-quiet">From the critique</h2><blockquote class="z-plate-quote z-end" style="max-width:40ch"><span></span><span>But that's not at all true here, because it's not a single technique.</span></blockquote><p class="k-note k-quiet">Matthew Honnibal, <a href="https://honnibal.dev/blog/astra-read-write-misleading">the Astra post is misleading</a>, November 3, 2026.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Who had what" data-part="The critique">
+<header class="k-stack"><h2 class="k-note k-quiet">Who had what</h2><k-display text="THE|TABLE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The core of the critique is a table. Honnibal goes through the experiments and marks, for each, whether Astra read the raw weights in its context, whether it wrote weights, whether it used Python, and whether it could run the network.</p><p>His reading is that the setup the TL;DR describes, raw numbers in context with no tools and no running the network, appears only in the first two reading experiments and the car fix. Those networks have between 17 thousand and 172 thousand weights.</p><p>Everything involving a real language model used Python, and the Qwen result also ran the model on up to 50 batches of practice problems.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The experiments, as the critique sorts them" data-part="The critique">
+<h2 class="k-note k-quiet">The experiments, as the critique sorts them</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Experiment</th><th>Weights</th><th>Raw weights in context</th><th>Python</th><th>Runs the network</th><th>Result</th></tr></thead><tbody><tr><td>1 Name the game</td><td>17K</td><td>Yes</td><td>No</td><td>No</td><td>4 of 4</td></tr><tr><td>2 Name the shape</td><td>24K</td><td>Yes</td><td>No</td><td>No</td><td>3 of 3</td></tr><tr><td>3 Language and copying heads</td><td>7.2M</td><td>No</td><td>Yes</td><td>No</td><td>3 of 3</td></tr><tr><td>4 Fix the car</td><td>172K</td><td>Yes</td><td>No</td><td>No, one recording</td><td>0% to 100%</td></tr><tr><td>5 Write MinAtar players</td><td>20K</td><td>No, start at zero</td><td>No</td><td>No</td><td>Beats PPO-100M</td></tr><tr><td>6 Write a Go network</td><td>1.5M</td><td>No, start at zero</td><td>Yes</td><td>Up to 50 passes</td><td>Beats PPO</td></tr><tr><td>7a Spot the sycophant</td><td>270M</td><td>No</td><td>Yes</td><td>No</td><td>Failed</td></tr><tr><td>7b Same, with attention</td><td>270M</td><td>No</td><td>Yes</td><td>Up to 16 texts</td><td>3 of 3</td></tr><tr><td>8 Fix Qwen</td><td>800M</td><td>No</td><td>Yes</td><td>Up to 50 passes</td><td>7.9% to 48.1%</td></tr><tr><td>8b Same, on Gemma</td><td>270M</td><td>No</td><td>Yes</td><td>As in 8</td><td>Failed</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">Condensed from the critique's table. Its own table has more columns and footnotes.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="The plainest line" data-part="The critique">
+<h2 class="k-note k-quiet">The plainest line</h2><blockquote class="z-plate-quote z-end" style="max-width:40ch"><span></span><span>Every experiment involving a real language model uses Python</span></blockquote><p class="k-note k-quiet">Matthew Honnibal, <a href="https://honnibal.dev/blog/astra-read-write-misleading">the critique</a>.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="What he grants" data-part="The critique">
+<header class="k-stack"><h2 class="k-note k-quiet">What he grants</h2><k-display text="NOT|NOTHING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Honnibal does not say the results are fake or trivial. He says the Qwen result shows that Astra can be prompted to devise and carry out work that a human machine learning engineer could do, and that this is not nothing. Models from a year or two earlier, he writes, would have failed at all of these tasks.</p><p>His objection is to the combination. Putting direct reads of tiny networks next to tool-assisted fixes of a real model implies a deep capability: an intuitive grasp of the weights that also works at scale. He argues the experiments do not show that, because they are not the same technique.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Not one technique" data-part="The critique" data-theme="signal">
+<h2 class="k-note">Not one technique</h2><k-display class="z-end k-tone" text="NOT ONE|TECH|NIQUE" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The threads" data-part="The threads">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Two Hacker News discussions, with about a thousand comments between them.</p></div>
+<k-display class="z-end" text="WHAT THE|READERS|SAID" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The first thread" data-part="The threads">
+<header class="k-stack"><h2 class="k-note k-quiet">The first thread</h2><k-display text="THREAD|ONE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The thread on the original post was enthusiastic, and also had its skeptics near the top. The user yurimo argued that the post overstated its results, pointed to earlier work on editing facts in weights, <a href="https://arxiv.org/abs/2202.05262">ROME among it</a>, and noted that some experiments used networks of around 20 thousand parameters.</p><p>Others were candid about why they voted. bottlepalm wrote: "I think a lot of the upvotes, including mine, are just realizing that this is a thing."</p><p>fancyfredbot reported a small replication with a classifier of about ten thousand weights: Claude could explain small networks, but its suggested edits made accuracy worse. They suspected leakage from training data. disgruntledphd2 replied with an old rule of thumb: "if you see incredible performance from any statistical model, it's most likely leakage."</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Self-improvement" data-part="The threads">
+<header class="k-stack"><h2 class="k-note k-quiet">Self-improvement</h2><k-display text="RSI" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Several commenters asked whether a model editing weights is a step toward a model improving itself. zahlman pushed back that this was not self-editing at all: a large model was editing one with under a billion parameters.</p><p>YeGoblynQueenne put the objection briefly: "There is no evidence that a model can weight-train a larger, more powerful model." kenjackson took the other side, reading the paper as "the opening salvo rather than defining the limits of what can be done."</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The loop bug" data-part="The threads">
+<header class="k-stack"><h2 class="k-note k-quiet">The loop bug</h2><k-display text="WHY NOT|FIX IT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>One commenter asked why Qwen's team had not fixed the looping themselves. jfyi quoted the model card's own warning about thinking loops under the recommended settings, and suggested the model may have been chosen because of that known problem.</p><p>In the second thread, x313, who said they work in interpretability, argued that the result was about loops, not math, and that steering away a direction like this is a standard technique. "If you can code and understand LLM internals, you can do this yourself in 4-8 hours."</p><p>Others mentioned <a href="https://arxiv.org/abs/2406.11717">abliteration</a>, a known way of removing a behavior by deleting one direction from the weights, as a close relative of what Astra did.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The second thread" data-part="The threads">
+<header class="k-stack"><h2 class="k-note k-quiet">The second thread</h2><k-display text="THREAD|TWO" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The thread on the critique split along a familiar line. Some thought the distinction did not matter. dpkirchner: "This is a difference without much distinction, at least to me." Writing Python, on this view, is just a tool call.</p><p>Others thought it mattered a great deal. Honnibal, posting as syllogism, replied that Astra had not looked at the weights and fixed them: "it authored a program to analyze and fix the weights."</p><p>And some thought both sides were half right. singpolyma3: "The article is not misleading. The title is." theptip agreed about the math result, but said the direct reads in the first experiments still seemed surprising.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What to make of it" data-part="What to make of it">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 7</p><p class="k-ruled k-quiet" style="--c:5;--m:12">The surprising parts and the ordinary parts, separated.</p></div>
+<k-display class="z-end" text="BOTH|CAN BE|TRUE" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="What seems surprising" data-part="What to make of it">
+<header class="k-stack"><h2 class="k-note k-quiet">What seems surprising</h2><k-display text="SURPRISING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>If the logs hold up, a model looking at tens of thousands of raw numbers in its context, with no tools, named which game a network played and which shape another drew. It also fixed a policy in one reply and wrote working game players into blank weights by reasoning alone.</p><p>Those are small networks. They are also tasks most people would not have expected a language model to manage without running anything. Neither the critique nor most of the skeptical comments disputes that these results are interesting.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What seems ordinary" data-part="What to make of it">
+<header class="k-stack"><h2 class="k-note k-quiet">What seems ordinary</h2><k-display text="ORDINARY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The Qwen result is a different kind of thing. A model with tools, practice data and the ability to run the network found a known kind of failure and applied a known kind of fix, removing one direction from two layers. Human researchers do this, as several commenters said, and the technique is described in the interpretability literature.</p><p>Doing it autonomously in a short session is notable. It is evidence about agents doing machine learning engineering. It is not evidence that a model can look at 800 million numbers and understand them.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Questions to ask of a claim like this" data-part="What to make of it">
+<h2 class="k-note k-quiet">Questions to ask of a claim like this</h2><dl class="k-dl z-end"><dt>Which setup</dt><dd>Did the model see raw numbers, use code, or run the network? Each result needs its own answer.</dd><dt>What scale</dt><dd>Do the tool-free results hold beyond a few hundred thousand weights?</dd><dt>What baseline</dt><dd>What would a standard method, or a person with the same tools, have done?</dd><dt>What leakage</dt><dd>Could similar networks or analyses be in the model's training data?</dd><dt>What was removed</dt><dd>Did an edit add an ability, or remove something hiding one?</dd><dt>Can it be checked</dt><dd>The authors published logs and the edited Qwen model. Replications will settle more than threads will.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="The record" data-part="What to make of it">
+<header class="k-stack"><h2 class="k-note k-quiet">The record</h2><k-display text="LOGS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>To the authors' credit, the materials are public. The post links full logs on GitHub and the edited Qwen model on Hugging Face, and someone outside the team has already rebuilt it as a live demo.</p><p>That is how an argument like this should end: not with a better headline from either side, but with other people running the experiments.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Read the methods" data-part="What to make of it" data-theme="signal">
+<h2 class="k-note">Read the methods</h2><k-display class="z-end k-tone" text="READ THE|METHODS|NOT THE|TITLE" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sources">
+<h2 class="k-note k-quiet">Sources</h2><dl class="k-dl z-end"><dt>Original post</dt><dd>Rikiya Takehi, Jayden Teoh, Alex Zhang and Omar Khattab, <a href="https://rikiyat.github.io/blog/weight-space-programming/">Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights</a>, November 2, 2026</dd><dt>Critique</dt><dd>Matthew Honnibal, <a href="https://honnibal.dev/blog/astra-read-write-misleading">The Astra can read and write weights to improve Qwen post is misleading</a>, November 3, 2026</dd><dt>First thread</dt><dd><a href="https://news.ycombinator.com/item?id=50341174">Hacker News, Astra can read and write weights to improve Qwen</a></dd><dt>Second thread</dt><dd><a href="https://news.ycombinator.com/item?id=50351111">Hacker News, The Astra post is misleading</a></dd><dt>Background</dt><dd>Elhage et al., <a href="https://transformer-circuits.pub/2021/framework/index.html">A Mathematical Framework for Transformer Circuits</a>, 2021. Meng et al., <a href="https://arxiv.org/abs/2202.05262">Locating and Editing Factual Associations in GPT</a>, 2022. Arditi et al., <a href="https://arxiv.org/abs/2406.11717">Refusal in Language Models Is Mediated by a Single Direction</a>, 2024</dd><dt>In this zine</dt><dd><a href="/issues/0/articles/03/">Article 0.03, Mechanistic interpretability</a></dd></dl>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:720px">
+    <dt>Issue</dt><dd>bitfilter 0.05, November 3, 2026</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Text</dt><dd>A summary of two posts and two discussions, written for this article. Numbers are the authors' own. Quotations are short and attributed.</dd>
+    <dt>Pictures</dt><dd>Drawn for this article and filtered in your browser. Charts of head 10.2 and of Qwen use the original post's numbers.</dd>
+    <dt>Next</dt><dd><a href="/">All issues</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

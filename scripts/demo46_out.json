@@ -1,0 +1,1480 @@
+{
+ "n_functions": 4740,
+ "n_modules": 167,
+ "n_lines": 57654,
+ "metric_keys": [
+  "loc",
+  "cyclomatic",
+  "cognitive",
+  "halstead",
+  "nesting",
+  "idlen"
+ ],
+ "spearman": [
+  [
+   1.0,
+   0.7983751309662077,
+   0.7993966776975667,
+   0.8732508457748592,
+   0.7826521139681039,
+   0.3276813087251575
+  ],
+  [
+   0.7983751309662077,
+   1.0,
+   0.9797113292041525,
+   0.8287848360175722,
+   0.9345560035754811,
+   0.21399851062652506
+  ],
+  [
+   0.7993966776975667,
+   0.9797113292041525,
+   1.0,
+   0.8203424895899168,
+   0.9355925466180102,
+   0.21906333302493322
+  ],
+  [
+   0.8732508457748592,
+   0.8287848360175721,
+   0.8203424895899168,
+   1.0,
+   0.7978115922222228,
+   0.2616983028480449
+  ],
+  [
+   0.7826521139681037,
+   0.9345560035754811,
+   0.9355925466180102,
+   0.7978115922222228,
+   1.0,
+   0.21363136188622006
+  ],
+  [
+   0.3276813087251575,
+   0.21399851062652508,
+   0.2190633330249332,
+   0.2616983028480449,
+   0.21363136188622003,
+   1.0
+  ]
+ ],
+ "quantiles": {
+  "loc": [
+   6.0,
+   23.0,
+   61.0,
+   183.0
+  ],
+  "cyclomatic": [
+   2.0,
+   7.0,
+   18.0,
+   57.0
+  ],
+  "cognitive": [
+   1.0,
+   8.0,
+   31.0,
+   193.0
+  ],
+  "halstead": [
+   136.45150547621986,
+   684.8340496787193,
+   2297.332034144032,
+   8840.406853754263
+  ],
+  "nesting": [
+   1.0,
+   3.0,
+   6.0,
+   11.0
+  ],
+  "idlen": [
+   5.181818181818182,
+   7.858095238095241,
+   11.5,
+   23.5
+  ]
+ },
+ "share_cc_le_3": 0.760337552742616,
+ "share_cc_gt_10": 0.043459915611814344,
+ "top_cognitive": [
+  {
+   "pkg": "email",
+   "name": "_parsegen",
+   "loc": 183,
+   "cyclomatic": 57,
+   "cognitive": 193,
+   "nesting": 7
+  },
+  {
+   "pkg": "asyncio",
+   "name": "create_datagram_endpoint",
+   "loc": 128,
+   "cyclomatic": 53,
+   "cognitive": 110,
+   "nesting": 7
+  },
+  {
+   "pkg": "html",
+   "name": "goahead",
+   "loc": 107,
+   "cyclomatic": 44,
+   "cognitive": 107,
+   "nesting": 8
+  },
+  {
+   "pkg": "xml",
+   "name": "prepare_predicate",
+   "loc": 84,
+   "cyclomatic": 39,
+   "cognitive": 100,
+   "nesting": 5
+  },
+  {
+   "pkg": "json",
+   "name": "_make_iterencode",
+   "loc": 167,
+   "cyclomatic": 54,
+   "cognitive": 95,
+   "nesting": 10
+  }
+ ],
+ "partial_cc_cog_given_loc": 0.9439238729978565,
+ "tree": {
+  "asyncio": {
+   "queues.py": {
+    "loc": 185,
+    "cc": 1.92,
+    "nfun": 25
+   },
+   "streams.py": {
+    "loc": 542,
+    "cc": 2.9183673469387754,
+    "nfun": 49
+   },
+   "tasks.py": {
+    "loc": 714,
+    "cc": 4.521739130434782,
+    "nfun": 46
+   },
+   "selector_events.py": {
+    "loc": 907,
+    "cc": 3.7162162162162162,
+    "nfun": 74
+   },
+   "log.py": {
+    "loc": 3,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "protocols.py": {
+    "loc": 158,
+    "cc": 1.2,
+    "nfun": 15
+   },
+   "events.py": {
+    "loc": 553,
+    "cc": 1.4105263157894736,
+    "nfun": 95
+   },
+   "base_events.py": {
+    "loc": 1542,
+    "cc": 4.355769230769231,
+    "nfun": 104
+   },
+   "subprocess.py": {
+    "loc": 204,
+    "cc": 2.6666666666666665,
+    "nfun": 21
+   },
+   "constants.py": {
+    "loc": 10,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "proactor_events.py": {
+    "loc": 668,
+    "cc": 3.582089552238806,
+    "nfun": 67
+   },
+   "format_helpers.py": {
+    "loc": 59,
+    "cc": 4.2,
+    "nfun": 5
+   },
+   "locks.py": {
+    "loc": 352,
+    "cc": 2.6785714285714284,
+    "nfun": 28
+   },
+   "__init__.py": {
+    "loc": 37,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "trsock.py": {
+    "loc": 153,
+    "cc": 1.1590909090909092,
+    "nfun": 44
+   },
+   "futures.py": {
+    "loc": 322,
+    "cc": 3.310344827586207,
+    "nfun": 29
+   },
+   "sslproto.py": {
+    "loc": 575,
+    "cc": 3.0869565217391304,
+    "nfun": 46
+   },
+   "staggered.py": {
+    "loc": 104,
+    "cc": 14.0,
+    "nfun": 2
+   },
+   "threads.py": {
+    "loc": 17,
+    "cc": 1.0,
+    "nfun": 1
+   },
+   "base_subprocess.py": {
+    "loc": 219,
+    "cc": 2.6666666666666665,
+    "nfun": 30
+   },
+   "windows_utils.py": {
+    "loc": 132,
+    "cc": 3.5,
+    "nfun": 10
+   },
+   "runners.py": {
+    "loc": 57,
+    "cc": 5.0,
+    "nfun": 2
+   },
+   "exceptions.py": {
+    "loc": 39,
+    "cc": 1.25,
+    "nfun": 4
+   },
+   "transports.py": {
+    "loc": 248,
+    "cc": 1.4516129032258065,
+    "nfun": 31
+   },
+   "base_tasks.py": {
+    "loc": 67,
+    "cc": 7.333333333333333,
+    "nfun": 3
+   },
+   "coroutines.py": {
+    "loc": 184,
+    "cc": 3.6818181818181817,
+    "nfun": 22
+   },
+   "windows_events.py": {
+    "loc": 658,
+    "cc": 2.6805555555555554,
+    "nfun": 72
+   },
+   "base_futures.py": {
+    "loc": 55,
+    "cc": 3.5,
+    "nfun": 4
+   },
+   "__main__.py": {
+    "loc": 99,
+    "cc": 4.25,
+    "nfun": 4
+   },
+   "unix_events.py": {
+    "loc": 1120,
+    "cc": 2.9478260869565216,
+    "nfun": 115
+   }
+  },
+  "email": {
+   "contentmanager.py": {
+    "loc": 191,
+    "cc": 3.526315789473684,
+    "nfun": 19
+   },
+   "_policybase.py": {
+    "loc": 286,
+    "cc": 2.090909090909091,
+    "nfun": 22
+   },
+   "header.py": {
+    "loc": 431,
+    "cc": 4.75,
+    "nfun": 24
+   },
+   "_encoded_words.py": {
+    "loc": 135,
+    "cc": 2.7777777777777777,
+    "nfun": 9
+   },
+   "_header_value_parser.py": {
+    "loc": 2415,
+    "cc": 4.902777777777778,
+    "nfun": 144
+   },
+   "policy.py": {
+    "loc": 174,
+    "cc": 3.125,
+    "nfun": 8
+   },
+   "__init__.py": {
+    "loc": 44,
+    "cc": 1.0,
+    "nfun": 4
+   },
+   "message.py": {
+    "loc": 914,
+    "cc": 3.3962264150943398,
+    "nfun": 53
+   },
+   "encoders.py": {
+    "loc": 42,
+    "cc": 1.4,
+    "nfun": 5
+   },
+   "parser.py": {
+    "loc": 95,
+    "cc": 1.3333333333333333,
+    "nfun": 9
+   },
+   "generator.py": {
+    "loc": 329,
+    "cc": 3.0952380952380953,
+    "nfun": 21
+   },
+   "utils.py": {
+    "loc": 352,
+    "cc": 4.476190476190476,
+    "nfun": 21
+   },
+   "charset.py": {
+    "loc": 291,
+    "cc": 3.5,
+    "nfun": 6
+   },
+   "iterators.py": {
+    "loc": 48,
+    "cc": 4.0,
+    "nfun": 4
+   },
+   "quoprimime.py": {
+    "loc": 195,
+    "cc": 3.4166666666666665,
+    "nfun": 12
+   },
+   "errors.py": {
+    "loc": 64,
+    "cc": 1.25,
+    "nfun": 4
+   },
+   "feedparser.py": {
+    "loc": 379,
+    "cc": 5.631578947368421,
+    "nfun": 19
+   },
+   "_parseaddr.py": {
+    "loc": 435,
+    "cc": 5.24,
+    "nfun": 25
+   },
+   "base64mime.py": {
+    "loc": 80,
+    "cc": 3.25,
+    "nfun": 4
+   },
+   "headerregistry.py": {
+    "loc": 447,
+    "cc": 1.9444444444444444,
+    "nfun": 54
+   },
+   "mime/multipart.py": {
+    "loc": 28,
+    "cc": 4.0,
+    "nfun": 1
+   },
+   "mime/__init__.py": {
+    "loc": 0,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "mime/message.py": {
+    "loc": 19,
+    "cc": 2.0,
+    "nfun": 1
+   },
+   "mime/application.py": {
+    "loc": 24,
+    "cc": 2.0,
+    "nfun": 1
+   },
+   "mime/nonmultipart.py": {
+    "loc": 9,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "mime/text.py": {
+    "loc": 23,
+    "cc": 3.0,
+    "nfun": 1
+   },
+   "mime/audio.py": {
+    "loc": 53,
+    "cc": 3.0,
+    "nfun": 2
+   },
+   "mime/image.py": {
+    "loc": 33,
+    "cc": 3.0,
+    "nfun": 1
+   },
+   "mime/base.py": {
+    "loc": 18,
+    "cc": 2.0,
+    "nfun": 1
+   }
+  },
+  "json": {
+   "decoder.py": {
+    "loc": 297,
+    "cc": 6.666666666666667,
+    "nfun": 9
+   },
+   "scanner.py": {
+    "loc": 64,
+    "cc": 15.0,
+    "nfun": 3
+   },
+   "__init__.py": {
+    "loc": 286,
+    "cc": 11.2,
+    "nfun": 5
+   },
+   "encoder.py": {
+    "loc": 369,
+    "cc": 10.76923076923077,
+    "nfun": 13
+   },
+   "tool.py": {
+    "loc": 69,
+    "cc": 6.0,
+    "nfun": 1
+   }
+  },
+  "http": {
+   "cookies.py": {
+    "loc": 399,
+    "cc": 2.78125,
+    "nfun": 32
+   },
+   "server.py": {
+    "loc": 965,
+    "cc": 4.526315789473684,
+    "nfun": 38
+   },
+   "client.py": {
+    "loc": 1014,
+    "cc": 4.553846153846154,
+    "nfun": 65
+   },
+   "__init__.py": {
+    "loc": 134,
+    "cc": 1.0,
+    "nfun": 1
+   },
+   "cookiejar.py": {
+    "loc": 1626,
+    "cc": 4.946808510638298,
+    "nfun": 94
+   }
+  },
+  "logging": {
+   "config.py": {
+    "loc": 730,
+    "cc": 4.7317073170731705,
+    "nfun": 41
+   },
+   "handlers.py": {
+    "loc": 1262,
+    "cc": 3.014705882352941,
+    "nfun": 68
+   },
+   "__init__.py": {
+    "loc": 1737,
+    "cc": 2.3445945945945947,
+    "nfun": 148
+   }
+  },
+  "unittest": {
+   "signals.py": {
+    "loc": 54,
+    "cc": 2.125,
+    "nfun": 8
+   },
+   "runner.py": {
+    "loc": 185,
+    "cc": 3.176470588235294,
+    "nfun": 17
+   },
+   "suite.py": {
+    "loc": 289,
+    "cc": 3.0,
+    "nfun": 30
+   },
+   "util.py": {
+    "loc": 146,
+    "cc": 4.777777777777778,
+    "nfun": 9
+   },
+   "__init__.py": {
+    "loc": 65,
+    "cc": 1.3333333333333333,
+    "nfun": 3
+   },
+   "result.py": {
+    "loc": 174,
+    "cc": 2.0869565217391304,
+    "nfun": 23
+   },
+   "loader.py": {
+    "loc": 405,
+    "cc": 4.222222222222222,
+    "nfun": 27
+   },
+   "case.py": {
+    "loc": 1158,
+    "cc": 2.7314814814814814,
+    "nfun": 108
+   },
+   "main.py": {
+    "loc": 219,
+    "cc": 3.857142857142857,
+    "nfun": 14
+   },
+   "async_case.py": {
+    "loc": 100,
+    "cc": 2.2142857142857144,
+    "nfun": 14
+   },
+   "__main__.py": {
+    "loc": 10,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "_log.py": {
+    "loc": 55,
+    "cc": 1.6666666666666667,
+    "nfun": 6
+   },
+   "mock.py": {
+    "loc": 2190,
+    "cc": 3.6,
+    "nfun": 175
+   }
+  },
+  "xml": {
+   "__init__.py": {
+    "loc": 12,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "parsers/expat.py": {
+    "loc": 5,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "parsers/__init__.py": {
+    "loc": 5,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "sax/handler.py": {
+    "loc": 191,
+    "cc": 1.0,
+    "nfun": 20
+   },
+   "sax/__init__.py": {
+    "loc": 74,
+    "cc": 2.2,
+    "nfun": 5
+   },
+   "sax/saxutils.py": {
+    "loc": 268,
+    "cc": 1.7142857142857142,
+    "nfun": 49
+   },
+   "sax/xmlreader.py": {
+    "loc": 276,
+    "cc": 1.1333333333333333,
+    "nfun": 60
+   },
+   "sax/expatreader.py": {
+    "loc": 341,
+    "cc": 2.5,
+    "nfun": 38
+   },
+   "sax/_exceptions.py": {
+    "loc": 92,
+    "cc": 1.2727272727272727,
+    "nfun": 11
+   },
+   "dom/pulldom.py": {
+    "loc": 291,
+    "cc": 2.054054054054054,
+    "nfun": 37
+   },
+   "dom/expatbuilder.py": {
+    "loc": 768,
+    "cc": 2.710526315789474,
+    "nfun": 76
+   },
+   "dom/domreg.py": {
+    "loc": 75,
+    "cc": 5.0,
+    "nfun": 4
+   },
+   "dom/minicompat.py": {
+    "loc": 51,
+    "cc": 1.2727272727272727,
+    "nfun": 11
+   },
+   "dom/__init__.py": {
+    "loc": 95,
+    "cc": 1.5,
+    "nfun": 2
+   },
+   "dom/NodeFilter.py": {
+    "loc": 22,
+    "cc": 1.0,
+    "nfun": 1
+   },
+   "dom/xmlbuilder.py": {
+    "loc": 300,
+    "cc": 1.7234042553191489,
+    "nfun": 47
+   },
+   "dom/minidom.py": {
+    "loc": 1581,
+    "cc": 2.439814814814815,
+    "nfun": 216
+   },
+   "etree/ElementPath.py": {
+    "loc": 287,
+    "cc": 5.264705882352941,
+    "nfun": 34
+   },
+   "etree/cElementTree.py": {
+    "loc": 1,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "etree/__init__.py": {
+    "loc": 0,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "etree/ElementInclude.py": {
+    "loc": 85,
+    "cc": 8.333333333333334,
+    "nfun": 3
+   },
+   "etree/ElementTree.py": {
+    "loc": 1560,
+    "cc": 3.736,
+    "nfun": 125
+   }
+  },
+  "concurrent": {
+   "__init__.py": {
+    "loc": 0,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "futures/_base.py": {
+    "loc": 507,
+    "cc": 2.4651162790697674,
+    "nfun": 43
+   },
+   "futures/thread.py": {
+    "loc": 161,
+    "cc": 4.6,
+    "nfun": 10
+   },
+   "futures/__init__.py": {
+    "loc": 40,
+    "cc": 2.0,
+    "nfun": 2
+   },
+   "futures/process.py": {
+    "loc": 510,
+    "cc": 3.128205128205128,
+    "nfun": 39
+   }
+  },
+  "importlib": {
+   "metadata.py": {
+    "loc": 467,
+    "cc": 1.9649122807017543,
+    "nfun": 57
+   },
+   "util.py": {
+    "loc": 228,
+    "cc": 2.9444444444444446,
+    "nfun": 18
+   },
+   "_bootstrap.py": {
+    "loc": 865,
+    "cc": 3.453333333333333,
+    "nfun": 75
+   },
+   "_common.py": {
+    "loc": 48,
+    "cc": 1.4,
+    "nfun": 5
+   },
+   "__init__.py": {
+    "loc": 128,
+    "cc": 6.25,
+    "nfun": 4
+   },
+   "_bootstrap_external.py": {
+    "loc": 1169,
+    "cc": 2.831858407079646,
+    "nfun": 113
+   },
+   "resources.py": {
+    "loc": 166,
+    "cc": 2.357142857142857,
+    "nfun": 14
+   },
+   "machinery.py": {
+    "loc": 17,
+    "cc": 1.0,
+    "nfun": 1
+   },
+   "abc.py": {
+    "loc": 341,
+    "cc": 1.4054054054054055,
+    "nfun": 37
+   }
+  },
+  "urllib": {
+   "error.py": {
+    "loc": 49,
+    "cc": 1.2222222222222223,
+    "nfun": 9
+   },
+   "request.py": {
+    "loc": 2095,
+    "cc": 3.793548387096774,
+    "nfun": 155
+   },
+   "__init__.py": {
+    "loc": 0,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "response.py": {
+    "loc": 58,
+    "cc": 1.1666666666666667,
+    "nfun": 12
+   },
+   "robotparser.py": {
+    "loc": 212,
+    "cc": 4.052631578947368,
+    "nfun": 19
+   },
+   "parse.py": {
+    "loc": 909,
+    "cc": 3.5,
+    "nfun": 66
+   }
+  },
+  "multiprocessing": {
+   "queues.py": {
+    "loc": 283,
+    "cc": 2.212121212121212,
+    "nfun": 33
+   },
+   "heap.py": {
+    "loc": 220,
+    "cc": 2.35,
+    "nfun": 20
+   },
+   "shared_memory.py": {
+    "loc": 429,
+    "cc": 3.2758620689655173,
+    "nfun": 29
+   },
+   "resource_tracker.py": {
+    "loc": 160,
+    "cc": 4.111111111111111,
+    "nfun": 9
+   },
+   "reduction.py": {
+    "loc": 211,
+    "cc": 1.76,
+    "nfun": 25
+   },
+   "util.py": {
+    "loc": 318,
+    "cc": 2.65625,
+    "nfun": 32
+   },
+   "popen_spawn_win32.py": {
+    "loc": 86,
+    "cc": 2.75,
+    "nfun": 8
+   },
+   "__init__.py": {
+    "loc": 8,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "forkserver.py": {
+    "loc": 258,
+    "cc": 4.75,
+    "nfun": 12
+   },
+   "connection.py": {
+    "loc": 767,
+    "cc": 2.9178082191780823,
+    "nfun": 73
+   },
+   "context.py": {
+    "loc": 269,
+    "cc": 1.4,
+    "nfun": 45
+   },
+   "spawn.py": {
+    "loc": 203,
+    "cc": 3.923076923076923,
+    "nfun": 13
+   },
+   "synchronize.py": {
+    "loc": 270,
+    "cc": 2.0,
+    "nfun": 41
+   },
+   "process.py": {
+    "loc": 318,
+    "cc": 2.28125,
+    "nfun": 32
+   },
+   "sharedctypes.py": {
+    "loc": 175,
+    "cc": 2.0,
+    "nfun": 22
+   },
+   "popen_fork.py": {
+    "loc": 64,
+    "cc": 2.4444444444444446,
+    "nfun": 9
+   },
+   "pool.py": {
+    "loc": 736,
+    "cc": 2.8,
+    "nfun": 70
+   },
+   "popen_forkserver.py": {
+    "loc": 51,
+    "cc": 1.6666666666666667,
+    "nfun": 6
+   },
+   "popen_spawn_posix.py": {
+    "loc": 54,
+    "cc": 1.8,
+    "nfun": 5
+   },
+   "managers.py": {
+    "loc": 1061,
+    "cc": 2.1551724137931036,
+    "nfun": 116
+   },
+   "resource_sharer.py": {
+    "loc": 125,
+    "cc": 1.8571428571428572,
+    "nfun": 14
+   },
+   "dummy/__init__.py": {
+    "loc": 81,
+    "cc": 1.5333333333333334,
+    "nfun": 15
+   },
+   "dummy/connection.py": {
+    "loc": 44,
+    "cc": 1.1538461538461537,
+    "nfun": 13
+   }
+  },
+  "sqlite3": {
+   "__init__.py": {
+    "loc": 1,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "dump.py": {
+    "loc": 45,
+    "cc": 9.0,
+    "nfun": 1
+   },
+   "dbapi2.py": {
+    "loc": 44,
+    "cc": 1.25,
+    "nfun": 8
+   }
+  },
+  "ctypes": {
+   "_aix.py": {
+    "loc": 252,
+    "cc": 4.230769230769231,
+    "nfun": 13
+   },
+   "wintypes.py": {
+    "loc": 163,
+    "cc": 1.0,
+    "nfun": 2
+   },
+   "util.py": {
+    "loc": 291,
+    "cc": 4.625,
+    "nfun": 16
+   },
+   "__init__.py": {
+    "loc": 414,
+    "cc": 2.5555555555555554,
+    "nfun": 27
+   },
+   "_endian.py": {
+    "loc": 43,
+    "cc": 3.5,
+    "nfun": 2
+   },
+   "macholib/dyld.py": {
+    "loc": 138,
+    "cc": 2.9375,
+    "nfun": 16
+   },
+   "macholib/framework.py": {
+    "loc": 57,
+    "cc": 4.666666666666667,
+    "nfun": 3
+   },
+   "macholib/__init__.py": {
+    "loc": 6,
+    "cc": 1.0,
+    "nfun": 0
+   },
+   "macholib/dylib.py": {
+    "loc": 54,
+    "cc": 3.6666666666666665,
+    "nfun": 3
+   }
+  },
+  "html": {
+   "__init__.py": {
+    "loc": 109,
+    "cc": 4.666666666666667,
+    "nfun": 3
+   },
+   "parser.py": {
+    "loc": 352,
+    "cc": 4.416666666666667,
+    "nfun": 24
+   },
+   "entities.py": {
+    "loc": 2495,
+    "cc": 1.0,
+    "nfun": 0
+   }
+  },
+  "collections": {
+   "__init__.py": {
+    "loc": 1106,
+    "cc": 1.839572192513369,
+    "nfun": 187
+   },
+   "abc.py": {
+    "loc": 4,
+    "cc": 1.0,
+    "nfun": 0
+   }
+  }
+ },
+ "dsm": {
+  "modules": [
+   "constants",
+   "exceptions",
+   "log",
+   "protocols",
+   "transports",
+   "trsock",
+   "windows_utils",
+   "base_subprocess",
+   "format_helpers",
+   "sslproto",
+   "base_futures",
+   "events",
+   "coroutines",
+   "futures",
+   "locks",
+   "threads",
+   "__main__",
+   "base_tasks",
+   "queues",
+   "tasks",
+   "runners",
+   "staggered",
+   "streams",
+   "base_events",
+   "subprocess",
+   "proactor_events",
+   "selector_events",
+   "unix_events",
+   "windows_events"
+  ],
+  "edges": [
+   [
+    16,
+    13
+   ],
+   [
+    23,
+    3
+   ],
+   [
+    23,
+    19
+   ],
+   [
+    23,
+    21
+   ],
+   [
+    23,
+    12
+   ],
+   [
+    23,
+    13
+   ],
+   [
+    23,
+    4
+   ],
+   [
+    23,
+    5
+   ],
+   [
+    23,
+    9
+   ],
+   [
+    23,
+    0
+   ],
+   [
+    23,
+    2
+   ],
+   [
+    23,
+    1
+   ],
+   [
+    23,
+    11
+   ],
+   [
+    10,
+    8
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    17,
+    12
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    12,
+    2
+   ],
+   [
+    12,
+    0
+   ],
+   [
+    12,
+    10
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    8,
+    0
+   ],
+   [
+    13,
+    1
+   ],
+   [
+    13,
+    10
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    13,
+    8
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    14,
+    11
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    25,
+    13
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    9
+   ],
+   [
+    25,
+    23
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    2
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    18,
+    14
+   ],
+   [
+    18,
+    11
+   ],
+   [
+    20,
+    19
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    20,
+    11
+   ],
+   [
+    26,
+    3
+   ],
+   [
+    26,
+    13
+   ],
+   [
+    26,
+    4
+   ],
+   [
+    26,
+    5
+   ],
+   [
+    26,
+    9
+   ],
+   [
+    26,
+    23
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    26,
+    2
+   ],
+   [
+    26,
+    11
+   ],
+   [
+    9,
+    3
+   ],
+   [
+    9,
+    2
+   ],
+   [
+    9,
+    0
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    21,
+    14
+   ],
+   [
+    21,
+    1
+   ],
+   [
+    21,
+    19
+   ],
+   [
+    21,
+    11
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    22,
+    19
+   ],
+   [
+    22,
+    12
+   ],
+   [
+    22,
+    8
+   ],
+   [
+    22,
+    2
+   ],
+   [
+    22,
+    1
+   ],
+   [
+    22,
+    11
+   ],
+   [
+    24,
+    3
+   ],
+   [
+    24,
+    19
+   ],
+   [
+    24,
+    11
+   ],
+   [
+    24,
+    2
+   ],
+   [
+    24,
+    22
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    19,
+    17
+   ],
+   [
+    19,
+    1
+   ],
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    18
+   ],
+   [
+    15,
+    11
+   ],
+   [
+    27,
+    19
+   ],
+   [
+    27,
+    12
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    4
+   ],
+   [
+    27,
+    7
+   ],
+   [
+    27,
+    26
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    27,
+    23
+   ],
+   [
+    27,
+    2
+   ],
+   [
+    27,
+    1
+   ],
+   [
+    27,
+    11
+   ],
+   [
+    28,
+    19
+   ],
+   [
+    28,
+    13
+   ],
+   [
+    28,
+    6
+   ],
+   [
+    28,
+    7
+   ],
+   [
+    28,
+    26
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    28,
+    1
+   ],
+   [
+    28,
+    25
+   ],
+   [
+    28,
+    11
+   ]
+  ],
+  "n_edges": 101,
+  "upward": 0
+ },
+ "traces": {
+  "insertion sort, 30 items": {
+   "src_lines": 7,
+   "src_tokens": 72,
+   "line_events": 988,
+   "trace_tokens": 18743
+  },
+  "fib by recursion, n=15": {
+   "src_lines": 2,
+   "src_tokens": 26,
+   "line_events": 1973,
+   "trace_tokens": 13811
+  },
+  "gcd, 1071 and 462": {
+   "src_lines": 4,
+   "src_tokens": 25,
+   "line_events": 8,
+   "trace_tokens": 106
+  },
+  "word count, 200 words": {
+   "src_lines": 5,
+   "src_tokens": 35,
+   "line_events": 403,
+   "trace_tokens": 85424
+  }
+ }
+}

@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.01">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low-resolution computer art: bitfilter 0.01</title>
+<meta name="description" content="Article 0.01 of bitfilter: what machines and people drew with almost nothing.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.01<br><span class="k-quiet">November 2026</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">Low-resolution computer art<br><span class="k-quiet">What machines and people drew with almost nothing</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="LOW-RES|ART" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:4;--s:9"><img data-bit="180" src="images/moon.png" width="1200" height="800" alt="A cratered sphere lit from the upper left, drawn in dots of bone on charcoal."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two values" data-part="Two values">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">A dot is on or it is off. The first graphical computers worked with nothing else.</p></div>
+<k-display class="z-end" text="TWO|VALUES" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="One bit at a time" data-part="Two values" data-by="The editors">
+<header class="k-stack"><h2 class="k-note k-quiet">One bit at a time</h2><k-display text="ONE BIT|AT A TIME" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1984 the Macintosh shipped with a screen of 512 by 342 dots, and each dot was black or white. There was no gray to lean on. <a href="https://en.wikipedia.org/wiki/Susan_Kare">Susan Kare</a>, who drew its first icons, sketched them on graph paper, where a mistake was one square wide and plain to see.</p><p>A limit like that sets the terms of the drawing. A 32 by 32 icon has about a thousand squares to spend, so every square has to earn its place. Take one away and a handle goes. Add one and a clean edge looks dirty.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">A 32 by 32 icon holds 1,024 dots. The whole Macintosh screen holds 175,104, room for 171 icons and nothing else.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bytes for one screen" data-part="Two values">
+<h2 class="k-note k-quiet">Bytes for one screen</h2>
+<k-display class="z-end" text="21,888" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">512 by 342 dots at one bit each comes to 21,888 bytes. The first Macintosh had 128 kilobytes of memory, so the picture alone took about a sixth of it.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="The filter, by hand" data-part="Two values">
+<figure class="z-bit z-bit--screen"><img loading="lazy" data-bit="240" src="images/moon.png" width="720" height="480" alt="A rendered sphere with one light, filtered with a 4 by 4 ordered dither. Drag to change how many dots it gets across.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A rendered sphere with one light, filtered with a 4 by 4 ordered dither. Drag to change how many dots it gets across.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Before the Macintosh" data-part="Two values">
+<h2 class="k-note k-quiet">Before the Macintosh</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1972" weight="0.8" kerning="off" style="width:80%" aria-hidden="true"></k-display><div class="k-note"><h3>PLATO IV</h3><p class="k-quiet">A plasma panel of 512 by 512 orange dots, built for teaching at the University of Illinois. The display kept its own image, with no memory needed to refresh it.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1973" weight="0.8" kerning="off" style="width:80%" aria-hidden="true"></k-display><div class="k-note"><h3>Xerox Alto</h3><p class="k-quiet">A portrait screen of 606 by 808 dots, close to a sheet of paper. It was a research machine and was never sold as a product.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1983" weight="0.8" kerning="off" style="width:80%" aria-hidden="true"></k-display><div class="k-note"><h3>Apple Lisa</h3><p class="k-quiet">The Macintosh's expensive older sibling. It had a graphical desktop, a mouse and a price of about ten thousand dollars.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Painting with patterns" data-part="Two values">
+<header class="k-stack"><h2 class="k-note k-quiet">Painting with patterns</h2><k-display text="PAINTING|WITH|PATTERNS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/MacPaint">MacPaint</a>, written by <a href="https://en.wikipedia.org/wiki/Bill_Atkinson">Bill Atkinson</a>, came with the Macintosh in 1984. On a black and white screen it could not offer colors, so its palette was a row of small repeating patterns: dots, bricks, weaves and diagonals.</p><p>The patterns did the job of color and of tone. People filled shirts with one and skies with another. A whole visual style came from a list of 8 by 8 tiles.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">An 8 by 8 pattern takes just 8 bytes to store.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A heart, 12 by 12" data-part="Two values">
+<h2 class="k-note k-quiet">A heart, 12 by 12</h2><div class="k-grid z-end" style="align-items:end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="..##....##..|.####..####.|############|############|############|.##########.|..########..|...######...|....####....|.....##.....|............|............" role="img" aria-label="A heart, 12 by 12"></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">Drawn for this page. Twelve rows, two values, and a shape anyone can read. Removing the corner dots from the top is what makes it soft.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A key, 12 by 12" data-part="Two values">
+<h2 class="k-note k-quiet">A key, 12 by 12</h2><div class="k-grid z-end" style="align-items:end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="..####......|.#....#.....|#......#....|#..##..#####|#..##..#####|#......#.#.#|.#....#..#.#|..####......|............|............|............|............" role="img" aria-label="A key, 12 by 12"></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">Drawn for this page. The two notches are the only detail, and they do all the work of saying key.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="HyperCard" data-part="Two values">
+<header class="k-stack"><h2 class="k-note k-quiet">HyperCard</h2><k-display text="HYPER|CARD" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/HyperCard">HyperCard</a> arrived on the Macintosh in 1987, also from Bill Atkinson. It stored information as stacks of black and white cards with buttons that jumped between them, and it let people with no training build software.</p><p>The game <a href="https://en.wikipedia.org/wiki/Myst">Myst</a> began as a HyperCard stack in 1993. Its early versions showed what a careful artist could do by pressing the tool beyond what it was meant for.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Each card in the original HyperCard was the size of the original Macintosh screen.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A dot is a decision" data-part="Two values" data-theme="signal">
+<h2 class="k-note">A dot is a decision</h2><k-display class="z-end k-tone" text="A DOT|IS A|DECISION" indent="0 3 1" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Gray without gray" data-part="Gray without gray">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">With two values, tone has to be faked. There are many ways of faking it, and each leaves its own marks.</p></div>
+<k-display class="z-end" text="GRAY|WITHOUT|GRAY" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The eye does the sum" data-part="Gray without gray">
+<header class="k-stack"><h2 class="k-note k-quiet">The eye does the sum</h2><k-display text="THE EYE|DOES|THE SUM" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Scatter dots more or less thickly and the eye averages them into tone. Newspapers worked this out long before computers did. In 1880 the <a href="https://en.wikipedia.org/wiki/The_Daily_Graphic">New York Daily Graphic</a> printed a photograph of a shanty town as a halftone, a pattern of dots of differing sizes.</p><p>Screens cannot grow a dot, so they change how many dots are on in an area. That process is called dithering, a word taken from an old term for trembling.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A ramp from black to white" data-part="Gray without gray">
+<figure class="z-bit z-bit--screen"><img loading="lazy" data-bit="160" src="images/ramp.png" width="720" height="480" alt="A smooth grayscale ramp from left to right. Nothing else in this article shows a dither pattern as plainly.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="160" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A smooth grayscale ramp from left to right. Nothing else in this article shows a dither pattern as plainly.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="One threshold, then a pattern" data-part="Gray without gray">
+<h2 class="k-note k-quiet">One threshold, then a pattern</h2><div class="z-compare"><figure class="z-bit"><img loading="lazy" data-bit="200" data-method="threshold" src="images/moon.png" width="720" height="480" alt="Threshold: every dot above half light is on. All tone is lost.: the same image filtered this way."><figcaption class="k-note k-quiet">Threshold: every dot above half light is on. All tone is lost.</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="200" data-method="bayer2" src="images/moon.png" width="720" height="480" alt="Bayer 2 by 2: five levels of tone are possible.: the same image filtered this way."><figcaption class="k-note k-quiet">Bayer 2 by 2: five levels of tone are possible.</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="200" data-method="bayer4" src="images/moon.png" width="720" height="480" alt="Bayer 4 by 4: seventeen levels, and the woven look.: the same image filtered this way."><figcaption class="k-note k-quiet">Bayer 4 by 4: seventeen levels, and the woven look.</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="200" data-method="bayer8" src="images/moon.png" width="720" height="480" alt="Bayer 8 by 8: sixty five levels, with a finer weave.: the same image filtered this way."><figcaption class="k-note k-quiet">Bayer 8 by 8: sixty five levels, with a finer weave.</figcaption></figure></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bayer's matrix" data-part="Gray without gray">
+<header class="k-stack"><h2 class="k-note k-quiet">Bayer's matrix</h2><k-display text="BAYER'S|MATRIX" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1973 <a href="https://en.wikipedia.org/wiki/Bryce_Bayer">Bryce Bayer</a> published a way of ordering thresholds so that dots switch on as evenly as possible. Each dot compares its light with one cell from a small repeating grid of numbers.</p><p>The method needs no memory of its neighbors, which made it cheap and fast. It also never shimmers in a moving picture, because each pixel always uses the same threshold.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Bryce Bayer also gave his name to the Bayer filter, the color mosaic in most digital camera sensors.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The 4 by 4 matrix" data-part="Gray without gray">
+<h2 class="k-note k-quiet">The 4 by 4 matrix</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Row</th><th class=k-end>Column 1</th><th class=k-end>Column 2</th><th class=k-end>Column 3</th><th class=k-end>Column 4</th></tr></thead><tbody><tr><td>1</td><td class=k-end>0</td><td class=k-end>8</td><td class=k-end>2</td><td class=k-end>10</td></tr><tr><td>2</td><td class=k-end>12</td><td class=k-end>4</td><td class=k-end>14</td><td class=k-end>6</td></tr><tr><td>3</td><td class=k-end>3</td><td class=k-end>11</td><td class=k-end>1</td><td class=k-end>9</td></tr><tr><td>4</td><td class=k-end>15</td><td class=k-end>7</td><td class=k-end>13</td><td class=k-end>5</td></tr></tbody></table></div><p class="k-note k-quiet">Divide each value by 16 to get a threshold. A dot lights if its brightness is above the value for its place in the grid. This zine uses this same table.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Pass the error on" data-part="Gray without gray">
+<header class="k-stack"><h2 class="k-note k-quiet">Pass the error on</h2><k-display text="PASS|THE ERROR|ON" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1976 <a href="https://en.wikipedia.org/wiki/Robert_W._Floyd">Robert Floyd</a> and Louis Steinberg published a different idea. Round each dot to black or white, then share the rounding error among the neighbors still to be drawn.</p><p>No grid repeats, so images look more natural and detail survives better. The cost is that one changed pixel can alter everything drawn after it, which makes moving pictures crawl.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Who gets the error" data-part="Gray without gray">
+<h2 class="k-note k-quiet">Who gets the error</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Method</th><th class=k-end>Year</th><th class=k-end>Neighbors</th><th class=k-end>Error passed on</th></tr></thead><tbody><tr><td>Floyd and Steinberg</td><td class=k-end>1976</td><td class=k-end>4</td><td class=k-end>All of it</td></tr><tr><td>Jarvis, Judice and Ninke</td><td class=k-end>1976</td><td class=k-end>12</td><td class=k-end>All of it</td></tr><tr><td>Stucki</td><td class=k-end>1981</td><td class=k-end>12</td><td class=k-end>All of it</td></tr><tr><td>Atkinson</td><td class=k-end>1980s</td><td class=k-end>6</td><td class=k-end>Three quarters</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Throwing a quarter away" data-part="Gray without gray">
+<header class="k-stack"><h2 class="k-note k-quiet">Throwing a quarter away</h2><k-display text="THROWING|A QUARTER|AWAY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Bill Atkinson's dither for the Macintosh passes on only three quarters of the error. The rest is simply discarded.</p><p>This loses detail in the darkest and lightest areas, which turn to solid black or white. On a small screen that is often an improvement, because the image gains contrast and looks crisper.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Diffusion against order" data-part="Gray without gray">
+<h2 class="k-note k-quiet">Diffusion against order</h2><div class="z-compare z-compare--three"><figure class="z-bit"><img loading="lazy" data-bit="220" data-method="floyd" src="images/mandelbrot.png" width="720" height="480" alt="Floyd and Steinberg: the same image filtered this way."><figcaption class="k-note k-quiet">Floyd and Steinberg</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="220" data-method="atkinson" src="images/mandelbrot.png" width="720" height="480" alt="Atkinson: the same image filtered this way."><figcaption class="k-note k-quiet">Atkinson</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="220" data-method="bayer4" src="images/mandelbrot.png" width="720" height="480" alt="Bayer 4 by 4: the same image filtered this way."><figcaption class="k-note k-quiet">Bayer 4 by 4</figcaption></figure></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The same again, on soft edges" data-part="Gray without gray">
+<h2 class="k-note k-quiet">The same again, on soft edges</h2><div class="z-compare z-compare--three"><figure class="z-bit"><img loading="lazy" data-bit="220" data-method="floyd" src="images/clouds.png" width="720" height="480" alt="Floyd and Steinberg: the same image filtered this way."><figcaption class="k-note k-quiet">Floyd and Steinberg</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="220" data-method="atkinson" src="images/clouds.png" width="720" height="480" alt="Atkinson: the same image filtered this way."><figcaption class="k-note k-quiet">Atkinson</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="220" data-method="bayer4" src="images/clouds.png" width="720" height="480" alt="Bayer 4 by 4: the same image filtered this way."><figcaption class="k-note k-quiet">Bayer 4 by 4</figcaption></figure></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Julia set" data-part="Gray without gray">
+<figure class="z-bit z-bit--screen"><img loading="lazy" data-bit="300" src="images/julia.png" width="720" height="480" alt="A Julia set, computed for this page and filtered with a Bayer matrix. Fine filaments are the first thing a low dot count loses.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="300" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A Julia set, computed for this page and filtered with a Bayer matrix. Fine filaments are the first thing a low dot count loses.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Interference" data-part="Gray without gray">
+<figure class="z-bit z-bit--screen"><img loading="lazy" data-bit="260" src="images/waves.png" width="720" height="480" alt="Two sets of circular waves added together. At low dot counts, the dither grid and the wave rings create new patterns of their own.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Two sets of circular waves added together. At low dot counts, the dither grid and the wave rings create new patterns of their own.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Noise that looks like nothing" data-part="Gray without gray">
+<header class="k-stack"><h2 class="k-note k-quiet">Noise that looks like nothing</h2><k-display text="NOISE|THAT LOOKS|LIKE NOTHING" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Robert Ulichney's 1987 book Digital Halftoning described what makes a dither look good. The best patterns have little low frequency content, so the eye reads them as texture and not as shapes.</p><p>He called this blue noise, by analogy with blue light, which sits at the high frequency end of the spectrum. It is now common in film and game rendering, where it hides the noise of sampling.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Characters" data-part="Characters">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Before screens could draw freely, they could only spell. Pictures were made from whatever was in the font.</p></div>
+<k-display class="z-end" text="40 BY|24" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Why 80 columns" data-part="Characters">
+<header class="k-stack"><h2 class="k-note k-quiet">Why 80 columns</h2><k-display text="WHY 80|COLUMNS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1928 IBM introduced a punched card with 80 columns. Businesses built their records around it, and when terminals replaced card readers, they kept the width so that the old records would still fit.</p><p>The <a href="https://en.wikipedia.org/wiki/VT100">VT100</a> terminal of 1978 showed 80 columns by 24 rows. Many command lines still open at that size today, a century after the card.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Plenty of style guides for code still set a line limit at 80 characters.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Character screens" data-part="Characters">
+<h2 class="k-note k-quiet">Character screens</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Machine</th><th class=k-end>Year</th><th class=k-end>Columns</th><th class=k-end>Rows</th></tr></thead><tbody><tr><td>IBM 3270 terminal</td><td class=k-end>1971</td><td class=k-end>80</td><td class=k-end>24</td></tr><tr><td>Apple II</td><td class=k-end>1977</td><td class=k-end>40</td><td class=k-end>24</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/VT100">VT100</a></td><td class=k-end>1978</td><td class=k-end>80</td><td class=k-end>24</td></tr><tr><td>IBM PC, color text</td><td class=k-end>1981</td><td class=k-end>80</td><td class=k-end>25</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Commodore_64">Commodore 64</a></td><td class=k-end>1982</td><td class=k-end>40</td><td class=k-end>25</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Characters in ASCII" data-part="Characters">
+<h2 class="k-note k-quiet">Characters in ASCII</h2>
+<k-display class="z-end" style="width:45%" text="128" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">Seven bits give 128 codes. ASCII was published in 1963, and it spent 33 of them on control signals for machines such as teleprinters.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Characters in code page 437" data-part="Characters">
+<h2 class="k-note k-quiet">Characters in code page 437</h2>
+<k-display class="z-end" style="width:45%" text="256" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">The IBM PC of 1981 used all eight bits. The extra 128 characters included accents, Greek letters, shaded blocks and line pieces, and these became a drawing kit.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Teletext" data-part="Characters">
+<header class="k-stack"><h2 class="k-note k-quiet">Teletext</h2><k-display text="TELE|TEXT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The BBC's <a href="https://en.wikipedia.org/wiki/Ceefax">Ceefax</a> began in 1974 and ran until 2012. It sent pages of 40 characters by 24 rows hidden in the broadcast TV signal, and the viewer's set picked out the page they wanted.</p><p>Each character cell could also be a block mosaic of 2 by 3 squares. With those, teletext artists drew weather maps, logos and the odd rabbit. The pages arrived in a loop, so a viewer sometimes had to wait for one to come round.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">A full 2 by 3 mosaic gives 64 possible shapes, the same as Braille.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A teletext mosaic" data-part="Characters">
+<h2 class="k-note k-quiet">A teletext mosaic</h2><div class="k-grid z-end" style="align-items:end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="##..##..##|##..##..##|##..##..##|..##..##..|..##..##..|..##..##.." role="img" aria-label="A teletext mosaic"></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">Each 2 by 3 cell can be any of 64 shapes. Pictures were built from these, and each row of the page was limited in its colors.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Screens for hire" data-part="Characters">
+<h2 class="k-note k-quiet">Screens for hire</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1982" weight="0.8" kerning="off" style="width:80%" aria-hidden="true"></k-display><div class="k-note"><h3>Minitel</h3><p class="k-quiet">France gave out terminals in place of paper phone books. Services ran until 2012, three decades later.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1978" weight="0.8" kerning="off" style="width:80%" aria-hidden="true"></k-display><div class="k-note"><h3>CBBS</h3><p class="k-quiet">Often counted as the first bulletin board system. It was built in Chicago during a snowstorm.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1992" weight="0.8" kerning="off" style="width:80%" aria-hidden="true"></k-display><div class="k-note"><h3>ANSI art</h3><p class="k-quiet">Groups on bulletin boards drew with shaded blocks and 16 colors. Packs of the work were released monthly.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Drawing with the alphabet" data-part="Characters">
+<header class="k-stack"><h2 class="k-note k-quiet">Drawing with the alphabet</h2><k-display text="DRAWING|WITH THE|ALPHABET" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Typists made pictures long before computers did. Flora Stacey's butterfly, built on a typewriter, was published in 1898.</p><p>On computers, ASCII art grew up around printers and early networks. The smiley :-) is usually dated to a message <a href="https://en.wikipedia.org/wiki/Scott_Fahlman">Scott Fahlman</a> posted at Carnegie Mellon in 1982. It may be the most used low resolution drawing there is.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">That smiley is three characters, sideways.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Spell it" data-part="Characters">
+<h2 class="k-note">Spell it</h2><k-display class="z-end k-tone" text="IF IT CAN|SPELL,|IT CAN DRAW" indent="0 3 1" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Cells and clash" data-part="Cells and clash">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Memory was the scarcest thing in a home computer. Graphics hardware was designed around having too little of it.</p></div>
+<k-display class="z-end" text="CELLS|AND|CLASH" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bytes of RAM in the Atari 2600" data-part="Cells and clash">
+<h2 class="k-note k-quiet">Bytes of RAM in the Atari 2600</h2>
+<k-display class="z-end" style="width:45%" text="128" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">The console of 1977 had no memory for a picture at all. Programs had to change the graphics registers as the TV beam moved down the screen, and this was called racing the beam.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Five screens, one scale" data-part="Cells and clash">
+<h2 class="k-note k-quiet">Five screens, one scale</h2><div class="k-grid z-end" style="align-items:end"><div class="z-scale" style="--c:8;--max-w:512;--max-h:342" role="img" aria-label="The Apple II is left out of the drawing because at 280 by 192 it would sit almost exactly on the Spectrum."><p style="--w:512;--h:342">Macintosh</p><p style="--w:320;--h:200">C64</p><p style="--w:256;--h:192"><a href="https://en.wikipedia.org/wiki/ZX_Spectrum">ZX Spectrum</a></p><p style="--w:160;--h:144"><a href="https://en.wikipedia.org/wiki/Game_Boy">Game Boy</a></p></div><p class="k-note k-quiet k-ruled" style="--c:4;--m:12">The Apple II is left out of the drawing because at 280 by 192 it would sit almost exactly on the Spectrum.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Home machines" data-part="Cells and clash">
+<h2 class="k-note k-quiet">Home machines</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Machine</th><th class=k-end>Year</th><th class=k-end>Dots</th><th class=k-end>Total</th><th class=k-end>Colors</th></tr></thead><tbody><tr><td>Apple II, high resolution</td><td class=k-end>1977</td><td class=k-end>280&nbsp;×&nbsp;192</td><td class=k-end>53,760</td><td class=k-end>6</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/ZX_Spectrum">ZX Spectrum</a></td><td class=k-end>1982</td><td class=k-end>256&nbsp;×&nbsp;192</td><td class=k-end>49,152</td><td class=k-end>15</td></tr><tr><td>Commodore 64</td><td class=k-end>1982</td><td class=k-end>320&nbsp;×&nbsp;200</td><td class=k-end>64,000</td><td class=k-end>16</td></tr><tr><td>Macintosh</td><td class=k-end>1984</td><td class=k-end>512&nbsp;×&nbsp;342</td><td class=k-end>175,104</td><td class=k-end>2</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Game_Boy">Game Boy</a></td><td class=k-end>1989</td><td class=k-end>160&nbsp;×&nbsp;144</td><td class=k-end>23,040</td><td class=k-end>4</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Color clash" data-part="Cells and clash">
+<header class="k-stack"><h2 class="k-note k-quiet">Color clash</h2><k-display text="COLOR|CLASH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The ZX Spectrum stored its picture in two parts. A bitmap of 6,144 bytes said which dots were on, and 768 bytes of attributes gave each 8 by 8 cell just two colors.</p><p>That left 6,912 bytes in total, which was cheap. When a character walked across a cell, though, its color bled into the scenery. Spectrum artists often gave up and drew their games in one color, or used thick outlines to hide the effect.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Holding full color per dot at that resolution would have used more memory than the cheaper 16K Spectrum had.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Bytes for a Spectrum screen" data-part="Cells and clash">
+<h2 class="k-note k-quiet">Bytes for a Spectrum screen</h2>
+<k-display class="z-end" text="6,912" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">6,144 bytes of dots plus 768 bytes of color. The screen took more than a third of a 16K machine's memory.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sprites" data-part="Cells and clash">
+<header class="k-stack"><h2 class="k-note k-quiet">Sprites</h2><k-display text="SPRITES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>A sprite is a small image the hardware draws on top of the background, with no need to change the picture stored in memory. The <a href="https://en.wikipedia.org/wiki/Commodore_64">Commodore 64</a> had eight of them, each 24 by 21 dots.</p><p>Programmers soon learned to move a sprite after it had been drawn, so that it could be used again lower down the screen. Rules like eight sprites were more of a starting offer.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Graphics on the PC" data-part="Cells and clash">
+<h2 class="k-note k-quiet">Graphics on the PC</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Standard</th><th class=k-end>Year</th><th class=k-end>Dots</th><th class=k-end>Colors</th></tr></thead><tbody><tr><td>CGA</td><td class=k-end>1981</td><td class=k-end>320&nbsp;×&nbsp;200</td><td class=k-end>4</td></tr><tr><td>CGA, high resolution</td><td class=k-end>1981</td><td class=k-end>640&nbsp;×&nbsp;200</td><td class=k-end>2</td></tr><tr><td>Hercules</td><td class=k-end>1982</td><td class=k-end>720&nbsp;×&nbsp;348</td><td class=k-end>2</td></tr><tr><td>EGA</td><td class=k-end>1984</td><td class=k-end>640&nbsp;×&nbsp;350</td><td class=k-end>16 of 64</td></tr><tr><td>VGA</td><td class=k-end>1987</td><td class=k-end>320&nbsp;×&nbsp;200</td><td class=k-end>256</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The moustache" data-part="Cells and clash">
+<header class="k-stack"><h2 class="k-note k-quiet">The moustache</h2><k-display text="THE|MOUSTACHE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The hero of <a href="https://en.wikipedia.org/wiki/Donkey_Kong_(video_game)">Donkey Kong</a>, in 1981, was only 16 dots tall. As the story is often told, <a href="https://en.wikipedia.org/wiki/Shigeru_Miyamoto">Shigeru Miyamoto</a> gave him a moustache because a mouth would not show, and a cap because hair was hard to draw and animate.</p><p>Whether or not every detail is exact, the point holds. Some of the most recognized characters in the world look the way they do because of the size of a grid.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Someone in a cap" data-part="Cells and clash">
+<h2 class="k-note k-quiet">Someone in a cap</h2><div class="k-grid z-end" style="align-items:end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="....#####...|...#########|...###.#....|..#.#..##...|..#.##..###.|..##...####.|....#####...|...##.##....|..####.###..|..##.#####..|....###.##..|...###..###." role="img" aria-label="Someone in a cap"></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">Drawn for this page, in the manner of the time. It is not any particular character. A cap and a moustache take about twelve dots.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The NES, in three numbers" data-part="Cells and clash">
+<h2 class="k-note k-quiet">The NES, in three numbers</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="8X8" weight="0.8" kerning="off" style="width:60%" aria-hidden="true"></k-display><div class="k-note"><h3>Tiles</h3><p class="k-quiet">The picture is built from 8 by 8 tiles, each with up to four colors.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="64" weight="0.8" kerning="off" style="width:40%" aria-hidden="true"></k-display><div class="k-note"><h3>Sprites</h3><p class="k-quiet">It can show 64 sprites at a time.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="8" weight="0.8" kerning="off" style="width:20%" aria-hidden="true"></k-display><div class="k-note"><h3>Per line</h3><p class="k-quiet">Only 8 sprites fit on a line. Any more and they flicker or vanish, which is why games blink.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Limits" data-part="Cells and clash">
+<h2 class="k-note">Limits</h2><k-display class="z-end k-tone" text="THE LIMIT|DREW|THE ART" indent="0 3 1" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="In the hand" data-part="In the hand">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Batteries added a new limit. Every bright pixel cost power, and most of the screens were tiny.</p></div>
+<k-display class="z-end" text="IN THE|HAND" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Withered technology" data-part="In the hand">
+<header class="k-stack"><h2 class="k-note k-quiet">Withered technology</h2><k-display text="WITHERED|TECHNOLOGY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/Gunpei_Yokoi">Gunpei Yokoi</a>, who led the team behind the Game Boy, had a phrase for his method: lateral thinking with withered technology. He used old parts, well understood and cheap, in ways nobody had tried.</p><p>The Game Boy of 1989 had a screen of 160 by 144 dots in four shades with no backlight. Its rivals had color, but they burned through batteries. The Game Boy won.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Tetris came in the box in most of the world.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Hand-held screens" data-part="In the hand">
+<h2 class="k-note k-quiet">Hand-held screens</h2><div class="k-grid z-end" style="align-items:end"><div class="z-scale" style="--c:8;--max-w:384;--max-h:224" role="img" aria-label="Drawn to one scale, by dots and not by physical size."><p style="--w:384;--h:224"><a href="https://en.wikipedia.org/wiki/Virtual_Boy">Virtual Boy</a></p><p style="--w:160;--h:160">Palm Pilot</p><p style="--w:160;--h:144">Game Boy</p><p style="--w:96;--h:64">TI-83</p><p style="--w:84;--h:48">Nokia 3310</p></div><p class="k-note k-quiet k-ruled" style="--c:4;--m:12">Drawn to one scale, by dots and not by physical size.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Pocket machines" data-part="In the hand">
+<h2 class="k-note k-quiet">Pocket machines</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Machine</th><th class=k-end>Year</th><th class=k-end>Dots</th><th class=k-end>Tones</th></tr></thead><tbody><tr><td>Game Boy</td><td class=k-end>1989</td><td class=k-end>160&nbsp;×&nbsp;144</td><td class=k-end>4 shades</td></tr><tr><td>Atari Lynx</td><td class=k-end>1989</td><td class=k-end>160&nbsp;×&nbsp;102</td><td class=k-end>16 at once</td></tr><tr><td>Game Gear</td><td class=k-end>1990</td><td class=k-end>160&nbsp;×&nbsp;144</td><td class=k-end>32 at once</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Virtual_Boy">Virtual Boy</a></td><td class=k-end>1995</td><td class=k-end>384&nbsp;×&nbsp;224</td><td class=k-end>Red only</td></tr><tr><td>Tamagotchi</td><td class=k-end>1996</td><td class=k-end>32&nbsp;×&nbsp;16</td><td class=k-end>2</td></tr><tr><td>Nokia 3310</td><td class=k-end>2000</td><td class=k-end>84&nbsp;×&nbsp;48</td><td class=k-end>2</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The Nokia 3310" data-part="In the hand">
+<h2 class="k-note k-quiet">The Nokia 3310</h2>
+<k-display class="z-end" text="84X48" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">4,032 dots, and it still held a menu system, messages and a game. Most people who owned one could describe the screen from memory.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Snake" data-part="In the hand">
+<header class="k-stack"><h2 class="k-note k-quiet">Snake</h2><k-display text="SNAKE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/Taneli_Armanto">Taneli Armanto</a> put Snake on the <a href="https://en.wikipedia.org/wiki/Nokia_6110">Nokia 6110</a> in 1997. The game needs only a grid, a line and a dot, so a phone with almost no graphics could run it.</p><p>Because a snake is made of the same square as its food and its walls, the game looks correct at any resolution. It is a good example of a design shaped to its screen and not squeezed on to it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A snake, in 12 rows" data-part="In the hand">
+<h2 class="k-note k-quiet">A snake, in 12 rows</h2><div class="k-grid z-end" style="align-items:end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="............|.######.....|.#....#.....|.#....#.....|.#....####..|.#.......#..|.#####...#..|.........#..|....#....#..|.........##.|............|............" role="img" aria-label="A snake, in 12 rows"></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">Drawn for this page: a body, a turn and a dot to chase. That is the full set of graphics the game requires.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Pockets" data-part="In the hand">
+<h2 class="k-note k-quiet">Pockets</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="4" weight="0.8" kerning="off" style="width:20%" aria-hidden="true"></k-display><div class="k-note"><h3>Game Boy</h3><p class="k-quiet">Shades of green-gray on a screen with no backlight. Playing after dark meant finding a lamp.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="16X32" weight="0.8" kerning="off" style="width:100%" aria-hidden="true"></k-display><div class="k-note"><h3>Tamagotchi</h3><p class="k-quiet">A pet with a whole personality on 512 dots. Forty million or so were sold within a few years.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="96X64" weight="0.8" kerning="off" style="width:100%" aria-hidden="true"></k-display><div class="k-note"><h3>TI-83</h3><p class="k-quiet">Issued for math classes, and home to a long line of games written under the desk.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Red on black" data-part="In the hand">
+<header class="k-stack"><h2 class="k-note k-quiet">Red on black</h2><k-display text="RED|ON BLACK" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The Virtual Boy of 1995 used a single column of red LEDs and a vibrating mirror to paint each eye's picture, 384 by 224 dots at a time.</p><p>Red LEDs were the cheap, efficient choice at the time. The console lasted less than a year on sale, and it remains one of Nintendo's few real failures. It is also one of the strangest displays ever put in a shop.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Dunes" data-part="In the hand">
+<figure class="z-bit z-bit--screen"><img loading="lazy" data-bit="240" data-method="atkinson" src="images/dunes.png" width="720" height="480" alt="Layered ridges, generated for this page. Few tones and strong shapes are what work best on a small two-value screen.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Layered ridges, generated for this page. Few tones and strong shapes are what work best on a small two-value screen.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Small" data-part="In the hand" data-theme="signal">
+<h2 class="k-note">Small</h2><k-display class="z-end k-tone" text="SMALL|IS A|SHAPE" indent="0 3 1" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Letters on a grid" data-part="Letters on a grid">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Type is the hardest test of a coarse screen. Curves are guesses, and every letter has to be decided by hand.</p></div>
+<k-display class="z-end" text="LETTERS|ON A|GRID" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The dot matrix letter" data-part="Letters on a grid">
+<h2 class="k-note k-quiet">The dot matrix letter</h2>
+<k-display class="z-end" style="width:60%" text="5X7" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">35 dots is about the least you can give a Latin letter and keep the whole alphabet easy to read. It held on for decades in printers, lift displays and cash tills.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="The letter R, 5 by 7" data-part="Letters on a grid">
+<h2 class="k-note k-quiet">The letter R, 5 by 7</h2><div class="k-grid z-end" style="align-items:end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="####.|#...#|#...#|####.|#.#..|#..#.|#...#" role="img" aria-label="The letter R, 5 by 7"></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">One of the 35 dot grids. Diagonals are the hard part, and here the leg is three separate steps.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The New Alphabet" data-part="Letters on a grid">
+<header class="k-stack"><h2 class="k-note k-quiet">The New Alphabet</h2><k-display text="THE NEW|ALPHABET" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1967 the Dutch designer <a href="https://en.wikipedia.org/wiki/Wim_Crouwel">Wim Crouwel</a> proposed a typeface for cathode ray tubes, which at the time drew type badly. He dropped diagonals and curves altogether.</p><p>Some letters can only be told apart by context, and he knew it. It was meant as a provocation more than as a tool. Decades later, it reads as a prediction of what screens would make of type.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Type for machines" data-part="Letters on a grid">
+<header class="k-stack"><h2 class="k-note k-quiet">Type for machines</h2><k-display text="TYPE FOR|MACHINES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/OCR-A">OCR-A</a>, from the 1960s, was drawn so a machine could read it, on a grid of strokes. In 1968 <a href="https://en.wikipedia.org/wiki/Adrian_Frutiger">Adrian Frutiger</a> designed <a href="https://en.wikipedia.org/wiki/OCR-B">OCR-B</a>, which tried to make the same machine reading comfortable for people too.</p><p>Both survive on bank documents and in design. Type that looks technical is often just type that was once built for a technical reason.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Emigre and the Macintosh" data-part="Letters on a grid">
+<header class="k-stack"><h2 class="k-note k-quiet">Emigre and the Macintosh</h2><k-display text="EMIGRE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>When the Macintosh arrived, <a href="https://en.wikipedia.org/wiki/Zuzana_Ličko">Zuzana Licko</a> began to draw bitmap faces for it, including Emperor, Oakland and Universal, in 1985. Rather than copy old type at a poor resolution, she treated the dots as the material itself.</p><p>Her studio, <a href="https://en.wikipedia.org/wiki/Emigre_(magazine)">Emigre</a>, ran these faces in its own magazine. Many people found it ugly at first, and then it became one of the most imitated looks of the period.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Drawn on the pixels first" data-part="Letters on a grid">
+<header class="k-stack"><h2 class="k-note k-quiet">Drawn on the pixels first</h2><k-display text="DRAWN ON|THE PIXELS|FIRST" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/Matthew_Carter">Matthew Carter</a> drew <a href="https://en.wikipedia.org/wiki/Verdana">Verdana</a> and Georgia for Microsoft in 1996. The usual method was to draw an outline first and fit it to the screen later. He started with the bitmaps, and fitted the outlines round them.</p><p>This is why both remain so legible at small sizes on old screens. Wide spacing and open shapes meant that letters stayed apart at 10 dots tall.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Type by the numbers" data-part="Letters on a grid">
+<h2 class="k-note k-quiet">Type by the numbers</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="7" weight="0.8" kerning="off" style="width:20%" aria-hidden="true"></k-display><div class="k-note"><h3>Seven segments</h3><p class="k-quiet">Enough to show all ten numerals. Letters are mostly a matter of luck.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="16" weight="0.8" kerning="off" style="width:40%" aria-hidden="true"></k-display><div class="k-note"><h3>Sixteen segments</h3><p class="k-quiet">Enough for the whole alphabet, as on old pocket organizers.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="4X6" weight="0.8" kerning="off" style="width:60%" aria-hidden="true"></k-display><div class="k-note"><h3>This zine</h3><p class="k-quiet">The display type on these pages sits on a lattice of 4 by 6 and is drawn with one pen.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Faces with a grid behind them" data-part="Letters on a grid">
+<h2 class="k-note k-quiet">Faces with a grid behind them</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Face</th><th class=k-end>Designer</th><th class=k-end>Year</th></tr></thead><tbody><tr><td>New Alphabet</td><td class=k-end><a href="https://en.wikipedia.org/wiki/Wim_Crouwel">Wim Crouwel</a></td><td class=k-end>1967</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/OCR-B">OCR-B</a></td><td class=k-end><a href="https://en.wikipedia.org/wiki/Adrian_Frutiger">Adrian Frutiger</a></td><td class=k-end>1968</td></tr><tr><td>Chicago</td><td class=k-end><a href="https://en.wikipedia.org/wiki/Susan_Kare">Susan Kare</a></td><td class=k-end>1984</td></tr><tr><td>Oakland</td><td class=k-end><a href="https://en.wikipedia.org/wiki/Zuzana_Ličko">Zuzana Licko</a></td><td class=k-end>1985</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Verdana">Verdana</a></td><td class=k-end><a href="https://en.wikipedia.org/wiki/Matthew_Carter">Matthew Carter</a></td><td class=k-end>1996</td></tr><tr><td>Silkscreen</td><td class=k-end>Jason Kottke</td><td class=k-end>1999</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Every letter" data-part="Letters on a grid">
+<h2 class="k-note">Every letter</h2><k-display class="z-end k-tone" text="EVERY DOT|IS HAND|SET" indent="0 3 1" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Older than pixels" data-part="Older than pixels">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 7</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Grids of two values were in use for centuries before any screen. People had already learned what they could do.</p></div>
+<k-display class="z-end" text="OLDER|THAN|PIXELS" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Loom cards" data-part="Older than pixels">
+<header class="k-stack"><h2 class="k-note k-quiet">Loom cards</h2><k-display text="LOOM|CARDS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 1804 <a href="https://en.wikipedia.org/wiki/Joseph_Marie_Jacquard">Joseph Marie Jacquard</a> showed a loom driven by a chain of punched cards. A hole raised a thread and no hole left it down. Each row of the card was a row of the cloth.</p><p>Woven portraits made this way could take tens of thousands of cards. <a href="https://en.wikipedia.org/wiki/Charles_Babbage">Charles Babbage</a>, who owned one such portrait of Jacquard himself, later planned to use the same cards to program his <a href="https://en.wikipedia.org/wiki/Analytical_Engine">Analytical Engine</a>.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">A woven pixel has two values. It also has a front and a back.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Shapes in Braille" data-part="Older than pixels">
+<h2 class="k-note k-quiet">Shapes in Braille</h2>
+<k-display class="z-end" style="width:45%" text="64" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">Six dots, each raised or flat, give 64 combinations. <a href="https://en.wikipedia.org/wiki/Louis_Braille">Louis Braille</a> published his system in 1829, having started on it as a teenager.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Braille letters b, r, f" data-part="Older than pixels">
+<h2 class="k-note k-quiet">Braille letters b, r, f</h2><div class="k-grid z-end" style="align-items:end"><div class="z-sprite" style="--c:5;--m:12" data-sprite="#..#..##|#..##.#.|...#...." role="img" aria-label="Braille letters b, r, f"></div><p class="k-note k-ruled" style="--c:4;--s:9;--m:12">Three Braille cells side by side, each a grid of six dots. The reader takes them in with one fingertip.</p></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Dots made by hand" data-part="Older than pixels">
+<h2 class="k-note k-quiet">Dots made by hand</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1" weight="0.8" kerning="off" style="width:20%" aria-hidden="true"></k-display><div class="k-note"><h3>Cross-stitch</h3><p class="k-quiet">Every cell of the cloth is either stitched or not. Samplers worked the alphabet in this way for hundreds of years.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="2" weight="0.8" kerning="off" style="width:20%" aria-hidden="true"></k-display><div class="k-note"><h3>Knitting charts</h3><p class="k-quiet">Stitches come in two kinds, knit and purl. The charts are simple bitmaps.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="1838" weight="0.8" kerning="off" style="width:80%" aria-hidden="true"></k-display><div class="k-note"><h3>Morse code</h3><p class="k-quiet">Dots, dashes and gaps: a one-bit signal over a wire. <a href="https://en.wikipedia.org/wiki/Samuel_Morse">Samuel Morse</a> and <a href="https://en.wikipedia.org/wiki/Alfred_Vail">Alfred Vail</a> made the first version.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Halftone" data-part="Older than pixels">
+<header class="k-stack"><h2 class="k-note k-quiet">Halftone</h2><k-display text="HALF|TONE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Photographs could not be printed with type until they were broken into dots. Glass screens ruled with fine lines did this optically, turning tones into dots of varying size.</p><p>Newsprint could only hold coarse dots, usually at around 85 lines per inch. <a href="https://en.wikipedia.org/wiki/Roy_Lichtenstein">Roy Lichtenstein</a> later enlarged the look of cheap print dots until the dots themselves were the picture.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A carpet" data-part="Older than pixels">
+<figure class="z-bit z-bit--screen"><img loading="lazy" data-bit="243" data-method="threshold" src="images/carpet.png" width="720" height="480" alt="A Sierpinski carpet, computed for this page. Its holes are square, so a grid of the right size draws it perfectly and any other size does not.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="243" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A <a href="https://en.wikipedia.org/wiki/Sierpiński_triangle">Sierpinski</a> carpet, computed for this page. Its holes are square, so a grid of the right size draws it perfectly and any other size does not.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Machine-readable squares" data-part="Older than pixels">
+<header class="k-stack"><h2 class="k-note k-quiet">Machine-readable squares</h2><k-display text="MACHINE|READABLE|SQUARES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/Denso_Wave">Denso Wave</a> invented the <a href="https://en.wikipedia.org/wiki/QR_code">QR</a> code in 1994 to track car parts. The smallest version is 21 by 21 squares. Any phone can now read them, so low resolution graphics are back on nearly every shop front.</p><p>They survive wear because of error correction: at the highest setting, about 30 percent of a code can be lost and it will still read.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">21 by 21 is 441 squares, close in size to a large Mac icon.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three spheres" data-part="Older than pixels">
+<figure class="z-bit z-bit--screen"><img loading="lazy" data-bit="200" data-method="floyd" src="images/spheres.png" width="720" height="480" alt="Three shaded spheres, computed for this page. The dark sides show how much a two-value image relies on the viewer to finish it.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="600" step="10" value="200" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Three shaded spheres, computed for this page. The dark sides show how much a two-value image relies on the viewer to finish it.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Now, on purpose" data-part="Now, on purpose">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 8</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Nobody has to work this way now. Some people choose to, and that changes what the limit means.</p></div>
+<k-display class="z-end" text="NOW,|ON|PURPOSE" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Dots on a 4K screen" data-part="Now, on purpose">
+<h2 class="k-note k-quiet">Dots on a 4K screen</h2>
+<k-display class="z-end" text="8,294,400" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">3,840 by 2,160. That is 47 times the first Macintosh, and more dots than most of us can pick out.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="How far screens have come" data-part="Now, on purpose">
+<h2 class="k-note k-quiet">How far screens have come</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Screen</th><th class=k-end>Year</th><th class=k-end>Dots</th><th class=k-end>Total</th></tr></thead><tbody><tr><td>Macintosh</td><td class=k-end>1984</td><td class=k-end>512&nbsp;×&nbsp;342</td><td class=k-end>175,104</td></tr><tr><td>VGA</td><td class=k-end>1987</td><td class=k-end>640&nbsp;×&nbsp;480</td><td class=k-end>307,200</td></tr><tr><td><a href="https://en.wikipedia.org/wiki/Amazon_Kindle">Kindle</a></td><td class=k-end>2007</td><td class=k-end>600&nbsp;×&nbsp;800</td><td class=k-end>480,000</td></tr><tr><td>iPhone 4</td><td class=k-end>2010</td><td class=k-end>960&nbsp;×&nbsp;640</td><td class=k-end>614,400</td></tr><tr><td>4K television</td><td class=k-end>about 2013</td><td class=k-end>3840&nbsp;×&nbsp;2160</td><td class=k-end>8,294,400</td></tr></tbody></table></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Return of the Obra Dinn" data-part="Now, on purpose">
+<header class="k-stack"><h2 class="k-note k-quiet">Return of the Obra Dinn</h2><k-display text="OBRA|DINN" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://en.wikipedia.org/wiki/Lucas_Pope">Lucas Pope</a> released Return of the <a href="https://en.wikipedia.org/wiki/Return_of_the_Obra_Dinn">Obra Dinn</a> in 2018. It is a 3D mystery rendered in one-bit dither, at 640 by 360 dots. He put real work into stopping the pattern from swimming as the view turned.</p><p>A choice like that does more than look old. The limited image forces the player to look hard at faces and clothing, which is the whole of the game.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A new one-bit console" data-part="Now, on purpose">
+<header class="k-stack"><h2 class="k-note k-quiet">A new one-bit console</h2><k-display text="PLAYDATE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Panic released the <a href="https://en.wikipedia.org/wiki/Playdate_(console)">Playdate</a> in 2022, with a screen of 400 by 240 dots in black and white, no backlight and a crank on the side. Hundreds of developers have made games for it.</p><p>Its screen is sharp and reflective, closer to a page than to a phone. The limit is a selling point here, not a compromise.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Limits you can download" data-part="Now, on purpose">
+<h2 class="k-note k-quiet">Limits you can download</h2><div class="k-grid z-end"><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="128" weight="0.8" kerning="off" style="width:60%" aria-hidden="true"></k-display><div class="k-note"><h3>PICO-8</h3><p class="k-quiet">A fantasy console from 2015 with a screen of 128 by 128 dots and 16 colors. The limits are built in and can't be turned off.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="240" weight="0.8" kerning="off" style="width:60%" aria-hidden="true"></k-display><div class="k-note"><h3>TIC-80</h3><p class="k-quiet">Another fantasy console, at 240 by 136 dots. It is free and open source.</p></div></div><div class="k-stack k-ruled" style="--c:4;--gap:48px"><k-display text="8X8" weight="0.8" kerning="off" style="width:60%" aria-hidden="true"></k-display><div class="k-note"><h3>Bitsy</h3><p class="k-quiet">A small editor for making tiny games and stories on a 128 by 128 grid, in a browser.</p></div></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Paper that stays" data-part="Now, on purpose">
+<header class="k-stack"><h2 class="k-note k-quiet">Paper that stays</h2><k-display text="PAPER|THAT STAYS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Electronic paper holds its picture with no power, like the plasma panel on <a href="https://en.wikipedia.org/wiki/PLATO_(computer_system)">PLATO</a>. The first <a href="https://en.wikipedia.org/wiki/Amazon_Kindle">Kindle</a>, in 2007, had four shades of gray on an <a href="https://en.wikipedia.org/wiki/E_Ink">E Ink</a> screen of 600 by 800 dots.</p><p>The limits return in a new form. Each refresh is slow and costly, so designers have had to think about what changes on screen, just as they did in the 1980s.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="How to draw with almost nothing" data-part="Now, on purpose">
+<h2 class="k-note k-quiet">How to draw with almost nothing</h2><dl class="k-dl z-end"><dt>Start small</dt><dd>Pick the dot count first. Then pick the subject.</dd><dt>Silhouette</dt><dd>If the outline does not read in solid black, more detail will not rescue it.</dd><dt>Delete</dt><dd>Take dots away until the drawing breaks. Then put one back.</dd><dt>Contrast</dt><dd>Push photos hard before you filter them. Mid grays turn to mush.</dd><dt>Look away</dt><dd>Check it across the room. The eye does the averaging at a distance.</dd><dt>Choose a method</dt><dd>Ordered dither for moving pictures and screens. Diffusion for still photographs.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Glossary" data-part="Now, on purpose">
+<h2 class="k-note k-quiet">Glossary</h2><dl class="k-dl z-end"><dt>Bit</dt><dd>The smallest unit of information: on or off.</dd><dt>Bitmap</dt><dd>A grid of values, one for each dot.</dd><dt>Attribute</dt><dd>Color information stored for a whole cell instead of for each dot.</dd><dt>Dither</dt><dd>Mixing dots to suggest a tone the screen does not have.</dd><dt>Halftone</dt><dd>Printing tone with dots of varying size.</dd><dt>Sprite</dt><dd>A small image the hardware draws on top of the background.</dd><dt>Tile</dt><dd>A small repeating block used to build a larger picture.</dd><dt>Framebuffer</dt><dd>The memory that holds the picture on screen.</dd><dt>Palette</dt><dd>The set of colors available at one time.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Choose" data-part="Now, on purpose" data-theme="signal">
+<h2 class="k-note">Choose</h2><k-display class="z-end k-tone" text="CHOOSE|YOUR|LIMIT" indent="0 3 1" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:640px">
+    <dt>Issue</dt><dd>bitfilter 0.01, November 2026</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Type</dt><dd>bft Mono, drawn on a 4 by 6 lattice. Inter Tight and DM Mono.</dd>
+    <dt>Images</dt><dd>Computed for this article, then filtered in your browser</dd>
+    <dt>Next</dt><dd><a href="/">All issues</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

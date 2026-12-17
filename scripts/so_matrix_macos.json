@@ -1,0 +1,110 @@
+{
+ "none": {
+  "strcpy": "crash",
+  "memcpy": "crash",
+  "off by one": "silent",
+  "byte loop": "crash",
+  "far index": "silent",
+  "struct field": "silent: field overwritten",
+  "sprintf": "crash",
+  "over-read": "silent",
+  "read()": "crash",
+  "VLA memcpy": "crash"
+ },
+ "canary": {
+  "strcpy": "abort",
+  "memcpy": "abort",
+  "off by one": "silent",
+  "byte loop": "abort",
+  "far index": "silent",
+  "struct field": "silent: field overwritten",
+  "sprintf": "abort",
+  "over-read": "silent",
+  "read()": "abort",
+  "VLA memcpy": "abort"
+ },
+ "canary+fortify2": {
+  "strcpy": "trap",
+  "memcpy": "trap",
+  "off by one": "silent",
+  "byte loop": "abort",
+  "far index": "silent",
+  "struct field": "trap",
+  "sprintf": "trap",
+  "over-read": "silent",
+  "read()": "abort",
+  "VLA memcpy": "abort"
+ },
+ "canary+fortify3": {
+  "strcpy": "trap",
+  "memcpy": "trap",
+  "off by one": "silent",
+  "byte loop": "abort",
+  "far index": "silent",
+  "struct field": "trap",
+  "sprintf": "trap",
+  "over-read": "silent",
+  "read()": "abort",
+  "VLA memcpy": "abort"
+ },
+ "fortify3 only": {
+  "strcpy": "trap",
+  "memcpy": "trap",
+  "off by one": "silent",
+  "byte loop": "crash",
+  "far index": "silent",
+  "struct field": "trap",
+  "sprintf": "trap",
+  "over-read": "silent",
+  "read()": "crash",
+  "VLA memcpy": "crash"
+ },
+ "gcc fortify3 only": {
+  "strcpy": "trap",
+  "memcpy": "trap",
+  "off by one": "silent",
+  "byte loop": "crash",
+  "far index": "silent",
+  "struct field": "trap",
+  "sprintf": "trap",
+  "over-read": "silent",
+  "read()": "crash",
+  "VLA memcpy": "crash"
+ },
+ "bounds trap": {
+  "strcpy": "trap",
+  "memcpy": "trap",
+  "off by one": "trap",
+  "byte loop": "trap",
+  "far index": "trap",
+  "struct field": "trap",
+  "sprintf": "trap",
+  "over-read": "silent",
+  "read()": "abort",
+  "VLA memcpy": "abort"
+ },
+ "asan": {
+  "strcpy": "asan",
+  "memcpy": "asan",
+  "off by one": "asan",
+  "byte loop": "asan",
+  "far index": "silent",
+  "struct field": "asan",
+  "sprintf": "asan",
+  "over-read": "asan",
+  "read()": "asan",
+  "VLA memcpy": "asan"
+ },
+ "gcc hardened": {
+  "strcpy": "trap",
+  "memcpy": "trap",
+  "off by one": "abort",
+  "byte loop": "abort",
+  "far index": "silent",
+  "struct field": "trap",
+  "sprintf": "trap",
+  "over-read": "silent",
+  "read()": "abort",
+  "VLA memcpy": "abort"
+ }
+}

@@ -1,0 +1,1012 @@
+{
+ "series": {
+  "2010": {
+   "n": 63,
+   "industry": {
+    "B2B": 0.5238095238095238,
+    "Consumer": 0.3968253968253968,
+    "Education": 0.015873015873015872,
+    "Real Estate and Construction": 0.031746031746031744,
+    "Fintech": 0.031746031746031744
+   },
+   "non_us": 0.07936507936507936,
+   "ai": 0.015873015873015872,
+   "status": {
+    "Acquired": 0.47619047619047616,
+    "Public": 0.031746031746031744,
+    "Inactive": 0.38095238095238093,
+    "Active": 0.1111111111111111
+   },
+   "team_median": 2.0,
+   "team_p90": 200,
+   "top": 0.06349206349206349,
+   "bay": 0.7301587301587301
+  },
+  "2011": {
+   "n": 105,
+   "industry": {
+    "Consumer": 0.3047619047619048,
+    "B2B": 0.5047619047619047,
+    "Fintech": 0.06666666666666667,
+    "Healthcare": 0.047619047619047616,
+    "Education": 0.047619047619047616,
+    "Real Estate and Construction": 0.02857142857142857
+   },
+   "non_us": 0.05714285714285714,
+   "ai": 0.0380952380952381,
+   "status": {
+    "Inactive": 0.3523809523809524,
+    "Acquired": 0.42857142857142855,
+    "Active": 0.21904761904761905
+   },
+   "team_median": 11,
+   "team_p90": 150,
+   "top": 0.05714285714285714,
+   "bay": 0.780952380952381
+  },
+  "2012": {
+   "n": 149,
+   "industry": {
+    "Industrials": 0.026845637583892617,
+    "Consumer": 0.3221476510067114,
+    "Real Estate and Construction": 0.020134228187919462,
+    "B2B": 0.4899328859060403,
+    "Healthcare": 0.040268456375838924,
+    "Fintech": 0.053691275167785234,
+    "Education": 0.04697986577181208
+   },
+   "non_us": 0.14093959731543623,
+   "ai": 0.053691275167785234,
+   "status": {
+    "Active": 0.22818791946308725,
+    "Acquired": 0.3087248322147651,
+    "Inactive": 0.436241610738255,
+    "Public": 0.026845637583892617
+   },
+   "team_median": 11.0,
+   "team_p90": 220,
+   "top": 0.087248322147651,
+   "bay": 0.6644295302013423
+  },
+  "2013": {
+   "n": 99,
+   "industry": {
+    "Consumer": 0.2828282828282828,
+    "B2B": 0.5151515151515151,
+    "Healthcare": 0.10101010101010101,
+    "Fintech": 0.06060606060606061,
+    "Industrials": 0.010101010101010102,
+    "Education": 0.020202020202020204,
+    "Real Estate and Construction": 0.010101010101010102
+   },
+   "non_us": 0.10101010101010101,
+   "ai": 0.030303030303030304,
+   "status": {
+    "Active": 0.2828282828282828,
+    "Acquired": 0.3434343434343434,
+    "Inactive": 0.36363636363636365,
+    "Public": 0.010101010101010102
+   },
+   "team_median": 11,
+   "team_p90": 150,
+   "top": 0.06060606060606061,
+   "bay": 0.7575757575757576
+  },
+  "2014": {
+   "n": 152,
+   "industry": {
+    "B2B": 0.42105263157894735,
+    "Consumer": 0.2631578947368421,
+    "Healthcare": 0.07894736842105263,
+    "Education": 0.013157894736842105,
+    "Unspecified": 0.03289473684210526,
+    "Industrials": 0.07236842105263158,
+    "Fintech": 0.09210526315789473,
+    "Real Estate and Construction": 0.019736842105263157,
+    "Government": 0.006578947368421052
+   },
+   "non_us": 0.15789473684210525,
+   "ai": 0.07894736842105263,
+   "status": {
+    "Active": 0.32894736842105265,
+    "Acquired": 0.35526315789473684,
+    "Inactive": 0.29605263157894735,
+    "Public": 0.019736842105263157
+   },
+   "team_median": 11.0,
+   "team_p90": 200,
+   "top": 0.07236842105263158,
+   "bay": 0.5986842105263158
+  },
+  "2015": {
+   "n": 214,
+   "industry": {
+    "Healthcare": 0.14485981308411214,
+    "Consumer": 0.21495327102803738,
+    "Fintech": 0.08411214953271028,
+    "B2B": 0.397196261682243,
+    "Industrials": 0.06542056074766354,
+    "Real Estate and Construction": 0.04205607476635514,
+    "Unspecified": 0.02336448598130841,
+    "Government": 0.014018691588785047,
+    "Education": 0.014018691588785047
+   },
+   "non_us": 0.16822429906542055,
+   "ai": 0.09813084112149532,
+   "status": {
+    "Public": 0.018691588785046728,
+    "Active": 0.3878504672897196,
+    "Inactive": 0.29439252336448596,
+    "Acquired": 0.29906542056074764
+   },
+   "team_median": 13,
+   "team_p90": 200,
+   "top": 0.037383177570093455,
+   "bay": 0.5420560747663551
+  },
+  "2016": {
+   "n": 224,
+   "industry": {
+    "B2B": 0.3705357142857143,
+    "Consumer": 0.24107142857142858,
+    "Fintech": 0.07589285714285714,
+    "Industrials": 0.08928571428571429,
+    "Healthcare": 0.13392857142857142,
+    "Education": 0.026785714285714284,
+    "Real Estate and Construction": 0.03125,
+    "Unspecified": 0.022321428571428572,
+    "Government": 0.008928571428571428
+   },
+   "non_us": 0.16517857142857142,
+   "ai": 0.14285714285714285,
+   "status": {
+    "Active": 0.4419642857142857,
+    "Inactive": 0.3392857142857143,
+    "Acquired": 0.20982142857142858,
+    "Public": 0.008928571428571428
+   },
+   "team_median": 15.0,
+   "team_p90": 275,
+   "top": 0.05357142857142857,
+   "bay": 0.5401785714285714
+  },
+  "2017": {
+   "n": 241,
+   "industry": {
+    "Healthcare": 0.15352697095435686,
+    "B2B": 0.2821576763485477,
+    "Industrials": 0.11618257261410789,
+    "Real Estate and Construction": 0.04564315352697095,
+    "Consumer": 0.22821576763485477,
+    "Fintech": 0.1078838174273859,
+    "Government": 0.02074688796680498,
+    "Education": 0.03319502074688797,
+    "Unspecified": 0.012448132780082987
+   },
+   "non_us": 0.2821576763485477,
+   "ai": 0.13278008298755187,
+   "status": {
+    "Public": 0.004149377593360996,
+    "Active": 0.44398340248962653,
+    "Inactive": 0.2821576763485477,
+    "Acquired": 0.2697095435684647
+   },
+   "team_median": 11,
+   "team_p90": 150,
+   "top": 0.024896265560165973,
+   "bay": 0.4730290456431535
+  },
+  "2018": {
+   "n": 277,
+   "industry": {
+    "Fintech": 0.09025270758122744,
+    "Consumer": 0.19133574007220217,
+    "B2B": 0.36101083032490977,
+    "Industrials": 0.061371841155234655,
+    "Healthcare": 0.23465703971119134,
+    "Real Estate and Construction": 0.021660649819494584,
+    "Education": 0.02888086642599278,
+    "Government": 0.010830324909747292
+   },
+   "non_us": 0.24187725631768953,
+   "ai": 0.18772563176895307,
+   "status": {
+    "Acquired": 0.18050541516245489,
+    "Active": 0.555956678700361,
+    "Inactive": 0.2563176895306859,
+    "Public": 0.007220216606498195
+   },
+   "team_median": 15,
+   "team_p90": 160,
+   "top": 0.021660649819494584,
+   "bay": 0.49097472924187724
+  },
+  "2019": {
+   "n": 368,
+   "industry": {
+    "Consumer": 0.1766304347826087,
+    "B2B": 0.4048913043478261,
+    "Industrials": 0.07336956521739131,
+    "Healthcare": 0.1331521739130435,
+    "Fintech": 0.125,
+    "Real Estate and Construction": 0.043478260869565216,
+    "Government": 0.010869565217391304,
+    "Education": 0.03260869565217391
+   },
+   "non_us": 0.28804347826086957,
+   "ai": 0.16576086956521738,
+   "status": {
+    "Inactive": 0.24728260869565216,
+    "Acquired": 0.17119565217391305,
+    "Active": 0.5815217391304348
+   },
+   "team_median": 12,
+   "team_p90": 110,
+   "top": 0.008152173913043478,
+   "bay": 0.3967391304347826
+  },
+  "2020": {
+   "n": 438,
+   "industry": {
+    "Industrials": 0.05251141552511415,
+    "Consumer": 0.1278538812785388,
+    "B2B": 0.4703196347031963,
+    "Healthcare": 0.15753424657534246,
+    "Fintech": 0.13013698630136986,
+    "Real Estate and Construction": 0.0319634703196347,
+    "Education": 0.02054794520547945,
+    "Government": 0.0091324200913242
+   },
+   "non_us": 0.3333333333333333,
+   "ai": 0.2100456621004566,
+   "status": {
+    "Active": 0.5707762557077626,
+    "Inactive": 0.2465753424657534,
+    "Acquired": 0.18036529680365296,
+    "Public": 0.00228310502283105
+   },
+   "team_median": 15,
+   "team_p90": 75,
+   "top": 0.0045662100456621,
+   "bay": 0.3835616438356164
+  },
+  "2021": {
+   "n": 724,
+   "industry": {
+    "Education": 0.03729281767955801,
+    "B2B": 0.47099447513812154,
+    "Consumer": 0.10911602209944751,
+    "Fintech": 0.15883977900552487,
+    "Healthcare": 0.143646408839779,
+    "Industrials": 0.05939226519337017,
+    "Government": 0.0027624309392265192,
+    "Real Estate and Construction": 0.017955801104972375
+   },
+   "non_us": 0.44613259668508287,
+   "ai": 0.21823204419889503,
+   "status": {
+    "Inactive": 0.18646408839779005,
+    "Active": 0.6933701657458563,
+    "Acquired": 0.12016574585635359
+   },
+   "team_median": 11.0,
+   "team_p90": 72,
+   "top": 0.0027624309392265192,
+   "bay": 0.27486187845303867
+  },
+  "2022": {
+   "n": 630,
+   "industry": {
+    "Healthcare": 0.10793650793650794,
+    "Industrials": 0.06190476190476191,
+    "Consumer": 0.09523809523809523,
+    "Education": 0.015873015873015872,
+    "B2B": 0.46984126984126984,
+    "Fintech": 0.20952380952380953,
+    "Real Estate and Construction": 0.0380952380952381,
+    "Government": 0.0015873015873015873
+   },
+   "non_us": 0.4158730158730159,
+   "ai": 0.40793650793650793,
+   "status": {
+    "Active": 0.7507936507936508,
+    "Acquired": 0.09365079365079365,
+    "Inactive": 0.15555555555555556
+   },
+   "team_median": 10,
+   "team_p90": 50,
+   "top": 0.0,
+   "bay": 0.2904761904761905
+  },
+  "2023": {
+   "n": 493,
+   "industry": {
+    "B2B": 0.6774847870182555,
+    "Fintech": 0.0973630831643002,
+    "Healthcare": 0.10547667342799188,
+    "Consumer": 0.060851926977687626,
+    "Real Estate and Construction": 0.02028397565922921,
+    "Industrials": 0.02434077079107505,
+    "Government": 0.002028397565922921,
+    "Education": 0.012170385395537525
+   },
+   "non_us": 0.26774847870182555,
+   "ai": 0.5862068965517241,
+   "status": {
+    "Active": 0.7464503042596349,
+    "Inactive": 0.13387423935091278,
+    "Acquired": 0.11967545638945233
+   },
+   "team_median": 5.0,
+   "team_p90": 30,
+   "top": 0.0,
+   "bay": 0.4381338742393509
+  },
+  "2024": {
+   "n": 589,
+   "industry": {
+    "Fintech": 0.06451612903225806,
+    "B2B": 0.631578947368421,
+    "Industrials": 0.06960950764006792,
+    "Healthcare": 0.10526315789473684,
+    "Consumer": 0.09168081494057725,
+    "Real Estate and Construction": 0.01867572156196944,
+    "Government": 0.010186757215619695,
+    "Education": 0.008488964346349746
+   },
+   "non_us": 0.16298811544991512,
+   "ai": 0.6926994906621392,
+   "status": {
+    "Active": 0.8692699490662139,
+    "Acquired": 0.04753820033955857,
+    "Inactive": 0.0831918505942275
+   },
+   "team_median": 4.0,
+   "team_p90": 18,
+   "top": 0.0,
+   "bay": 0.5908319185059423
+  },
+  "2025": {
+   "n": 622,
+   "industry": {
+    "B2B": 0.6430868167202572,
+    "Healthcare": 0.07556270096463022,
+    "Real Estate and Construction": 0.02090032154340836,
+    "Industrials": 0.10128617363344052,
+    "Consumer": 0.06913183279742766,
+    "Education": 0.017684887459807074,
+    "Government": 0.014469453376205787,
+    "Fintech": 0.05787781350482315
+   },
+   "non_us": 0.16237942122186494,
+   "ai": 0.7379421221864951,
+   "status": {
+    "Active": 0.9501607717041801,
+    "Acquired": 0.02572347266881029,
+    "Inactive": 0.024115755627009645
+   },
+   "team_median": 4.0,
+   "team_p90": 12,
+   "top": 0.0,
+   "bay": 0.6221864951768489
+  },
+  "2026": {
+   "n": 853,
+   "industry": {
+    "Industrials": 0.19577960140679954,
+    "B2B": 0.5650644783118406,
+    "Consumer": 0.05158264947245018,
+    "Healthcare": 0.08206330597889801,
+    "Fintech": 0.07971864009378664,
+    "Real Estate and Construction": 0.017584994138335287,
+    "Government": 0.007033997655334115,
+    "Education": 0.0011723329425556857
+   },
+   "non_us": 0.11371629542790153,
+   "ai": 0.7327080890973037,
+   "status": {
+    "Active": 0.9882766705744431,
+    "Inactive": 0.009378663540445486,
+    "Acquired": 0.0023446658851113715
+   },
+   "team_median": 3,
+   "team_p90": 7,
+   "top": 0.0,
+   "bay": 0.735052754982415
+  }
+ },
+ "years": [
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "countries_recent": [
+  [
+   "United Kingdom",
+   156
+  ],
+  [
+   "India",
+   131
+  ],
+  [
+   "Canada",
+   69
+  ],
+  [
+   "Germany",
+   61
+  ],
+  [
+   "France",
+   60
+  ],
+  [
+   "Mexico",
+   46
+  ],
+  [
+   "Singapore",
+   34
+  ],
+  [
+   "Brazil",
+   32
+  ],
+  [
+   "Nigeria",
+   25
+  ],
+  [
+   "Israel",
+   23
+  ],
+  [
+   "Indonesia",
+   21
+  ],
+  [
+   "Spain",
+   18
+  ],
+  [
+   "Colombia",
+   17
+  ],
+  [
+   "Sweden",
+   17
+  ],
+  [
+   "Australia",
+   15
+  ],
+  [
+   "Switzerland",
+   15
+  ],
+  [
+   "Chile",
+   14
+  ],
+  [
+   "Netherlands",
+   14
+  ],
+  [
+   "Denmark",
+   12
+  ],
+  [
+   "Argentina",
+   12
+  ],
+  [
+   "United Arab Emirates",
+   12
+  ],
+  [
+   "Pakistan",
+   9
+  ],
+  [
+   "South Korea",
+   8
+  ],
+  [
+   "Norway",
+   7
+  ],
+  [
+   "Egypt",
+   7
+  ],
+  [
+   "Philippines",
+   6
+  ],
+  [
+   "Peru",
+   6
+  ],
+  [
+   "Kenya",
+   6
+  ],
+  [
+   "Ireland",
+   6
+  ],
+  [
+   "Malaysia",
+   5
+  ],
+  [
+   "Vietnam",
+   5
+  ],
+  [
+   "Austria",
+   4
+  ],
+  [
+   "Poland",
+   4
+  ],
+  [
+   "Saudi Arabia",
+   4
+  ],
+  [
+   "Turkey",
+   4
+  ],
+  [
+   "Belgium",
+   3
+  ],
+  [
+   "Hong Kong",
+   3
+  ],
+  [
+   "Finland",
+   3
+  ],
+  [
+   "Panama",
+   3
+  ],
+  [
+   "Croatia",
+   2
+  ]
+ ],
+ "n_countries_recent": 70,
+ "team_hist": [
+  {
+   "lo": 1,
+   "hi": 10,
+   "n": 652
+  },
+  {
+   "lo": 11,
+   "hi": 25,
+   "n": 443
+  },
+  {
+   "lo": 26,
+   "hi": 50,
+   "n": 287
+  },
+  {
+   "lo": 51,
+   "hi": 100,
+   "n": 227
+  },
+  {
+   "lo": 101,
+   "hi": 250,
+   "n": 144
+  },
+  {
+   "lo": 251,
+   "hi": 1000,
+   "n": 72
+  },
+  {
+   "lo": 1001,
+   "hi": 10000000,
+   "n": 16
+  }
+ ],
+ "mature_n": 1841,
+ "mature_median": 19,
+ "mature_top_share": 0.00977729494839761,
+ "yc_total": 6417,
+ "yc_status": [
+  [
+   "Active",
+   4386
+  ],
+  [
+   "Inactive",
+   1136
+  ],
+  [
+   "Acquired",
+   873
+  ],
+  [
+   "Public",
+   22
+  ]
+ ],
+ "map": {
+  "n": 433,
+  "fields": 52,
+  "countries": 63,
+  "region": [
+   [
+    "North America",
+    95
+   ],
+   [
+    "Western Europe",
+    73
+   ],
+   [
+    "Southeast Asia",
+    68
+   ],
+   [
+    "Africa",
+    38
+   ],
+   [
+    "East Asia",
+    37
+   ],
+   [
+    "Latin America",
+    31
+   ],
+   [
+    "South Asia",
+    28
+   ],
+   [
+    "Central and Eastern Europe",
+    23
+   ],
+   [
+    "Middle East",
+    18
+   ],
+   [
+    "Nordics and Baltics",
+    14
+   ],
+   [
+    "Remote",
+    4
+   ],
+   [
+    "Oceania",
+    4
+   ]
+  ],
+  "source": [
+   [
+    "YC directory",
+    142
+   ],
+   [
+    "Google Southeast Asia accelerator",
+    62
+   ],
+   [
+    "Activate fellows, cohort 2025",
+    30
+   ],
+   [
+    "Google AI for GovTech (EMEA)",
+    20
+   ],
+   [
+    "Google Korea accelerator",
+    17
+   ],
+   [
+    "J-Startup, 5th selection",
+    17
+   ],
+   [
+    "Google AI for Energy",
+    13
+   ],
+   [
+    "Google Ukraine Support Fund",
+    12
+   ],
+   [
+    "Google AI for nature (LatAm)",
+    12
+   ],
+   [
+    "Google South Africa accelerator",
+    11
+   ],
+   [
+    "Google Africa accelerator, class 10",
+    11
+   ],
+   [
+    "Google India accelerator",
+    10
+   ],
+   [
+    "Google India AI First",
+    10
+   ],
+   [
+    "XPRIZE Carbon Removal finalist",
+    10
+   ],
+   [
+    "NATO DIANA Mission Track",
+    10
+   ],
+   [
+    "NATO DIANA phase 2",
+    10
+   ],
+   [
+    "Google AI First MENA and T\u00fcrkiye",
+    7
+   ],
+   [
+    "Google Brazil AI First",
+    5
+   ],
+   [
+    "Google LatAm AI for Cybersecurity",
+    5
+   ],
+   [
+    "Google AI First Europe and Israel",
+    5
+   ],
+   [
+    "XPRIZE Carbon Removal award",
+    5
+   ],
+   [
+    "Google LatAm AI First",
+    4
+   ],
+   [
+    "Google Africa accelerator, class 9",
+    3
+   ],
+   [
+    "Digital Serbia Soonicorn program",
+    2
+   ]
+  ],
+  "part": [
+   [
+    "energy",
+    69
+   ],
+   [
+    "industry",
+    62
+   ],
+   [
+    "work",
+    56
+   ],
+   [
+    "health",
+    55
+   ],
+   [
+    "culture",
+    49
+   ],
+   [
+    "markets",
+    45
+   ],
+   [
+    "tools",
+    42
+   ],
+   [
+    "sky",
+    28
+   ],
+   [
+    "land",
+    27
+   ]
+  ],
+  "yc_share": 0.3279445727482679,
+  "yc_team_median": 8,
+  "dropped": 19
+ },
+ "parts": [
+  "work",
+  "tools",
+  "markets",
+  "energy",
+  "industry",
+  "land",
+  "sky",
+  "health",
+  "culture"
+ ],
+ "regions": [
+  "North America",
+  "Western Europe",
+  "Southeast Asia",
+  "Africa",
+  "East Asia",
+  "Latin America",
+  "South Asia",
+  "Central and Eastern Europe",
+  "Middle East",
+  "Nordics and Baltics",
+  "Remote",
+  "Oceania"
+ ],
+ "matrix": [
+  [
+   7,
+   0,
+   0,
+   27,
+   32,
+   8,
+   6,
+   11,
+   4
+  ],
+  [
+   8,
+   10,
+   4,
+   16,
+   9,
+   2,
+   8,
+   9,
+   7
+  ],
+  [
+   7,
+   5,
+   13,
+   5,
+   5,
+   8,
+   1,
+   10,
+   14
+  ],
+  [
+   8,
+   1,
+   15,
+   1,
+   1,
+   3,
+   0,
+   5,
+   4
+  ],
+  [
+   5,
+   3,
+   0,
+   2,
+   7,
+   1,
+   6,
+   6,
+   7
+  ],
+  [
+   5,
+   6,
+   6,
+   4,
+   2,
+   3,
+   0,
+   4,
+   1
+  ],
+  [
+   2,
+   9,
+   3,
+   5,
+   1,
+   0,
+   0,
+   3,
+   5
+  ],
+  [
+   5,
+   5,
+   2,
+   1,
+   2,
+   0,
+   2,
+   4,
+   2
+  ],
+  [
+   5,
+   3,
+   2,
+   3,
+   0,
+   1,
+   0,
+   2,
+   2
+  ],
+  [
+   4,
+   0,
+   0,
+   2,
+   2,
+   1,
+   3,
+   0,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   3,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   1,
+   1
+  ]
+ ]
+}

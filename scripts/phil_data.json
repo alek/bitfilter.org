@@ -1,0 +1,1507 @@
+{
+ "years": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "sets": {
+  "lang": {
+   "all": {
+    "2016": 83,
+    "2017": 102,
+    "2018": 122,
+    "2019": 132,
+    "2020": 132,
+    "2021": 126,
+    "2022": 130,
+    "2023": 105,
+    "2024": 100,
+    "2025": 115,
+    "2026": 104
+   },
+   "abstract": {
+    "2016": 24,
+    "2017": 26,
+    "2018": 58,
+    "2019": 54,
+    "2020": 91,
+    "2021": 82,
+    "2022": 90,
+    "2023": 70,
+    "2024": 70,
+    "2025": 88,
+    "2026": 77
+   },
+   "title_all": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "llm": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 2,
+    "2026": 2
+   },
+   "t_llm": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 1,
+    "2026": 2
+   },
+   "ai": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 0,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 0,
+    "2025": 4,
+    "2026": 3
+   },
+   "t_ai": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 2,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 2,
+    "2026": 2
+   },
+   "slur": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 0,
+    "2021": 0,
+    "2022": 1,
+    "2023": 1,
+    "2024": 0,
+    "2025": 1,
+    "2026": 0
+   },
+   "t_slur": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 2,
+    "2020": 0,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 0,
+    "2025": 1,
+    "2026": 0
+   },
+   "dogwhistle": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "t_dogwhistle": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "propaganda": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "t_propaganda": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "engineering": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 1,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 1,
+    "2025": 0,
+    "2026": 0
+   },
+   "t_engineering": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 1,
+    "2025": 0,
+    "2026": 0
+   },
+   "injustice": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "t_injustice": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "assertion": {
+    "2016": 1,
+    "2017": 0,
+    "2018": 2,
+    "2019": 1,
+    "2020": 1,
+    "2021": 4,
+    "2022": 7,
+    "2023": 3,
+    "2024": 2,
+    "2025": 4,
+    "2026": 4
+   },
+   "t_assertion": {
+    "2016": 1,
+    "2017": 0,
+    "2018": 3,
+    "2019": 2,
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "testimony": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 0,
+    "2024": 2,
+    "2025": 1,
+    "2026": 0
+   },
+   "t_testimony": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "reference": {
+    "2016": 0,
+    "2017": 1,
+    "2018": 2,
+    "2019": 3,
+    "2020": 7,
+    "2021": 11,
+    "2022": 1,
+    "2023": 8,
+    "2024": 3,
+    "2025": 6,
+    "2026": 2
+   },
+   "t_reference": {
+    "2016": 1,
+    "2017": 5,
+    "2018": 0,
+    "2019": 6,
+    "2020": 1,
+    "2021": 6,
+    "2022": 1,
+    "2023": 5,
+    "2024": 1,
+    "2025": 5,
+    "2026": 1
+   },
+   "conditional": {
+    "2016": 1,
+    "2017": 0,
+    "2018": 1,
+    "2019": 1,
+    "2020": 2,
+    "2021": 4,
+    "2022": 9,
+    "2023": 5,
+    "2024": 3,
+    "2025": 3,
+    "2026": 5
+   },
+   "t_conditional": {
+    "2016": 7,
+    "2017": 1,
+    "2018": 8,
+    "2019": 6,
+    "2020": 3,
+    "2021": 5,
+    "2022": 6,
+    "2023": 2,
+    "2024": 2,
+    "2025": 3,
+    "2026": 4
+   },
+   "modal": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 1,
+    "2019": 2,
+    "2020": 2,
+    "2021": 4,
+    "2022": 3,
+    "2023": 3,
+    "2024": 5,
+    "2025": 3,
+    "2026": 3
+   },
+   "t_modal": {
+    "2016": 1,
+    "2017": 2,
+    "2018": 4,
+    "2019": 2,
+    "2020": 1,
+    "2021": 3,
+    "2022": 3,
+    "2023": 4,
+    "2024": 3,
+    "2025": 1,
+    "2026": 0
+   },
+   "generics": {
+    "2016": 1,
+    "2017": 0,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 3,
+    "2023": 1,
+    "2024": 3,
+    "2025": 1,
+    "2026": 2
+   },
+   "t_generics": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 0,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "expressivism": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 1,
+    "2021": 0,
+    "2022": 1,
+    "2023": 0,
+    "2024": 1,
+    "2025": 1,
+    "2026": 0
+   },
+   "t_expressivism": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 1,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1,
+    "2026": 0
+   },
+   "metasemantics": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "t_metasemantics": {
+    "2016": 1,
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "grounding": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "t_grounding": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "implicature": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 2,
+    "2019": 3,
+    "2020": 9,
+    "2021": 12,
+    "2022": 12,
+    "2023": 5,
+    "2024": 11,
+    "2025": 12,
+    "2026": 8
+   },
+   "t_implicature": {
+    "2016": 7,
+    "2017": 4,
+    "2018": 2,
+    "2019": 2,
+    "2020": 6,
+    "2021": 7,
+    "2022": 5,
+    "2023": 5,
+    "2024": 7,
+    "2025": 10,
+    "2026": 4
+   }
+  },
+  "gen": {
+   "all": {
+    "2016": 1546,
+    "2017": 1607,
+    "2018": 1575,
+    "2019": 1692,
+    "2020": 1631,
+    "2021": 1843,
+    "2022": 1394,
+    "2023": 1377,
+    "2024": 1546,
+    "2025": 1545,
+    "2026": 1341
+   },
+   "abstract": {
+    "2016": 229,
+    "2017": 317,
+    "2018": 335,
+    "2019": 537,
+    "2020": 635,
+    "2021": 906,
+    "2022": 674,
+    "2023": 730,
+    "2024": 891,
+    "2025": 929,
+    "2026": 790
+   },
+   "title_all": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0,
+    "2026": 0
+   },
+   "llm": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 1,
+    "2024": 3,
+    "2025": 6,
+    "2026": 19
+   },
+   "t_llm": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 5,
+    "2025": 9,
+    "2026": 15
+   },
+   "ai": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 3,
+    "2020": 5,
+    "2021": 8,
+    "2022": 9,
+    "2023": 15,
+    "2024": 27,
+    "2025": 38,
+    "2026": 40
+   },
+   "t_ai": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 1,
+    "2019": 1,
+    "2020": 8,
+    "2021": 3,
+    "2022": 5,
+    "2023": 13,
+    "2024": 27,
+    "2025": 46,
+    "2026": 50
+   },
+   "slur": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 0,
+    "2021": 1,
+    "2022": 1,
+    "2023": 0,
+    "2024": 4,
+    "2025": 9,
+    "2026": 9
+   },
+   "t_slur": {
+    "2016": 0,
+    "2017": 1,
+    "2018": 0,
+    "2019": 3,
+    "2020": 2,
+    "2021": 3,
+    "2022": 1,
+    "2023": 0,
+    "2024": 3,
+    "2025": 10,
+    "2026": 5
+   },
+   "dogwhistle": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 1,
+    "2025": 0,
+    "2026": 2
+   },
+   "t_dogwhistle": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "propaganda": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 3,
+    "2024": 13,
+    "2025": 1,
+    "2026": 6
+   },
+   "t_propaganda": {
+    "2016": 1,
+    "2017": 2,
+    "2018": 4,
+    "2019": 2,
+    "2020": 2,
+    "2021": 3,
+    "2022": 3,
+    "2023": 4,
+    "2024": 17,
+    "2025": 3,
+    "2026": 6
+   },
+   "engineering": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 1,
+    "2019": 2,
+    "2020": 13,
+    "2021": 6,
+    "2022": 13,
+    "2023": 5,
+    "2024": 10,
+    "2025": 12,
+    "2026": 10
+   },
+   "t_engineering": {
+    "2016": 1,
+    "2017": 3,
+    "2018": 3,
+    "2019": 7,
+    "2020": 21,
+    "2021": 20,
+    "2022": 20,
+    "2023": 8,
+    "2024": 12,
+    "2025": 7,
+    "2026": 7
+   },
+   "injustice": {
+    "2016": 3,
+    "2017": 0,
+    "2018": 0,
+    "2019": 3,
+    "2020": 2,
+    "2021": 7,
+    "2022": 3,
+    "2023": 6,
+    "2024": 12,
+    "2025": 20,
+    "2026": 9
+   },
+   "t_injustice": {
+    "2016": 2,
+    "2017": 1,
+    "2018": 2,
+    "2019": 4,
+    "2020": 4,
+    "2021": 6,
+    "2022": 1,
+    "2023": 5,
+    "2024": 8,
+    "2025": 17,
+    "2026": 4
+   },
+   "assertion": {
+    "2016": 2,
+    "2017": 3,
+    "2018": 5,
+    "2019": 11,
+    "2020": 12,
+    "2021": 19,
+    "2022": 22,
+    "2023": 23,
+    "2024": 20,
+    "2025": 20,
+    "2026": 17
+   },
+   "t_assertion": {
+    "2016": 7,
+    "2017": 8,
+    "2018": 8,
+    "2019": 14,
+    "2020": 11,
+    "2021": 8,
+    "2022": 8,
+    "2023": 12,
+    "2024": 10,
+    "2025": 6,
+    "2026": 4
+   },
+   "testimony": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 6,
+    "2019": 11,
+    "2020": 9,
+    "2021": 11,
+    "2022": 11,
+    "2023": 11,
+    "2024": 11,
+    "2025": 13,
+    "2026": 8
+   },
+   "t_testimony": {
+    "2016": 5,
+    "2017": 5,
+    "2018": 7,
+    "2019": 5,
+    "2020": 5,
+    "2021": 8,
+    "2022": 10,
+    "2023": 2,
+    "2024": 2,
+    "2025": 4,
+    "2026": 2
+   },
+   "reference": {
+    "2016": 13,
+    "2017": 9,
+    "2018": 12,
+    "2019": 14,
+    "2020": 23,
+    "2021": 26,
+    "2022": 19,
+    "2023": 21,
+    "2024": 21,
+    "2025": 30,
+    "2026": 26
+   },
+   "t_reference": {
+    "2016": 16,
+    "2017": 20,
+    "2018": 13,
+    "2019": 5,
+    "2020": 8,
+    "2021": 14,
+    "2022": 8,
+    "2023": 13,
+    "2024": 5,
+    "2025": 9,
+    "2026": 8
+   },
+   "conditional": {
+    "2016": 8,
+    "2017": 11,
+    "2018": 12,
+    "2019": 21,
+    "2020": 21,
+    "2021": 43,
+    "2022": 29,
+    "2023": 35,
+    "2024": 27,
+    "2025": 33,
+    "2026": 32
+   },
+   "t_conditional": {
+    "2016": 12,
+    "2017": 14,
+    "2018": 10,
+    "2019": 21,
+    "2020": 24,
+    "2021": 28,
+    "2022": 12,
+    "2023": 17,
+    "2024": 16,
+    "2025": 14,
+    "2026": 11
+   },
+   "modal": {
+    "2016": 9,
+    "2017": 3,
+    "2018": 9,
+    "2019": 11,
+    "2020": 13,
+    "2021": 18,
+    "2022": 14,
+    "2023": 10,
+    "2024": 16,
+    "2025": 8,
+    "2026": 9
+   },
+   "t_modal": {
+    "2016": 16,
+    "2017": 11,
+    "2018": 13,
+    "2019": 2,
+    "2020": 6,
+    "2021": 6,
+    "2022": 6,
+    "2023": 3,
+    "2024": 4,
+    "2025": 9,
+    "2026": 3
+   },
+   "generics": {
+    "2016": 0,
+    "2017": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 2,
+    "2023": 0,
+    "2024": 2,
+    "2025": 3,
+    "2026": 0
+   },
+   "t_generics": {
+    "2016": 0,
+    "2017": 3,
+    "2018": 2,
+    "2019": 3,
+    "2020": 0,
+    "2021": 4,
+    "2022": 3,
+    "2023": 2,
+    "2024": 3,
+    "2025": 0,
+    "2026": 0
+   },
+   "expressivism": {
+    "2016": 1,
+    "2017": 1,
+    "2018": 8,
+    "2019": 3,
+    "2020": 9,
+    "2021": 5,
+    "2022": 4,
+    "2023": 8,
+    "2024": 8,
+    "2025": 7,
+    "2026": 10
+   },
+   "t_expressivism": {
+    "2016": 3,
+    "2017": 7,
+    "2018": 7,
+    "2019": 3,
+    "2020": 4,
+    "2021": 6,
+    "2022": 3,
+    "2023": 4,
+    "2024": 7,
+    "2025": 3,
+    "2026": 10
+   },
+   "metasemantics": {
+    "2016": 0,
+    "2017": 1,
+    "2018": 0,
+    "2019": 2,
+    "2020": 7,
+    "2021": 5,
+    "2022": 2,
+    "2023": 3,
+    "2024": 5,
+    "2025": 2,
+    "2026": 5
+   },
+   "t_metasemantics": {
+    "2016": 3,
+    "2017": 0,
+    "2018": 0,
+    "2019": 2,
+    "2020": 6,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 3
+   },
+   "grounding": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1,
+    "2026": 0
+   },
+   "t_grounding": {
+    "2016": 0,
+    "2017": 0,
+    "2018": 0,
+    "2019": 0,
+    "2020": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1,
+    "2026": 0
+   },
+   "implicature": {
+    "2016": 2,
+    "2017": 3,
+    "2018": 7,
+    "2019": 7,
+    "2020": 5,
+    "2021": 13,
+    "2022": 10,
+    "2023": 9,
+    "2024": 7,
+    "2025": 8,
+    "2026": 6
+   },
+   "t_implicature": {
+    "2016": 4,
+    "2017": 4,
+    "2018": 3,
+    "2019": 4,
+    "2020": 3,
+    "2021": 5,
+    "2022": 5,
+    "2023": 4,
+    "2024": 2,
+    "2025": 2,
+    "2026": 0
+   }
+  }
+ },
+ "journals": {
+  "Linguistics and Philosophy": 283,
+  "Mind & Language": 486,
+  "Semantics and Pragmatics": 169,
+  "Journal of Semantics": 187,
+  "Natural Language Semantics": 126,
+  "Synthese": 2561,
+  "Philosophical Studies": 1920,
+  "Erkenntnis": 1319,
+  "Philosophy and Phenomenological Research": 980,
+  "Noûs": 446,
+  "Inquiry": 1297,
+  "Australasian Journal of Philosophy": 903,
+  "Philosophical Quarterly": 1018,
+  "Mind": 916,
+  "Journal of Philosophy": 449,
+  "Ergo": 546,
+  "Philosophers' Imprint": 158,
+  "Analysis": 1119,
+  "Canadian Journal of Philosophy": 617,
+  "European Journal of Philosophy": 1029,
+  "Philosophy Compass": 721,
+  "Topoi": 1098
+ },
+ "llm_titles": [
+  {
+   "y": 2023,
+   "journal": "Mind & Language",
+   "title": "Creating a large language model of a philosopher",
+   "doi": "10.1111/mila.12466",
+   "authors": [
+    "Schwitzgebel",
+    "Schwitzgebel",
+    "Strasser"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Mind & Language",
+   "title": "Sentience and the science–policy nexus: Replies to Wandrey and Halina, and Bayne",
+   "doi": "10.1111/mila.12552",
+   "authors": [
+    "Birch"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Mind & Language",
+   "title": "Deference, development, and large language models: Issues at the edge of sentience",
+   "doi": "10.1111/mila.12537",
+   "authors": [
+    "Bayne"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Mind & Language",
+   "title": "Can structural correspondences ground real‐world representational content in large language models?",
+   "doi": "10.1111/mila.70018",
+   "authors": [
+    "Williams"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Mind & Language",
+   "title": "How LLMs might think",
+   "doi": "10.1111/mila.70049",
+   "authors": [
+    "Gottlieb",
+    "Kemp",
+    "Trager"
+   ]
+  },
+  {
+   "y": 2024,
+   "journal": "Philosophical Studies",
+   "title": "Still no lie detector for language models: probing empirical and conceptual roadblocks",
+   "doi": "10.1007/s11098-023-02094-3",
+   "authors": [
+    "Levinstein",
+    "Herrmann"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Philosophical Studies",
+   "title": "Deception and manipulation in generative AI",
+   "doi": "10.1007/s11098-024-02259-8",
+   "authors": [
+    "Tarsney"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Philosophical Studies",
+   "title": "Bias, machine learning, and conceptual engineering",
+   "doi": "10.1007/s11098-024-02273-w",
+   "authors": [
+    "Rudolph",
+    "Shech",
+    "Tamir"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Philosophical Studies",
+   "title": "Normative conflicts and shallow AI alignment",
+   "doi": "10.1007/s11098-025-02347-3",
+   "authors": [
+    "Millière"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophical Studies",
+   "title": "Modelling language using large language models",
+   "doi": "10.1007/s11098-026-02479-0",
+   "authors": [
+    "Grindrod"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophical Studies",
+   "title": "Mechanistic indicators of understanding in large language models",
+   "doi": "10.1007/s11098-026-02513-1",
+   "authors": [
+    "Beckmann",
+    "Queloz"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophical Studies",
+   "title": "Intention-like representations in language models?",
+   "doi": "10.1007/s11098-026-02605-y",
+   "authors": [
+    "Williams"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Erkenntnis",
+   "title": "A Two-Step, Multidimensional Account of Deception in Language Models",
+   "doi": "10.1007/s10670-025-01017-4",
+   "authors": [
+    "Dung"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Erkenntnis",
+   "title": "Philosophical Significance of Artificial Intuitions",
+   "doi": "10.1007/s10670-026-01136-6",
+   "authors": [
+    "Inarimori",
+    "Takeshita",
+    "Matsuda",
+    "Miyazono"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophy and Phenomenological Research",
+   "title": "Algorithmic AI Consciousness",
+   "doi": "10.1111/phpr.70155",
+   "authors": [
+    "Kimpton‐Nye"
+   ]
+  },
+  {
+   "y": 2024,
+   "journal": "Inquiry",
+   "title": "Why ChatGPT doesn’t think: an argument from rationality",
+   "doi": "10.1080/0020174x.2024.2427061",
+   "authors": [
+    "Stoljar",
+    "Zhang"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Inquiry",
+   "title": "LLMs, Turing tests and Chinese rooms: the prospects for meaning in large language models",
+   "doi": "10.1080/0020174x.2024.2446241",
+   "authors": [
+    "Borg"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Inquiry",
+   "title": "Reference without intentions in large language models",
+   "doi": "10.1080/0020174x.2024.2448482",
+   "authors": [
+    "Pepp"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Inquiry",
+   "title": "LLMs are not just next token predictors",
+   "doi": "10.1080/0020174x.2024.2446240",
+   "authors": [
+    "Grzankowski",
+    "Downes",
+    "Forber"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Inquiry",
+   "title": "On the attribution of confidence to large language models",
+   "doi": "10.1080/0020174x.2025.2450598",
+   "authors": [
+    "Keeling",
+    "Street"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Inquiry",
+   "title": "Empathetic Large Language Models, the social capacities and human flourishing",
+   "doi": "10.1080/0020174x.2025.2518448",
+   "authors": [
+    "Sung",
+    "Ferdman"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Inquiry",
+   "title": "The moral case for using language model agents for recommendation",
+   "doi": "10.1080/0020174x.2025.2515579",
+   "authors": [
+    "Lazar",
+    "Thorburn",
+    "Jin",
+    "Belli"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Inquiry",
+   "title": "Interpreting LLMs: challenges to a knowledge-first approach",
+   "doi": "10.1080/0020174x.2026.2626969",
+   "authors": [
+    "Al-Khalfa"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Inquiry",
+   "title": "Can LLMs be ideally rational?",
+   "doi": "10.1080/0020174x.2026.2720242",
+   "authors": [
+    "Goldstein"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Inquiry",
+   "title": "What does ChatGPT want? An interpretationist guide",
+   "doi": "10.1080/0020174x.2026.2727584",
+   "authors": [
+    "Goldstein",
+    "Lederman"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Inquiry",
+   "title": "What we talk to when we talk to language models",
+   "doi": "10.1080/0020174x.2026.2727582",
+   "authors": [
+    "Chalmers"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Inquiry",
+   "title": "Talking with language models",
+   "doi": "10.1080/0020174x.2026.2745114",
+   "authors": [
+    "Kirkpatrick",
+    "Radulescu",
+    "Sterken"
+   ]
+  },
+  {
+   "y": 2024,
+   "journal": "Philosophical Quarterly",
+   "title": "Growing the image: Generative AI and the medium of gardening",
+   "doi": "10.1093/pq/pqae120",
+   "authors": [
+    "Young",
+    "Terrone"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Philosophical Quarterly",
+   "title": "The Robo-Barbie Dilemma: How should we treat artificial moral patients?",
+   "doi": "10.1093/pq/pqaf048",
+   "authors": [
+    "Luck",
+    "Montefiore",
+    "Bartel"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophical Quarterly",
+   "title": "Emotional outsourcing",
+   "doi": "10.1093/pq/pqag043",
+   "authors": [
+    "Weirich",
+    "Holdier"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophical Quarterly",
+   "title": "Computing machinery and causal intelligence",
+   "doi": "10.1093/pq/pqag050",
+   "authors": [
+    "Tiehen"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophical Quarterly",
+   "title": "Artificial speakers, artificial speech acts?",
+   "doi": "10.1093/pq/pqag076",
+   "authors": [
+    "Cousens"
+   ]
+  },
+  {
+   "y": 2023,
+   "journal": "Ergo",
+   "title": "Fictionalism about Chatbots",
+   "doi": "10.3998/ergo.4668",
+   "authors": [
+    "Mallory"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Ergo",
+   "title": "AI Assertion",
+   "doi": "10.3998/ergo.7960",
+   "authors": [
+    "Butlin",
+    "Viebahn"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Ergo",
+   "title": "Transformers, Contextualism, and Polysemy",
+   "doi": "10.3998/ergo.9261",
+   "authors": [
+    "Grindrod"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Ergo",
+   "title": "Artificial Intelligence and the Threat of Creative Obsolescence",
+   "doi": "10.3998/ergo.10352",
+   "authors": [
+    "Brainard"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Ergo",
+   "title": "Theater of the Departed: A Conceptual Framework for Chatbots of the Dead",
+   "doi": "10.3998/ergo.11009",
+   "authors": [
+    "Kurzweil",
+    "Story"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Analysis",
+   "title": "Artificial Speech Acts",
+   "doi": "10.1093/analys/anag022",
+   "authors": [
+    "Skiba"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Analysis",
+   "title": "Generative AI and a Sceptical Challenge to Digital Testimony",
+   "doi": "10.1093/analys/anag074",
+   "authors": [
+    "Church"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophy Compass",
+   "title": "The Philosophy of Language Models",
+   "doi": "10.1111/phc3.70095",
+   "authors": [
+    "Millière",
+    "Buckner"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Philosophy Compass",
+   "title": "Philosophical Perspectives on Intellectual Property Law",
+   "doi": "10.1111/phc3.70142",
+   "authors": [
+    "Baldini"
+   ]
+  },
+  {
+   "y": 2024,
+   "journal": "Topoi",
+   "title": "Therapeutic Chatbots as Cognitive-Affective Artifacts",
+   "doi": "10.1007/s11245-024-10018-x",
+   "authors": [
+    "Grodniewicz",
+    "Hohol"
+   ]
+  },
+  {
+   "y": 2024,
+   "journal": "Topoi",
+   "title": "Evaluating Intelligence and Knowledge in Large Language Models",
+   "doi": "10.1007/s11245-024-10072-5",
+   "authors": [
+    "Bianchini"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Topoi",
+   "title": "The Potential of Large Language Models to Achieve Artificial General Intelligence",
+   "doi": "10.1007/s11245-025-10207-2",
+   "authors": [
+    "Zhan"
+   ]
+  },
+  {
+   "y": 2025,
+   "journal": "Topoi",
+   "title": "Trust and Uncertainties: Characterizing Trustworthy AI Systems Within a Multidimensional Theory of Trust",
+   "doi": "10.1007/s11245-025-10287-0",
+   "authors": [
+    "Newen",
+    "Müller",
+    "Newen"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Topoi",
+   "title": "The Sorrows of Young Chatbot Users: Harm and Responsibility in Human-AI Relationships",
+   "doi": "10.1007/s11245-026-10371-z",
+   "authors": [
+    "Voinea",
+    "Register",
+    "Mann",
+    "Savulescu",
+    "Earp"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Topoi",
+   "title": "Can AI Facilitate Genuine Nondualist Understanding? The Trans-Discursive Boundary of Technological Mediation",
+   "doi": "10.1007/s11245-026-10373-x",
+   "authors": [
+    "Krägeloh",
+    "Berryman"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Topoi",
+   "title": "Structural Uncertainty and the Conditions of Transformative Agency",
+   "doi": "10.1007/s11245-026-10392-8",
+   "authors": [
+    "Delacroix"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Topoi",
+   "title": "Logical Misconceptions, Pragmatic Insufficiencies in LLMs and How to Fix Them",
+   "doi": "10.1007/s11245-026-10459-6",
+   "authors": [
+    "Asher",
+    "Bhar"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Topoi",
+   "title": "The Unanswerable Arguer: Large Language Models, Argumentative Injustice, and the Structural Displacement of Epistemic Standing",
+   "doi": "10.1007/s11245-026-10504-4",
+   "authors": [
+    "Zhang"
+   ]
+  },
+  {
+   "y": 2026,
+   "journal": "Topoi",
+   "title": "Extended Judgment: LLMs and the Architecture of Artificial Capacities",
+   "doi": "10.1007/s11245-026-10485-4",
+   "authors": [
+    "Noller"
+   ]
+  }
+ ],
+ "fetched": "2026-11-09"
+}

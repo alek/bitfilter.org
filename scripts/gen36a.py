@@ -1,0 +1,78 @@
+# Note and part 1 (volatility) of article 2.12, run from gen36.py via exec().
+RO = D['rough']; rk = list(RO)
+
+essay('A note before we start', 'A NOTE', [
+ "Quantitative finance is a field where academic research and practice are unusually close and unusually far apart at the same time. The mathematics of option pricing moved from journals to trading desks within years. Yet the most valuable results in the industry are never published, and the most cited academic results are often the ones that no longer make money. This article surveys what researchers have worked on since about 2021, and where that work meets what banks and hedge funds actually do.",
+ "It covers eight areas: volatility modeling, machine learning built into stochastic models, market microstructure, empirical asset pricing and its machine-learning turn, language models and text, the plumbing of the bond and credit markets, decentralized exchanges, and the business of hedge funds. Claims made by authors, exchanges and firms are reported as their claims. Topics covered in earlier bitfilter articles, such as " + a('time-series foundation models', BF_TSFM) + ", " + a('signatures and conformal prediction', BF_TSOPEN) + " and " + a('algorithmic collusion', BF_AGENTS) + ", are linked rather than repeated.",
+ "Six small demonstrations run on synthetic data in under a minute (scripts/demo36.py). They estimate roughness, hedge with transaction costs, simulate self-exciting order flow, count false discoveries in a factor zoo, test the 'virtue of complexity', and measure what liquidity providers lose on a decentralized exchange. They illustrate mechanisms and make no claims about markets. Current to December 12, 2026."])
+lines('Five years in brief', [
+ ('2021', 'Retail options boom; Treasury market post-mortems on March 2020; machine-learning asset pricing reaches the top journals.'),
+ ('2022', 'Daily SPX expirations; the "fact or artefact" challenge to rough volatility; loss-versus-rebalancing for automated market makers; rates rise fast.'),
+ ('2023', 'ChatGPT return-prediction papers and look-ahead bias; "Is There a Replication Crisis in Finance?"; path-dependent volatility; SEC adopts central clearing for Treasuries.'),
+ ('2024', '"The Virtue of Complexity" published; 0DTE options pass half of SPX volume; signature models calibrate SPX and VIX jointly.'),
+ ('2025', 'Critiques of the virtue of complexity; multi-manager platforms draw most new hedge fund money; 0DTE averages 59% of SPX volume for the year, by Cboe\'s count.'),
+ ('2026', 'Lopez-Lira and Tang published in the Journal of Financial Economics; Treasury cash-clearing compliance date of December 31.')])
+table('Where the activity is', ['Area', 'Academic center of gravity', 'Who uses it'], [
+ ['Volatility modeling', 'Rough and path-dependent volatility; joint SPX/VIX', 'Bank derivatives desks, volatility funds'],
+ ['ML inside models', 'Deep hedging, neural SDEs, signatures, fast calibration', 'Banks, market makers'],
+ ['Microstructure', 'Hawkes processes, impact, market making, execution', 'HFT firms, execution desks'],
+ ['Asset pricing', 'ML return prediction, factor zoo, demand systems', 'Quant equity funds, academics'],
+ ['Text and LLMs', 'News and filings as signals; look-ahead bias', 'Everyone, cautiously'],
+ ['Market plumbing', 'Treasury liquidity, clearing, convenience yields', 'Central banks, regulators, macro funds'],
+ ['DeFi', 'Automated market makers, LVR, MEV', 'Crypto trading firms'],
+ ['Industry structure', 'Capacity, crowding, fees', 'Allocators, multi-manager platforms']])
+
+# Part 1
+opener(1, 'Volatility', 'ROUGH|VOL', 'Is option pricing still a thing? Yes, rougher.')
+essay('Is option pricing still a thing?', 'STILL|A THING', [
+ "Option pricing has not been 'solved' by Black–Scholes or by the local- and stochastic-volatility models of the 1990s. Every model has to reproduce a whole surface of implied volatilities across strikes and maturities, keep it consistent over time, and give hedges that work. Classical models fail in known places: the steep skew of very short-dated index options, the joint behavior of S&P 500 and VIX options, and the way volatility responds to the market's own recent path.",
+ "Those three failures organize most of the research since 2014. Rough volatility explains the short-dated skew with a volatility process far more irregular than Brownian motion. The joint SPX/VIX problem asks for one model consistent with both markets. Path-dependent volatility argues that much of what looks random in volatility is a function of past returns.",
+ "The market has also changed under the models. Options expiring the same day now account for most S&P 500 option volume, and those contracts are priced on a timescale of hours, where jumps, intraday seasonality and dealers' hedging flows dominate. So the subject is not finished. It is busier than at any time since the 1990s, and much of it is now computational."])
+essay('Volatility is rough', 'ROUGH', [
+ "In 2014 Gatheral, Jaisson and Rosenbaum posted " + a('Volatility is rough', ROUGH_AX) + " (Quantitative Finance, " + a('2018', ROUGH) + "). Using realized volatility of thousands of days across major indices, they found that increments of log-volatility scale like those of a fractional Brownian motion with Hurst exponent H of about 0.1, far below the 0.5 of Brownian motion. Volatility is not smooth or long-memory, as earlier fractional models assumed, but much rougher than the diffusions in standard models.",
+ "Rough volatility also explains an old puzzle in option markets. The at-the-money skew of implied volatility for short maturities grows roughly like a power of time to expiry with exponent near −0.4. Conventional stochastic-volatility models give a skew that flattens to a constant at short maturities. A rough model with H near 0.1 gives exactly a power law with exponent H − 1/2.",
+ "Rough volatility also has a microscopic explanation. Jaisson and Rosenbaum (" + a('2016', JR16) + ") and El Euch, Fukasawa and Rosenbaum (" + a('2018', EFR) + ") showed that order flow modeled by nearly unstable Hawkes processes, in which most orders are reactions to earlier orders, converges at large scales to a rough Heston model. The roughness of volatility would then be a consequence of how traders split and react to orders."])
+math('Rough volatility', [
+ ('Log-volatility', r'\log \sigma_t = \nu\, W^{H}_t + \text{drift}'),
+ ('Fractional BM', r'\mathbb{E}\bigl[(W^H_{t+\Delta}-W^H_t)^2\bigr] = \Delta^{2H}'),
+ ('Scaling test', r'm(q,\Delta) = \mathbb{E}\,\bigl|\log\sigma_{t+\Delta}-\log\sigma_t\bigr|^{q} \;\propto\; \Delta^{qH}'),
+ ('Short-dated skew', r'\psi(\tau) = \left|\frac{\partial \sigma_{\mathrm{BS}}(k,\tau)}{\partial k}\right|_{k=0} \;\sim\; \tau^{H-1/2}'),
+ ('Rough Bergomi', r'v_t = \xi_0(t)\,\exp\!\Bigl(\eta\sqrt{2H}\!\int_0^t (t-s)^{H-1/2}\,dW_s - \tfrac{\eta^2}{2}t^{2H}\Bigr)')],
+ 'W<sup>H</sup> is fractional Brownian motion with Hurst exponent H; H = 0.5 is ordinary Brownian motion and H near 0.1 is rough. In the rough Bergomi model of Bayer, Friz and Gatheral, ξ<sub>0</sub> is the forward variance curve read from the market and the Volterra kernel (t − s)<sup>H−1/2</sup> carries the roughness.')
+image('Measuring roughness', 'rough', 480, f"Log of the mean squared increment of log-volatility against log lag, 1 to 10 days, for three synthetic series of 4,000 days (scripts/demo36.py, section 1). Each line's slope is 2H. White: fractional Brownian motion with H = 0.1, estimated {RO[rk[0]]['H']:.2f}. Gray: a Markov (OU) log-volatility observed exactly, estimated {RO[rk[1]]['H']:.2f}. Dark: the same Markov volatility observed through daily realized variance, estimated {RO[rk[2]]['H']:.2f}.")
+code('Demonstration: estimating H', f"""# scripts/demo36.py, section 1. Slope of log m(2, lag) on log lag,
+# lags 1-10 days, divided by 2. 4,000 synthetic days each.
+
+series                                   estimated H
+""" + '\n'.join(f"{k:<38}{RO[k]['H']:8.3f}" for k in rk) + """
+
+# The OU process has mean reversion of 5% a day, so even observed
+# exactly its estimate falls below 0.5 over 10 days. Realized variance
+# from 78 intraday returns adds noise, and noise looks like roughness.""",
+ "The first line shows that the method works when the truth is rough. The third shows why critics worried: measurement error in the volatility proxy pulls the estimate down by itself, so a non-rough process can look rougher than it is. In this toy the bias takes H from about 0.44 to 0.33, nowhere near 0.1.")
+essay('Fact or artifact', 'ARTIFACT', [
+ "The roughness claim has been tested hard. Cont and Das, in " + a('Rough volatility: fact or artefact?', CONTDAS) + " (2022), argued that estimating H from realized volatility is biased toward small values: realized volatility is a noisy estimate of spot volatility, and the noise looks like roughness. They showed that standard estimators applied to models that are not rough can return H well below 0.5.",
+ "Others went the other way. Fukasawa, Takabatake and Westphal, in " + a('Is Volatility Rough?', FUKASAWA) + ", built an estimator that accounts for the measurement error of realized volatility and still found H far below 0.5. The option-market evidence (the power-law skew) is independent of how realized volatility is estimated, which is the strongest argument that something rough is going on.",
+ "Where the debate stands in 2026: few dispute that short-maturity options behave as if volatility were rough, and that rough models fit implied-volatility surfaces with fewer parameters. Whether the physical volatility process is literally a fractional process with H near 0.1, or a multi-factor Markov process that looks rough at observable scales, is still argued. The SIAM volume " + a('Rough Volatility', ROUGH_BOOK) + " (2023) collects the theory."])
+essay('Pricing with rough models', 'PRICING', [
+ "Rough models are hard to compute with. They are not Markovian: the future depends on the whole past of the driving noise, so there are no PDEs in a few variables and naive Monte Carlo is slow. The " + a('rough Bergomi', RBERGOMI) + " model of Bayer, Friz and Gatheral fits SPX smiles remarkably well with three parameters, but was first priced only by simulation, which motivated hybrid simulation schemes.",
+ "El Euch and Rosenbaum's " + a('rough Heston', RHESTON) + " model has a semi-closed-form characteristic function, through a fractional Riccati equation, which allows fast Fourier pricing. Multi-factor Markovian approximations, sums of a handful of Ornstein–Uhlenbeck processes with different speeds, are now the standard way to put rough models into production systems: they keep most of the behavior and restore the Markov property.",
+ "The other route is to learn the pricing map. Horvath, Muguruza and Tomas's " + a('Deep learning volatility', DEEPVOL) + " (2021) trains a neural network offline on simulated prices as a function of model parameters, then calibrates by inverting the network, which takes milliseconds. This 'deep calibration' made rough models practical for daily use, and part 2 returns to it."])
+essay('SPX and VIX together', 'SPX|VIX', [
+ "The VIX index is computed from S&P 500 option prices, and VIX options and futures trade actively. So a model of the S&P 500 implies prices for VIX options. For years no standard continuous model could fit both: models fitting the steep SPX skew implied VIX smiles with the wrong shape, and Guyon named this " + a('the joint calibration puzzle', GUYON_PUZZLE) + " (2019).",
+ "Three solutions emerged. Gatheral, Jusselin and Rosenbaum's " + a('quadratic rough Heston', QRH) + " model makes volatility a quadratic function of a rough process, which feeds price moves back into volatility, and its authors report good joint fits. Guyon solved the problem exactly but nonparametrically with " + a('dispersion-constrained martingale Schrödinger problems', GUYON_SCHR) + ", an optimal-transport method that finds the model closest to a reference model while matching every quoted price. Cuchiero, Gazzani and Möller fit both markets with " + a('signature-based models', SIG_SPXVIX) + " (2024).",
+ "The lesson goes beyond VIX. Consistency between related markets, such as options on an index and on its volatility, or options at different maturities, is a stronger test than fitting one surface. It pushes models toward feedback from price to volatility, which is the subject of the next page."])
+essay('Path-dependent volatility', 'PATH', [
+ "Guyon and Lekeufack's " + a('Volatility is (mostly) path-dependent', PDV) + " (2023) takes the opposite route to rough volatility. It models volatility as a function of the past path of the index: a weighted sum of past returns, which captures the leverage effect, and the square root of a weighted sum of past squared returns, which captures volatility clustering, with kernels that decay as power laws.",
+ "The authors report that this simple, largely deterministic model explains most of the variation of implied-volatility indexes such as the VIX from past S&P 500 returns alone, and that a four-factor Markovian version reproduces the joint SPX/VIX smiles. On their account, much of what rough models attribute to an exogenous random process is a predictable function of what the market just did.",
+ "The two views are not exclusive. Power-law kernels are what generates the rough-looking behavior in both, and the practical question is how much of volatility's randomness is left after conditioning on the path. For risk management the path-dependent answer is attractive: it says much of tomorrow's volatility is already known today."])
+math('Path-dependent volatility', [
+ ('Model', r'\sigma_t = \beta_0 + \beta_1 R_{1,t} + \beta_2 \sqrt{R_{2,t}}'),
+ ('Trend', r'R_{1,t} = \sum_{t_i \le t} K_1(t-t_i)\, r_{t_i}'),
+ ('Activity', r'R_{2,t} = \sum_{t_i \le t} K_2(t-t_i)\, r_{t_i}^2'),
+ ('Kernels', r'K_j(\tau) = Z_j^{-1}\,(\tau+\delta_j)^{-\alpha_j}')],
+ 'r<sub>t<sub>i</sub></sub> are daily index returns. β<sub>1</sub> is negative (falling prices raise volatility, the leverage effect); R<sub>2</sub> captures clustering. Time-shifted power-law kernels K<sub>j</sub> weigh recent returns heavily but keep a long memory. Guyon and Lekeufack fit β and the kernel parameters to implied-volatility indexes.')
+essay('Zero days to expiry', '0DTE', [
+ "The largest change in the options market itself is the rise of options that expire the same day. Cboe listed SPX options for every weekday in 2022. By " + a('Cboe\'s count', CBOE_2025) + ", same-day (0DTE) contracts averaged 2.3 million a day in 2025, 59% of all SPX option volume, with a " + a('record 62.4%', CBOE_REC) + " in August 2025.",
+ "Pricing them is its own problem. Over a few hours, intraday volatility seasonality, scheduled announcements and jumps dominate, and diffusion approximations fail. Bandi, Fusari and Renò's " + a('0DTE Option Pricing', ODTE_BFR) + " builds a model for this timescale. The research question that drew most attention is whether 0DTE trading destabilizes the market through dealers' hedging. If dealers are short gamma, they must sell into falls and buy into rallies.",
+ "The evidence is mixed. Brogaard, Han and Won (" + a('2023', ODTE_BHW) + ") associate 0DTE activity with higher volatility. Dim, Eraker and Vilkov (" + a('2024', ODTE_DEV) + ") estimate dealers' 0DTE gamma positions and find them small relative to market liquidity, with no sign that they amplify volatility on average. This is a live question for regulators, and the answer may depend on the day: a quiet market absorbs the hedging, a stressed one may not."])

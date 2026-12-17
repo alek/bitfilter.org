@@ -1,0 +1,431 @@
+{
+ "model": "qwen3.5:9b",
+ "gen": {
+  "python/rich": {
+   "first": 18,
+   "after1": 18,
+   "after2": 19,
+   "compile_fail_first": 0,
+   "wrong_first": 2
+  },
+  "python/bare": {
+   "first": 18,
+   "after1": 18,
+   "after2": 18,
+   "compile_fail_first": 0,
+   "wrong_first": 2
+  },
+  "tern/rich": {
+   "first": 3,
+   "after1": 5,
+   "after2": 5,
+   "compile_fail_first": 15,
+   "wrong_first": 2
+  },
+  "tern/bare": {
+   "first": 3,
+   "after1": 3,
+   "after2": 4,
+   "compile_fail_first": 15,
+   "wrong_first": 2
+  }
+ },
+ "n_tasks": 20,
+ "tern_first_errors": {
+  "E_TYPE": 3,
+  "E_NOT_FN": 1,
+  "wrong answer": 2,
+  "E_PARSE": 3,
+  "E_SYNTAX": 5,
+  "E_UNBOUND": 1,
+  "E_TYPE_SYNTAX": 1,
+  "E_ARITY": 1
+ },
+ "per_task": {
+  "sum_sq": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "pass"
+   ],
+   "tern/bare": [
+    "pass"
+   ]
+  },
+  "count_even": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "max_list": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "pass"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "reverse": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "wrong",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "wrong",
+    "compile",
+    "pass"
+   ]
+  },
+  "fact": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "pass"
+   ],
+   "tern/bare": [
+    "pass"
+   ]
+  },
+  "fib": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "is_pal": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "pass"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "dedup_adj": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "wrong",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "gcd": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "digit_sum": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "prefix_sums": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "wrong",
+    "wrong",
+    "compile"
+   ],
+   "tern/bare": [
+    "wrong",
+    "wrong",
+    "wrong"
+   ]
+  },
+  "count_char": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "wrong"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "rev_str": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "is_prime": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "merge": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "run_lengths": {
+   "python/rich": [
+    "wrong",
+    "wrong",
+    "wrong"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "collatz": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "pass"
+   ],
+   "tern/bare": [
+    "pass"
+   ]
+  },
+  "vowels": {
+   "python/rich": [
+    "wrong",
+    "wrong",
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "binary": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  },
+  "take_pos": {
+   "python/rich": [
+    "pass"
+   ],
+   "tern/rich": [
+    "compile",
+    "compile",
+    "compile"
+   ],
+   "tern/bare": [
+    "compile",
+    "compile",
+    "compile"
+   ]
+  }
+ },
+ "repair_example": [
+  {
+   "status": "compile",
+   "src": "(def max_list ((xs (List Int))) Int\n  (fold (fn ((acc Int) (x Int)) Int (if (> x acc) x acc)) (-9223372036854775808) xs))",
+   "feedback": "{\"code\": \"E_NOT_FN\", \"message\": \"calling something that is not a function\", \"at\": \"line 2, column 60\", \"form\": \"-9223372036854775808\", \"expected\": \"a function\", \"got\": \"Int\"}"
+  },
+  {
+   "status": "pass",
+   "src": "(def max_list ((xs (List Int))) Int\n  (fold (fn ((acc Int) (x Int)) Int (if (> x acc) x acc)) (get xs 0) xs))",
+   "feedback": null
+  }
+ ],
+ "tokenizers": [
+  "cl100k (GPT-4)",
+  "o200k (GPT-4o)",
+  "Qwen2.5"
+ ],
+ "tokens": {
+  "Python": {
+   "cl100k (GPT-4)": 513,
+   "o200k (GPT-4o)": 513,
+   "Qwen2.5": 513
+  },
+  "Python, 1-space indent": {
+   "cl100k (GPT-4)": 482,
+   "o200k (GPT-4o)": 482,
+   "Qwen2.5": 482
+  },
+  "Tern (references)": {
+   "cl100k (GPT-4)": 1043,
+   "o200k (GPT-4o)": 1044,
+   "Qwen2.5": 1046
+  },
+  "Python AST as S-expression": {
+   "cl100k (GPT-4)": 1545,
+   "o200k (GPT-4o)": 1546,
+   "Qwen2.5": 1545
+  },
+  "Python AST as JSON": {
+   "cl100k (GPT-4)": 3401,
+   "o200k (GPT-4o)": 3605,
+   "Qwen2.5": 3401
+  }
+ },
+ "chars": {
+  "Python": 1552,
+  "Python, 1-space indent": 1309,
+  "Tern (references)": 2563,
+  "Python AST as S-expression": 4566,
+  "Python AST as JSON": 10608
+ },
+ "gen_tokens": {
+  "python": 123,
+  "tern": 116,
+  "n": 3
+ },
+ "sexpr_example": "((FunctionDef \"sum_sq\" (arguments ((arg \"xs\"))) ((Return (Call (Name \"sum\") ((GeneratorExp (BinOp (Name \"x\") (Mult) (Name \"x\")) ((comprehension (Name \"x\") (Name \"xs\") 0)))))))))",
+ "json_example": "[{\"_\":\"FunctionDef\",\"name\":\"sum_sq\",\"args\":{\"_\":\"arguments\",\"args\":[{\"_\":\"arg\",\"arg\":\"xs\"}]},\"body\":[{\"_\":\"Return\",\"value\":{\"_\":\"Call\",\"func\":{\"_\":\"Name\",\"id\":\"sum\"},\"args\":[{\"_\":\"GeneratorExp\",\"elt\":{\"_\":\"BinOp\",\"left\":{\"_\":\"Name\",\"id\":\"x\"},\"op\":{\"_\":\"Mult\"},\"right\":{\"_\":\"Name\",\"id\":\"x\"}},\"generators\":[{\"_\":\"comprehension\",\"target\":{\"_\":\"Name\",\"id\":\"x\"},\"iter\":{\"_\":\"Name\",\"id\":\"xs\"},\"is_async\":0}]}]}}]}]",
+ "ws_share": 0.2046783625730994,
+ "gad": {
+  "mass_grammatical": 0.012110762190884597,
+  "n_strings": 70,
+  "tv": 0.8252386802610605,
+  "kl_cond_masked": 2.5011936949586335,
+  "masked_total": 1.0000000000000004,
+  "top": [
+   {
+    "s": "(x)",
+    "cond": 0.6263837530411136,
+    "masked": 0.01765980959241878
+   },
+   {
+    "s": "((x))",
+    "cond": 0.1817425538618257,
+    "masked": 0.04125947946785316
+   },
+   {
+    "s": "x",
+    "cond": 0.07406401022663299,
+    "masked": 0.032660283121255546
+   },
+   {
+    "s": "(((x)))",
+    "cond": 0.052731820906680854,
+    "masked": 0.7068081798362073
+   },
+   {
+    "s": "((x)x)",
+    "cond": 0.01996262719166714,
+    "masked": 0.004620901819780668
+   }
+  ],
+  "mean_len_cond": 4.582186656600783,
+  "mean_len_masked": 7.4007246395614805
+ }
+}

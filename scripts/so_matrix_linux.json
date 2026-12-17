@@ -1,0 +1,162 @@
+{
+ "cases": [
+  "strcpy",
+  "memcpy",
+  "off by one",
+  "byte loop",
+  "far index",
+  "struct field",
+  "sprintf",
+  "over-read",
+  "read()",
+  "VLA memcpy"
+ ],
+ "configs": {
+  "None": [
+   "crash",
+   "crash",
+   "silent",
+   "crash",
+   "silent",
+   "silent",
+   "crash",
+   "silent",
+   "crash",
+   "crash"
+  ],
+  "Canary": [
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "silent",
+   "silent",
+   "caught",
+   "silent",
+   "caught",
+   "caught"
+  ],
+  "FORTIFY 3": [
+   "caught",
+   "caught",
+   "silent",
+   "crash",
+   "silent",
+   "caught",
+   "caught",
+   "silent",
+   "caught",
+   "caught"
+  ],
+  "-fhardened": [
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "silent",
+   "caught",
+   "caught",
+   "silent",
+   "caught",
+   "caught"
+  ],
+  "+ bounds": [
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "silent",
+   "caught",
+   "caught"
+  ],
+  "ASan": [
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "silent",
+   "caught",
+   "caught",
+   "caught",
+   "caught",
+   "caught"
+  ]
+ },
+ "how": {
+  "None": [
+   "-",
+   "-",
+   "-",
+   "-",
+   "-",
+   "field overwritten",
+   "-",
+   "-",
+   "-",
+   "-"
+  ],
+  "Canary": [
+   "canary",
+   "canary",
+   "canary",
+   "canary",
+   "-",
+   "field overwritten",
+   "canary",
+   "-",
+   "canary",
+   "canary"
+  ],
+  "FORTIFY 3": [
+   "fortify",
+   "fortify",
+   "-",
+   "-",
+   "-",
+   "fortify",
+   "fortify",
+   "-",
+   "fortify",
+   "fortify"
+  ],
+  "-fhardened": [
+   "fortify",
+   "fortify",
+   "canary",
+   "canary",
+   "-",
+   "fortify",
+   "fortify",
+   "-",
+   "fortify",
+   "fortify"
+  ],
+  "+ bounds": [
+   "fortify",
+   "fortify",
+   "bounds",
+   "bounds",
+   "bounds",
+   "fortify",
+   "fortify",
+   "-",
+   "fortify",
+   "fortify"
+  ],
+  "ASan": [
+   "asan",
+   "asan",
+   "asan",
+   "asan",
+   "-",
+   "asan",
+   "asan",
+   "asan",
+   "asan",
+   "asan"
+  ]
+ }
+}

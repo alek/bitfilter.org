@@ -1,0 +1,11 @@
+node_modules/
+.claude/
+.DS_Store
+# stray output folders from a bug that wrote to a path named "undefined"
+undefined/
+scripts/undefined/
+# large research caches, regenerable by the demo scripts
+scripts/demo51_data/
+scripts/demo68_cache/
+# mailing-list subscriber data never leaves the server
+server/data/

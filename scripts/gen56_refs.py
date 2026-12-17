@@ -1,0 +1,53 @@
+# References for article 4.08 (marketplaces in the age of AI), run from gen56.py via exec(). DOIs checked against Crossref, arXiv IDs against arXiv.
+TITLE = 'Marketplaces in the age of AI: market design, free content supply, recommender equilibria, mechanisms in natural language and markets for data'
+SUBTITLE = 'What economic theory says becomes possible when generative AI meets marketplaces, as the internet met auction theory: the precedent of eBay, sponsored search and market design; the economics of nearly free content and the evidence from platforms; recommenders as market makers; preference elicitation, social choice and peer prediction in language; data valuation, attribution royalties and data markets; trust, provenance and prediction markets; and a set of grounded designs'
+DESC = 'Article 4.08 of bitfilter: marketplaces and economic theory in the age of generative AI. eBay, Bajari and Hortaçsu, Roth and Ockenfels, reputation systems, generalized second-price auctions, Edelman, Ostrovsky and Schwarz, Varian, Milgrom, Roth, kidney exchange, two-sided markets, Rochet and Tirole, search costs, machine translation and trade, Akerlof\'s lemons, certification, AI-generated content on freelance, art and Q&A platforms, Yao et al., Taitler and Ben-Porat, model collapse, monoculture, recommender supply-side equilibria, exposure games, performative prediction, Bayesian persuasion, LLM-powered preference elicitation, generative social choice, the Habermas machine, generative peer prediction, differentiable economics, LLM bidders, data markets, Data Shapley, attribution royalties, personhood credentials, watermarks, prediction markets and LLM forecasters.'
+# Precedent
+VICKREY = '10.1111/j.1540-6261.1961.tb02789.x'; MYERSON = '10.1287/moor.6.1.58'; GALE_SHAPLEY = '10.1080/00029890.1962.11989827'
+AKERLOF = '10.2307/1879431'; SPENCE = '10.2307/1882010'
+BAJARI03 = '10.2307/1593721'; BAJARI04 = '10.1257/0022051041409075'; ROTH_OCK = '10.1257/00028280260344632'
+RESNICK = '10.1145/355112.355122'; CABRAL = '10.1111/j.1467-6451.2010.00405.x'; TADELIS = '10.1146/annurev-economics-080315-015325'
+NOSKO = '10.1007/s11129-026-09313-1'; HUI16 = '10.1287/mnsc.2015.2323'
+EOS = '10.1257/aer.97.1.242'; VARIAN07 = '10.1016/j.ijindorg.2006.10.002'
+MILGROM04 = '10.1017/cbo9780511813825'; MILGROM19 = '10.1146/annurev-economics-080218-025818'; ROTH02 = '10.1111/1468-0262.00335'; RSU = '10.1162/0033553041382157'
+NOBEL12 = 'https://www.nobelprize.org/prizes/economic-sciences/2012/summary/'; NOBEL20 = 'https://www.nobelprize.org/prizes/economic-sciences/2020/summary/'
+ROCHET = '10.1162/154247603322493212'; ARMSTRONG = '10.1111/j.1756-2171.2006.tb00037.x'; EFL = '10.1146/annurev-economics-080315-015334'; LEVIN11 = '10.3386/w16852'
+BAKOS = '10.1287/mnsc.43.12.1676'; BHS03 = '10.1287/mnsc.49.11.1580.20580'; BHL19 = '10.1287/mnsc.2019.3388'
+CASTILLO17 = '10.1145/3033274.3085098'; CASTILLO25 = '10.3982/ecta19106'; UBER = '10.3386/w22627'
+# Abundance
+DRANOVE = '10.1257/jel.48.4.935'; PRAT = '10.1257/mic.20200134'
+ZHOU_LEE = '10.1093/pnasnexus/pgae052'; HRZ = '10.1287/orsc.2023.18441'; DHZ = '10.1287/mnsc.2024.05420'; TEUT = '10.1016/j.jebo.2024.106845'
+DRC = '10.1093/pnasnexus/pgae400'; BURTCH = '10.1038/s41598-024-61221-0'; LIANG = '2502.09747'; FANG = '2510.12049'
+YAO24 = '2402.15467'; BRAESS = '2409.05506'; SELECTIVE = '2502.00729'; KEINAN = '2505.16358'
+SHUMAILOV = '10.1038/s41586-024-07566-y'; PETERSON = '2404.03502'; DOSHI = '10.1126/sciadv.adn5290'; KR21 = '10.1073/pnas.2018340118'; BOMMASANI = '2211.13972'
+ALTAY = '10.1093/pnasnexus/pgae403'
+# Discovery
+BPT18 = '1806.00955'; HRON = '2206.13102'; JAGADEESAN = '2206.13489'; YAO23 = '2302.01971'; MLADENOV = '2008.00104'
+PERDOMO = '2002.06673'; CHANEY = '1710.11214'; KMR = '2202.11776'; ARIDOR = '2211.14219'
+SALGANIK = '10.1126/science.1121066'; FLEDER = '10.1287/mnsc.1080.0974'
+KG11 = '10.1257/aer.101.6.2590'; BM19 = '10.1257/jel.20181489'
+HTW22 = '10.1111/1756-2171.12408'; HW23 = '10.1111/1756-2171.12453'; DMA = 'https://digital-markets-act.ec.europa.eu/index_en'
+# Mechanisms in language
+SOUMALIAS = '2502.10308'; HUANG = '2501.14625'; GSC = '10.1145/3670865.3673547'; TESSLER = '10.1126/science.adq2852'
+MRZ = '10.1287/mnsc.1050.0379'; PRELEC = '10.1126/science.1102081'; GPP = '10.1145/3670865.3673532'
+REGRETNET = '10.1145/3630749'; RAM = '2202.02872'; AMD = '10.1145/779950.779974'
+DUETTING = '2310.10826'; DUBEY = '2404.08126'; HAJI = '2406.09459'; MENU = '2502.07736'
+SHAPIRA = '2401.17435'; AKATA = '2305.16867'; AUCTION_ARENA = '2310.05746'; LLM_BIDDERS = '2507.09083'; MATCH_LLM = '2506.04478'
+# Data and content as goods
+BB19 = '10.1146/annurev-economics-080315-015439'; BBG = '10.1111/1756-2171.12407'; AMMO = '10.1257/mic.20200200'; JT20 = '10.1257/aer.20191330'
+ADS = '10.1145/3328526.3329589'; DSHAP = '1904.02868'; JIA = '1902.10275'; KOH = '1703.04730'; TRAK = '2303.14186'; FAN = '2504.05563'
+WANG_COPY = '2404.13964'; DENG = '2312.06646'; YANG_ZHANG = '2402.17801'; GANS = '10.3386/w32106'
+LONGPRE23 = '2310.16787'; CONSENT = '2407.14933'; SPOT = '10.1145/2509413.2509416'
+# Trust, verification and prediction markets
+LUCA = '10.1287/mnsc.2015.2304'; HHP = '10.1287/mksc.2022.1353'; FHG = '10.1287/mksc.2022.1350'
+PHC = '2408.07892'; KIRCH = '2301.10226'; SYNTHID = '10.1038/s41586-024-08025-4'; C2PA = 'https://c2pa.org/specifications/specifications/2.2/index.html'
+WZ04 = '10.1257/0895330041371321'; ARROW08 = '10.1126/science.1157679'; HANSON03 = '10.1023/a:1022058209073'; HANSON07 = '10.5750/jpm.v1i1.417'
+HALAWI = '2402.18563'; FBENCH = '2409.19839'; SILICON = '10.1126/sciadv.adp1528'; SORTING = '2612.19068'; POLYBENCH = '2604.14199'
+# Agents, collusion, labor (covered in depth in 1.07)
+CALVANO = '10.1257/aer.20190623'; ASSAD = '10.1086/726906'; FISH_COLL = '2404.00806'; HORTON = '2301.07543'; COASEAN = '10.3386/w34468'
+MAGENTIC = '2510.25779'; ALLOUAH = '2508.02630'; AGENTIC_MKT = '2603.25893'; GALDIN = '2511.08785'; WMH = '10.1287/mnsc.2024.04528'
+HADFIELD = '2509.01063'; ROTHSCHILD = '2505.15799'; GEO = '2311.09735'
+AR19 = '10.1257/jep.33.2.3'; ACEMOGLU25 = '10.1093/epolic/eiae042'; ELOUNDOU = '10.1126/science.adj0998'; BLR = '10.1093/qje/qjae044'; NOY = '10.1126/science.adh2586'
+# Earlier bitfilter articles
+BF_AGENTS = '/issues/1/articles/11/'; BF_EPI = '/issues/4/articles/02/'; BF_GENRET = '/issues/2/articles/08/'; BF_TYPED = '/issues/1/articles/05/'
+BF_QUANT = '/issues/2/articles/12/'; BF_CAUSAL = '/issues/3/articles/01/'; BF_DIGART = '/issues/1/articles/03/'

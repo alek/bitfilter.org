@@ -1,0 +1,69 @@
+{
+ "entropy_rate_bits": {
+  "stepwise": 1.54,
+  "leaping": 1.96,
+  "uniform": 2.81
+ },
+ "mean_interval_scale_steps": {
+  "first_half": 1.34,
+  "second_half": 3.0
+ },
+ "piece": {
+  "seconds": 50.0,
+  "sample_rate": 22050,
+  "bpm": 100,
+  "bars": 20,
+  "events": {
+   "low": 108,
+   "hat": 186,
+   "melody": 108,
+   "grains": 420
+  },
+  "low_patterns_by_bar": [
+   "x.....x....x....",
+   "x.....x....x....",
+   ".x.....x....x...",
+   ".x.....x....x...",
+   "..x...x..x..x..x",
+   "..x...x..x..x..x",
+   "x..x...x..x..x..",
+   "x..x...x..x..x..",
+   "x.x.x..x.x.x..x.",
+   "x.x.x..x.x.x..x.",
+   ".x.x.x..x.x.x..x",
+   ".x.x.x..x.x.x..x",
+   ".x.x.xx.x.x.x.xx",
+   ".x.x.xx.x.x.x.xx",
+   ".x.x.x.x..x.x.x.",
+   ".x.x.x.x..x.x.x.",
+   "..x..x..x...x..x",
+   "..x..x..x...x..x",
+   "....x....x.....x",
+   "....x....x.....x"
+  ],
+  "k_low": [
+   3,
+   3,
+   3,
+   3,
+   5,
+   5,
+   5,
+   5,
+   7,
+   7,
+   7,
+   7,
+   9,
+   9,
+   7,
+   7,
+   5,
+   5,
+   3,
+   3
+  ],
+  "mp3_bytes": 601234
+ },
+ "counts": null
+}

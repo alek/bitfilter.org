@@ -1,0 +1,243 @@
+{
+ "machine": "arm64",
+ "ssd": {
+  "sequential 1 MiB, uncached (GB/s)": 1.2992457992225979,
+  "random 4 KiB, uncached": {
+   "1": {
+    "iops": 9184.841180526962,
+    "mbs": 37.62110947543844,
+    "p50_us": 91.16699999989208,
+    "p99_us": 225.45799999984519
+   },
+   "4": {
+    "iops": 30738.33510405391,
+    "mbs": 125.90422058620481,
+    "p50_us": 102.33300000006551,
+    "p99_us": 433.95799999945694
+   },
+   "16": {
+    "iops": 48803.16086769946,
+    "mbs": 199.89774691409698,
+    "p50_us": 208.83300000029692,
+    "p99_us": 3540.583000000375
+   },
+   "64": {
+    "iops": 51068.88063644534,
+    "mbs": 209.1781350868801,
+    "p50_us": 907.2909999989776,
+    "p99_us": 8567.124999999898
+   }
+  },
+  "random 4 KiB, page cache": {
+   "1": {
+    "iops": 273814.28013481875,
+    "mbs": 1121.5432914322175,
+    "p50_us": 1.7080000009883634,
+    "p99_us": 5.958999999222669
+   },
+   "16": {
+    "iops": 104886.99449038997,
+    "mbs": 429.61712943263734,
+    "p50_us": 7.958999999502225,
+    "p99_us": 1345.7499999987022
+   }
+  }
+ },
+ "wa": {
+  "B-tree, 4 KiB pages, 1 update(s) per page flush": 33.0,
+  "B-tree, 4 KiB pages, 8 update(s) per page flush": 5.0,
+  "B-tree, 16 KiB pages, 1 update(s) per page flush": 129.0,
+  "B-tree, 16 KiB pages, 8 update(s) per page flush": 17.0,
+  "Leveled LSM, T=4 (6 levels)": 14.5,
+  "Tiered LSM, T=4 (6 levels)": 7,
+  "Leveled LSM, T=10 (4 levels)": 18.5,
+  "Tiered LSM, T=10 (4 levels)": 5
+ },
+ "ec": {
+  "afr": 0.015,
+  "cap_tb": 30.0,
+  "rows": [
+   {
+    "name": "3-way replication",
+    "k": 1,
+    "m": 2,
+    "overhead": 2.0,
+    "repair_reads": 1,
+    "rebuild_local_h": 20.833333333333332,
+    "rebuild_declustered_h": 0.041666666666666664,
+    "p_loss_per_pb_year_declustered": 4.686273008989594e-10
+   },
+   {
+    "name": "RS 6+3",
+    "k": 6,
+    "m": 3,
+    "overhead": 0.5,
+    "repair_reads": 6,
+    "rebuild_local_h": 5.208333333333333,
+    "rebuild_declustered_h": 0.25,
+    "p_loss_per_pb_year_declustered": 6.112435445237018e-13
+   },
+   {
+    "name": "RS 10+4",
+    "k": 10,
+    "m": 4,
+    "overhead": 0.4,
+    "repair_reads": 10,
+    "rebuild_local_h": 3.2051282051282053,
+    "rebuild_declustered_h": 0.41666666666666663,
+    "p_loss_per_pb_year_declustered": 9.696812087108881e-17
+   },
+   {
+    "name": "36+4",
+    "k": 36,
+    "m": 4,
+    "overhead": 0.1111111111111111,
+    "repair_reads": 36,
+    "rebuild_local_h": 2.0833333333333335,
+    "rebuild_declustered_h": 1.5,
+    "p_loss_per_pb_year_declustered": 1.4869747108496815e-12
+   },
+   {
+    "name": "146+4",
+    "k": 146,
+    "m": 4,
+    "overhead": 0.0273972602739726,
+    "repair_reads": 146,
+    "rebuild_local_h": 2.0833333333333335,
+    "rebuild_declustered_h": 6.083333333333333,
+    "p_loss_per_pb_year_declustered": 8.917675420182389e-08
+   }
+  ]
+ },
+ "media": [
+  {
+   "name": "DDR5 DRAM (64 GB RDIMM)",
+   "gb": 64,
+   "usd_per_gb": 6.0,
+   "gbs": 38.4,
+   "usd_per_tb": 6000.0,
+   "gbs_per_1000usd": 99.99999999999999,
+   "gbs_per_tb": 600.0
+  },
+  {
+   "name": "HBM3e (per GPU, bundled)",
+   "gb": 192,
+   "usd_per_gb": null,
+   "gbs": 8000,
+   "usd_per_tb": null,
+   "gbs_per_1000usd": null,
+   "gbs_per_tb": 41666.666666666664
+  },
+  {
+   "name": "Enterprise TLC NVMe Gen5 (7.68 TB)",
+   "gb": 7680,
+   "usd_per_gb": 0.1,
+   "gbs": 14.0,
+   "usd_per_tb": 100.0,
+   "gbs_per_1000usd": 18.229166666666668,
+   "gbs_per_tb": 1.8229166666666667
+  },
+  {
+   "name": "QLC NVMe (61.44 TB)",
+   "gb": 61440,
+   "usd_per_gb": 0.07,
+   "gbs": 7.0,
+   "usd_per_tb": 70.0,
+   "gbs_per_1000usd": 1.6276041666666665,
+   "gbs_per_tb": 0.11393229166666667
+  },
+  {
+   "name": "Nearline HDD (24 TB)",
+   "gb": 24000,
+   "usd_per_gb": 0.015,
+   "gbs": 0.28,
+   "usd_per_tb": 15.0,
+   "gbs_per_1000usd": 0.7777777777777778,
+   "gbs_per_tb": 0.011666666666666667
+  }
+ ],
+ "lookup": {
+  "depth": 5,
+  "internal_gb": 0.2539682388305664,
+  "rows": [
+   [
+    "One-sided reads, no cache",
+    10.0,
+    5
+   ],
+   [
+    "One-sided, internal nodes cached on compute side",
+    2.0,
+    1
+   ],
+   [
+    "RPC to memory node",
+    3.5,
+    1
+   ],
+   [
+    "Learned model cached, one wider read",
+    2.3,
+    1
+   ],
+   [
+    "Hash index, one-sided",
+    2.0,
+    1
+   ]
+  ]
+ },
+ "ckpt": [
+  {
+   "params": 8000000000.0,
+   "tb": 0.128,
+   "gbs_30s": 4.266666666666667,
+   "gbs_300s": 0.4266666666666667
+  },
+  {
+   "params": 70000000000.0,
+   "tb": 1.12,
+   "gbs_30s": 37.333333333333336,
+   "gbs_300s": 3.7333333333333334
+  },
+  {
+   "params": 405000000000.0,
+   "tb": 6.48,
+   "gbs_30s": 216.0,
+   "gbs_300s": 21.6
+  },
+  {
+   "params": 1000000000000.0,
+   "tb": 16.0,
+   "gbs_30s": 533.3333333333333,
+   "gbs_300s": 53.333333333333336
+  }
+ ],
+ "scan": [
+  {
+   "name": "HBM3 (one H100)",
+   "gbs": 3350,
+   "s_per_tb": 0.29850746268656714
+  },
+  {
+   "name": "DDR5, one socket",
+   "gbs": 400,
+   "s_per_tb": 2.5
+  },
+  {
+   "name": "PCIe 5.0 x16",
+   "gbs": 63,
+   "s_per_tb": 15.873015873015873
+  },
+  {
+   "name": "Eight Gen5 NVMe drives",
+   "gbs": 112,
+   "s_per_tb": 8.928571428571429
+  },
+  {
+   "name": "One 400G NIC",
+   "gbs": 50,
+   "s_per_tb": 20.0
+  }
+ ]
+}

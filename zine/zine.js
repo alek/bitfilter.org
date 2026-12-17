@@ -1,0 +1,360 @@
+// The zine layer: builds the contents and the folio from the spreads, and filters the images.
+// A spread is any <section class="z-spread" data-title="...">. Nothing else needs registering.
+import { enableGridOverlay } from '../bft/bft.js';
+
+const spreads = [...document.querySelectorAll('.z-spread[data-title]')];
+spreads.forEach((spread, i) => { spread.id ||= `p${i + 1}`; });
+
+function contentsRow(spread) {
+  const i = spreads.indexOf(spread);
+  const li = document.createElement('li');
+  const a = document.createElement('a');
+  a.href = `#${spread.id}`;
+  const number = document.createElement('span');
+  number.className = 'k-data';
+  number.textContent = i + 1;
+  const title = document.createElement('span');
+  title.textContent = spread.dataset.title;
+  const by = document.createElement('span');
+  by.className = 'k-note k-quiet';
+  by.textContent = spread.dataset.by ?? '';
+  a.append(number, title, by);
+  li.append(a);
+  return li;
+}
+
+// With data-part on the spreads, the contents group by part. Without it, they are one list.
+function buildContents() {
+  const listed = spreads.filter((spread) => !spread.hasAttribute('data-unlisted'));
+  const parts = [...new Set(listed.map((spread) => spread.dataset.part).filter(Boolean))];
+  for (const list of document.querySelectorAll('[data-contents]')) {
+    list.innerHTML = '';
+    if (!parts.length) {
+      list.classList.add('z-toc', 'z-toc--large');
+      list.append(...listed.map(contentsRow));
+      continue;
+    }
+    list.classList.add('z-parts');
+    for (const part of parts) {
+      const li = document.createElement('li');
+      const name = document.createElement('h3');
+      name.className = 'k-lead';
+      name.textContent = part;
+      const rows = document.createElement('ol');
+      rows.className = 'z-toc k-note';
+      rows.append(...listed.filter((spread) => spread.dataset.part === part).map(contentsRow));
+      li.append(name, rows);
+      list.append(li);
+    }
+  }
+}
+
+// data-sprite="..##..|.####." draws a bitmap by hand: # is ink, | starts a new row.
+function drawSprites() {
+  for (const el of document.querySelectorAll('[data-sprite]')) {
+    const rows = el.dataset.sprite.split('|');
+    const dots = rows.flatMap((row, y) => [...row].map((c, x) => (c === '#' ? `M${x} ${y}h1v1h-1z` : ''))).join('');
+    el.innerHTML = `<svg viewBox="0 0 ${rows[0].length} ${rows.length}" shape-rendering="crispEdges"><path fill="currentColor" d="${dots}"/></svg>`;
+  }
+}
+
+function buildFolio() {
+  const name = document.documentElement.dataset.issue ?? document.title;
+  const folio = document.createElement('nav');
+  folio.className = 'z-folio k-note';
+  folio.setAttribute('aria-label', 'Pages');
+  folio.innerHTML = `<p><a href="/"></a> <span class="k-quiet" data-where></span></p>
+    <div class="k-line" style="--gap:0">
+      <a class="k-num" data-count></a>
+      <a class="k-btn k-btn--icon" data-go="-1" aria-label="Previous page"><k-icon name="arrow-up"></k-icon></a>
+      <a class="k-btn k-btn--icon" data-go="1" aria-label="Next page"><k-icon name="arrow-down"></k-icon></a>
+    </div>`;
+  folio.querySelector('a').textContent = name;
+  const contents = document.querySelector('[data-contents]')?.closest('.z-spread');
+  if (contents) folio.querySelector('[data-count]').href = `#${contents.id}`;
+  document.body.append(folio);
+
+  let current = 0;
+  const show = () => {
+    const { title, part } = spreads[current].dataset;
+    folio.querySelector('[data-where]').textContent = part ? `${part}: ${title}` : title;
+    folio.querySelector('[data-count]').textContent = `${current + 1} of ${spreads.length}`;
+    for (const link of folio.querySelectorAll('[data-go]')) {
+      const target = spreads[current + Number(link.dataset.go)];
+      if (target) link.href = `#${target.id}`; else link.removeAttribute('href');
+    }
+  };
+  // On touch screens the article is a book: one spread at a time, turned by swiping or the arrows,
+  // so a swipe is never mistaken for scrolling into the next spread. Elsewhere spreads run on and scroll.
+  const paged = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  const spreadOf = (id) => {
+    const el = id && document.getElementById(decodeURIComponent(id));
+    return el ? spreads.findIndex((spread) => spread.contains(el)) : -1;
+  };
+  const open = (i, anchor) => {
+    current = Math.max(0, Math.min(spreads.length - 1, i));
+    spreads.forEach((spread, j) => spread.classList.toggle('z-shown', j === current));
+    if (anchor && anchor !== spreads[current]) anchor.scrollIntoView(); else scrollTo(0, 0);
+    history.replaceState(null, '', `#${spreads[current].id}`);
+    show();
+    dispatchEvent(new Event('scroll')); // lets the particle field re-measure the page
+  };
+  if (paged) {
+    document.documentElement.classList.add('z-paged');
+    for (const link of folio.querySelectorAll('[data-go]')) {
+      link.querySelector('k-icon').setAttribute('name', link.dataset.go === '1' ? 'arrow-right' : 'arrow-left');
+      link.addEventListener('click', (e) => { e.preventDefault(); turn(Number(link.dataset.go)); });
+    }
+    // Contents rows, the page count and other in-page links open the spread that holds their target.
+    addEventListener('click', (e) => {
+      const a = e.target.closest?.('a[href^="#"]');
+      if (!a || a.hasAttribute('data-go')) return;
+      const id = a.getAttribute('href').slice(1);
+      const i = spreadOf(id);
+      if (i < 0) return;
+      e.preventDefault();
+      open(i, document.getElementById(decodeURIComponent(id)));
+    });
+    addEventListener('hashchange', () => { const i = spreadOf(location.hash.slice(1)); if (i >= 0 && i !== current) open(i); });
+    const start = spreadOf(location.hash.slice(1));
+    open(start < 0 ? 0 : start, start < 0 ? null : document.getElementById(decodeURIComponent(location.hash.slice(1))));
+  } else {
+    // The current page is the one crossing the middle of the screen.
+    const seen = new IntersectionObserver((entries) => {
+      for (const entry of entries) if (entry.isIntersecting) current = spreads.indexOf(entry.target);
+      show();
+    }, { rootMargin: '-50% 0px -50% 0px' });
+    spreads.forEach((spread) => seen.observe(spread));
+    show();
+  }
+
+  function turn(step) {
+    const target = spreads[current + step];
+    if (!target) return false;
+    if (paged) open(current + step); else target.scrollIntoView();
+    return true;
+  }
+  addEventListener('keydown', (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+    const step = { ArrowRight: 1, j: 1, ArrowLeft: -1, k: -1 }[e.key];
+    if (step && turn(step)) e.preventDefault();
+  });
+  // Swiping left turns to the next page, right to the previous one, like the arrow keys.
+  onSwipe((step) => turn(step));
+}
+
+/**
+ * Calls back with 1 for a swipe to the left and -1 for a swipe to the right.
+ * Only clear horizontal flicks count, so vertical scrolling, sliders and wide tables keep working,
+ * and touches starting at the screen edges are left to the browser's own back and forward gestures.
+ */
+function onSwipe(callback) {
+  let start = null;
+  addEventListener('touchstart', (e) => {
+    const t = e.touches[0];
+    const edge = 24;
+    if (e.touches.length !== 1 || t.clientX < edge || t.clientX > innerWidth - edge
+      || e.target.closest?.('input, textarea, select, [contenteditable], .k-scroll, .z-truth--list, [data-no-swipe]')) { start = null; return; }
+    start = { x: t.clientX, y: t.clientY, time: e.timeStamp };
+  }, { passive: true });
+  addEventListener('touchend', (e) => {
+    if (!start) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    const quick = e.timeStamp - start.time < 800;
+    start = null;
+    if (quick && Math.abs(dx) > 50 && Math.abs(dx) > 1.5 * Math.abs(dy)) callback(dx < 0 ? 1 : -1);
+  }, { passive: true });
+  addEventListener('touchcancel', () => { start = null; }, { passive: true });
+}
+
+// CSS colours can be written in any form, so let the canvas read them back as numbers.
+function rgb(ctx, colour) {
+  ctx.fillStyle = colour;
+  ctx.fillRect(0, 0, 1, 1);
+  return ctx.getImageData(0, 0, 1, 1).data;
+}
+
+function bayer(size) {
+  if (size === 1) return [[0]];
+  const half = bayer(size / 2);
+  const m = [];
+  for (let y = 0; y < size; y += 1) {
+    m.push([]);
+    for (let x = 0; x < size; x += 1) {
+      const v = half[y % (size / 2)][x % (size / 2)] * 4;
+      m[y].push(v + [[0, 2], [3, 1]][Math.floor((y * 2) / size)][Math.floor((x * 2) / size)]);
+    }
+  }
+  return m;
+}
+
+// Error diffusion: each dot's rounding error is shared among neighbours. [dx, dy, share]
+const DIFFUSION = {
+  floyd: [[1, 0, 7 / 16], [-1, 1, 3 / 16], [0, 1, 5 / 16], [1, 1, 1 / 16]],
+  atkinson: [[1, 0, 1 / 8], [2, 0, 1 / 8], [-1, 1, 1 / 8], [0, 1, 1 / 8], [1, 1, 1 / 8], [0, 2, 1 / 8]],
+};
+const ORDERED = { threshold: 1, bayer2: 2, bayer4: 4, bayer8: 8 };
+
+/** Decides ink or ground for each dot, from a width by height list of lights between 0 and 1. */
+function dither(light, width, height, method) {
+  const on = new Uint8Array(width * height);
+  const spread = DIFFUSION[method];
+  if (spread) {
+    for (let y = 0; y < height; y += 1) {
+      for (let x = 0; x < width; x += 1) {
+        const old = light[x + y * width];
+        on[x + y * width] = old > 0.5 ? 1 : 0;
+        const error = old - on[x + y * width];
+        for (const [dx, dy, share] of spread) {
+          if (x + dx >= 0 && x + dx < width && y + dy < height) light[x + dx + (y + dy) * width] += error * share;
+        }
+      }
+    }
+    return on;
+  }
+  const size = ORDERED[method] ?? 4;
+  const m = bayer(size);
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      on[x + y * width] = light[x + y * width] > (m[y % size][x % size] + 0.5) / (size * size) ? 1 : 0;
+    }
+  }
+  return on;
+}
+
+/** Redraws an image in two colours of ink, at `width` dots across. See DIFFUSION and ORDERED for the methods. */
+function filterImage(img, canvas, width) {
+  const height = Math.max(1, Math.round((width * img.naturalHeight) / img.naturalWidth));
+  canvas.width = width;
+  canvas.height = height;
+  const ctx = canvas.getContext('2d', { willReadFrequently: true });
+  const style = getComputedStyle(canvas);
+  const ink = rgb(ctx, style.getPropertyValue('--k-fg'));
+  const ground = rgb(ctx, style.getPropertyValue('--k-bg'));
+  ctx.clearRect(0, 0, 1, 1);
+  ctx.drawImage(img, 0, 0, width, height);
+  const frame = ctx.getImageData(0, 0, width, height);
+  const px = frame.data;
+  // Just after loading, Safari sometimes draws nothing at all. Report that, so the caller can try again.
+  let drawn = false;
+  for (let i = 3; i < px.length && !drawn; i += 4) drawn = px[i] > 0;
+  if (!drawn) return false;
+  const light = new Float32Array(width * height);
+  for (let i = 0; i < light.length; i += 1) light[i] = (0.2126 * px[i * 4] + 0.7152 * px[i * 4 + 1] + 0.0722 * px[i * 4 + 2]) / 255;
+  const on = dither(light, width, height, img.dataset.method);
+  for (let i = 0; i < on.length; i += 1) {
+    const c = on[i] ? ink : ground;
+    px[i * 4] = c[0]; px[i * 4 + 1] = c[1]; px[i * 4 + 2] = c[2]; px[i * 4 + 3] = 255;
+  }
+  ctx.putImageData(frame, 0, 0);
+  return true;
+}
+
+function setUpImage(img) {
+  const figure = img.closest('.z-bit');
+  const dial = figure?.querySelector('[data-bit-dial]');
+  const output = figure?.querySelector('output');
+  const canvas = document.createElement('canvas');
+  canvas.setAttribute('role', 'img');
+  canvas.setAttribute('aria-label', img.alt);
+  let retries = 0;
+  const draw = () => {
+    const width = Number(dial?.value ?? img.dataset.bit);
+    try {
+      if (!filterImage(img, canvas, width)) {
+        if (retries++ < 40) setTimeout(draw, 50);
+        return;
+      }
+    } catch {
+      // Images from another site without CORS can't be read. The original stays on show.
+      canvas.remove();
+      img.hidden = false;
+      if (dial) dial.closest('.z-dial').hidden = true;
+      return;
+    }
+    if (output) output.textContent = `${width} dots`;
+  };
+  const start = () => {
+    // Draw while the image is still on show: Safari may drop the pixels of a hidden image and draw nothing.
+    img.before(canvas);
+    draw();
+    img.hidden = true;
+    dial?.addEventListener('input', draw);
+  };
+  // Safari can report an image complete before its pixels are decoded, and drawing it then gives a blank canvas,
+  // so wait for decode() before drawing.
+  let started = false;
+  const ready = () => {
+    const go = () => { if (!started) { started = true; start(); } };
+    if (img.decode) img.decode().then(go, go); else go();
+  };
+  if (img.complete && img.naturalWidth) ready();
+  else img.addEventListener('load', ready, { once: true });
+}
+
+
+// Links in the reading open in a new tab, so the page stays where it was. In-page anchors and the way home do not.
+function openLinksInNewTabs() {
+  for (const a of document.querySelectorAll('a[href]')) {
+    const href = a.getAttribute('href');
+    if (href.startsWith('#') || href === '/' || a.closest('.z-folio, [data-contents], [data-paginate]')) continue;
+    a.target = '_blank';
+    a.rel = 'noopener';
+  }
+}
+
+// A long list shows a page at a time: <ul data-paginate="8">. Two arrows go after the list's heading
+// (the element named by data-paginate-label, or the list's previous sibling). Without JavaScript every item shows.
+function paginate(list) {
+  const items = [...list.children];
+  const size = Number(list.dataset.paginate) || 8;
+  const pages = Math.ceil(items.length / size);
+  if (pages < 2) return;
+  const label = document.getElementById(list.dataset.paginateLabel) ?? list.previousElementSibling;
+  const nav = document.createElement('span');
+  nav.className = 'z-pager';
+  const button = (text, name) => Object.assign(document.createElement('button'), { type: 'button', textContent: text, ariaLabel: name });
+  const newer = button('←', 'Newer articles');
+  const older = button('→', 'Older articles');
+  nav.append(newer, older);
+  label.classList.add('z-pager-host');
+  label.append(nav);
+  let page = Math.min(pages, Math.max(1, Number(new URLSearchParams(location.search).get('page')) || 1));
+  const show = () => {
+    items.forEach((li, i) => { li.hidden = Math.floor(i / size) !== page - 1; });
+    newer.disabled = page === 1;
+    older.disabled = page === pages;
+    const url = new URL(location.href);
+    page === 1 ? url.searchParams.delete('page') : url.searchParams.set('page', page);
+    history.replaceState(null, '', url);
+  };
+  newer.addEventListener('click', () => { page -= 1; show(); });
+  older.addEventListener('click', () => { page += 1; show(); });
+  // The arrow keys press the arrows, unless the page already uses them to turn spreads.
+  if (!spreads.length) {
+    addEventListener('keydown', (e) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+      const target = { ArrowLeft: newer, ArrowRight: older }[e.key];
+      if (!target || target.disabled) return;
+      e.preventDefault();
+      target.click();
+    });
+    // On touch screens, swiping left shows older articles and swiping right newer ones.
+    onSwipe((step) => {
+      const target = step > 0 ? older : newer;
+      if (!target.disabled) target.click();
+    });
+  }
+  show();
+}
+
+buildContents();
+drawSprites();
+if (spreads.length) buildFolio();
+document.querySelectorAll('img[data-bit]').forEach(setUpImage);
+enableGridOverlay();
+document.querySelectorAll('[data-paginate]').forEach(paginate);
+openLinksInNewTabs();
+if (document.querySelector('[data-particles]')) import('./particles.js').then((m) => m.startParticles());

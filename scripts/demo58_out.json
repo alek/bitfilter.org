@@ -1,0 +1,664 @@
+{
+ "retrieved": "December 15, 2026",
+ "venues": [
+  {
+   "name": "La MaMa",
+   "kind": "theater",
+   "status": "active",
+   "addr": "66 East 4th Street, New York, NY",
+   "latlon": [
+    40.726327,
+    -73.9901978
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Performance Space New York",
+   "kind": "theater",
+   "status": "active",
+   "addr": "150 First Avenue, New York, NY",
+   "latlon": [
+    40.727,
+    -73.986
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Performing Garage (Wooster Group)",
+   "kind": "theater",
+   "status": "active",
+   "addr": "33 Wooster Street, New York, NY",
+   "latlon": [
+    40.7223134,
+    -74.0029166
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Soho Rep",
+   "kind": "theater",
+   "status": "active",
+   "addr": "46 Walker Street, New York, NY",
+   "latlon": [
+    40.7193097,
+    -74.003517
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "HERE",
+   "kind": "theater",
+   "status": "active",
+   "addr": "145 Avenue of the Americas, New York, NY",
+   "latlon": [
+    40.7250601,
+    -74.0050764
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Abrons Arts Center",
+   "kind": "theater",
+   "status": "active",
+   "addr": "466 Grand Street, New York, NY",
+   "latlon": [
+    40.7152783,
+    -73.9838931
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Dixon Place",
+   "kind": "theater",
+   "status": "active",
+   "addr": "161 Chrystie Street, New York, NY",
+   "latlon": [
+    40.7205462,
+    -73.9927925
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Bushwick Starr",
+   "kind": "theater",
+   "status": "active",
+   "addr": "419 Eldert Street, Brooklyn, NY",
+   "latlon": [
+    40.69352,
+    -73.9065307
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "St. Ann's Warehouse",
+   "kind": "theater",
+   "status": "active",
+   "addr": "45 Water Street, Brooklyn, NY",
+   "latlon": [
+    40.7036434,
+    -73.992813
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Danspace Project",
+   "kind": "dance",
+   "status": "active",
+   "addr": "131 East 10th Street, New York, NY",
+   "latlon": [
+    40.730341,
+    -73.9871194
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Movement Research at Judson Church",
+   "kind": "dance",
+   "status": "active",
+   "addr": "55 Washington Square South, New York, NY",
+   "latlon": [
+    40.730295,
+    -73.998307
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "New York Live Arts",
+   "kind": "dance",
+   "status": "active",
+   "addr": "219 West 19th Street, New York, NY",
+   "latlon": [
+    40.7421473,
+    -73.998316
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Kitchen (at Westbeth)",
+   "kind": "dance",
+   "status": "moved",
+   "addr": "55 Bethune Street, New York, NY",
+   "latlon": [
+    40.7368831,
+    -74.0085005
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Stone at the New School",
+   "kind": "music",
+   "status": "active",
+   "addr": "55 West 13th Street, New York, NY",
+   "latlon": [
+    40.7365695,
+    -73.9964883
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Blank Forms (151 Lafayette)",
+   "kind": "music",
+   "status": "moved",
+   "addr": "151 Lafayette Street, New York, NY",
+   "latlon": [
+    40.7195904,
+    -73.9992801
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Roulette",
+   "kind": "music",
+   "status": "active",
+   "addr": "509 Atlantic Avenue, Brooklyn, NY",
+   "latlon": [
+    40.6855576,
+    -73.9807166
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "ISSUE Project Room",
+   "kind": "music",
+   "status": "active",
+   "addr": "22 Boerum Place, Brooklyn, NY",
+   "latlon": [
+    40.6907684,
+    -73.9897754
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "BAM",
+   "kind": "music",
+   "status": "active",
+   "addr": "30 Lafayette Avenue, Brooklyn, NY",
+   "latlon": [
+    40.6864218,
+    -73.9778486
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Public Records",
+   "kind": "club",
+   "status": "active",
+   "addr": "233 Butler Street, Brooklyn, NY",
+   "latlon": [
+    40.6821674,
+    -73.9863886
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Elsewhere",
+   "kind": "club",
+   "status": "active",
+   "addr": "599 Johnson Avenue, Brooklyn, NY",
+   "latlon": [
+    40.7094772,
+    -73.9232355
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Bossa Nova Civic Club",
+   "kind": "club",
+   "status": "active",
+   "addr": "1271 Myrtle Avenue, Brooklyn, NY",
+   "latlon": [
+    40.6979767,
+    -73.9279584
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Nowadays",
+   "kind": "club",
+   "status": "active",
+   "addr": "56-06 Cooper Avenue, Queens, NY",
+   "latlon": [
+    40.6924461,
+    -73.9015127
+   ],
+   "borough": "Queens"
+  },
+  {
+   "name": "Knockdown Center",
+   "kind": "club",
+   "status": "active",
+   "addr": "52-19 Flushing Avenue, Queens, NY",
+   "latlon": [
+    40.7152855,
+    -73.9136479
+   ],
+   "borough": "Queens"
+  },
+  {
+   "name": "Saint Vitus",
+   "kind": "club",
+   "status": "closed",
+   "addr": "1120 Manhattan Avenue, Brooklyn, NY",
+   "latlon": [
+    40.7367784,
+    -73.9551724
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "TBA",
+   "kind": "club",
+   "status": "closed",
+   "addr": "395 Wythe Avenue, Brooklyn, NY",
+   "latlon": [
+    40.7111986,
+    -73.9663773
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Black Flamingo",
+   "kind": "club",
+   "status": "closed",
+   "addr": "168 Borinquen Place, Brooklyn, NY",
+   "latlon": [
+    40.7105116,
+    -73.9541345
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Artists Space",
+   "kind": "art",
+   "status": "active",
+   "addr": "80 White Street, New York, NY",
+   "latlon": [
+    40.7177027,
+    -74.0021953
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "White Columns",
+   "kind": "art",
+   "status": "active",
+   "addr": "91 Horatio Street, New York, NY",
+   "latlon": [
+    40.7388498,
+    -74.0083132
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Participant Inc",
+   "kind": "art",
+   "status": "active",
+   "addr": "253 East Houston Street, New York, NY",
+   "latlon": [
+    40.7216371,
+    -73.9852653
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Swiss Institute (250 Bowery from 2027)",
+   "kind": "art",
+   "status": "moved",
+   "addr": "250 Bowery, New York, NY",
+   "latlon": [
+    40.7230843,
+    -73.993388
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "New Museum",
+   "kind": "art",
+   "status": "active",
+   "addr": "235 Bowery, New York, NY",
+   "latlon": [
+    40.7223463,
+    -73.9928406
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Whitney Museum",
+   "kind": "art",
+   "status": "active",
+   "addr": "99 Gansevoort Street, New York, NY",
+   "latlon": [
+    40.7396451,
+    -74.008921
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "MoMA PS1",
+   "kind": "art",
+   "status": "active",
+   "addr": "22-25 Jackson Avenue, Queens, NY",
+   "latlon": [
+    40.7449763,
+    -73.9477968
+   ],
+   "borough": "Queens"
+  },
+  {
+   "name": "Brooklyn Museum",
+   "kind": "art",
+   "status": "active",
+   "addr": "200 Eastern Parkway, Brooklyn, NY",
+   "latlon": [
+    40.6709546,
+    -73.9632948
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Anthology Film Archives",
+   "kind": "film",
+   "status": "active",
+   "addr": "32 Second Avenue, New York, NY",
+   "latlon": [
+    40.7246,
+    -73.9906
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Light Industry",
+   "kind": "film",
+   "status": "active",
+   "addr": "361 Stagg Street, Brooklyn, NY",
+   "latlon": [
+    40.7105737,
+    -73.9343427
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Spectacle Theater",
+   "kind": "film",
+   "status": "active",
+   "addr": "124 South 3rd Street, Brooklyn, NY",
+   "latlon": [
+    40.7124693,
+    -73.9628461
+   ],
+   "borough": "Brooklyn"
+  },
+  {
+   "name": "Metrograph",
+   "kind": "film",
+   "status": "active",
+   "addr": "7 Ludlow Street, New York, NY",
+   "latlon": [
+    40.7151052,
+    -73.9911717
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Poetry Project",
+   "kind": "word",
+   "status": "active",
+   "addr": "131 East 10th Street, New York, NY",
+   "latlon": [
+    40.730341,
+    -73.9871194
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Printed Matter",
+   "kind": "word",
+   "status": "active",
+   "addr": "231 11th Avenue, New York, NY",
+   "latlon": [
+    40.7506824,
+    -74.0059313
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "The Shed",
+   "kind": "crossover",
+   "status": "active",
+   "addr": "545 West 30th Street, New York, NY",
+   "latlon": [
+    40.7532813,
+    -74.0026711
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Park Avenue Armory",
+   "kind": "crossover",
+   "status": "active",
+   "addr": "643 Park Avenue, New York, NY",
+   "latlon": [
+    40.7672334,
+    -73.9655036
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Little Island",
+   "kind": "crossover",
+   "status": "active",
+   "addr": "Little Island, New York, NY",
+   "latlon": [
+    40.7420041,
+    -74.0106105
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Lincoln Center",
+   "kind": "crossover",
+   "status": "active",
+   "addr": "10 Lincoln Center Plaza, New York, NY",
+   "latlon": [
+    40.7725,
+    -73.9835
+   ],
+   "borough": "Manhattan"
+  },
+  {
+   "name": "Pioneer Works",
+   "kind": "music",
+   "status": "active",
+   "addr": "159 Pioneer Street, Brooklyn, NY",
+   "latlon": [
+    40.679378,
+    -74.011894
+   ],
+   "borough": "Brooklyn"
+  }
+ ],
+ "by_borough": {
+  "Manhattan": 27,
+  "Brooklyn": 15,
+  "Queens": 3
+ },
+ "active_by_borough": {
+  "Manhattan": 27,
+  "Brooklyn": 12,
+  "Queens": 3
+ },
+ "by_kind": {
+  "theater": 9,
+  "dance": 4,
+  "music": 6,
+  "club": 8,
+  "art": 8,
+  "film": 4,
+  "word": 2,
+  "crossover": 4
+ },
+ "within_1_5km": {
+  "St. Mark's Church": [
+   "Anthology Film Archives",
+   "Danspace Project",
+   "Dixon Place",
+   "La MaMa",
+   "Movement Research at Judson Church",
+   "New Museum",
+   "Participant Inc",
+   "Performance Space New York",
+   "Swiss Institute (250 Bowery from 2027)",
+   "The Poetry Project",
+   "The Stone at the New School"
+  ],
+  "BAM": [
+   "BAM",
+   "ISSUE Project Room",
+   "Public Records",
+   "Roulette"
+  ],
+  "Canal and Division": [
+   "Abrons Arts Center",
+   "Anthology Film Archives",
+   "Artists Space",
+   "Blank Forms (151 Lafayette)",
+   "Dixon Place",
+   "La MaMa",
+   "Metrograph",
+   "New Museum",
+   "Participant Inc",
+   "Soho Rep",
+   "St. Ann's Warehouse",
+   "Swiss Institute (250 Bowery from 2027)",
+   "The Performing Garage (Wooster Group)"
+  ]
+ },
+ "lifespans": [
+  {
+   "name": "Sperone Westwater",
+   "start": 1975,
+   "end": 2025
+  },
+  {
+   "name": "Light Industry",
+   "start": 2008,
+   "end": null
+  },
+  {
+   "name": "Spectacle Theater",
+   "start": 2010,
+   "end": null
+  },
+  {
+   "name": "Clearing (New York)",
+   "start": 2011,
+   "end": 2025
+  },
+  {
+   "name": "Saint Vitus",
+   "start": 2011,
+   "end": 2024
+  },
+  {
+   "name": "Sleep No More (New York)",
+   "start": 2011,
+   "end": 2025
+  },
+  {
+   "name": "Venus Over Manhattan",
+   "start": 2012,
+   "end": 2025
+  },
+  {
+   "name": "JTT",
+   "start": 2012,
+   "end": 2023
+  },
+  {
+   "name": "Prototype festival",
+   "start": 2013,
+   "end": null
+  },
+  {
+   "name": "TBA",
+   "start": 2013,
+   "end": 2025
+  },
+  {
+   "name": "Black Flamingo",
+   "start": 2015,
+   "end": 2025
+  },
+  {
+   "name": "Blank Forms",
+   "start": 2016,
+   "end": null
+  },
+  {
+   "name": "The Stone at the New School",
+   "start": 2018,
+   "end": null
+  },
+  {
+   "name": "The Shed",
+   "start": 2019,
+   "end": null
+  },
+  {
+   "name": "Public Records",
+   "start": 2019,
+   "end": null
+  },
+  {
+   "name": "Little Island",
+   "start": 2021,
+   "end": null
+  },
+  {
+   "name": "The Kitchen at Westbeth (temporary)",
+   "start": 2022,
+   "end": null
+  },
+  {
+   "name": "Stephen Friedman (Tribeca)",
+   "start": 2023,
+   "end": 2026
+  },
+  {
+   "name": "Under the Radar (independent)",
+   "start": 2024,
+   "end": null
+  },
+  {
+   "name": "Bushwick Starr (Eldert St.)",
+   "start": 2024,
+   "end": null
+  },
+  {
+   "name": "Life and Trust",
+   "start": 2024,
+   "end": 2025
+  }
+ ],
+ "closed_2023_2026": 10
+}

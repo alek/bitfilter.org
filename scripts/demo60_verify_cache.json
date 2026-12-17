@@ -1,0 +1,1072 @@
+{
+ "arxiv:2312.02799": {
+  "ok": true,
+  "title": "Conway's Game of Life is Omniperiodic",
+  "authors": [
+   "Nico Brown",
+   "Carson Cheng",
+   "Tanner Jacobi",
+   "Maia Karpovich"
+  ],
+  "date": "2023-12-05"
+ },
+ "arxiv:1910.03740": {
+  "ok": true,
+  "title": "The Resolution of Keller's Conjecture",
+  "authors": [
+   "Joshua Brakensiek",
+   "Marijn Heule",
+   "John Mackey",
+   "David Narv\u00e1ez"
+  ],
+  "date": "2019-10-09"
+ },
+ "arxiv:2304.00895": {
+  "ok": true,
+  "title": "A computation of the ninth Dedekind Number",
+  "authors": [
+   "Christian J\u00e4kel"
+  ],
+  "date": "2023-04-03"
+ },
+ "arxiv:cs/0011047": {
+  "ok": true,
+  "title": "Dancing links",
+  "authors": [
+   "Donald E. Knuth"
+  ],
+  "date": "2000-11-15"
+ },
+ "arxiv:2509.12337": {
+  "ok": true,
+  "title": "Determination of the fifth Busy Beaver value",
+  "authors": [
+   " The bbchallenge Collaboration",
+   "Justin Blanchard",
+   "Daniel Briggs",
+   "Konrad Deka"
+  ],
+  "date": "2025-09-15"
+ },
+ "arxiv:2211.00241": {
+  "ok": true,
+  "title": "Adversarial Policies Beat Superhuman Go AIs",
+  "authors": [
+   "Tony T. Wang",
+   "Adam Gleave",
+   "Tom Tseng",
+   "Kellin Pelrine"
+  ],
+  "date": "2022-11-01"
+ },
+ "arxiv:1909.03562": {
+  "ok": true,
+  "title": "Almost all orbits of the Collatz map attain almost bounded values",
+  "authors": [
+   "Terence Tao"
+  ],
+  "date": "2019-09-08"
+ },
+ "arxiv:2310.19387": {
+  "ok": true,
+  "title": "Othello is Solved",
+  "authors": [
+   "Hiroki Takizawa"
+  ],
+  "date": "2023-10-30"
+ },
+ "arxiv:2403.00737": {
+  "ok": true,
+  "title": "Happy Ending: An Empty Hexagon in Every Set of 30 Points",
+  "authors": [
+   "Marijn J. H. Heule",
+   "Manfred Scheucher"
+  ],
+  "date": "2024-03-01"
+ },
+ "arxiv:1711.08076": {
+  "ok": true,
+  "title": "Schur Number Five",
+  "authors": [
+   "Marijn J. H. Heule"
+  ],
+  "date": "2017-11-21"
+ },
+ "arxiv:2304.03039": {
+  "ok": true,
+  "title": "A computation of D(9) using FPGA Supercomputing",
+  "authors": [
+   "Lennart Van Hirtum",
+   "Patrick De Causmaecker",
+   "Jens Goemaere",
+   "Tobias Kenter"
+  ],
+  "date": "2023-04-06"
+ },
+ "arxiv:2409.15709": {
+  "ok": true,
+  "title": "$R(5,5)\\le 46$",
+  "authors": [
+   "Vigleik Angeltveit",
+   "Brendan D. McKay"
+  ],
+  "date": "2024-09-24"
+ },
+ "arxiv:2406.12843": {
+  "ok": true,
+  "title": "Can Go AIs be adversarially robust?",
+  "authors": [
+   "Tom Tseng",
+   "Euan McLean",
+   "Kellin Pelrine",
+   "Tony T. Wang"
+  ],
+  "date": "2024-06-18"
+ },
+ "arxiv:1604.08657": {
+  "ok": true,
+  "title": "On the Erdos-Szekeres convex polygon problem",
+  "authors": [
+   "Andrew Suk"
+  ],
+  "date": "2016-04-29"
+ },
+ "arxiv:1008.2320": {
+  "ok": true,
+  "title": "Computer analysis of Sprouts with nimbers",
+  "authors": [
+   "Julien Lemoine",
+   "Simon Viennot"
+  ],
+  "date": "2010-08-13"
+ },
+ "arxiv:2407.02426": {
+  "ok": true,
+  "title": "Skelet #17 and the fifth Busy Beaver number",
+  "authors": [
+   "Chris Xu"
+  ],
+  "date": "2024-07-02"
+ },
+ "arxiv:2306.04007": {
+  "ok": true,
+  "title": "The asymptotics of $r(4,t)$",
+  "authors": [
+   "Sam Mattheus",
+   "Jacques Verstraete"
+  ],
+  "date": "2023-06-06"
+ },
+ "arxiv:1902.10565": {
+  "ok": true,
+  "title": "Accelerating Self-Play Learning in Go",
+  "authors": [
+   "David J. Wu"
+  ],
+  "date": "2019-02-27"
+ },
+ "arxiv:1605.00723": {
+  "ok": true,
+  "title": "Solving and Verifying the boolean Pythagorean Triples problem via Cube-and-Conquer",
+  "authors": [
+   "Marijn J. H. Heule",
+   "Oliver Kullmann",
+   "Victor W. Marek"
+  ],
+  "date": "2016-05-03"
+ },
+ "arxiv:2303.09521": {
+  "ok": true,
+  "title": "An exponential improvement for diagonal Ramsey",
+  "authors": [
+   "Marcelo Campos",
+   "Simon Griffiths",
+   "Robert Morris",
+   "Julian Sahasrabudhe"
+  ],
+  "date": "2023-03-16"
+ },
+ "arxiv:1808.02923": {
+  "ok": true,
+  "title": "The Conway knot is not slice",
+  "authors": [
+   "Lisa Piccirillo"
+  ],
+  "date": "2018-08-08"
+ },
+ "arxiv:1911.01547": {
+  "ok": true,
+  "title": "On the Measure of Intelligence",
+  "authors": [
+   "Fran\u00e7ois Chollet"
+  ],
+  "date": "2019-11-05"
+ },
+ "arxiv:2411.19826": {
+  "ok": true,
+  "title": "Optimality of Gerver's Sofa",
+  "authors": [
+   "Jineon Baek"
+  ],
+  "date": "2024-11-29"
+ },
+ "arxiv:2303.10798": {
+  "ok": true,
+  "title": "An aperiodic monotile",
+  "authors": [
+   "David Smith",
+   "Joseph Samuel Myers",
+   "Craig S. Kaplan",
+   "Chaim Goodman-Strauss"
+  ],
+  "date": "2023-03-20"
+ },
+ "arxiv:2511.22427": {
+  "ok": true,
+  "title": "Nine and ten lonely runners",
+  "authors": [
+   "Tanupat Trakulthongchai"
+  ],
+  "date": "2025-11-27"
+ },
+ "arxiv:1706.06708": {
+  "ok": true,
+  "title": "Solving the Rubik's Cube Optimally is NP-complete",
+  "authors": [
+   "Erik D. Demaine",
+   "Sarah Eisenstat",
+   "Mikhail Rudoy"
+  ],
+  "date": "2017-06-21"
+ },
+ "arxiv:1203.1895": {
+  "ok": true,
+  "title": "Classic Nintendo Games are (Computationally) Hard",
+  "authors": [
+   "Greg Aloupis",
+   "Erik D. Demaine",
+   "Alan Guo",
+   "Giovanni Viglietta"
+  ],
+  "date": "2012-03-08"
+ },
+ "arxiv:2305.17743": {
+  "ok": true,
+  "title": "A chiral aperiodic monotile",
+  "authors": [
+   "David Smith",
+   "Joseph Samuel Myers",
+   "Craig S. Kaplan",
+   "Chaim Goodman-Strauss"
+  ],
+  "date": "2023-05-28"
+ },
+ "arxiv:1201.0749": {
+  "ok": true,
+  "title": "There is no 16-Clue Sudoku: Solving the Sudoku Minimum Number of Clues Problem",
+  "authors": [
+   "Gary McGuire",
+   "Bastian Tugemann",
+   "Gilles Civario"
+  ],
+  "date": "2012-01-01"
+ },
+ "arxiv:2506.13131": {
+  "ok": true,
+  "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "authors": [
+   "Alexander Novikov",
+   "Ng\u00e2n V\u0169",
+   "Marvin Eisenberger",
+   "Emilien Dupont"
+  ],
+  "date": "2025-06-16"
+ },
+ "arxiv:1804.02385": {
+  "ok": true,
+  "title": "The chromatic number of the plane is at least 5",
+  "authors": [
+   "Aubrey D. N. J. de Grey"
+  ],
+  "date": "2018-04-08"
+ },
+ "arxiv:1605.09223": {
+  "ok": true,
+  "title": "On large subsets of $F_q^n$ with no three-term arithmetic progression",
+  "authors": [
+   "Jordan S. Ellenberg",
+   "Dion Gijswijt"
+  ],
+  "date": "2016-05-30"
+ },
+ "arxiv:1107.1010": {
+  "ok": true,
+  "title": "Counting the number of solutions to the Erdos-Straus equation on unit fractions",
+  "authors": [
+   "Christian Elsholtz",
+   "Terence Tao"
+  ],
+  "date": "2011-07-06"
+ },
+ "arxiv:2509.14111": {
+  "ok": true,
+  "title": "The lonely runner conjecture holds for eight runners",
+  "authors": [
+   "Matthieu Rosenfeld"
+  ],
+  "date": "2025-09-17"
+ },
+ "arxiv:2511.02864": {
+  "ok": true,
+  "title": "Mathematical exploration and discovery at scale",
+  "authors": [
+   "Bogdan Georgiev",
+   "Javier G\u00f3mez-Serrano",
+   "Terence Tao",
+   "Adam Zsolt Wagner"
+  ],
+  "date": "2025-11-03"
+ },
+ "arxiv:2211.09055": {
+  "ok": true,
+  "title": "A constant lower bound for the union-closed sets conjecture",
+  "authors": [
+   "Justin Gilmer"
+  ],
+  "date": "2022-11-16"
+ },
+ "arxiv:1904.09828": {
+  "ok": true,
+  "title": "Magic: The Gathering is Turing Complete",
+  "authors": [
+   "Alex Churchill",
+   "Stella Biderman",
+   "Austin Herrick"
+  ],
+  "date": "2019-03-24"
+ },
+ "arxiv:2205.00127": {
+  "ok": true,
+  "title": "Baba is You is Undecidable",
+  "authors": [
+   "Jonathan Geller"
+  ],
+  "date": "2022-04-30"
+ },
+ "arxiv:2512.01912": {
+  "ok": true,
+  "title": "The lonely runner conjecture holds for nine runners",
+  "authors": [
+   "Matthieu Rosenfeld"
+  ],
+  "date": "2025-12-01"
+ },
+ "arxiv:2605.20695": {
+  "ok": true,
+  "title": "Remarks on the disproof of the unit distance conjecture",
+  "authors": [
+   "Noga Alon",
+   "Thomas F. Bloom",
+   "W. T. Gowers",
+   "Daniel Litt"
+  ],
+  "date": "2026-05-20"
+ },
+ "arxiv:2309.12288": {
+  "ok": true,
+  "title": "The Reversal Curse: LLMs trained on \"A is B\" fail to learn \"B is A\"",
+  "authors": [
+   "Lukas Berglund",
+   "Meg Tong",
+   "Max Kaufmann",
+   "Mikita Balesni"
+  ],
+  "date": "2023-09-21"
+ },
+ "arxiv:2601.10904": {
+  "ok": true,
+  "title": "ARC Prize 2025: Technical Report",
+  "authors": [
+   "Fran\u00e7ois Chollet",
+   "Mike Knoop",
+   "Gregory Kamradt",
+   "Bryan Landers"
+  ],
+  "date": "2026-01-15"
+ },
+ "arxiv:2603.24621": {
+  "ok": true,
+  "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+  "authors": [
+   "ARC Prize Foundation"
+  ],
+  "date": "2026-03-24"
+ },
+ "arxiv:2411.04872": {
+  "ok": true,
+  "title": "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI",
+  "authors": [
+   "Elliot Glazer",
+   "Ege Erdil",
+   "Tamay Besiroglu",
+   "Diego Chicharro"
+  ],
+  "date": "2024-11-07"
+ },
+ "arxiv:2510.04871": {
+  "ok": true,
+  "title": "Less is More: Recursive Reasoning with Tiny Networks",
+  "authors": [
+   "Alexia Jolicoeur-Martineau"
+  ],
+  "date": "2025-10-06"
+ },
+ "arxiv:2505.11831": {
+  "ok": true,
+  "title": "ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems",
+  "authors": [
+   "Francois Chollet",
+   "Mike Knoop",
+   "Gregory Kamradt",
+   "Bryan Landers"
+  ],
+  "date": "2025-05-17"
+ },
+ "arxiv:2406.02061": {
+  "ok": true,
+  "title": "Alice in Wonderland: Simple Tasks Showing Complete Reasoning Breakdown in State-Of-the-Art Large Language Models",
+  "authors": [
+   "Marianna Nezhurina",
+   "Lucia Cipolina-Kun",
+   "Mehdi Cherti",
+   "Jenia Jitsev"
+  ],
+  "date": "2024-06-04"
+ },
+ "arxiv:2412.04604": {
+  "ok": true,
+  "title": "ARC Prize 2024: Technical Report",
+  "authors": [
+   "Francois Chollet",
+   "Mike Knoop",
+   "Gregory Kamradt",
+   "Bryan Landers"
+  ],
+  "date": "2024-12-05"
+ },
+ "doi:10.1038/scientificamerican1070-120": {
+  "ok": true,
+  "title": "Mathematical Games",
+  "container": "Scientific American",
+  "authors": [
+   "Martin Gardner"
+  ],
+  "year": 1970
+ },
+ "doi:10.1201/9780429487330": {
+  "ok": true,
+  "title": "Winning Ways for Your Mathematical Plays",
+  "container": "",
+  "authors": [
+   "Elwyn R. Berlekamp",
+   "John H. Conway",
+   "Richard K. Guy"
+  ],
+  "year": 2018
+ },
+ "doi:10.1201/9781439864159": {
+  "ok": true,
+  "title": "On Numbers and Games",
+  "container": "",
+  "authors": [
+   "John H. Conway"
+  ],
+  "year": 2000
+ },
+ "doi:10.1007/978-1-4612-4808-8_53": {
+  "ok": true,
+  "title": "The Weird and Wonderful Chemistry of Audioactive Decay",
+  "container": "Open Problems in Communication and Computation",
+  "authors": [
+   "J. H. Conway"
+  ],
+  "year": 1987
+ },
+ "doi:10.1007/978-1-4612-4808-8_2": {
+  "ok": true,
+  "title": "FRACTRAN: A Simple Universal Programming Language for Arithmetic",
+  "container": "Open Problems in Communication and Computation",
+  "authors": [
+   "J. H. Conway"
+  ],
+  "year": 1987
+ },
+ "doi:10.1007/s10701-006-9068-6": {
+  "ok": true,
+  "title": "The Free Will Theorem",
+  "container": "Foundations of Physics",
+  "authors": [
+   "John Conway",
+   "Simon Kochen"
+  ],
+  "year": 2006
+ },
+ "doi:10.1112/blms/11.3.308": {
+  "ok": true,
+  "title": "Monstrous Moonshine",
+  "container": "Bulletin of the London Mathematical Society",
+  "authors": [
+   "J. H. Conway",
+   "S. P. Norton"
+  ],
+  "year": 1979
+ },
+ "doi:10.1017/S0963548306008303": {
+  "ok": true,
+  "title": "The Angel of Power 2 Wins",
+  "container": "Combinatorics, Probability and Computing",
+  "authors": [
+   "ANDR\u00c1S M\u00c1TH\u00c9"
+  ],
+  "year": 2007
+ },
+ "doi:10.1016/j.tcs.2007.05.001": {
+  "ok": true,
+  "title": "Preface",
+  "container": "Theoretical Computer Science",
+  "authors": [
+   "G. Rozenberg"
+  ],
+  "year": 2007
+ },
+ "url:https://library.slmath.org/books/Book29/files/conway.pdf": {
+  "ok": true,
+  "status": 200,
+  "title": ""
+ },
+ "url:https://oeis.org/A248380/a248380.pdf": {
+  "ok": true,
+  "status": 200,
+  "title": ""
+ },
+ "doi:10.1007/978-0-387-26677-0": {
+  "ok": true,
+  "title": "Unsolved Problems in Number Theory",
+  "container": "Problem Books in Mathematics",
+  "authors": [
+   "Richard K. Guy"
+  ],
+  "year": 2004
+ },
+ "url:https://www.gathering4gardner.org/": {
+  "ok": true,
+  "status": 200,
+  "title": "Gathering 4 Gardner &#8211; G4G stimulates curiosity and the playful exchange of ideas and critical thinking in recreati"
+ },
+ "url:https://oeis.org/": {
+  "ok": true,
+  "status": 200,
+  "title": "The On-Line Encyclopedia of Integer Sequences (OEIS)"
+ },
+ "url:https://oeis.org/A005150": {
+  "ok": true,
+  "status": 200,
+  "title": "A005150 - OEIS"
+ },
+ "url:https://oeis.org/A014715": {
+  "ok": true,
+  "status": 200,
+  "title": "A014715 - OEIS"
+ },
+ "url:https://oeis.org/A002188": {
+  "ok": true,
+  "status": 200,
+  "title": "A002188 - OEIS"
+ },
+ "doi:10.1007/978-3-540-72504-6_49": {
+  "ok": true,
+  "title": "The Undecidability of the Generalized Collatz Problem",
+  "container": "Lecture Notes in Computer Science",
+  "authors": [
+   "Stuart A. Kurtz",
+   "Janos Simon"
+  ],
+  "year": null
+ },
+ "doi:10.1080/00029890.1985.11971528": {
+  "ok": true,
+  "title": "The 3\n                    <i>x</i>\n                    + 1 Problem and its Generalizations",
+  "container": "The American Mathematical Monthly",
+  "authors": [
+   "Jeffrey C. Lagarias"
+  ],
+  "year": 1985
+ },
+ "url:https://www-cs-faculty.stanford.edu/~knuth/taocp.html": {
+  "ok": true,
+  "status": 200,
+  "title": "The Art of Computer Programming"
+ },
+ "url:https://cs.stanford.edu/~knuth/papers/claude-cycles.pdf": {
+  "ok": true,
+  "status": 200,
+  "title": ""
+ },
+ "url:https://cs.stanford.edu/~knuth/chatGPT20.txt": {
+  "ok": true,
+  "status": 200,
+  "title": ""
+ },
+ "url:https://cs.stanford.edu/~knuth/alternative_hamiltonian_decomposition.pdf": {
+  "ok": true,
+  "status": 200,
+  "title": ""
+ },
+ "url:https://github.com/kim-em/KnuthClaudeLean": {
+  "ok": true,
+  "status": 200,
+  "title": "GitHub - kim-em/KnuthClaudeLean: Lean 4 formalization of Knuth&#39;s &#39;Claude&#39;s Cycles&#39; paper \u00b7 GitHub"
+ },
+ "url:https://www-cs-faculty.stanford.edu/~knuth/": {
+  "ok": true,
+  "status": 200,
+  "title": "Don Knuth's Home Page"
+ },
+ "doi:10.1017/S0305004100031509": {
+  "ok": true,
+  "title": "The\n                    <i>G</i>\n                    -values of various games",
+  "container": "Mathematical Proceedings of the Cambridge Philosophical Society",
+  "authors": [
+   "Richard K. Guy",
+   "Cedric A. B. Smith"
+  ],
+  "year": 1956
+ },
+ "doi:10.1016/j.jcta.2007.06.003": {
+  "ok": true,
+  "title": "Enumerating split-pair arrangements",
+  "container": "Journal of Combinatorial Theory, Series A",
+  "authors": [
+   "Ron Graham",
+   "Nan Zang"
+  ],
+  "year": 2008
+ },
+ "doi:10.1090/gsm/146": {
+  "ok": true,
+  "title": "Combinatorial Game Theory",
+  "container": "Graduate Studies in Mathematics",
+  "authors": [
+   "Aaron Siegel"
+  ],
+  "year": 2013
+ },
+ "doi:10.1201/9781439863558": {
+  "ok": true,
+  "title": "Mathematical Go",
+  "container": "",
+  "authors": [
+   "Elwyn Berlekamp",
+   "David Wolfe"
+  ],
+  "year": 1994
+ },
+ "doi:10.1080/00029890.1974.11993738": {
+  "ok": true,
+  "title": "Euler and the Zeta Function",
+  "container": "The American Mathematical Monthly",
+  "authors": [
+   "Raymond Ayoub"
+  ],
+  "year": 1974
+ },
+ "doi:10.1080/00029890.1979.11994922": {
+  "ok": true,
+  "title": "The Game of Hex and the Brouwer Fixed-Point Theorem",
+  "container": "The American Mathematical Monthly",
+  "authors": [
+   "David Gale"
+  ],
+  "year": 1979
+ },
+ "doi:10.1609/aaai.v26i1.8144": {
+  "ok": true,
+  "title": "Solving Dots-And-Boxes",
+  "container": "Proceedings of the AAAI Conference on Artificial Intelligence",
+  "authors": [
+   "Joseph Barker",
+   "Richard Korf"
+  ],
+  "year": 2021
+ },
+ "doi:10.1126/science.1144079": {
+  "ok": true,
+  "title": "Checkers Is Solved",
+  "container": "Science",
+  "authors": [
+   "Jonathan Schaeffer",
+   "Neil Burch",
+   "Yngvi Bjo\u0308rnsson",
+   "Akihiro Kishimoto"
+  ],
+  "year": 2007
+ },
+ "doi:10.1038/nature16961": {
+  "ok": true,
+  "title": "Mastering the game of Go with deep neural networks and tree search",
+  "container": "Nature",
+  "authors": [
+   "David Silver",
+   "Aja Huang",
+   "Chris J. Maddison",
+   "Arthur Guez"
+  ],
+  "year": 2016
+ },
+ "doi:10.1126/science.aar6404": {
+  "ok": true,
+  "title": "A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play",
+  "container": "Science",
+  "authors": [
+   "David Silver",
+   "Thomas Hubert",
+   "Julian Schrittwieser",
+   "Ioannis Antonoglou"
+  ],
+  "year": 2018
+ },
+ "url:https://www.quantamagazine.org/maths-game-of-life-reveals-long-sought-repeating-patterns-20240118/": {
+  "ok": true,
+  "status": 200,
+  "title": "Math\u2019s \u2018Game of Life\u2019 Reveals Long&#x2d;Sought Repeating Patterns | Quanta Magazine"
+ },
+ "doi:10.1007/978-3-319-19842-2": {
+  "ok": true,
+  "title": "Turing Machine Universality of the Game of Life",
+  "container": "Emergence, Complexity and Computation",
+  "authors": [
+   "Paul Rendell"
+  ],
+  "year": 2016
+ },
+ "doi:10.1016/0167-2789(86)90237-X": {
+  "ok": true,
+  "title": "Studying artificial life with cellular automata",
+  "container": "Physica D: Nonlinear Phenomena",
+  "authors": [
+   "Christopher G Langton"
+  ],
+  "year": 1986
+ },
+ "doi:10.1016/S0166-218X(01)00185-4": {
+  "ok": false,
+  "status": 404
+ },
+ "doi:10.1090/S0002-9939-1963-0155764-9": {
+  "ok": true,
+  "title": "The converse of Moore\u2019s Garden-of-Eden theorem",
+  "container": "Proceedings of the American Mathematical Society",
+  "authors": [
+   "John Myhill"
+  ],
+  "year": 1963
+ },
+ "url:https://conwaylife.com/wiki/Sir_Robin": {
+  "ok": false,
+  "status": 403,
+  "title": ""
+ },
+ "url:https://conwaylife.com/wiki/0E0P_metacell": {
+  "ok": false,
+  "status": 403,
+  "title": ""
+ },
+ "url:https://conwaylife.com/wiki/Garden_of_Eden": {
+  "ok": false,
+  "status": 403,
+  "title": ""
+ },
+ "url:https://conwaylife.com/wiki/Gosper_glider_gun": {
+  "ok": false,
+  "status": 403,
+  "title": ""
+ },
+ "url:https://wiki.bbchallenge.org/wiki/BB(6)": {
+  "ok": true,
+  "status": 200,
+  "title": "BB(6) - BusyBeaverWiki"
+ },
+ "url:https://wiki.bbchallenge.org/wiki/Antihydra": {
+  "ok": true,
+  "status": 200,
+  "title": "Antihydra - BusyBeaverWiki"
+ },
+ "url:https://www.quantamagazine.org/busy-beaver-hunters-reach-numbers-that-overwhelm-ordinary-math-20250822/": {
+  "ok": true,
+  "status": 200,
+  "title": "Busy Beaver Hunters Reach Numbers That Overwhelm Ordinary Math | Quanta Magazine"
+ },
+ "url:https://www.quantamagazine.org/the-largest-sofa-you-can-move-around-a-corner-20250214/": {
+  "ok": true,
+  "status": 200,
+  "title": "The Largest Sofa You Can Move Around a Corner | Quanta Magazine"
+ },
+ "url:https://openai.com/index/model-disproves-discrete-geometry-conjecture/": {
+  "ok": true,
+  "status": 200,
+  "title": "An OpenAI model has disproved a central conjecture in discrete geometry | OpenAI"
+ },
+ "url:https://www.erdosproblems.com/": {
+  "ok": true,
+  "status": 200,
+  "title": "Erd\u0151s Problems"
+ },
+ "url:https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/": {
+  "ok": true,
+  "status": 200,
+  "title": "Why the Legendary Erd\u0151s Problems Are Falling to AI | Quanta Magazine"
+ },
+ "url:https://the-decoder.com/leading-openai-researcher-announced-a-gpt-5-math-breakthrough-that-never-happened/": {
+  "ok": true,
+  "status": 200,
+  "title": "Leading OpenAI researcher announced a GPT-5 math breakthrough that never happened"
+ },
+ "doi:10.1201/b10581": {
+  "ok": true,
+  "title": "Games, Puzzles, and Computation",
+  "container": "",
+  "authors": [
+   "Robert A. Hearn",
+   "Erik D. Demaine"
+  ],
+  "year": 2009
+ },
+ "doi:10.1142/S0218195904001354": {
+  "ok": true,
+  "title": "TETRIS IS HARD, EVEN TO APPROXIMATE",
+  "container": "International Journal of Computational Geometry &amp; Applications",
+  "authors": [
+   "RON BREUKELAAR",
+   "ERIK D. DEMAINE",
+   "SUSAN HOHENBERGER",
+   "HENDRIK JAN HOOGEBOOM"
+  ],
+  "year": 2004
+ },
+ "doi:10.1016/j.tcs.2005.05.008": {
+  "ok": true,
+  "title": "PSPACE-completeness of sliding-block puzzles and other problems through the nondeterministic constraint logic model of computation",
+  "container": "Theoretical Computer Science",
+  "authors": [
+   "Robert A. Hearn",
+   "Erik D. Demaine"
+  ],
+  "year": 2005
+ },
+ "doi:10.1007/BF03025367": {
+  "ok": true,
+  "title": "Minesweeper is NP-complete",
+  "container": "The Mathematical Intelligencer",
+  "authors": [
+   "Richard Kaye"
+  ],
+  "year": 2000
+ },
+ "doi:10.1137/140973499": {
+  "ok": true,
+  "title": "The Diameter of the Rubik's Cube Group Is Twenty",
+  "container": "SIAM Review",
+  "authors": [
+   "Tomas Rokicki",
+   "Herbert Kociemba",
+   "Morley Davidson",
+   "John Dethridge"
+  ],
+  "year": 2014
+ },
+ "doi:10.1016/0022-0000(78)90045-4": {
+  "ok": true,
+  "title": "On the complexity of some two-person perfect-information games",
+  "container": "Journal of Computer and System Sciences",
+  "authors": [
+   "Thomas J. Schaefer"
+  ],
+  "year": 1978
+ },
+ "doi:10.1016/0097-3165(81)90016-9": {
+  "ok": true,
+  "title": "Computing a perfect strategy for n \u00d7 n chess requires time exponential in n",
+  "container": "Journal of Combinatorial Theory, Series A",
+  "authors": [
+   "Aviezri S Fraenkel",
+   "David Lichtenstein"
+  ],
+  "year": 1981
+ },
+ "url:https://epoch.ai/benchmarks/arc-agi-3/review": {
+  "ok": true,
+  "status": 200,
+  "title": "ARC-AGI-3 \u2013 Benchmark review | Epoch AI"
+ },
+ "doi:10.1038/s41586-025-09962-4": {
+  "ok": true,
+  "title": "A benchmark of expert-level academic questions to assess AI capabilities",
+  "container": "Nature",
+  "authors": [
+   "",
+   "Long Phan",
+   "Alice Gatti",
+   "Nathaniel Li"
+  ],
+  "year": 2026
+ },
+ "doi:10.1038/s41586-023-06747-5": {
+  "ok": true,
+  "title": "Solving olympiad geometry without human demonstrations",
+  "container": "Nature",
+  "authors": [
+   "Trieu H. Trinh",
+   "Yuhuai Wu",
+   "Quoc V. Le",
+   "He He"
+  ],
+  "year": 2024
+ },
+ "doi:10.1016/j.tcs.2007.08.006": {
+  "ok": true,
+  "title": "A solution to the Angel Problem",
+  "container": "Theoretical Computer Science",
+  "authors": [
+   "Oddvar Kloster"
+  ],
+  "year": 2007
+ },
+ "url:https://wwwhomes.uni-bielefeld.de/achim/grundy.html": {
+  "ok": true,
+  "status": 200,
+  "title": ""
+ },
+ "url:https://oeis.org/A195264": {
+  "ok": true,
+  "status": 200,
+  "title": "A195264 - OEIS"
+ },
+ "doi:10.1016/0095-8956(82)90010-7": {
+  "ok": true,
+  "title": "Graphes orientes ind\u00e9composables en circuits hamiltoniens",
+  "container": "Journal of Combinatorial Theory, Series B",
+  "authors": [
+   "J Aubert",
+   "B Schneider"
+  ],
+  "year": 1982
+ },
+ "doi:10.1515/9780691267517": {
+  "ok": true,
+  "title": "Genius at Play",
+  "container": "",
+  "authors": [
+   "Siobhan Roberts"
+  ],
+  "year": 2024
+ },
+ "doi:10.1016/j.jcta.2007.07.008": {
+  "ok": true,
+  "title": "Mis\u00e8re quotients for impartial games",
+  "container": "Journal of Combinatorial Theory, Series A",
+  "authors": [
+   "Thane E. Plambeck",
+   "Aaron N. Siegel"
+  ],
+  "year": 2008
+ },
+ "doi:10.1080/00029890.1974.11993683": {
+  "ok": true,
+  "title": "A Curious Nim-Type Game",
+  "container": "The American Mathematical Monthly",
+  "authors": [
+   "David Gale"
+  ],
+  "year": 1974
+ },
+ "doi:10.1201/9780429031960": {
+  "ok": true,
+  "title": "Hex, Inside and Out",
+  "container": "",
+  "authors": [
+   "Ryan B. Hayward",
+   "Bjarne Toft"
+  ],
+  "year": 2019
+ },
+ "url:https://www.cs.ualberta.ca/~hayward/hex/": {
+  "ok": true,
+  "status": 200,
+  "title": "University of Alberta Computer Hex Research Group"
+ },
+ "url:https://tromp.github.io/c4/c4.html": {
+  "ok": true,
+  "status": 200,
+  "title": "John's Connect Four Playground"
+ },
+ "doi:10.1016/s0166-218x(00)00334-6": {
+  "ok": true,
+  "title": "Complexity of Langton's ant",
+  "container": "Discrete Applied Mathematics",
+  "authors": [
+   "A. Gajardo",
+   "A. Moreira",
+   "E. Goles"
+  ],
+  "year": 2002
+ },
+ "doi:10.25088/complexsystems.15.1.1": {
+  "ok": true,
+  "title": "Universality in Elementary Cellular Automata",
+  "container": "Complex Systems",
+  "authors": [
+   "",
+   "Matthew Cook"
+  ],
+  "year": 2004
+ },
+ "doi:10.1090/psapm/014/9961": {
+  "ok": true,
+  "title": "Machines models of self-reproduction",
+  "container": "Proceedings of Symposia in Applied Mathematics",
+  "authors": [
+   "Edward F. Moore"
+  ],
+  "year": 1962
+ },
+ "doi:10.1007/bf02414066": {
+  "ok": true,
+  "title": "On moving a sofa around a corner",
+  "container": "Geometriae Dedicata",
+  "authors": [
+   "Joseph L. Gerver"
+  ],
+  "year": 1992
+ },
+ "url:https://arcprize.org/blog/astra": {
+  "ok": true,
+  "status": 200,
+  "title": "OpenAI&#x27;s GPT-6 Astra on ARC-AGI-3 | ARC Prize"
+ },
+ "url:https://cube20.org/": {
+  "ok": true,
+  "status": 200,
+  "title": "God's Number is 20"
+ },
+ "arxiv:2601.22401": {
+  "ok": true,
+  "title": "Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erd\u0151s Problems",
+  "authors": [
+   "Tony Feng",
+   "Trieu Trinh",
+   "Garrett Bingham",
+   "Jiwon Kang"
+  ],
+  "date": "2026-01-29"
+ }
+}

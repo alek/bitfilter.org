@@ -1,0 +1,1719 @@
+{
+ "cheap_truth": [
+  {
+   "issue": "1",
+   "words": 1475,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 0,
+   "punk": 1
+  },
+  {
+   "issue": "2",
+   "words": 1532,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 2,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "3",
+   "words": 1502,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "4",
+   "words": 1684,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "5",
+   "words": 1579,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 1,
+   "Gibson": 0,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "6",
+   "words": 1146,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 2,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "7",
+   "words": 1600,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 1,
+   "punk": 1
+  },
+  {
+   "issue": "8",
+   "words": 1487,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 7,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "9",
+   "words": 3265,
+   "cyberpunk": 1,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 1,
+   "punk": 1
+  },
+  {
+   "issue": "10",
+   "words": 1533,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 3,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "11",
+   "words": 1401,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 0,
+   "punk": 0
+  },
+  {
+   "issue": "12",
+   "words": 1154,
+   "cyberpunk": 1,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 3,
+   "computer": 2,
+   "punk": 7
+  },
+  {
+   "issue": "13",
+   "words": 1439,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 2,
+   "punk": 0
+  },
+  {
+   "issue": "14",
+   "words": 1607,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 1,
+   "computer": 1,
+   "punk": 0
+  },
+  {
+   "issue": "15",
+   "words": 4569,
+   "cyberpunk": 5,
+   "humanist": 5,
+   "Movement": 1,
+   "Gibson": 12,
+   "computer": 3,
+   "punk": 4
+  },
+  {
+   "issue": "16",
+   "words": 2691,
+   "cyberpunk": 4,
+   "humanist": 1,
+   "Movement": 0,
+   "Gibson": 2,
+   "computer": 2,
+   "punk": 0
+  },
+  {
+   "issue": "17",
+   "words": 2021,
+   "cyberpunk": 2,
+   "humanist": 2,
+   "Movement": 1,
+   "Gibson": 0,
+   "computer": 1,
+   "punk": 1
+  },
+  {
+   "issue": "[unnumbered]",
+   "words": 1224,
+   "cyberpunk": 0,
+   "humanist": 0,
+   "Movement": 0,
+   "Gibson": 0,
+   "computer": 0,
+   "punk": 0
+  }
+ ],
+ "anarchivism": [
+  {
+   "page": "High_Frontiers",
+   "title": "High Frontiers",
+   "Editor": "R. U. Sirius (Ken Goffman)",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "1984 - 1988",
+   "Number of Issues": "4",
+   "start": 1984,
+   "end": 1988,
+   "ia": [
+    "highfrontiers00rusi",
+    "highfrontiers01rusi",
+    "highfrontiers04high",
+    "highfrontiers1987rusi",
+    "highfrontiersadb00high",
+    "highfrontierscen02lord",
+    "kwirxtabloid02lord",
+    "stealthisconfere04morg",
+    "tarantismomodern03quee",
+    "terencemckennain01will",
+    "worldmutationday00dead"
+   ],
+   "downloads": 21615,
+   "scans": 11
+  },
+  {
+   "page": "Reality_Hackers",
+   "title": "Reality Hackers",
+   "Editor": "R. U. Sirius (Ken Goffman), Jude Milhon",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "1988 - 1989",
+   "Number of Issues": "2",
+   "start": 1988,
+   "end": 1989,
+   "ia": [
+    "aditorial06morg",
+    "cyberterroristsv06real",
+    "realityhackers05real",
+    "realityhackers06real",
+    "specialreportcyb00bill"
+   ],
+   "downloads": 15514,
+   "scans": 5
+  },
+  {
+   "page": "Mondo_2000",
+   "title": "Mondo 2000",
+   "Editor": "R. U. Sirius (Ken Goffman), Jude Milhon",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "1989 - 1998",
+   "Number of Issues": "17",
+   "start": 1989,
+   "end": 1998,
+   "ia": [
+    "@xwhistle",
+    "Mondo.2000.Issue.01.1989",
+    "Mondo.2000.Issue.02.1990",
+    "Mondo.2000.Issue.03.1991",
+    "Mondo.2000.Issue.04.1991",
+    "Mondo.2000.Issue.05.1991",
+    "Mondo.2000.Issue.07.1992",
+    "Mondo.2000.Issue.14.1995",
+    "Mondo.2000.Issue.16.1996",
+    "Mondo.2000.Issue.17.1997",
+    "Mondo2000-Issue6",
+    "cyberpunkvirtual00time",
+    "howtomutate00ball",
+    "insidesiliconval00unse",
+    "mondo-2000-issue-09",
+    "mondo-2000-issue-10",
+    "mondo-2000-issue-11",
+    "mondo-2000-issue-12",
+    "mondo-2000-issue-13",
+    "mondo-2000-issue-15",
+    "mondo-2000-users-guide",
+    "mondo.2000.issue.08.1992",
+    "mondo2000issue10",
+    "mondo2000issue11",
+    "mondo2000issue9",
+    "mondo2000unpubli00unse",
+    "mondo2000unpubli01unse",
+    "mondo2000unpubli02unse",
+    "mondomondo00boin",
+    "siriustelevision00john"
+   ],
+   "downloads": 140781,
+   "scans": 29
+  },
+  {
+   "page": "BOING_bOING",
+   "title": "BOING bOING",
+   "Editor": "Mark Frauenfelder and Carla Sinclair",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "1988 - 1997",
+   "Number of Issues": "15",
+   "start": 1988,
+   "end": 1997,
+   "ia": [
+    "BoingBoing1",
+    "BoingBoing2",
+    "bOING.bOING.Issue.03",
+    "bOING.bOING.Issue.04",
+    "bOING.bOING.Issue.05",
+    "bOING.bOING.Issue.06",
+    "bOING.bOING.Issue.07",
+    "bOING.bOING.Issue.08",
+    "bOING.bOING.Issue.09",
+    "bOING.bOING.Issue.10",
+    "bOING.bOING.Issue.11",
+    "bOING.bOING.Issue.12",
+    "bOING.bOING.Issue.13",
+    "bOING.bOING.Issue.14",
+    "bOING.bOING.Issue.15",
+    "boingboing-issue-may2011",
+    "mondomondo00boin"
+   ],
+   "downloads": 56279,
+   "scans": 17
+  },
+  {
+   "page": "FringeWare_Review",
+   "title": "FringeWare Review",
+   "Editor": "Jon Lebkowsky and Paco Nathan",
+   "Origin": "Austin, TX, USA",
+   "Active": "1993 - 1998",
+   "Number of Issues": "14",
+   "start": 1993,
+   "end": 1998,
+   "ia": [
+    "FringeWare.Review.Issue.06.1995",
+    "FringeWare.Review.Issue.1.1993",
+    "FringeWare.Review.Issue.10.1996",
+    "FringeWare.Review.Issue.12.1997",
+    "FringeWare.Review.Issue.14.1998",
+    "FringeWare.Review.Issue.2.1993",
+    "FringeWare.Review.Issue.3.1994",
+    "FringeWare.Review.Issue.4.1994",
+    "FringeWare.Review.Issue.5.1994",
+    "FringeWare.Review.Issue.7.1995",
+    "fringeware-review-issue11-1997",
+    "fringeware-review-issue8-1995",
+    "fringeware-review-issue9-1995"
+   ],
+   "downloads": 12711,
+   "scans": 13
+  },
+  {
+   "page": "Unshaved_Truths",
+   "title": "Unshaved Truths",
+   "Editor": "Jon Lebkowsky and Paco Nathan",
+   "Origin": "Austin, TX, USA",
+   "Active": "?",
+   "Number of Issues": "4+",
+   "start": null,
+   "end": null,
+   "ia": [
+    "Unshaved.Truths.Issue.3.1992"
+   ],
+   "downloads": 502,
+   "scans": 1
+  },
+  {
+   "page": "Future_Sex",
+   "title": "Future Sex",
+   "Editor": "John Shirley, Lisa Palac",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "1990s",
+   "Number of Issues": "7+",
+   "start": 1990,
+   "end": null,
+   "ia": [
+    "Future.Sex.Issue.01",
+    "Future.Sex.Issue.02",
+    "Future.Sex.Issue.03",
+    "Future.Sex.Issue.04",
+    "Future.Sex.Issue.05",
+    "Future.Sex.Issue.06",
+    "Future.Sex.Issue.07"
+   ],
+   "downloads": 340802,
+   "scans": 7
+  },
+  {
+   "page": "Black_Ice",
+   "title": "Black Ice",
+   "Editor": "Mark Bennet",
+   "Origin": "UK",
+   "Active": "1993 - ?",
+   "Number of Issues": "4+",
+   "start": 1993,
+   "end": null,
+   "ia": [
+    "Black.Ice.Issue.01",
+    "Black.Ice.Issue.04"
+   ],
+   "downloads": 3758,
+   "scans": 2
+  },
+  {
+   "page": "Language_Technology",
+   "title": "Language Technology",
+   "Editor": "Louis Rossetto",
+   "Origin": "Amsterdam, Netherlands",
+   "Active": "1987 - ?",
+   "Number of Issues": "?",
+   "start": 1987,
+   "end": null,
+   "ia": [
+    "jonur_Ltew3",
+    "ltew13",
+    "ltew15_80",
+    "ltew16",
+    "ltew20",
+    "ltew6",
+    "ltew9"
+   ],
+   "downloads": 13227,
+   "scans": 7
+  },
+  {
+   "page": "Electric_Word",
+   "title": "Electric Word",
+   "Editor": "Louis Rossetto",
+   "Origin": "Amsterdam, Netherlands",
+   "Active": "? - 1990",
+   "Number of Issues": "?",
+   "start": 1990,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Extropy:_Journal_of_Transhumanist_Thought",
+   "title": "Extropy: Journal of Transhumanist Thought",
+   "Editor": "Max More & T. O. Morrow",
+   "Origin": "Riverside, CA, USA",
+   "Active": "August 1988 - November 1997",
+   "Number of Issues": "17",
+   "start": 1988,
+   "end": 1997,
+   "ia": [
+    "1989-winter-extropy.-2-draft-cover",
+    "1990-extropy-forbidden-cover",
+    "extro1_ad",
+    "extropy-01",
+    "extropy-02-repaired",
+    "extropy-03",
+    "extropy-04",
+    "extropy-05",
+    "extropy-06",
+    "extropy-07",
+    "extropy-08",
+    "extropy-09",
+    "extropy-10",
+    "extropy-11",
+    "extropy-12",
+    "extropy-13",
+    "extropy-14",
+    "extropy-15",
+    "extropy-16",
+    "extropy-17",
+    "extropy-newsletter-v-6n-1-1997"
+   ],
+   "downloads": 23734,
+   "scans": 21
+  },
+  {
+   "page": "Science_Fiction_Eye",
+   "title": "Science Fiction Eye",
+   "Editor": "Stephen P Brown and Daniel Steffan",
+   "Origin": "Washington D.C., USA",
+   "Active": "January 1987 to Fall 1997",
+   "Number of Issues": "15",
+   "start": 1987,
+   "end": 1997,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Cybervision",
+   "title": "Cybervision",
+   "Editor": "Kid Thalidomide (Eric Generic) and Saint Vitus",
+   "Origin": "St. Paul, MN, USA",
+   "Active": "1990s",
+   "Number of Issues": "5+",
+   "start": 1990,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Iron_Feather_Journal",
+   "title": "Iron Feather Journal",
+   "Editor": "Stevyn Prothero",
+   "Origin": "East Lansing, MI,USA",
+   "Active": "1987 - Present",
+   "Number of Issues": "18",
+   "start": 1987,
+   "end": 2026,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Intertek",
+   "title": "Intertek",
+   "Editor": "?",
+   "Origin": "Goleta, CA, USA",
+   "Active": "?",
+   "Number of Issues": "?",
+   "start": null,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Edges",
+   "title": "Edges",
+   "Editor": "Max More & T. O. Morrow",
+   "Origin": "Toronto, ON, Canada",
+   "Active": "? - 1992 - ?",
+   "Number of Issues": "15+",
+   "start": 1992,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Ego2000",
+   "title": "Ego2000",
+   "Editor": "Luc Sala",
+   "Origin": "Netherlands",
+   "Active": "1990-?",
+   "Number of Issues": "7+",
+   "start": 1990,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Decoder",
+   "title": "Decoder",
+   "Editor": "?",
+   "Origin": "Italy",
+   "Active": "198?-199?",
+   "Number of Issues": "?",
+   "start": null,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "21C_Magazine",
+   "title": "21C Magazine",
+   "Editor": "Ashley Crawford",
+   "Origin": "Melbourne / New York",
+   "Active": "1994-1999 (print)",
+   "Number of Issues": "?",
+   "start": 1994,
+   "end": 1999,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Artbyte",
+   "title": "Artbyte",
+   "Editor": "Gabriella Fanning",
+   "Origin": "NYC, New York, USA",
+   "Active": "April 1998 - September 2001",
+   "Number of Issues": "21",
+   "start": 1998,
+   "end": 2001,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Verbum",
+   "title": "Verbum",
+   "Editor": "Michael Gosney",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "Winter 1987 - 199?",
+   "Number of Issues": "?",
+   "start": 1987,
+   "end": null,
+   "ia": [
+    "verbum.5.2.fall.winter.1991"
+   ],
+   "downloads": 1950,
+   "scans": 1
+  },
+  {
+   "page": "Processed_World",
+   "title": "Processed World",
+   "Editor": "Chris Carlsson, Adam Cornford, Greg Williamson",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "April 1981 - 2005",
+   "Number of Issues": "35",
+   "start": 1981,
+   "end": 2005,
+   "ia": [
+    "processedworld01proc",
+    "processedworld02proc",
+    "processedworld03proc",
+    "processedworld04proc",
+    "processedworld05proc",
+    "processedworld06proc",
+    "processedworld07proc",
+    "processedworld08proc",
+    "processedworld09proc",
+    "processedworld10proc",
+    "processedworld11proc",
+    "processedworld12proc",
+    "processedworld13proc",
+    "processedworld14proc",
+    "processedworld15proc",
+    "processedworld16proc",
+    "processedworld17proc",
+    "processedworld18proc",
+    "processedworld19proc",
+    "processedworld2001proc",
+    "processedworld2005proc",
+    "processedworld20proc",
+    "processedworld21proc",
+    "processedworld22proc",
+    "processedworld23proc",
+    "processedworld24proc",
+    "processedworld25proc",
+    "processedworld2627proc",
+    "processedworld28proc",
+    "processedworld29proc",
+    "processedworld30proc",
+    "processedworld31proc",
+    "processedworld32proc",
+    "processedworld33proc"
+   ],
+   "downloads": 85878,
+   "scans": 33
+  },
+  {
+   "page": "Radical_Software",
+   "title": "Radical Software",
+   "Editor": "Beryl Korot, Phyllis Gershuny, and Ira Schneider",
+   "Origin": "New York City, NY, USA",
+   "Active": "Spring 1970 - Summer 1974",
+   "Number of Issues": "11",
+   "start": 1970,
+   "end": 1974,
+   "ia": [
+    "radsoft-0101",
+    "radsoft-0102",
+    "radsoft-0103",
+    "radsoft-0104",
+    "radsoft-0105",
+    "radsoft-0201",
+    "radsoft-0202",
+    "radsoft-0203",
+    "radsoft-0204",
+    "radsoft-0205",
+    "radsoft-0206"
+   ],
+   "downloads": 17856,
+   "scans": 11
+  },
+  {
+   "page": "Factsheet_Five",
+   "title": "Factsheet Five",
+   "Editor": "Mike Gunderloy (\"\u00c6ditor\", 1982-1991), Hudson Luce (1991), R. Seth Friedman (1992-1998)",
+   "Origin": "Alhambra, CA, USA",
+   "Active": "1982 - 1998",
+   "Number of Issues": "64",
+   "start": 1982,
+   "end": 1998,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "CoEvolution_Quarterly",
+   "title": "CoEvolution Quarterly",
+   "Editor": "Stewart Brand",
+   "Origin": "Sausalito, CA, USA",
+   "Active": "1974 \u2013 1984",
+   "Number of Issues": "43",
+   "start": 1974,
+   "end": 1984,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Whole_Earth_Review",
+   "title": "Whole Earth Review",
+   "Editor": "Stewart Brand",
+   "Origin": "Sausalito, CA, USA",
+   "Active": "January 1985 - Spring 2003",
+   "Number of Issues": "67 (+1 Unreleased)",
+   "start": 1985,
+   "end": 2003,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Whole_Earth_Software_Catalog",
+   "title": "Whole Earth Software Catalog",
+   "Editor": "Stewart Brand",
+   "Origin": "Sausalito, CA, USA",
+   "Active": "1984 - 1985",
+   "Number of Issues": "3",
+   "start": 1984,
+   "end": 1985,
+   "ia": [
+    "Whole_Earth_Software_Catalog_1984_Point",
+    "Whole_Earth_Software_Catalog_for_1986_1985_Point"
+   ],
+   "downloads": 36988,
+   "scans": 2
+  },
+  {
+   "page": "Omni_(Magazine)",
+   "title": "Omni (Magazine)",
+   "Editor": "Kathy Keeton, Bob Guccione",
+   "Origin": "New York City, NY, USA",
+   "Active": "October 1978 - Winter 1995",
+   "Number of Issues": "201",
+   "start": 1978,
+   "end": 1995,
+   "ia": [
+    "omni-best-of-1",
+    "omni-best-of-2",
+    "omni-best-of-3",
+    "omni-best-of-4",
+    "omni-best-of-5",
+    "omni-best-of-6",
+    "omni-magazine-1978-10",
+    "omni-magazine-1978-11",
+    "omni-magazine-1978-12",
+    "omni-magazine-1979-01",
+    "omni-magazine-1979-02",
+    "omni-magazine-1979-03",
+    "omni-magazine-1979-04",
+    "omni-magazine-1979-05",
+    "omni-magazine-1979-06",
+    "omni-magazine-1979-07",
+    "omni-magazine-1979-08",
+    "omni-magazine-1979-09",
+    "omni-magazine-1979-10",
+    "omni-magazine-1979-11",
+    "omni-magazine-1979-12",
+    "omni-magazine-1980-01",
+    "omni-magazine-1980-02",
+    "omni-magazine-1980-03",
+    "omni-magazine-1980-04",
+    "omni-magazine-1980-05",
+    "omni-magazine-1980-06",
+    "omni-magazine-1980-07",
+    "omni-magazine-1980-08",
+    "omni-magazine-1980-09",
+    "omni-magazine-1980-10",
+    "omni-magazine-1980-11",
+    "omni-magazine-1980-12",
+    "omni-magazine-1981-01",
+    "omni-magazine-1981-02",
+    "omni-magazine-1981-03",
+    "omni-magazine-1981-04",
+    "omni-magazine-1981-05",
+    "omni-magazine-1981-06",
+    "omni-magazine-1981-07",
+    "omni-magazine-1981-08",
+    "omni-magazine-1981-09",
+    "omni-magazine-1981-10",
+    "omni-magazine-1981-11",
+    "omni-magazine-1981-12",
+    "omni-magazine-1982-01",
+    "omni-magazine-1982-02",
+    "omni-magazine-1982-03",
+    "omni-magazine-1982-04",
+    "omni-magazine-1982-05",
+    "omni-magazine-1982-06",
+    "omni-magazine-1982-07",
+    "omni-magazine-1982-08",
+    "omni-magazine-1982-09",
+    "omni-magazine-1982-10",
+    "omni-magazine-1982-11",
+    "omni-magazine-1982-12",
+    "omni-magazine-1983-01",
+    "omni-magazine-1983-02",
+    "omni-magazine-1983-03",
+    "omni-magazine-1983-04",
+    "omni-magazine-1983-05",
+    "omni-magazine-1983-06",
+    "omni-magazine-1983-07",
+    "omni-magazine-1983-08",
+    "omni-magazine-1983-09",
+    "omni-magazine-1983-10",
+    "omni-magazine-1983-11",
+    "omni-magazine-1983-12",
+    "omni-magazine-1984-01",
+    "omni-magazine-1984-03",
+    "omni-magazine-1984-04",
+    "omni-magazine-1984-05",
+    "omni-magazine-1984-06",
+    "omni-magazine-1984-07",
+    "omni-magazine-1984-08",
+    "omni-magazine-1984-09",
+    "omni-magazine-1984-10",
+    "omni-magazine-1984-11",
+    "omni-magazine-1984-12",
+    "omni-magazine-1985-01",
+    "omni-magazine-1985-02",
+    "omni-magazine-1985-03",
+    "omni-magazine-1985-04",
+    "omni-magazine-1985-05",
+    "omni-magazine-1985-06",
+    "omni-magazine-1985-07",
+    "omni-magazine-1985-08",
+    "omni-magazine-1985-09",
+    "omni-magazine-1985-10",
+    "omni-magazine-1985-11",
+    "omni-magazine-1985-12",
+    "omni-magazine-1986-01",
+    "omni-magazine-1986-02",
+    "omni-magazine-1986-03",
+    "omni-magazine-1986-04",
+    "omni-magazine-1986-05",
+    "omni-magazine-1986-06",
+    "omni-magazine-1986-07",
+    "omni-magazine-1986-08",
+    "omni-magazine-1986-09",
+    "omni-magazine-1986-10",
+    "omni-magazine-1986-11",
+    "omni-magazine-1986-12",
+    "omni-magazine-1987-01",
+    "omni-magazine-1987-02",
+    "omni-magazine-1987-03",
+    "omni-magazine-1987-04",
+    "omni-magazine-1987-05",
+    "omni-magazine-1987-06",
+    "omni-magazine-1987-07",
+    "omni-magazine-1987-08",
+    "omni-magazine-1987-09",
+    "omni-magazine-1987-10",
+    "omni-magazine-1987-11",
+    "omni-magazine-1987-12",
+    "omni-magazine-1988-01",
+    "omni-magazine-1988-02",
+    "omni-magazine-1988-03",
+    "omni-magazine-1988-04",
+    "omni-magazine-1988-05",
+    "omni-magazine-1988-06",
+    "omni-magazine-1988-07",
+    "omni-magazine-1988-08",
+    "omni-magazine-1988-09",
+    "omni-magazine-1988-10",
+    "omni-magazine-1988-11",
+    "omni-magazine-1988-12",
+    "omni-magazine-1989-01",
+    "omni-magazine-1989-02",
+    "omni-magazine-1989-03",
+    "omni-magazine-1989-04",
+    "omni-magazine-1989-05",
+    "omni-magazine-1989-06",
+    "omni-magazine-1989-07",
+    "omni-magazine-1989-08",
+    "omni-magazine-1989-09",
+    "omni-magazine-1989-10",
+    "omni-magazine-1989-11",
+    "omni-magazine-1989-12",
+    "omni-magazine-1990-01",
+    "omni-magazine-1990-02",
+    "omni-magazine-1990-03",
+    "omni-magazine-1990-04",
+    "omni-magazine-1990-05",
+    "omni-magazine-1990-06",
+    "omni-magazine-1990-07",
+    "omni-magazine-1990-08",
+    "omni-magazine-1990-09",
+    "omni-magazine-1990-10",
+    "omni-magazine-1990-11",
+    "omni-magazine-1990-12",
+    "omni-magazine-1991-01",
+    "omni-magazine-1991-02",
+    "omni-magazine-1991-03",
+    "omni-magazine-1991-04",
+    "omni-magazine-1991-05",
+    "omni-magazine-1991-06",
+    "omni-magazine-1991-07",
+    "omni-magazine-1991-08",
+    "omni-magazine-1991-09",
+    "omni-magazine-1991-10",
+    "omni-magazine-1991-11",
+    "omni-magazine-1991-12",
+    "omni-magazine-1992-01",
+    "omni-magazine-1992-02",
+    "omni-magazine-1992-03",
+    "omni-magazine-1992-04",
+    "omni-magazine-1992-05",
+    "omni-magazine-1992-06",
+    "omni-magazine-1992-07",
+    "omni-magazine-1992-08",
+    "omni-magazine-1992-09",
+    "omni-magazine-1992-10",
+    "omni-magazine-1992-11",
+    "omni-magazine-1992-12",
+    "omni-magazine-1993-01",
+    "omni-magazine-1993-02-03",
+    "omni-magazine-1993-04",
+    "omni-magazine-1993-05",
+    "omni-magazine-1993-06",
+    "omni-magazine-1993-07",
+    "omni-magazine-1993-08",
+    "omni-magazine-1993-09",
+    "omni-magazine-1993-10",
+    "omni-magazine-1993-11",
+    "omni-magazine-1993-12",
+    "omni-magazine-1994-01",
+    "omni-magazine-1994-02",
+    "omni-magazine-1994-03",
+    "omni-magazine-1994-04",
+    "omni-magazine-1994-05",
+    "omni-magazine-1994-06",
+    "omni-magazine-1994-07",
+    "omni-magazine-1994-08",
+    "omni-magazine-1994-09",
+    "omni-magazine-1994-10",
+    "omni-magazine-1994-11",
+    "omni-magazine-1994-12",
+    "omni-magazine-1995-01",
+    "omni-magazine-1995-02",
+    "omni-magazine-1995-03",
+    "omni-magazine-1995-04",
+    "omni-magazine-1995-Fall",
+    "omni-magazine-1995-Winter"
+   ],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Wired_(Magazine)",
+   "title": "Wired (Magazine)",
+   "Editor": "Scott Dadich, Louis Rossetto (former)",
+   "Origin": "San Francisco, CA, USA",
+   "Active": "January 1993 - Present",
+   "Number of Issues": "246 (As of December 2013)",
+   "start": 1993,
+   "end": 2026,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "H%2B_(Magazine)",
+   "title": "H+ (Magazine)",
+   "Editor": "R. U. Sirius",
+   "Origin": "Willington, CT, USA",
+   "Active": "Fall 2008 - Winter 2009",
+   "Number of Issues": "5",
+   "start": 2008,
+   "end": 2009,
+   "ia": [
+    "hplus01",
+    "hplus02",
+    "hplus03",
+    "hplus04",
+    "hplus05"
+   ],
+   "downloads": 8022,
+   "scans": 5
+  },
+  {
+   "page": "Coilhouse",
+   "title": "Coilhouse",
+   "Editor": "Nadya Lev, Meredith Yayanos, and Zoetica Ebb",
+   "Origin": "USA",
+   "Active": "August 2008 - November 2011",
+   "Number of Issues": "6",
+   "start": 2008,
+   "end": 2011,
+   "ia": [
+    "coilhouse01",
+    "coilhouse02",
+    "coilhouse03",
+    "coilhouse04",
+    "coilhouse05",
+    "coilhouse06"
+   ],
+   "downloads": 14377,
+   "scans": 6
+  },
+  {
+   "page": "Neural",
+   "title": "Neural",
+   "Editor": "Alessandro Ludovico, Ivan Iusco",
+   "Origin": "Bari, Italy",
+   "Active": "November 1993 - Present",
+   "Number of Issues": "25 (Italian), 27 (English)",
+   "start": 1993,
+   "end": 2026,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Infobahn",
+   "title": "Infobahn",
+   "Editor": "Michael C. Berch",
+   "Origin": "USA",
+   "Active": "1995-?",
+   "Number of Issues": "?",
+   "start": 1995,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Intelligent_Agent",
+   "title": "Intelligent Agent",
+   "Editor": "?",
+   "Origin": "USA",
+   "Active": "199?",
+   "Number of Issues": "?",
+   "start": null,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  },
+  {
+   "page": "Future_Imperfect",
+   "title": "Future Imperfect",
+   "Editor": "?",
+   "Origin": "USA",
+   "Active": "199?",
+   "Number of Issues": "?",
+   "start": null,
+   "end": null,
+   "ia": [],
+   "downloads": 0,
+   "scans": 0
+  }
+ ],
+ "ia": {
+  "aditorial06morg": {
+   "downloads": 625,
+   "publicdate": "2012-10-15T18:10:18Z"
+  },
+  "bOING.bOING.Issue.03": {
+   "downloads": 1841,
+   "publicdate": "2016-06-27T21:31:41Z"
+  },
+  "Black.Ice.Issue.01": {
+   "downloads": 2297,
+   "publicdate": "2014-04-26T03:14:21Z"
+  },
+  "Mondo.2000.Issue.16.1996": {
+   "downloads": 6718,
+   "publicdate": "2021-01-16T23:23:35Z"
+  },
+  "FringeWare.Review.Issue.10.1996": {
+   "downloads": 799,
+   "publicdate": "2022-08-11T06:58:09Z"
+  },
+  "FringeWare.Review.Issue.12.1997": {
+   "downloads": 606,
+   "publicdate": "2022-08-10T01:13:25Z"
+  },
+  "Whole_Earth_Software_Catalog_1984_Point": {
+   "downloads": 19755,
+   "publicdate": "2013-05-20T17:16:16Z"
+  },
+  "FringeWare.Review.Issue.14.1998": {
+   "downloads": 536,
+   "publicdate": "2022-08-10T14:11:29Z"
+  },
+  "Black.Ice.Issue.04": {
+   "downloads": 1461,
+   "publicdate": "2014-04-26T03:14:25Z"
+  },
+  "FringeWare.Review.Issue.7.1995": {
+   "downloads": 626,
+   "publicdate": "2022-08-12T02:01:11Z"
+  },
+  "Whole_Earth_Software_Catalog_for_1986_1985_Point": {
+   "downloads": 17233,
+   "publicdate": "2013-05-20T17:17:22Z"
+  },
+  "Unshaved.Truths.Issue.3.1992": {
+   "downloads": 502,
+   "publicdate": "2022-08-14T12:08:19Z"
+  },
+  "1990-extropy-forbidden-cover": {
+   "downloads": 482,
+   "publicdate": "2020-12-24T16:32:25Z"
+  },
+  "Mondo.2000.Issue.05.1991": {
+   "downloads": 6165,
+   "publicdate": "2018-12-20T17:54:31Z"
+  },
+  "Future.Sex.Issue.04": {
+   "downloads": 43657,
+   "publicdate": "2016-03-21T01:52:58Z"
+  },
+  "FringeWare.Review.Issue.4.1994": {
+   "downloads": 693,
+   "publicdate": "2022-08-13T14:32:25Z"
+  },
+  "BoingBoing1": {
+   "downloads": 5368,
+   "publicdate": "2016-06-27T21:27:56Z"
+  },
+  "Mondo.2000.Issue.02.1990": {
+   "downloads": 11572,
+   "publicdate": "2017-07-17T23:40:18Z"
+  },
+  "FringeWare.Review.Issue.2.1993": {
+   "downloads": 658,
+   "publicdate": "2022-08-14T09:16:20Z"
+  },
+  "FringeWare.Review.Issue.3.1994": {
+   "downloads": 572,
+   "publicdate": "2022-08-13T23:58:49Z"
+  },
+  "Mondo.2000.Issue.04.1991": {
+   "downloads": 10768,
+   "publicdate": "2017-09-14T21:05:37Z"
+  },
+  "BoingBoing2": {
+   "downloads": 3755,
+   "publicdate": "2016-06-27T21:29:14Z"
+  },
+  "bOING.bOING.Issue.04": {
+   "downloads": 2765,
+   "publicdate": "2016-06-27T21:32:58Z"
+  },
+  "1989-winter-extropy.-2-draft-cover": {
+   "downloads": 287,
+   "publicdate": "2020-12-24T16:32:33Z"
+  },
+  "FringeWare.Review.Issue.5.1994": {
+   "downloads": 758,
+   "publicdate": "2022-08-12T07:49:37Z"
+  },
+  "Mondo.2000.Issue.07.1992": {
+   "downloads": 5313,
+   "publicdate": "2019-04-28T23:41:30Z"
+  },
+  "Mondo2000-Issue6": {
+   "downloads": 7775,
+   "publicdate": "2019-04-21T14:21:09Z"
+  },
+  "Future.Sex.Issue.07": {
+   "downloads": 38879,
+   "publicdate": "2016-03-20T05:06:13Z"
+  },
+  "Mondo.2000.Issue.14.1995": {
+   "downloads": 9265,
+   "publicdate": "2016-11-11T23:01:11Z"
+  },
+  "Future.Sex.Issue.03": {
+   "downloads": 42237,
+   "publicdate": "2016-03-25T16:49:58Z"
+  },
+  "Mondo.2000.Issue.17.1997": {
+   "downloads": 8293,
+   "publicdate": "2020-12-23T20:40:50Z"
+  },
+  "Future.Sex.Issue.06": {
+   "downloads": 57409,
+   "publicdate": "2016-03-26T00:05:25Z"
+  },
+  "Future.Sex.Issue.05": {
+   "downloads": 26666,
+   "publicdate": "2014-06-27T01:53:06Z"
+  },
+  "Mondo.2000.Issue.01.1989": {
+   "downloads": 20846,
+   "publicdate": "2016-08-12T21:46:07Z"
+  },
+  "FringeWare.Review.Issue.06.1995": {
+   "downloads": 3382,
+   "publicdate": "2017-06-29T00:25:17Z"
+  },
+  "FringeWare.Review.Issue.1.1993": {
+   "downloads": 1017,
+   "publicdate": "2022-08-14T11:33:16Z"
+  },
+  "Future.Sex.Issue.02": {
+   "downloads": 37770,
+   "publicdate": "2016-03-23T18:26:06Z"
+  },
+  "Mondo.2000.Issue.03.1991": {
+   "downloads": 13114,
+   "publicdate": "2016-09-06T21:26:47Z"
+  },
+  "Future.Sex.Issue.01": {
+   "downloads": 94184,
+   "publicdate": "2016-08-23T02:36:09Z"
+  },
+  "bOING.bOING.Issue.12": {
+   "downloads": 3636,
+   "publicdate": "2016-06-27T21:58:55Z"
+  },
+  "coilhouse04": {
+   "downloads": 1987,
+   "publicdate": "2013-01-12T07:10:20Z"
+  },
+  "extropy-01": {
+   "downloads": 2364,
+   "publicdate": "2020-12-24T15:34:33Z"
+  },
+  "fringeware-review-issue11-1997": {
+   "downloads": 702,
+   "publicdate": "2022-08-11T16:39:18Z"
+  },
+  "cyberterroristsv06real": {
+   "downloads": 959,
+   "publicdate": "2012-10-15T18:10:47Z"
+  },
+  "coilhouse03": {
+   "downloads": 2292,
+   "publicdate": "2013-01-12T06:42:00Z"
+  },
+  "coilhouse05": {
+   "downloads": 2342,
+   "publicdate": "2013-01-12T06:44:46Z"
+  },
+  "extropy-06": {
+   "downloads": 944,
+   "publicdate": "2020-12-24T16:03:27Z"
+  },
+  "extropy-08": {
+   "downloads": 675,
+   "publicdate": "2020-12-24T16:03:09Z"
+  },
+  "extropy-09": {
+   "downloads": 1011,
+   "publicdate": "2020-12-24T16:03:09Z"
+  },
+  "extropy-13": {
+   "downloads": 1875,
+   "publicdate": "2020-12-24T16:27:32Z"
+  },
+  "extropy-11": {
+   "downloads": 776,
+   "publicdate": "2020-12-24T16:26:57Z"
+  },
+  "extropy-02-repaired": {
+   "downloads": 974,
+   "publicdate": "2020-12-24T15:41:36Z"
+  },
+  "coilhouse02": {
+   "downloads": 2314,
+   "publicdate": "2013-01-12T06:54:27Z"
+  },
+  "extro1_ad": {
+   "downloads": 283,
+   "publicdate": "2020-12-24T16:32:58Z"
+  },
+  "coilhouse01": {
+   "downloads": 3862,
+   "publicdate": "2013-01-12T06:51:46Z"
+  },
+  "extropy-newsletter-v-6n-1-1997": {
+   "downloads": 442,
+   "publicdate": "2020-12-24T16:32:58Z"
+  },
+  "extropy-03": {
+   "downloads": 1017,
+   "publicdate": "2020-12-24T15:35:01Z"
+  },
+  "extropy-17": {
+   "downloads": 1056,
+   "publicdate": "2020-12-24T16:33:25Z"
+  },
+  "extropy-07": {
+   "downloads": 732,
+   "publicdate": "2020-12-24T16:03:17Z"
+  },
+  "extropy-05": {
+   "downloads": 752,
+   "publicdate": "2020-12-24T15:35:32Z"
+  },
+  "extropy-15": {
+   "downloads": 1359,
+   "publicdate": "2020-12-24T16:27:50Z"
+  },
+  "bOING.bOING.Issue.11": {
+   "downloads": 3755,
+   "publicdate": "2016-06-27T21:57:51Z"
+  },
+  "extropy-10": {
+   "downloads": 2079,
+   "publicdate": "2020-12-24T16:02:46Z"
+  },
+  "boingboing-issue-may2011": {
+   "downloads": 1506,
+   "publicdate": "2014-04-29T14:00:27Z"
+  },
+  "extropy-04": {
+   "downloads": 709,
+   "publicdate": "2020-12-24T15:35:14Z"
+  },
+  "extropy-14": {
+   "downloads": 632,
+   "publicdate": "2020-12-24T16:27:35Z"
+  },
+  "extropy-16": {
+   "downloads": 4721,
+   "publicdate": "2020-12-24T16:33:32Z"
+  },
+  "bOING.bOING.Issue.14": {
+   "downloads": 3511,
+   "publicdate": "2016-06-27T22:03:30Z"
+  },
+  "bOING.bOING.Issue.08": {
+   "downloads": 2829,
+   "publicdate": "2016-06-27T21:41:41Z"
+  },
+  "bOING.bOING.Issue.05": {
+   "downloads": 1840,
+   "publicdate": "2016-06-27T21:35:44Z"
+  },
+  "bOING.bOING.Issue.07": {
+   "downloads": 2314,
+   "publicdate": "2016-06-27T21:38:03Z"
+  },
+  "bOING.bOING.Issue.06": {
+   "downloads": 2845,
+   "publicdate": "2016-06-27T21:37:55Z"
+  },
+  "bOING.bOING.Issue.09": {
+   "downloads": 4085,
+   "publicdate": "2016-06-27T21:51:17Z"
+  },
+  "extropy-12": {
+   "downloads": 564,
+   "publicdate": "2020-12-24T16:27:05Z"
+  },
+  "bOING.bOING.Issue.15": {
+   "downloads": 2001,
+   "publicdate": "2016-06-27T22:02:06Z"
+  },
+  "coilhouse06": {
+   "downloads": 1580,
+   "publicdate": "2014-04-29T14:05:11Z"
+  },
+  "bOING.bOING.Issue.13": {
+   "downloads": 2655,
+   "publicdate": "2016-06-27T21:59:41Z"
+  },
+  "cyberpunkvirtual00time": {
+   "downloads": 6886,
+   "publicdate": "2012-10-15T18:14:53Z"
+  },
+  "bOING.bOING.Issue.10": {
+   "downloads": 8393,
+   "publicdate": "2016-06-27T21:54:50Z"
+  },
+  "hplus05": {
+   "downloads": 1260,
+   "publicdate": "2014-05-07T21:57:20Z"
+  },
+  "mondo-2000-issue-13": {
+   "downloads": 1884,
+   "publicdate": "2024-03-05T04:07:46Z"
+  },
+  "mondo2000issue11": {
+   "downloads": 913,
+   "publicdate": "2019-09-19T02:43:30Z"
+  },
+  "mondo-2000-issue-10": {
+   "downloads": 1231,
+   "publicdate": "2024-03-13T01:34:05Z"
+  },
+  "kwirxtabloid02lord": {
+   "downloads": 544,
+   "publicdate": "2012-10-15T18:00:11Z"
+  },
+  "hplus04": {
+   "downloads": 1141,
+   "publicdate": "2014-05-07T21:53:45Z"
+  },
+  "ltew16": {
+   "downloads": 987,
+   "publicdate": "2016-06-16T10:48:21Z"
+  },
+  "ltew20": {
+   "downloads": 933,
+   "publicdate": "2016-06-23T09:30:48Z"
+  },
+  "jonur_Ltew3": {
+   "downloads": 1021,
+   "publicdate": "2016-06-03T15:16:18Z"
+  },
+  "ltew9": {
+   "downloads": 688,
+   "publicdate": "2016-06-23T09:59:31Z"
+  },
+  "highfrontiersadb00high": {
+   "downloads": 846,
+   "publicdate": "2012-10-15T18:14:17Z"
+  },
+  "howtomutate00ball": {
+   "downloads": 1170,
+   "publicdate": "2012-10-15T18:10:59Z"
+  },
+  "ltew15_80": {
+   "downloads": 3306,
+   "publicdate": "2016-06-23T11:05:12Z"
+  },
+  "hplus02": {
+   "downloads": 2990,
+   "publicdate": "2014-05-07T21:54:02Z"
+  },
+  "mondo2000issue9": {
+   "downloads": 1865,
+   "publicdate": "2019-09-18T04:17:15Z"
+  },
+  "hplus03": {
+   "downloads": 887,
+   "publicdate": "2014-05-07T21:53:48Z"
+  },
+  "fringeware-review-issue8-1995": {
+   "downloads": 1315,
+   "publicdate": "2020-12-24T15:21:22Z"
+  },
+  "insidesiliconval00unse": {
+   "downloads": 738,
+   "publicdate": "2012-10-15T18:13:30Z"
+  },
+  "hplus01": {
+   "downloads": 1744,
+   "publicdate": "2014-05-07T21:53:55Z"
+  },
+  "mondo-2000-issue-09": {
+   "downloads": 1128,
+   "publicdate": "2024-03-13T00:52:51Z"
+  },
+  "highfrontierscen02lord": {
+   "downloads": 740,
+   "publicdate": "2012-10-15T17:59:21Z"
+  },
+  "mondo-2000-issue-11": {
+   "downloads": 1050,
+   "publicdate": "2024-03-13T01:56:22Z"
+  },
+  "mondo2000unpubli02unse": {
+   "downloads": 1031,
+   "publicdate": "2012-10-15T18:12:06Z"
+  },
+  "mondo-2000-issue-15": {
+   "downloads": 1760,
+   "publicdate": "2024-03-06T05:42:37Z"
+  },
+  "fringeware-review-issue9-1995": {
+   "downloads": 1047,
+   "publicdate": "2022-08-11T08:17:25Z"
+  },
+  "highfrontiers01rusi": {
+   "downloads": 2158,
+   "publicdate": "2012-08-08T16:29:50Z"
+  },
+  "mondo2000issue10": {
+   "downloads": 6500,
+   "publicdate": "2019-09-26T05:50:06Z"
+  },
+  "mondomondo00boin": {
+   "downloads": 3180,
+   "publicdate": "2012-10-15T18:14:28Z"
+  },
+  "highfrontiers04high": {
+   "downloads": 4773,
+   "publicdate": "2012-10-15T18:01:08Z"
+  },
+  "highfrontiers1987rusi": {
+   "downloads": 2478,
+   "publicdate": "2012-08-08T16:28:59Z"
+  },
+  "mondo-2000-issue-12": {
+   "downloads": 1423,
+   "publicdate": "2024-03-04T03:48:38Z"
+  },
+  "mondo2000unpubli00unse": {
+   "downloads": 673,
+   "publicdate": "2012-10-15T18:11:12Z"
+  },
+  "ltew6": {
+   "downloads": 3030,
+   "publicdate": "2016-06-23T09:41:48Z"
+  },
+  "mondo2000unpubli01unse": {
+   "downloads": 762,
+   "publicdate": "2012-10-15T18:11:40Z"
+  },
+  "ltew13": {
+   "downloads": 3262,
+   "publicdate": "2016-06-23T10:50:13Z"
+  },
+  "mondo.2000.issue.08.1992": {
+   "downloads": 6806,
+   "publicdate": "2019-06-25T20:11:20Z"
+  },
+  "highfrontiers00rusi": {
+   "downloads": 4110,
+   "publicdate": "2012-08-08T16:28:56Z"
+  },
+  "mondo-2000-users-guide": {
+   "downloads": 1143,
+   "publicdate": "2024-03-07T05:09:46Z"
+  },
+  "processedworld09proc": {
+   "downloads": 2026,
+   "publicdate": "2010-09-17T18:52:47Z"
+  },
+  "processedworld18proc": {
+   "downloads": 2451,
+   "publicdate": "2010-09-17T18:53:59Z"
+  },
+  "radsoft-0101": {
+   "downloads": 2850,
+   "publicdate": "2014-05-10T19:52:01Z"
+  },
+  "processedworld17proc": {
+   "downloads": 1808,
+   "publicdate": "2010-09-17T18:53:47Z"
+  },
+  "processedworld20proc": {
+   "downloads": 1643,
+   "publicdate": "2010-09-17T18:54:16Z"
+  },
+  "processedworld23proc": {
+   "downloads": 2222,
+   "publicdate": "2010-09-17T18:54:50Z"
+  },
+  "processedworld31proc": {
+   "downloads": 2445,
+   "publicdate": "2010-09-17T18:56:01Z"
+  },
+  "processedworld06proc": {
+   "downloads": 2980,
+   "publicdate": "2010-09-17T18:52:23Z"
+  },
+  "processedworld04proc": {
+   "downloads": 2287,
+   "publicdate": "2010-09-17T18:51:59Z"
+  },
+  "processedworld22proc": {
+   "downloads": 2248,
+   "publicdate": "2010-09-17T18:54:40Z"
+  },
+  "processedworld13proc": {
+   "downloads": 1735,
+   "publicdate": "2010-09-17T18:53:35Z"
+  },
+  "processedworld15proc": {
+   "downloads": 2180,
+   "publicdate": "2010-09-17T18:53:39Z"
+  },
+  "processedworld25proc": {
+   "downloads": 2098,
+   "publicdate": "2010-09-17T18:55:13Z"
+  },
+  "processedworld02proc": {
+   "downloads": 2205,
+   "publicdate": "2010-09-17T18:48:17Z"
+  },
+  "processedworld24proc": {
+   "downloads": 2354,
+   "publicdate": "2010-09-17T18:54:54Z"
+  },
+  "processedworld10proc": {
+   "downloads": 2364,
+   "publicdate": "2010-09-17T18:53:02Z"
+  },
+  "processedworld32proc": {
+   "downloads": 3251,
+   "publicdate": "2010-09-17T18:56:07Z"
+  },
+  "radsoft-0102": {
+   "downloads": 1501,
+   "publicdate": "2014-05-10T19:52:46Z"
+  },
+  "processedworld11proc": {
+   "downloads": 1924,
+   "publicdate": "2010-09-17T18:53:08Z"
+  },
+  "processedworld12proc": {
+   "downloads": 4288,
+   "publicdate": "2010-09-17T18:53:20Z"
+  },
+  "processedworld01proc": {
+   "downloads": 3685,
+   "publicdate": "2010-09-17T18:30:36Z"
+  },
+  "processedworld16proc": {
+   "downloads": 2093,
+   "publicdate": "2010-09-17T18:53:43Z"
+  },
+  "processedworld2627proc": {
+   "downloads": 3157,
+   "publicdate": "2010-09-17T18:55:19Z"
+  },
+  "radsoft-0103": {
+   "downloads": 1892,
+   "publicdate": "2014-05-10T19:52:56Z"
+  },
+  "processedworld05proc": {
+   "downloads": 1871,
+   "publicdate": "2010-09-17T18:52:10Z"
+  },
+  "processedworld2005proc": {
+   "downloads": 3709,
+   "publicdate": "2010-09-17T18:56:45Z"
+  },
+  "processedworld29proc": {
+   "downloads": 2884,
+   "publicdate": "2010-09-17T18:55:42Z"
+  },
+  "processedworld08proc": {
+   "downloads": 2189,
+   "publicdate": "2010-09-17T18:52:34Z"
+  },
+  "processedworld14proc": {
+   "downloads": 2140,
+   "publicdate": "2010-09-17T18:53:35Z"
+  },
+  "processedworld03proc": {
+   "downloads": 2437,
+   "publicdate": "2010-09-17T18:51:45Z"
+  },
+  "processedworld19proc": {
+   "downloads": 1873,
+   "publicdate": "2010-09-17T18:54:07Z"
+  },
+  "processedworld07proc": {
+   "downloads": 1857,
+   "publicdate": "2010-09-17T18:52:28Z"
+  },
+  "processedworld21proc": {
+   "downloads": 1896,
+   "publicdate": "2010-09-17T18:54:26Z"
+  },
+  "processedworld2001proc": {
+   "downloads": 5577,
+   "publicdate": "2010-09-17T18:56:30Z"
+  },
+  "processedworld28proc": {
+   "downloads": 4250,
+   "publicdate": "2010-09-17T18:55:28Z"
+  },
+  "processedworld30proc": {
+   "downloads": 3751,
+   "publicdate": "2010-09-17T18:55:55Z"
+  },
+  "radsoft-0206": {
+   "downloads": 1659,
+   "publicdate": "2014-05-10T19:49:49Z"
+  },
+  "realityhackers06real": {
+   "downloads": 6221,
+   "publicdate": "2012-10-15T18:04:43Z"
+  },
+  "radsoft-0203": {
+   "downloads": 1785,
+   "publicdate": "2014-05-10T19:50:49Z"
+  },
+  "tarantismomodern03quee": {
+   "downloads": 1426,
+   "publicdate": "2012-10-15T18:00:47Z"
+  },
+  "siriustelevision00john": {
+   "downloads": 809,
+   "publicdate": "2012-10-15T18:12:36Z"
+  },
+  "radsoft-0201": {
+   "downloads": 1184,
+   "publicdate": "2014-05-10T19:51:21Z"
+  },
+  "radsoft-0202": {
+   "downloads": 779,
+   "publicdate": "2014-05-10T19:50:56Z"
+  },
+  "stealthisconfere04morg": {
+   "downloads": 966,
+   "publicdate": "2012-10-15T18:01:20Z"
+  },
+  "radsoft-0105": {
+   "downloads": 2371,
+   "publicdate": "2014-05-10T19:52:54Z"
+  },
+  "radsoft-0204": {
+   "downloads": 411,
+   "publicdate": "2014-05-10T19:50:51Z"
+  },
+  "radsoft-0104": {
+   "downloads": 2105,
+   "publicdate": "2014-05-10T19:52:56Z"
+  },
+  "worldmutationday00dead": {
+   "downloads": 843,
+   "publicdate": "2012-10-15T18:13:48Z"
+  },
+  "terencemckennain01will": {
+   "downloads": 2731,
+   "publicdate": "2012-10-15T17:58:01Z"
+  },
+  "realityhackers05real": {
+   "downloads": 6308,
+   "publicdate": "2012-10-15T18:01:37Z"
+  },
+  "specialreportcyb00bill": {
+   "downloads": 1401,
+   "publicdate": "2012-10-15T18:13:14Z"
+  },
+  "verbum.5.2.fall.winter.1991": {
+   "downloads": 1950,
+   "publicdate": "2015-05-09T22:12:31Z"
+  },
+  "radsoft-0205": {
+   "downloads": 1319,
+   "publicdate": "2014-05-10T19:50:08Z"
+  }
+ },
+ "fetched": "2026-12-16"
+}

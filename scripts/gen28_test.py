@@ -1,0 +1,30 @@
+# Part 13 of article 2.04, run from gen28.py via exec(): our experiments. Numbers from ar_data.json (ar28.py).
+A = AD['A']; P = AD['A_params']; SITES = AD['B']['sites']; BOTS = AD['B']['bots']
+def at(fresh, g, k): return next(r[k] for r in A[fresh] if r['gen'] == g)
+refused = [s for s in SITES if s['home_status'] in (401, 403)]
+blocking = [s for s in SITES if s['ai_blocked']]
+gptbot = [s for s in SITES if 'GPTBot' in s['ai_blocked']]
+CATS = ['institution', 'festival', 'market', 'press', 'platform', 'tool']
+CNAME = {'institution': 'Museums and institutions', 'festival': 'Festivals and prizes', 'market': 'Markets and auction houses', 'press': 'Art press', 'platform': 'Platforms', 'tool': 'Creative-coding tools'}
+def cat(c): return [s for s in SITES if s['category'] == c]
+
+opener(13, 'Our experiments', 'OUR|TEST', 'Collapse in miniature; who lets machines in.')
+essay('Two experiments', 'METHOD', [
+ f"First, model collapse in miniature. We gave a model a distribution over {n0(P['styles'])} visual “styles”, with a long tail: a few popular styles and many rare ones, following a Zipf law. Each generation, the model produced {n0(P['samples'])} works, and the next model was estimated from those works alone, by counting. We ran {P['generations']} generations, five times each, in three worlds: one where models learn only from their predecessors' output, and two where 10% or 30% of each generation's training set is fresh human-made work drawn from the original distribution.",
+ f"Second, how the art web treats machines. We chose {len(SITES)} websites before measuring: museums and institutions, festivals, markets, art press, platforms and creative-coding tools. For each we made one plain request to the front page, identified as a research script, and one request for its robots.txt file, the convention by which sites tell crawlers what they may read, and recorded which of nine AI crawlers, including OpenAI's GPTBot, Anthropic's ClaudeBot and Common Crawl's CCBot, it bars from the whole site.",
+ "The first is a toy with a known answer; the second is a snapshot of one day, November 12, 2026, and of what sites ask rather than what they enforce."],
+ "Script: ar28.py, in the article's source. No request was disguised as a browser, repeated after refusal, or used to get past a challenge.")
+image('Tails disappear', 'collapse', 480, f'Number of the {n0(P["styles"])} styles still produced (vertical, 0 to 1,000) against generations of models trained on the previous model\'s output (horizontal, 0 to 30). Line with dots: no fresh human work. Dashed line: 10% fresh human work each generation. Line with squares: 30%. Averages over five runs.', 'threshold')
+essay('Collapse, measured', 'COLLAPSE', [
+ f"With no fresh human work, rare styles vanished fast. After one generation {at('0.0', 1, 'styles'):.0f} of the {n0(P['styles'])} styles survived; after ten, {at('0.0', 10, 'styles'):.0f}; after thirty, {at('0.0', 30, 'styles'):.0f}. A style that happens to be sampled zero times in one generation can never return: the model assigns it no probability, and loss accumulates. This is exactly the mechanism of the Nature paper's “tails of the original content distribution disappear”.",
+ f"The most popular styles were barely touched; the distribution's entropy fell only from {at('0.0', 0, 'entropy'):.2f} to {at('0.0', 30, 'entropy'):.2f} bits. Collapse in this sense is not the disappearance of art but the disappearance of the unusual, the long tail where most styles and most artists live.",
+ f"A modest share of human work stabilized it. With 10% fresh human-made work in every generation, {at('0.1', 30, 'styles'):.0f} styles survived after thirty generations, and with 30%, {at('0.3', 30, 'styles'):.0f}: the supply of new human work is what keeps the tail alive. Doshi and Hauser's narrowing of collective diversity, and the stock-image market's loss of non-AI artists, describe the beginning of the same process in the real world."])
+table('How the art web treats machines', ['Kind of site', 'Sites', 'Front page refused a script', 'robots.txt bars an AI crawler'], [
+ [CNAME[c], f"{len(cat(c))}", f"{sum(1 for s in cat(c) if s['home_status'] in (401, 403))}", f"{sum(1 for s in cat(c) if s['ai_blocked'])}"] for c in CATS] +
+ [['All', f"{len(SITES)}", f"{len(refused)} ({pc(len(refused) / len(SITES))})", f"{len(blocking)} ({pc(len(blocking) / len(SITES))})"]],
+ 'One request each to the front page and robots.txt on November 12, 2026, identified as a research script. A refusal is HTTP 401 or 403. “Bars” means a robots.txt rule disallowing the whole site to at least one of nine AI crawlers.')
+image('Walls by kind of site', 'walls', 480, 'Share of sites (vertical, 0 to 1) for six kinds of art-world site (horizontal: institutions, festivals, markets, press, platforms, tools). Filled bars: robots.txt bars at least one AI crawler. Outlined bars: the front page refused a plain request from a script. A flat line marks zero.', 'threshold')
+essay('Who lets machines in', 'WALLS', [
+ f"Of {len(SITES)} art-world sites, {len(refused)} refused a plain request for their front page from an identified script, including Rhizome, MoMA, Shadertoy and Cara, and {len(blocking)} used robots.txt to bar at least one AI crawler from the whole site; {len(gptbot)} named OpenAI's GPTBot. The art press was the most closed: {sum(1 for s in cat('press') if s['ai_blocked'])} of {len(cat('press'))} publications barred AI crawlers. No festival did.",
+ "The patterns follow interests. Publishers whose content is their product bar training crawlers; Rhizome, the institution of net art, both bars them and refuses scripts; Cara, the platform founded against AI training, does both. Museums mostly leave their pages open, and markets want to be found.",
+ "Two cautions. A refused request may come from general bot protection rather than a decision about AI, and robots.txt is a request that crawlers may ignore. But the snapshot supports what Part 9 describes: the art web of 2026 is increasingly gated against machines, including, by side effect, the machines that preserve it."])

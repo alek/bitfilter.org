@@ -1,0 +1,185 @@
+{
+ "drift": {
+  "total": 488,
+  "broken": 65,
+  "bigop": 64,
+  "typed_binder": 2,
+  "complex_abs": 1,
+  "test_broken": 32
+ },
+ "tactics": {
+  "norm_num": {
+   "n": 22,
+   "wall_s": 44.27
+  },
+  "simp_all": {
+   "n": 21,
+   "wall_s": 43.64
+  },
+  "omega": {
+   "n": 30,
+   "wall_s": 43.68
+  },
+  "linarith": {
+   "n": 29,
+   "wall_s": 43.73
+  },
+  "nlinarith": {
+   "n": 33,
+   "wall_s": 38.57
+  },
+  "positivity": {
+   "n": 0,
+   "wall_s": 37.8
+  },
+  "decide": {
+   "n": 22,
+   "wall_s": 36.53
+  },
+  "aesop": {
+   "n": 29,
+   "wall_s": 40.36
+  },
+  "grind": {
+   "n": 81,
+   "wall_s": 164.7
+  },
+  "bound": {
+   "n": 49,
+   "wall_s": 37.52
+  }
+ },
+ "unique": {
+  "norm_num": 0,
+  "simp_all": 0,
+  "omega": 0,
+  "linarith": 0,
+  "nlinarith": 1,
+  "positivity": 0,
+  "decide": 0,
+  "aesop": 2,
+  "grind": 26,
+  "bound": 2
+ },
+ "union": 96,
+ "bycat": {
+  "MATH": {
+   "n": 130,
+   "any": 83,
+   "grind": 69
+  },
+  "Other": {
+   "n": 34,
+   "any": 2,
+   "grind": 2
+  },
+  "AMC and AIME": {
+   "n": 60,
+   "any": 11,
+   "grind": 10
+  },
+  "IMO": {
+   "n": 20,
+   "any": 0,
+   "grind": 0
+  }
+ },
+ "union_names": [
+  "P_aime_1983_p2",
+  "P_aime_1989_p8",
+  "P_aime_1990_p15",
+  "P_algebra_2varlineareq_fp3zeq11_3tfm1m5zeqn68_feqn10_zeq7",
+  "P_algebra_absxm1pabsxpabsxp1eqxp2_0leqxleq1",
+  "P_amc12_2000_p20",
+  "P_amc12a_2013_p4",
+  "P_amc12a_2021_p3",
+  "P_amc12b_2002_p19",
+  "P_amc12b_2002_p2",
+  "P_amc12b_2020_p2",
+  "P_amc12b_2021_p3",
+  "P_amc12b_2021_p4",
+  "P_mathd_algebra_107",
+  "P_mathd_algebra_114",
+  "P_mathd_algebra_125",
+  "P_mathd_algebra_129",
+  "P_mathd_algebra_139",
+  "P_mathd_algebra_141",
+  "P_mathd_algebra_142",
+  "P_mathd_algebra_143",
+  "P_mathd_algebra_148",
+  "P_mathd_algebra_153",
+  "P_mathd_algebra_160",
+  "P_mathd_algebra_171",
+  "P_mathd_algebra_176",
+  "P_mathd_algebra_188",
+  "P_mathd_algebra_208",
+  "P_mathd_algebra_24",
+  "P_mathd_algebra_246",
+  "P_mathd_algebra_263",
+  "P_mathd_algebra_270",
+  "P_mathd_algebra_275",
+  "P_mathd_algebra_296",
+  "P_mathd_algebra_304",
+  "P_mathd_algebra_314",
+  "P_mathd_algebra_329",
+  "P_mathd_algebra_33",
+  "P_mathd_algebra_332",
+  "P_mathd_algebra_338",
+  "P_mathd_algebra_346",
+  "P_mathd_algebra_354",
+  "P_mathd_algebra_359",
+  "P_mathd_algebra_388",
+  "P_mathd_algebra_398",
+  "P_mathd_algebra_400",
+  "P_mathd_algebra_412",
+  "P_mathd_algebra_419",
+  "P_mathd_algebra_427",
+  "P_mathd_algebra_432",
+  "P_mathd_algebra_44",
+  "P_mathd_algebra_440",
+  "P_mathd_algebra_441",
+  "P_mathd_algebra_452",
+  "P_mathd_algebra_478",
+  "P_mathd_algebra_487",
+  "P_mathd_algebra_513",
+  "P_mathd_algebra_76",
+  "P_mathd_algebra_80",
+  "P_mathd_numbertheory_1124",
+  "P_mathd_numbertheory_12",
+  "P_mathd_numbertheory_127",
+  "P_mathd_numbertheory_135",
+  "P_mathd_numbertheory_175",
+  "P_mathd_numbertheory_185",
+  "P_mathd_numbertheory_207",
+  "P_mathd_numbertheory_212",
+  "P_mathd_numbertheory_229",
+  "P_mathd_numbertheory_235",
+  "P_mathd_numbertheory_237",
+  "P_mathd_numbertheory_239",
+  "P_mathd_numbertheory_247",
+  "P_mathd_numbertheory_254",
+  "P_mathd_numbertheory_293",
+  "P_mathd_numbertheory_299",
+  "P_mathd_numbertheory_3",
+  "P_mathd_numbertheory_314",
+  "P_mathd_numbertheory_320",
+  "P_mathd_numbertheory_328",
+  "P_mathd_numbertheory_34",
+  "P_mathd_numbertheory_341",
+  "P_mathd_numbertheory_342",
+  "P_mathd_numbertheory_345",
+  "P_mathd_numbertheory_430",
+  "P_mathd_numbertheory_447",
+  "P_mathd_numbertheory_483",
+  "P_mathd_numbertheory_517",
+  "P_mathd_numbertheory_551",
+  "P_mathd_numbertheory_559",
+  "P_mathd_numbertheory_582",
+  "P_mathd_numbertheory_66",
+  "P_mathd_numbertheory_728",
+  "P_mathd_numbertheory_765",
+  "P_mathd_numbertheory_769",
+  "P_mathd_numbertheory_85",
+  "P_mathd_numbertheory_99"
+ ]
+}

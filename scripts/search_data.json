@@ -1,0 +1,275 @@
+{
+ "embed": {
+  "rows": [
+   {
+    "d": 2,
+    "max_n": null,
+    "first_fail": 4
+   },
+   {
+    "d": 3,
+    "max_n": null,
+    "first_fail": 5
+   },
+   {
+    "d": 4,
+    "max_n": 10,
+    "first_fail": 11
+   },
+   {
+    "d": 6,
+    "max_n": 26,
+    "first_fail": 29
+   },
+   {
+    "d": 8,
+    "max_n": 42,
+    "first_fail": 48
+   },
+   {
+    "d": 12,
+    "max_n": 124,
+    "first_fail": 142
+   },
+   {
+    "d": 16,
+    "max_n": 284,
+    "first_fail": 326
+   },
+   {
+    "d": 24,
+    "max_n": 374,
+    "first_fail": 430
+   },
+   {
+    "d": 32,
+    "max_n": 578,
+    "first_fail": 664
+   }
+  ],
+  "note": "normalized embeddings, softmax temperature 1/20, Adam lr 0.05, up to 1500 steps; n grows by 15% until a failure"
+ },
+ "graph": {
+  "n": 20000,
+  "k": 16,
+  "queries": 100,
+  "curves": {
+   "low4": [
+    {
+     "L": 10,
+     "recall": 1.0,
+     "frac": 0.0085435
+    },
+    {
+     "L": 20,
+     "recall": 1.0,
+     "frac": 0.010599500000000001
+    },
+    {
+     "L": 40,
+     "recall": 1.0,
+     "frac": 0.014032499999999998
+    },
+    {
+     "L": 80,
+     "recall": 1.0,
+     "frac": 0.020224000000000002
+    },
+    {
+     "L": 160,
+     "recall": 1.0,
+     "frac": 0.030624000000000002
+    },
+    {
+     "L": 320,
+     "recall": 1.0,
+     "frac": 0.048628
+    },
+    {
+     "L": 640,
+     "recall": 1.0,
+     "frac": 0.0805975
+    }
+   ],
+   "iid16": [
+    {
+     "L": 10,
+     "recall": 0.8640000000000001,
+     "frac": 0.021305
+    },
+    {
+     "L": 20,
+     "recall": 0.958,
+     "frac": 0.032173
+    },
+    {
+     "L": 40,
+     "recall": 0.992,
+     "frac": 0.051702
+    },
+    {
+     "L": 80,
+     "recall": 1.0,
+     "frac": 0.08680349999999999
+    },
+    {
+     "L": 160,
+     "recall": 1.0,
+     "frac": 0.1441385
+    },
+    {
+     "L": 320,
+     "recall": 1.0,
+     "frac": 0.234051
+    },
+    {
+     "L": 640,
+     "recall": 1.0,
+     "frac": 0.3650805
+    }
+   ],
+   "iid128": [
+    {
+     "L": 10,
+     "recall": 0.4749999999999999,
+     "frac": 0.115165
+    },
+    {
+     "L": 20,
+     "recall": 0.653,
+     "frac": 0.1717965
+    },
+    {
+     "L": 40,
+     "recall": 0.8020000000000003,
+     "frac": 0.248941
+    },
+    {
+     "L": 80,
+     "recall": 0.9180000000000001,
+     "frac": 0.374836
+    },
+    {
+     "L": 160,
+     "recall": 0.9840000000000001,
+     "frac": 0.5390495
+    },
+    {
+     "L": 320,
+     "recall": 1.0,
+     "frac": 0.7274404999999999
+    },
+    {
+     "L": 640,
+     "recall": 1.0,
+     "frac": 0.887042
+    }
+   ]
+  }
+ },
+ "probe": {
+  "n": 1048576,
+  "rows": [
+   {
+    "delta": 0.5,
+    "uniform_last": 1.9122796978713665,
+    "uniform_max": 13,
+    "funnel_last": 7.223220416571298,
+    "funnel_max": 13,
+    "alpha": 14,
+    "beta": 2,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.25,
+    "uniform_last": 3.853398947127489,
+    "uniform_max": 33,
+    "funnel_last": 25.680857557030595,
+    "funnel_max": 33,
+    "alpha": 18,
+    "beta": 4,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.125,
+    "uniform_last": 7.54886701762417,
+    "uniform_max": 63,
+    "funnel_last": 54.48882276646067,
+    "funnel_max": 62,
+    "alpha": 22,
+    "beta": 6,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.0625,
+    "uniform_last": 15.454906149855029,
+    "uniform_max": 146,
+    "funnel_last": 93.10972073859301,
+    "funnel_max": 101,
+    "alpha": 26,
+    "beta": 8,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.03125,
+    "uniform_last": 31.085164835164836,
+    "uniform_max": 247,
+    "funnel_last": 141.03205128205127,
+    "funnel_max": 151,
+    "alpha": 30,
+    "beta": 10,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.015625,
+    "uniform_last": 62.51648351648352,
+    "uniform_max": 510,
+    "funnel_last": 199.1239316239316,
+    "funnel_max": 208,
+    "alpha": 34,
+    "beta": 12,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.0078125,
+    "uniform_last": 122.62026862026862,
+    "uniform_max": 881,
+    "funnel_last": 267.22588522588524,
+    "funnel_max": 277,
+    "alpha": 38,
+    "beta": 14,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.00390625,
+    "uniform_last": 240.7726161369193,
+    "uniform_max": 1583,
+    "funnel_last": 346.8484107579462,
+    "funnel_max": 358,
+    "alpha": 42,
+    "beta": 16,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.001953125,
+    "uniform_last": 467.0980392156863,
+    "uniform_max": 2100,
+    "funnel_last": 439.7647058823529,
+    "funnel_max": 452,
+    "alpha": 46,
+    "beta": 18,
+    "fell_through": 0
+   },
+   {
+    "delta": 0.0009765625,
+    "uniform_last": 790.245,
+    "uniform_max": 3846,
+    "funnel_last": 564.545,
+    "funnel_max": 591,
+    "alpha": 50,
+    "beta": 20,
+    "fell_through": 0
+   }
+  ]
+ }
+}

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.07">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A claimed refutation of the exponential time hypothesis: bitfilter 0.07</title>
+<meta name="description" content="Article 0.07 of bitfilter: a preprint claims the exponential time hypothesis is false. What it says and how its proof is built.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.07<br><span class="k-quiet">November 3, 2026</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">A claimed refutation of the exponential time hypothesis<br><span class="k-quiet">A preprint claims the exponential time hypothesis is false. What it says, and how the proof is built</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="ETH|REFUTED?" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:5;--s:8"><img data-bit="240" data-method="bayer4" src="images/groups.png" width="720" height="480" alt="Five clusters of points, joined only by a few dashed lines."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A note before we start">
+<header class="k-stack"><h2 class="k-note k-quiet">A note before we start</h2><k-display text="A NOTE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="/issues/0/articles/04/">Article 0.04</a> ended on a bet. The exponential time hypothesis, stated by <a href="https://doi.org/10.1006/jcss.2000.1727">Russell Impagliazzo and Ramamohan Paturi in 1999</a>, says that 3-SAT cannot be solved in time 2 to the o(n): some fixed fraction of the exponent can never be shaved off. We called it a hypothesis, not a theorem, and said that most researchers expected it to hold.</p><p>On October 25, 2026 a 67 page preprint titled <a href="https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf">The Exponential Time Hypothesis is False</a> appeared in <a href="https://github.com/openai/math">OpenAI's public mathematics repository</a>, credited to OpenAI as author, dated October 17 and revised October 25. It claims a deterministic algorithm that counts the satisfying assignments of any k-CNF formula in subexponential time and polynomial space. If it is right, ETH is false, and so are several stronger hypotheses built on it.</p><p>This article reports what the paper claims and walks through how its proof is put together, following its own overview. We have not checked the proof. It is a preprint produced by an internal OpenAI model, with a Lean formalization of its main bound, and an independent working group is now examining it. Part 6 sets out what that means.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Section numbers refer to the paper. Quantities in the paper use natural logarithms unless it says otherwise.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The claim" data-part="The claim">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">One theorem, and a list of hypotheses it would end.</p></div>
+<k-display class="z-end" text="THE|CLAIM" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Theorem 1.1" data-part="The claim">
+<header class="k-stack"><h2 class="k-note k-quiet">Theorem 1.1</h2><k-display text="THEOREM|ONE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>For every fixed clause width k of at least 2, the paper gives a deterministic algorithm that takes a k-CNF formula with n variables and m clauses and returns the exact number of satisfying assignments.</p><p>Its running time is (n + m) to some power depending on k, times 2 to the O(n log log n / √log n). Its memory is polynomial. When the number of clauses is at most a constant multiple of n, the bound improves to 2 to the O(n / √log n). The abstract summarizes the exponent as n divided by (log n) to the power one half plus o(1).</p><p>Every one of these is smaller than any fixed fraction of n once n is large enough. That is exactly what ETH says cannot happen for 3-SAT.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The bound" data-part="The claim">
+<h2 class="k-note k-quiet">The bound</h2>
+<k-display class="z-end" text="2 TO THE|N OVER|ROOT LOG N" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">For formulas with at most a constant times n clauses, ignoring polynomial factors and constants in the exponent.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Counting, not just deciding" data-part="The claim">
+<header class="k-stack"><h2 class="k-note k-quiet">Counting, not just deciding</h2><k-display text="COUNT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The algorithm does more than ETH asks. Deciding satisfiability needs only to know whether the count is positive. The paper computes the count itself, which is the #P-complete problem #3-SAT, so it also refutes the counting version of the hypothesis, #ETH.</p><p>From exact counts, the paper notes, a satisfying assignment can be found by fixing one variable at a time, and a uniformly random one can be sampled. The algorithm is deterministic: no random choices, and no chance of error.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What the paper says it refutes" data-part="The claim">
+<h2 class="k-note k-quiet">What the paper says it refutes</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Hypothesis</th><th>What it asserted</th></tr></thead><tbody><tr><td>ETH</td><td>3-SAT needs 2 to the Ω(n) time.</td></tr><tr><td>SETH</td><td>k-SAT needs time close to 2 to the n as k grows.</td></tr><tr><td>Gap-ETH</td><td>Even telling satisfiable formulas from badly unsatisfiable ones needs exponential time.</td></tr><tr><td>NSETH</td><td>Proving unsatisfiability needs nearly 2 to the n time even nondeterministically.</td></tr><tr><td>#ETH</td><td>Counting the solutions of a 3-CNF needs 2 to the Ω(n) time.</td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">From the paper's Section 1.1. It also says the deterministic algorithm refutes the randomized versions of ETH, SETH and Gap-ETH, and notes that it does not conflict with known exponential lower bounds for restricted proof systems such as regular resolution.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Where the records stood" data-part="The claim">
+<header class="k-stack"><h2 class="k-note k-quiet">Where the records stood</h2><k-display text="BEFORE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Article 0.04 listed the best 3-SAT algorithms: about 1.334 to the n for <a href="https://doi.org/10.1109/SFFCS.1999.814612">Uwe Schöning</a>'s random walk, about 1.308 for PPSZ <a href="https://arxiv.org/abs/1103.2165">as analysed by Timon Hertli</a>, and about 1.307 after <a href="https://doi.org/10.1145/3313276.3316359">Hansen, Kaplan, Zamir and Zwick</a>. The paper's survey adds a 2026 preprint by Jiang and Cai at 1.307031578 to the n, and a deterministic algorithm by Liu at 1.32793 to the n.</p><p>For counting, the paper cites previous algorithms for fixed k at 2 to the n minus Ω(n/k), and a 2026 count for #3-SAT at 1.637 to the n. Every one of these is exponential. The claim is not a better base. It is that no base is needed at all.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="How slowly it bends" data-part="The claim">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/ratio.png" width="720" height="480" alt="Computed for this article: 1 divided by the square root of ln n, the fraction of n left in an exponent of n / √ln n, for n from 10 to 10<sup>100</sup> across the chart. The dashed line at the top is the full exponent of brute force. The fraction is 0.38 at a thousand, 0.27 at a million and still 0.066 at 10<sup>100</sup>. Constants are ignored, and the paper's bounds hide them.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed for this article: 1 divided by the square root of ln n, the fraction of n left in an exponent of n / √ln n, for n from 10 to 10<sup>100</sup> across the chart. The dashed line at the top is the full exponent of brute force. The fraction is 0.38 at a thousand, 0.27 at a million and still 0.066 at 10<sup>100</sup>. Constants are ignored, and the paper's bounds hide them.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Subexponential, but slowly" data-part="The claim">
+<header class="k-stack"><h2 class="k-note k-quiet">Subexponential, but slowly</h2><k-display text="SLOWLY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>It is worth being precise about what subexponential means here. The exponent n / √log n does grow more slowly than any fixed fraction of n, but only by a factor of √log n, which barely moves.</p><p>The paper makes no claim of a practical solver, and its bounds hide constants inside the O. The result is about the shape of the problem: whether some fixed fraction of the exponent is unavoidable. It says no. Whether the algorithm ever beats a modern SAT solver on a real formula is a different question, and the paper does not address it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The idea" data-part="The idea">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Turn the count into a polynomial, then find points where it can be computed in pieces.</p></div>
+<k-display class="z-end" text="SPLIT|THE|SUM" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Counting as a sum of products" data-part="The idea">
+<header class="k-stack"><h2 class="k-note k-quiet">Counting as a sum of products</h2><k-display text="A SUM" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The overview starts with the simplest case: a 3-CNF in which every variable appears in at most three clauses. Every clause gets a polynomial that is 1 when the clause is satisfied and 0 when it is not. For x or not y or z, it is 1 minus (1 − x)y(1 − z).</p><p>The number of satisfying assignments is then the sum, over all 2 to the n assignments, of the product of the clause polynomials. Evaluated directly, that sum is brute force. But the product has total degree at most 3n, because each variable appears at most three times. That linear degree bound is what the rest of the argument uses.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="If only it split" data-part="The idea">
+<header class="k-stack"><h2 class="k-note k-quiet">If only it split</h2><k-display text="IF IT|SPLIT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Suppose, the paper says, the variables could be split into r groups so that every clause used variables from only one group. Then each group could be counted on its own and the counts multiplied. Checking each group by brute force costs about r times 2 to the 2n/r instead of 2 to the n.</p><p>Real formulas do not split like that. The whole construction is a way of making them split, not at the original problem, but at a set of modified versions of it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Tangled, then separated" data-part="The idea">
+<h2 class="k-note k-quiet">Tangled, then separated</h2><div class="z-compare z-compare--keep z-end"><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/tangle.png" width="480" height="480" alt="A grid of points with lines crossing everywhere."><figcaption class="k-note k-quiet">Clauses as they are</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/blocks.png" width="480" height="480" alt="The same points with only lines inside four blocks."><figcaption class="k-note k-quiet">With the measurements fixed</figcaption></figure></div><p class="k-note k-quiet" style="max-width:60ch">Drawn for this article. Left, clauses connect variables everywhere. Right, once a few shared numbers are fixed, each modified clause depends on one group only, and the groups can be summed separately.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="A family of formulas" data-part="The idea">
+<header class="k-stack"><h2 class="k-note k-quiet">A family of formulas</h2><k-display text="A PARAMETER" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The paper introduces a parameter T. Each occurrence of a variable in a clause is replaced by a linear combination of all the variables, with coefficients that are polynomials in T of degree at most R. At T = 0 the replacement is just the original variable, so the modified sum H(0) is the true count.</p><p>At chosen points T = 1, 2 and so on up to Q, the replacements are designed so that the formula separates. The degree of the whole sum in T grows by at most a factor of R, so H(T) is a polynomial of degree at most 3nR.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Shared measurements" data-part="The idea">
+<header class="k-stack"><h2 class="k-note k-quiet">Shared measurements</h2><k-display text="MEASURE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Separation is not total. At each point the variables are divided into r small groups, and each clause is assigned to one group. Its replacement may use its own group's variables freely, but may depend on any other group only through a small set of shared linear measurements of that group: fixed integer combinations of its bits, each with small coefficients.</p><p>The paper calls this a design. To evaluate H at such a point, try every possible tuple of measurement values. For each tuple, every clause depends on one group only, so each group can be summed on its own and the group sums multiplied. Every assignment has exactly one tuple of measurements, so nothing is counted twice.</p><p>The cost is the number of measurement tuples times the cost of brute force within one group: about (2D + 1) to the 2τn times 2 to the 2n/r, where D bounds the size of each measurement and 2τn is the total number of measurements.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Groups and a few links" data-part="The idea">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/groups.png" width="720" height="480" alt="Variables in five groups. The dashed lines stand for the shared measurements: the only way a clause in one group may see another. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Variables in five groups. The dashed lines stand for the shared measurements: the only way a clause in one group may see another. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading the count at zero" data-part="The idea">
+<header class="k-stack"><h2 class="k-note k-quiet">Reading the count at zero</h2><k-display text="HERMITE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The count is H(0), but the cheap points are 1 to Q. There are far fewer points than the degree of H, so values alone do not determine it. Instead the algorithm computes several Taylor coefficients at each point: the value, the slope, and higher derivatives up to order q, about 3nR/Q.</p><p>A polynomial of degree at most 3nR is fixed by that many derivatives at that many points. This is Hermite interpolation, and solving the resulting exact linear system over the rationals gives H(0).</p><p>Computing derivatives needs one more trick. The paper keeps the change in each replacement as a separate formal input, fixes it to 0 or 1 values, and recovers the derivative by inclusion and exclusion over small sets of variables, of size at most q.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Known near the points, read at zero" data-part="The idea">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/interp.png" width="720" height="480" alt="A schematic of the recovery. The polynomial is known only near t = 1 to 7, through its value and first few derivatives (bright stretches). Interpolation fixes the whole curve, including its value at 0 (the open circle). Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A schematic of the recovery. The polynomial is known only near t = 1 to 7, through its value and first few derivatives (bright stretches). Interpolation fixes the whole curve, including its value at 0 (the open circle). Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Three costs" data-part="The idea">
+<header class="k-stack"><h2 class="k-note k-quiet">Three costs</h2><k-display text="THREE|COSTS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The running time is the product of three exponential costs: the number of small variable sets in the inclusion and exclusion step, about (2en/q) to the q; the number of measurement tuples; and brute force inside one group.</p><p>Each must be 2 to the o(n). That needs many groups, few and small measurements, many evaluation points and low-degree replacements, all at once. The paper's choice, in Section 2.6, makes each term in the exponent of order n(log log n)² / √log n.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The parameters" data-part="The idea">
+<h2 class="k-note k-quiet">The parameters</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Symbol</th><th>Meaning</th><th>Order chosen</th></tr></thead><tbody><tr><td>r</td><td>number of groups</td><td>√log n / (log log n)²</td></tr><tr><td>Q</td><td>number of evaluation points</td><td>log n / log log n</td></tr><tr><td>R</td><td>degree of the replacements in T</td><td>√log n</td></tr><tr><td>τ</td><td>measurements, as a fraction of 2n</td><td>1 / (r log n)</td></tr><tr><td>D</td><td>bound on each measurement</td><td>r to the 2Q, at most (2n)<sup>1/128</sup></td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">From equation 2.10 of the paper. The key balance is R much larger than √Q but much smaller than Q.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="The construction" data-part="The construction">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Building replacements that see few other groups at every point, with low degree.</p></div>
+<k-display class="z-end" text="LOW|DEGREE|FORMS" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="The difficulty" data-part="The construction">
+<header class="k-stack"><h2 class="k-note k-quiet">The difficulty</h2><k-display text="THE CATCH" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>At each evaluation point a variable sits in some group and a clause is assigned to some group, and they need not match. A replacement that uses a variable outside its clause's group at point t can be switched off there by multiplying by (1 − T/t), which is 1 at zero. But each such factor costs one degree, and degree is what the interpolation pays for.</p><p>So the replacement must be written as a part fixed by the shared measurements, plus terms that each fall outside the assigned group at only a few points. The paper builds this first on auxiliary coordinates and then substitutes the real variables.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Auxiliary coordinates" data-part="The construction">
+<header class="k-stack"><h2 class="k-note k-quiet">Auxiliary coordinates</h2><k-display text="COORDS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Across the Q points, an occurrence of a variable in a clause has two group choices at each point: the variable's group and the clause's. The paper indexes auxiliary coordinates by every sequence of Q such pairs, giving D = r to the 2Q coordinates, and builds one replacement row for each.</p><p>The heart of it is a square rational matrix M0. The identity ζ = (I − M0)ζ + M0ζ splits each coordinate into two parts. M0 is chosen so that (I − M0) is determined by a few measurements, and so that every nonzero entry of M0 joins coordinates whose groups disagree at no more than R − 1 points.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Swapping a pair" data-part="The construction">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/swap.png" width="480" height="480" alt="One position of the auxiliary index is a pair from an r by r grid. Swapping the pair fixes the diagonal and symmetric combinations and flips the antisymmetric ones. Drawn for this article with r = 8: bright cells are fixed by the swap, the two shades below and above the diagonal are swapped with each other.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">One position of the auxiliary index is a pair from an r by r grid. Swapping the pair fixes the diagonal and symmetric combinations and flips the antisymmetric ones. Drawn for this article with r = 8: bright cells are fixed by the swap, the two shades below and above the diagonal are swapped with each other.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Swaps and a polynomial" data-part="The construction">
+<header class="k-stack"><h2 class="k-note k-quiet">Swaps and a polynomial</h2><k-display text="SWAPS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The paper builds M0 from permutation matrices that swap the two entries of a pair at one position. These swaps commute and each squares to the identity. M0 is the product of all of them, times a polynomial f of degree at most R − 1 in their average.</p><p>Expanding f shows that each term undoes at most R − 1 swaps, which gives the support condition: entries of M0 join coordinates that disagree at no more than R − 1 points.</p><p>The swaps share a basis of eigenvectors with entries 0, 1 and −1. On a basis vector with j antisymmetric choices, M0 acts as (−1) to the j times f(j). Choosing f to interpolate (−1) to the j on a window of R consecutive values of j makes M0 fix every basis vector in the window.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Most of the mass in a window" data-part="The construction">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/binomial.png" width="720" height="480" alt="Computed for this article: the binomial distribution of j for Q = 60 and p = 0.4375 (r = 8), with a window of 16 consecutive values in bright. Basis vectors in the window are fixed by M0. Those outside must be measured, and the tail is small because the window is much wider than the standard deviation, about √Q.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed for this article: the binomial distribution of j for Q = 60 and p = 0.4375 (r = 8), with a window of 16 consecutive values in bright. Basis vectors in the window are fixed by M0. Those outside must be measured, and the tail is small because the window is much wider than the standard deviation, about √Q.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Measuring what is left" data-part="The construction">
+<header class="k-stack"><h2 class="k-note k-quiet">Measuring what is left</h2><k-display text="THE TAIL" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The number of j-antisymmetric choices follows a binomial distribution with about Q trials. Its spread is of order √Q. A window of R values, with R much larger than √Q, captures almost all basis vectors. The rest become the rows of the measurement matrix, and the binomial tail bound keeps them to a small fraction of the coordinates.</p><p>At the same time R is much smaller than Q, so the interpolation needs few derivatives per point. That gap between √Q and Q is where the whole speed-up comes from.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Back to the real variables" data-part="The construction">
+<header class="k-stack"><h2 class="k-note k-quiet">Back to the real variables</h2><k-display text="SCHEDULES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Finally the paper chooses, for every variable and clause, the sequence of groups it occupies across the Q points. A random choice spreads them evenly. The paper derandomizes it with the method of conditional expectations, so that every group has at most 2n/r variables and every auxiliary label is used at most about twice its expected number of times.</p><p>Occurrences that share a label are placed in separate copies of the coordinate array, and measurements that span several groups are split into per-group parts. The result is a design at every point, constructed deterministically in polynomial time.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Any formula" data-part="Any formula">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">From the bounded case to every k-CNF, and a sharper bound.</p></div>
+<k-display class="z-end" text="ANY|FORMULA" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="A first route" data-part="Any formula">
+<header class="k-stack"><h2 class="k-note k-quiet">A first route</h2><k-display text="SPARSIFY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Most formulas are not bounded-occurrence 3-CNFs. Section 2.8 gives a direct, weaker route. The counting version of the sparsification lemma of <a href="https://doi.org/10.1006/jcss.2001.1774">Impagliazzo, Paturi and Zane</a> splits any k-CNF into a modest number of formulas whose satisfying assignments are disjoint, each with every variable in few clauses.</p><p>Long clauses are broken up with OR gates and fresh variables whose values are forced. Then each variable that appears several times is replaced by copies tied together by <a href="https://doi.org/10.1016/0166-218X(84)90081-7">Tovey's implication cycle</a>, so that every copy appears in exactly three clauses. Counts are preserved at each step, and the bounded case applies. The resulting exponent is still o(n), though weaker.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Copies forced equal" data-part="Any formula">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="220" data-method="bayer4" src="images/cycle.png" width="480" height="480" alt="Tovey's cycle: each copy of a variable implies the next, all the way round, so all copies must take the same value. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="220" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Tovey's cycle: each copy of a variable implies the next, all the way round, so all copies must take the same value. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Parity tests" data-part="Any formula">
+<header class="k-stack"><h2 class="k-note k-quiet">Parity tests</h2><k-display text="PARITY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>For the sharper bound the paper avoids copying variables. Instead it builds a system of sparse polynomial equations over the field with two elements, on the original n variables, whose common solutions are exactly the satisfying assignments.</p><p>Each equation is a parity test: an assignment passes if it violates an even number of the clauses in some set. Every satisfying assignment violates none, so it passes every test. The work is to make sure every other assignment fails at least one.</p><p>The first tests come from an expander code, the construction of <a href="https://doi.org/10.1109/18.556667">Michael Sipser and Daniel Spielman</a>. Its distance guarantees that an assignment passing all of them must violate many clauses. Then further short tests are chosen one at a time by counting, keeping each candidate that removes the most remaining non-solutions.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="An expander" data-part="Any formula">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/expander.png" width="720" height="480" alt="A bipartite graph in which every small set of nodes has many neighbors. Codes built on such graphs force every nonzero codeword to be large. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A bipartite graph in which every small set of nodes has many neighbors. Codes built on such graphs force every nonzero codeword to be large. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Counting common zeros" data-part="Any formula">
+<header class="k-stack"><h2 class="k-note k-quiet">Counting common zeros</h2><k-display text="ZEROS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Theorem 2.2 of the paper counts the common zeros of up to cn sparse polynomials of degree at most k over the two-element field in 2 to the O(n(log log n)² / √log n) time and polynomial space.</p><p>To turn each parity condition into an integer polynomial, it uses a polynomial from <a href="https://doi.org/10.1007/BF01263423">Richard Beigel and Jun Tarui</a> that is 1 modulo a large power of 2 on even integers and 0 on odd ones. Multiplying one such factor per test would blow up the degree, so the paper truncates the product across all the tests at once, keeping the degree linear in n. The machinery of Parts 2 and 3 then applies unchanged.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A sharper bound" data-part="Any formula">
+<header class="k-stack"><h2 class="k-note k-quiet">A sharper bound</h2><k-display text="TENSORS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Appendix D proves the bounds stated in Theorem 1.1 a second way, by contracting Boolean tensor networks: a clause becomes a node carrying its truth table, a variable becomes a tree of equality nodes, and the count is the sum over all wire values of the product of the node entries.</p><p>The contraction theorem recurses on the wires. At each level a deformation makes only nearby ports interact at a chosen point, and interactions between groups are expanded in variables the paper calls modes, with a precision argument that limits how many matter. The exponents across levels sum to O(s / √log s) for a network with s wires.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A tensor network" data-part="Any formula">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="bayer4" src="images/tensor.png" width="720" height="480" alt="Clauses as boxes, variables as dots, a wire wherever a variable appears in a clause. Counting solutions is contracting the network. Drawn for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Clauses as boxes, variables as dots, a wire wherever a variable appears in a clause. Counting solutions is contracting the network. Drawn for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="If it holds" data-part="If it holds">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">What follows from the theorem, and what does not.</p></div>
+<k-display class="z-end" text="WHAT|CHANGES" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="What it does not say" data-part="If it holds">
+<header class="k-stack"><h2 class="k-note k-quiet">What it does not say</h2><k-display text="NOT|NP" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The paper is careful about scope. A 2 to the o(n) bound does not carry through general polynomial-time reductions, because a reduction can blow n up polynomially. So the result does not give subexponential algorithms for all of NP, and it says nothing about P versus NP.</p><p>Problems that reduce to fixed-width SAT with only linearly many variables do inherit it. The paper gives Set Splitting with bounded set sizes as an example.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Counting in graphs" data-part="If it holds">
+<header class="k-stack"><h2 class="k-note k-quiet">Counting in graphs</h2><k-display text="GRAPHS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Corollary 1.3 counts independent sets and proper colorings with q colors of a graph with v vertices in 2 to the o(v) time and polynomial space, and perfect matchings in 2 to the o(v + e). Each comes from a counting-preserving encoding into k-CNF.</p><p>Under #ETH, Radu Curticapean had ruled out 2 to the o(v) algorithms for counting perfect matchings even in sparse bipartite graphs. The paper's algorithm applies to exactly those graphs, which is how it contradicts #ETH directly.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Approximating Max-k-SAT" data-part="If it holds">
+<header class="k-stack"><h2 class="k-note k-quiet">Approximating Max-k-SAT</h2><k-display text="MAX|SAT" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Corollary 1.2 gives, for any fixed ε, a randomized algorithm that finds an assignment satisfying at least OPT minus εm clauses in subexponential time. It samples clauses, encodes a threshold test as a 3-CNF and searches with the counting algorithm.</p><p>The paper sets this against hardness results it attributes to a theorem in another preprint in the same repository, <a href="https://github.com/openai/math/tree/main/preprints/The-Unique-Games-Theorem-September-23-2026">The Unique Games Theorem, dated 23 September 2026</a>, which it cites for NP-hardness bounds matching Raghavendra's semidefinite programming algorithm. That preprint would be a large claim in its own right, and we have not read it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A circuit lower bound" data-part="If it holds">
+<header class="k-stack"><h2 class="k-note k-quiet">A circuit lower bound</h2><k-display text="CIRCUITS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Article 0.04 described Ryan Williams's discovery that faster satisfiability algorithms imply circuit lower bounds. <a href="https://doi.org/10.1137/10080703X">In 2013 he showed</a> that if ETH is false, then the class E<sup>NP</sup> does not have linear-size circuits.</p><p>The paper applies that implication, and with a local reduction of Jahanjou, Miles and Viola sharpens it in Corollary 1.4: some language in E<sup>NP</sup> needs more than c n √log n gates for infinitely many n. It notes that this is not a superpolynomial lower bound for NP.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Inverting local functions" data-part="If it holds">
+<header class="k-stack"><h2 class="k-note k-quiet">Inverting local functions</h2><k-display text="ONE|WAY" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Appendix C.2 shows how to count and find preimages of any Boolean map in which every output bit depends on a constant number of input bits, in subexponential time. That covers constant-locality versions of Oded Goldreich's candidate one-way functions.</p><p>The paper is explicit that this rules out only exponential hardness of inversion, not one-wayness against polynomial-time algorithms.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Fine-grained complexity" data-part="If it holds">
+<header class="k-stack"><h2 class="k-note k-quiet">Fine-grained complexity</h2><k-display text="FINE|GRAINED" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Article 0.04 described how SETH became the foundation of fine-grained complexity: the reason edit distance, longest common subsequence and many other problems were believed to need quadratic time. If SETH is false, that foundation goes.</p><p>The paper points out that some of those lower bounds also follow from weaker hypotheses that may still hold, such as the orthogonal vectors conjecture, or the hypothesis that CNF-SAT with unbounded clause width has no 2 to the (1 − δ)n algorithm. Its theorem is for fixed width k, so it does not touch the latter. It ends by inviting a renewed search for algorithms wherever hardness rested on ETH or SETH.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Reading it" data-part="Reading it">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">An extraordinary claim, and what it will take to settle.</p></div>
+<k-display class="z-end" text="HOW TO|READ IT" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Extraordinary claims" data-part="Reading it">
+<header class="k-stack"><h2 class="k-note k-quiet">Extraordinary claims</h2><k-display text="CHECK" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>ETH has been a working assumption for a quarter of a century, used in hundreds of papers. A refutation is the kind of result that is checked line by line before it is believed, however carefully it is written.</p><p>Several features make that checking possible. The paper is explicit, constructive and deterministic, and gives parameter choices and bit-complexity bounds. Its overview is written to be followed. Each step can be tested in isolation, and the bounded-occurrence algorithm could in principle be implemented and run on small formulas to confirm that it counts correctly, even if not quickly.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A formal proof" data-part="Reading it">
+<header class="k-stack"><h2 class="k-note k-quiet">A formal proof</h2><k-display text="LEAN" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The repository also <a href="https://github.com/openai/math/blob/main/lean/docs/378.md">lists a Lean formalization of the main result</a>. According to its description, Lean proves that a deterministic machine exactly counts the satisfying assignments of a canonically encoded k-CNF in time (L + 1) to a power depending on k, times 2 to the O(n (log log n)² / √log n), where L is the length of the encoding, while visiting only polynomially many tape cells.</p><p>That is the weaker of the paper's two bounds, and still subexponential. The sharper bounds of the October 25 manuscript are not part of the formal statement.</p><p>A machine-checked proof is strong evidence that the proof establishes its formal statement. What remains for people to check is that the statement, its machine model and its encoding of formulas say what the theorem says. That is a much smaller task than checking 67 pages.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Where it comes from" data-part="Reading it">
+<header class="k-stack"><h2 class="k-note k-quiet">Where it comes from</h2><k-display text="SOURCE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://github.com/openai/math#readme">OpenAI's repository describes its contents</a> as mathematical manuscripts produced by an unnamed internal OpenAI model, which it calls best understood as raw research data rather than polished papers. It contains 721 manuscripts in 373 families. It says that on average each result used about three hours of ChatGPT Pro thinking compute, that the model was posed about 4,000 problems, and that about 42% of the top-line results are formalized in Lean.</p><p><a href="https://github.com/openai/math/blob/main/history.md">The repository's history records</a>, on October 26, that an independent working group of computer scientists led by Russell Impagliazzo, Ramamohan Paturi and Ryan Williams will examine and explain this proof, and that the materials were made public at the group's request. Impagliazzo and Paturi stated ETH in 1999.</p><p>The same history also records withdrawals: on October 7 three other manuscripts were withdrawn after a sign error was found. Results here can be wrong, and the repository says so. A claim becomes established when people who understand the field have checked it.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Questions to watch" data-part="Reading it">
+<h2 class="k-note k-quiet">Questions to watch</h2><dl class="k-dl z-end"><dt>The working group</dt><dd>What will Impagliazzo, Paturi, Williams and their colleagues conclude, and how will they explain the proof?</dd><dt>The formal statement</dt><dd>Does the Lean statement, with its machine model and encoding, say exactly what Theorem 1.1 says?</dd><dt>Implementation</dt><dd>Does a direct implementation count small formulas correctly?</dd><dt>The other preprints</dt><dd>The Max-k-SAT discussion leans on the Unique Games Theorem preprint. How do the two stand or fall together?</dd><dt>Consequences</dt><dd>Which ETH- and SETH-based lower bounds survive on weaker hypotheses?</dd><dt>Practice</dt><dd>Do the ideas help real solvers, or is the gain only asymptotic?</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="What changes for article 0.04" data-part="Reading it">
+<header class="k-stack"><h2 class="k-note k-quiet">What changes for article 0.04</h2><k-display text="AN|UPDATE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Article 0.04 said nobody had found an algorithm for 3-SAT whose running time is less than exponential. If this preprint holds, that sentence is out of date, and the bet we described has been lost.</p><p>Much of that issue stands either way. P versus NP is untouched. The hierarchy theorems and the barriers are untouched. 3-SAT is still NP-complete. What changes is the exponent: not a constant fraction of n, but a fraction that shrinks, slowly, as n grows.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Check it" data-part="Reading it" data-theme="signal">
+<h2 class="k-note">Check it</h2><k-display class="z-end k-tone" text="CHECK|EVERY|LINE" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Glossary">
+<h2 class="k-note k-quiet">Glossary</h2><dl class="k-dl z-end"><dt>k-CNF</dt><dd>A formula that is an AND of clauses, each an OR of at most k literals.</dd><dt>#SAT</dt><dd>Counting the satisfying assignments of a formula.</dd><dt>Subexponential</dt><dd>Time 2 to the o(n): smaller than 2 to the εn for every fixed ε once n is large.</dd><dt>ETH, SETH</dt><dd>The exponential time hypothesis and its strong version. See article 0.04.</dd><dt>Replacement form</dt><dd>A linear combination of variables, with coefficients polynomial in T, used in place of one occurrence of a variable.</dd><dt>Design</dt><dd>The paper's term for groups, clause assignments and measurements that make the sum separate at a point.</dd><dt>Hermite interpolation</dt><dd>Recovering a polynomial from its values and derivatives at a set of points.</dd><dt>Sparsification</dt><dd>Splitting a formula into a disjoint family of formulas in which each variable appears few times.</dd><dt>Expander code</dt><dd>An error-correcting code built on a graph in which small sets have many neighbors.</dd><dt>Tensor network</dt><dd>A graph of nodes carrying tables, whose contraction is a sum of products over all wire values.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sources">
+<h2 class="k-note k-quiet">Sources</h2><dl class="k-dl z-end"><dt>The preprint</dt><dd>OpenAI, <a href="https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf">The Exponential Time Hypothesis is False</a>, OpenAI Math Release preprint, October 17, 2026, revised October 25, 2026</dd><dt>Cited preprint</dt><dd>OpenAI, <a href="https://github.com/openai/math/tree/main/preprints/The-Unique-Games-Theorem-September-23-2026">The Unique Games Theorem, OpenAI Math Release preprint</a>, September 23, 2026</dd><dt>Background</dt><dd>Impagliazzo and Paturi, <a href="https://doi.org/10.1006/jcss.2000.1727">On the Complexity of k-SAT</a>. <a href="https://doi.org/10.1006/jcss.2001.1774">Impagliazzo, Paturi and Zane</a>, <a href="https://doi.org/10.1006/jcss.2001.1774">Which Problems Have Strongly Exponential Complexity?</a> Paturi, Pudlák, Saks and Zane, <a href="https://doi.org/10.1145/1066100.1066101">An Improved Exponential-Time Algorithm for k-SAT</a>. Tovey, <a href="https://doi.org/10.1016/0166-218X(84)90081-7">A Simplified NP-Complete Satisfiability Problem</a>. Sipser and Spielman, <a href="https://doi.org/10.1109/18.556667">Expander Codes</a>. Beigel and Tarui, <a href="https://doi.org/10.1007/BF01263423">On ACC</a>. Valiant, <a href="https://doi.org/10.1137/0208032">The Complexity of Enumeration and Reliability Problems</a>. Williams, <a href="https://doi.org/10.1137/10080703X">Improving Exhaustive Search Implies Superpolynomial Lower Bounds</a></dd><dt>In this zine</dt><dd><a href="/issues/0/articles/04/">Article 0.04, 3-SAT and the exponential time hypothesis</a> and <a href="/issues/0/articles/06/">article 0.06, NP-hard problems in AI agents</a></dd></dl>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:720px">
+    <dt>Issue</dt><dd>bitfilter 0.07, November 3, 2026</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Text</dt><dd>A reading of one preprint, following its own overview, with facts about its origin and status from the repository's README and history. We report its claims as claims and have not verified the proof.</dd>
+    <dt>Pictures</dt><dd>Drawn for this article and filtered in your browser. The ratio chart and the binomial chart are computed.</dd>
+    <dt>Next</dt><dd><a href="/">All issues</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

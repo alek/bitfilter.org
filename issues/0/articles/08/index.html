@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en" data-theme="ink" data-issue="bitfilter 0.08">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circle packing: the state of the art: bitfilter 0.08</title>
+<meta name="description" content="Article 0.08 of bitfilter: the state of the art in circle packing, from Thue to AI records and new preprints.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../../../../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../../dist/site-3117046dd0.css">
+</head>
+<body>
+
+<section class="k-sheet z-spread" data-title="Cover" data-unlisted>
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled" style="--c:3;--m:6">Article 0.08<br><span class="k-quiet">November 3, 2026</span></p>
+    <h1 class="k-ruled" style="--c:6;--m:12">Circle packing: the state of the art<br><span class="k-quiet">The oldest packing problem, what is proved, what is only a record, and what changed this year</span></h1>
+  </div>
+  <div class="k-grid z-end" style="align-items:end">
+    <k-display style="--c:7" text="CIRCLE|PACKING" indent="0 1" gap="0.4" weight="1.1" animate="grow" aria-hidden="true"></k-display>
+    <figure class="z-bit" style="--c:5;--s:8"><img data-bit="240" data-method="bayer4" src="images/cover.png" width="720" height="480" alt="Equal circles in a hexagonal arrangement, a round patch of them lit."></figure>
+  </div>
+</section>
+
+<section class="k-sheet z-spread" data-title="Contents" data-unlisted>
+  <div class="k-grid"><h2 class="k-note k-quiet" style="--c:3">In this article</h2><ol data-contents style="--c:9"></ol></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A note before we start">
+<header class="k-stack"><h2 class="k-note k-quiet">A note before we start</h2><k-display text="A NOTE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Circle packing is several problems that share a name. How densely can equal coins cover a table? How large can n equal circles be inside a square? Which whole numbers appear as curvatures when circles are packed into the gaps between circles? And, in another branch of mathematics entirely, which patterns of tangent circles can be drawn for a given network, and what do they say about maps of the plane?</p><p>Each has a different state of the art. Some answers are proved. Some are only the best anyone has found. And in 2025 and 2026, several were touched by AI systems, in ways worth reading closely.</p><p>This article goes through them in turn. Where a result is a record, not a proof, we say so.</p></div><aside class="k-note k-quiet k-ruled" style="--c:3;--m:12">Several pictures are computed: the 26-circle packing is our own optimization run, and the gasket is generated from Descartes' theorem.</aside></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The plane" data-part="The plane">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 1</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Equal circles, infinitely many, as dense as possible.</p></div>
+<k-display class="z-end" text="THE|PLANE" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Two ways to stack coins" data-part="The plane">
+<h2 class="k-note k-quiet">Two ways to stack coins</h2><div class="z-compare z-compare--keep z-end"><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="threshold" src="images/square-lattice.png" width="480" height="480" alt="Equal circles on a square grid."><figcaption class="k-note k-quiet">Square: density π/4, about 0.785</figcaption></figure><figure class="z-bit"><img loading="lazy" data-bit="240" data-method="threshold" src="images/hexagonal.png" width="480" height="480" alt="Equal circles on a hexagonal grid, each touching six others."><figcaption class="k-note k-quiet">Hexagonal: density π/√12, about 0.907</figcaption></figure></div><p class="k-note k-quiet" style="max-width:60ch">Computed for this article. In the hexagonal arrangement each circle touches six neighbors, and about 90.7% of the plane is covered.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Thue and Fejes Tóth" data-part="The plane">
+<header class="k-stack"><h2 class="k-note k-quiet">Thue and Fejes Tóth</h2><k-display text="THUE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The hexagonal packing, with each circle touching six others, covers π/√12 of the plane, about 90.69%. That no arrangement of equal circles does better is usually credited to Axel Thue, who published arguments around 1890 and in 1910.</p><p>Thue's proof is generally believed to have been incomplete. The first complete proof is usually credited to László Fejes Tóth in 1940. Many shorter proofs have appeared since, including <a href="https://arxiv.org/abs/1009.4322">a simple one by Hai-Chau Chang and Lih-Chung Wang in 2010</a>.</p><p>In three dimensions the same question is the Kepler conjecture, proved by Thomas Hales and checked by computer in the Flyspeck project. In dimensions 8 and 24 it was settled in 2016 by Maryna Viazovska and colleagues. We return to those at the end.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Density of the hexagonal packing" data-part="The plane">
+<h2 class="k-note k-quiet">Density of the hexagonal packing</h2>
+<k-display class="z-end" text="0.9069" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">π divided by √12. Proved optimal among all packings of equal circles in the plane.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Finite packings" data-part="Finite packings">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 2</p><p class="k-ruled k-quiet" style="--c:5;--m:12">n equal circles in a square or a circle, as large as they can be.</p></div>
+<k-display class="z-end" text="IN A|BOX" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Circles in a square" data-part="Finite packings">
+<header class="k-stack"><h2 class="k-note k-quiet">Circles in a square</h2><k-display text="IN A|SQUARE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Fix n. How large can n equal circles be, inside a unit square, without overlapping? Equivalently: how far apart can n points in a square be kept? The answer is known exactly for surprisingly few n.</p><p>Small cases were settled by hand: n up to 9, and 14, 16, 25 and 36. The rest of the proved cases needed computers. De Groot and colleagues and Peikert reached n = 20 in the early 1990s. <a href="https://doi.org/10.1007/PL00009472">Kari Nurmela and Patric Östergård</a> proved n = 21 to 27 in 1999. <a href="https://doi.org/10.1137/S1052623403425617">Mihály Csaba Markót and Tibor Csendes</a> proved 28, 29 and 30 in 2005 with interval arithmetic, which bounds every rounding error.</p><p><a href="https://doi.org/10.1007/s10898-021-01086-z">In 2021 Markót proved</a> n = 31, 32 and 33, using 26, 61 and 13 hours of computer time, with a method he describes as roughly 40 to 100 times faster than his previous one. As far as we found, that is still the frontier: every n up to 33 is proved, and 36. Beyond that, only records.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Four small optima" data-part="Finite packings">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="threshold" src="images/small-squares.png" width="720" height="480" alt="Computed for this article: the proved optimal packings of 2, 4, 5 and 9 equal circles in a square. For five, four circles sit in the corners and one in the middle.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed for this article: the proved optimal packings of 2, 4, 5 and 9 equal circles in a square. For five, four circles sit in the corners and one in the middle.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Circles in a circle" data-part="Finite packings">
+<header class="k-stack"><h2 class="k-note k-quiet">Circles in a circle</h2><k-display text="IN A|CIRCLE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The same question in a circular container is harder to prove. Optimal packings are known only for n up to 14, and for n = 19.</p><p>Ronald Graham settled small cases in the 1960s, and Ferenc Fodor proved 19 in 1999, 12 in 2000, and 13 and 14 in 2003. In 2024 Dinesh Ekanayake and Douglas LaFountain published an independent proof for 14.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Seven in a circle" data-part="Finite packings">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="threshold" src="images/seven.png" width="720" height="480" alt="Seven equal circles in a circle: one in the center and six around it, each a third of the container's radius. Computed for this article.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Seven equal circles in a circle: one in the center and six around it, each a third of the container's radius. Computed for this article.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="The record book" data-part="Finite packings">
+<header class="k-stack"><h2 class="k-note k-quiet">The record book</h2><k-display text="PACKO|MANIA" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>For everything beyond the proved cases there is <a href="http://www.packomania.com/">Packomania</a>, a website kept by Eckard Specht at the University of Magdeburg. It lists the best known packings of circles in squares, circles, rectangles, triangles and other shapes, and of spheres too, often to 30 digits.</p><p>It is the reference everyone cites. Markót used it for his optimum values, and Ekanayake and LaFountain cite its best known solutions for circles in a circle up to 2,647 circles. When we checked, its front page was updated that day and noted more than 5,000 new candidates waiting in the queue.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="AI records" data-part="AI records">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 3</p><p class="k-ruled k-quiet" style="--c:5;--m:12">A benchmark that AI systems competed on in 2025, and what it shows.</p></div>
+<k-display class="z-end" text="SUM OF|RADII" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="A different problem" data-part="AI records">
+<header class="k-stack"><h2 class="k-note k-quiet">A different problem</h2><k-display text="RADII" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In May 2025 <a href="https://arxiv.org/abs/2506.13131">Google DeepMind's AlphaEvolve</a>, an evolutionary coding agent built on Gemini, reported new records on a different circle problem: place n circles of any sizes in a unit square, without overlap, to make the sum of their radii as large as possible. Its records are kept on <a href="https://erich-friedman.github.io/packing/cirRsqu/">Erich Friedman's Packing Center</a>, not Packomania.</p><p>For 26 circles AlphaEvolve raised the best known sum from 2.634 to 2.635, and for 32 from 2.936 to 2.937. These became a standard test for the systems that followed.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sum of radii, 26 and 32 circles" data-part="AI records">
+<h2 class="k-note k-quiet">Sum of radii, 26 and 32 circles</h2><div class="k-scroll z-end"><table class="k-table"><thead><tr><th>Who</th><th>26 circles</th><th>32 circles</th></tr></thead><tbody><tr><td>Before AlphaEvolve</td><td>2.634</td><td>2.936</td></tr><tr><td><a href="https://arxiv.org/abs/2506.13131">AlphaEvolve, 2025</a></td><td>2.635862…</td><td>2.937944…</td></tr><tr><td>FICO Xpress, a commercial solver, June 2025</td><td>2.63591551</td><td></td></tr><tr><td>ShinkaEvolve, Sakana AI, September 2025</td><td>2.635983…</td><td></td></tr><tr><td>AlphaEvolve with Terence Tao and others, late 2025</td><td>2.635983</td><td>2.939572</td></tr><tr><td>FICO and Zuse Institute, out-of-the-box solvers, May 2026</td><td></td><td>2.93957</td></tr><tr><td>Our own run, five minutes on a laptop</td><td>2.635983</td><td></td></tr></tbody></table></div><p class="k-note k-quiet" style="max-width:60ch">Values as reported, which differ in how strictly overlaps are checked: some allow tiny overlaps up to a tolerance. None is proved optimal. Our value has every radius shrunk by 10<sup>−9</sup> so the packing is exactly valid.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Twenty-six circles" data-part="AI records">
+<figure class="z-bit z-bit--screen z-end" style="--ratio:1"><img loading="lazy" data-bit="260" data-method="threshold" src="images/sum26.png" width="480" height="480" alt="Our own result, computed for this article: 26 circles in a unit square with radii summing to 2.635983. Found by a standard local optimizer (SLSQP) from 3,089 random starting points in five minutes. Brighter circles are larger.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Our own result, computed for this article: 26 circles in a unit square with radii summing to 2.635983. Found by a standard local optimizer (SLSQP) from 3,089 random starting points in five minutes. Brighter circles are larger.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="What we found" data-part="AI records">
+<header class="k-stack"><h2 class="k-note k-quiet">What we found</h2><k-display text="FIVE|MINUTES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>We wanted to know how hard this benchmark is, so we tried it ourselves. A standard constrained optimizer, started from random positions and run over and over for five minutes on a laptop, made 3,089 attempts. The best reached a sum of 2.635983, matching the plateau that the published systems reached for 26 circles to six decimal places.</p><p>That is not a criticism of AlphaEvolve, which found a record before anyone had looked this hard. It is a point the FICO and Zuse Institute team also made: problems like this are well suited to classical global optimization, and a benchmark is only as informative as the baseline it is compared with. <a href="https://arxiv.org/abs/2605.04850">In their 2026 paper</a>, off-the-shelf solvers matched or beat the AI results on several packing problems.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Apollonian" data-part="Apollonian">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 4</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Fill every gap with the largest circle that fits, forever.</p></div>
+<k-display class="z-end" text="GAPS|BETWEEN|GAPS" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Descartes and the gasket" data-part="Apollonian">
+<header class="k-stack"><h2 class="k-note k-quiet">Descartes and the gasket</h2><k-display text="DESCARTES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Take three mutually tangent circles. There are exactly two circles tangent to all three, and their curvatures are given by Descartes' circle theorem: if the curvatures are a, b and c, the fourth is a + b + c ± 2√(ab + bc + ca). Curvature is one over the radius, negative for a circle that encloses the others.</p><p>Fill each gap with the circle that fits, then each new gap, forever, and you get an Apollonian gasket. If the first four curvatures are whole numbers, then, remarkably, every curvature in the whole gasket is a whole number.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="An integral gasket" data-part="Apollonian">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="360" data-method="bayer4" src="images/apollonian.png" width="720" height="480" alt="Computed for this article from Descartes' theorem: the gasket with outer curvature −1 and inner circles of curvature 2, 2 and 3, down to curvature 1,200, about 4,200 circles with 390 different curvatures. Every curvature we found leaves a remainder of 2, 3, 6, 11, 14, 15, 18 or 23 on division by 24, a congruence that rules out perfect squares in this packing. That is a local obstruction, the kind the conjecture allowed for.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="360" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed for this article from Descartes' theorem: the gasket with outer curvature −1 and inner circles of curvature 2, 2 and 3, down to curvature 1,200, about 4,200 circles with 390 different curvatures. Every curvature we found leaves a remainder of 2, 3, 6, 11, 14, 15, 18 or 23 on division by 24, a congruence that rules out perfect squares in this packing. That is a local obstruction, the kind the conjecture allowed for.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Which numbers appear" data-part="Apollonian">
+<header class="k-stack"><h2 class="k-note k-quiet">Which numbers appear</h2><k-display text="CURVA|TURES" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Which whole numbers turn up as curvatures? Some are ruled out by simple congruences, the local obstructions. In 2003 <a href="https://arxiv.org/abs/math/0009113">Ronald Graham, Jeffrey Lagarias, Colin Mallows, Allan Wilks and Catherine Yan</a> studied the question, and a conjecture emerged, later refined by Elena Fuchs and Katherine Sanden: every large enough number not ruled out by congruences should appear. This was the local-global conjecture.</p><p><a href="https://arxiv.org/abs/1205.4416">Jean Bourgain and Alex Kontorovich</a> proved in 2014 that it holds for almost every number, in the sense of density one.</p><p>Then in 2023 <a href="https://arxiv.org/abs/2307.02749">Summer Haag, Clyde Kertzer, James Rickards and Katherine Stange</a> showed it is false. Quadratic and quartic reciprocity create further obstructions, so some packings miss infinitely many numbers that no congruence rules out. The paper appeared in the Annals of Mathematics in 2024. It grew out of a summer research program for students at the University of Colorado Boulder.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Root quadruple −3, 5, 8, 8" data-part="Apollonian">
+<h2 class="k-note k-quiet">Root quadruple −3, 5, 8, 8</h2>
+<k-display class="z-end" text="NO SQUARES" weight="1.0" kerning="off" aria-hidden="true"></k-display>
+<p class="k-note" style="max-width:48ch">The Apollonian packing that begins with these curvatures never produces a perfect square, though no congruence forbids one.</p>
+</section>
+
+<section class="k-sheet z-spread " data-title="Conformal" data-part="Conformal">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 5</p><p class="k-ruled k-quiet" style="--c:5;--m:12">A different circle packing: patterns of tangency, and what they approximate.</p></div>
+<k-display class="z-end" text="CIRCLES|AS MAPS" indent="0 1" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Any network" data-part="Conformal">
+<header class="k-stack"><h2 class="k-note k-quiet">Any network</h2><k-display text="KOEBE" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In geometry, a circle packing also means something else: a set of circles with a prescribed pattern of tangencies. The Koebe–Andreev–Thurston theorem says that for any finite planar graph there is a packing of circles whose tangencies follow exactly that graph.</p><p>Paul Koebe proved it in 1936. William Thurston rediscovered it in the late 1970s and conjectured more: packings with finer and finer hexagonal patterns should approximate conformal maps, the angle-preserving maps of complex analysis. Burt Rodin and Dennis Sullivan proved this in 1987.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="A map, drawn in circles" data-part="Conformal">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="240" data-method="threshold" src="images/conformal.png" width="720" height="480" alt="Computed for this article: a hexagonal packing carried through the conformal map z to z². Each circle stays close to a circle, smaller near the origin and larger far away. Rodin and Sullivan proved that exact circle packings converge to maps like this.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="240" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">Computed for this article: a hexagonal packing carried through the conformal map z to z². Each circle stays close to a circle, smaller near the origin and larger far away. Rodin and Sullivan proved that exact circle packings converge to maps like this.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Circle domains" data-part="Conformal">
+<header class="k-stack"><h2 class="k-note k-quiet">Circle domains</h2><k-display text="CIRCLE|DOMAINS" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>Koebe also conjectured, in 1908, that every domain in the plane can be mapped conformally onto a circle domain: one whose holes are all round discs or points. <a href="https://doi.org/10.2307/2946541">Zheng-Xu He and Oded Schramm</a> proved it in 1993 for domains with countably many holes, using circle packings.</p><p>The general case stayed open. <a href="https://arxiv.org/abs/2603.15098">A March 2026 survey by Dimitrios Ntalampekos</a> described it as remaining open after almost 120 years, after a run of recent progress on special classes of domains.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="This autumn" data-part="This autumn">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 6</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Two preprints in OpenAI's mathematics repository, dated September 23, 2026.</p></div>
+<k-display class="z-end" text="TWO|NEW|CLAIMS" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="A sharp certificate" data-part="This autumn">
+<header class="k-stack"><h2 class="k-note k-quiet">A sharp certificate</h2><k-display text="FOURIER" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In 2003 <a href="https://arxiv.org/abs/math/0110009">Henry Cohn and Noam Elkies</a> gave a way to prove upper bounds on packing density with a single function: if a function and its Fourier transform satisfy certain sign conditions, the density can be no larger than a quantity read off from them. They conjectured the method was sharp in dimensions 2, 8 and 24. Viazovska's 2016 proofs in dimensions 8 and 24 found exactly such functions.</p><p>Dimension 2 stayed open, though the answer, Thue's 0.9069, was already known. The preprint <a href="https://github.com/openai/math/tree/main/preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026">A sharp Fourier certificate for planar circle packing</a> claims to resolve it: it constructs a radial function whose transform is never negative and which is never positive beyond distance 1, attaining density π/√12 exactly. It uses damped interpolation functions rather than modular forms, and proves the sign conditions with rigorous interval arithmetic.</p><p>The new thing is not the density, which Thue and Fejes Tóth settled, but that a single Fourier certificate reaches it. The paper notes a 2026 thesis announcing a related construction whose relation to its result remains to be determined.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="The shape of a certificate" data-part="This autumn">
+<figure class="z-bit z-bit--screen z-end"><img loading="lazy" data-bit="260" data-method="bayer4" src="images/certificate.png" width="720" height="480" alt="A schematic of the conditions, not the paper's function: f is positive at the center and never positive past distance 1 (dashed line), while its Fourier transform is never negative. The value of f at 0 then bounds the density.">
+<figcaption class="k-grid k-note"><label class="z-dial" style="--c:6;--m:12"><span>Resolution</span><input class="k-range" type="range" min="40" max="480" step="10" value="260" data-bit-dial><output></output></label><p class="k-quiet" style="--c:4;--s:9;--m:12">A schematic of the conditions, not the paper's function: f is positive at the center and never positive past distance 1 (dashed line), while its Fourier transform is never negative. The value of f at 0 then bounds the density.</p></figcaption></figure>
+</section>
+
+<section class="k-sheet z-spread " data-title="Koebe, in general" data-part="This autumn">
+<header class="k-stack"><h2 class="k-note k-quiet">Koebe, in general</h2><k-display text="KOEBE|IN FULL" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>The second preprint, <a href="https://github.com/openai/math/tree/main/preprints/Koebes-Circle-Domain-Conjecture-September-23-2026">Koebe's Circle-Domain Conjecture</a>, claims the full conjecture: every domain in the Riemann sphere, with any number of holes and no conditions on their shape, is conformally equivalent to a circle domain.</p><p>If correct, it closes a problem posed in 1908. The repository lists Lean documentation for both results, though we have not checked how much of each is formalized.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="How to read them" data-part="This autumn">
+<header class="k-stack"><h2 class="k-note k-quiet">How to read them</h2><k-display text="CAUTION" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p><a href="https://github.com/openai/math#readme">OpenAI's repository says</a> its manuscripts were produced by an unnamed internal OpenAI model and are best understood as raw research data, and that some unformalized results could have issues. It has withdrawn papers before. Neither of these two has independent expert confirmation that we could find.</p><p><a href="/issues/0/articles/07/">Article 0.07</a> looked at another preprint from the same collection. The same rule applies here: these are claims, and they become results when people who know the field have checked them.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="Higher" data-part="Higher">
+<div class="k-grid k-note z-notes"><p class="k-ruled" style="--c:3;--m:6">Part 7</p><p class="k-ruled k-quiet" style="--c:5;--m:12">Where the Fourier method first worked.</p></div>
+<k-display class="z-end" text="SPHERES|IN 8 AND|24" indent="0 1 2" gap="0.4" weight="1.2" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Dimensions 8 and 24" data-part="Higher">
+<header class="k-stack"><h2 class="k-note k-quiet">Dimensions 8 and 24</h2><k-display text="VIAZOVSKA" indent="0 2 1" gap="0.4" weight="0.9" aria-hidden="true"></k-display></header>
+<div class="k-grid"><div class="z-prose" style="--c:6;--s:4;--m:12"><p>In March 2016 <a href="https://arxiv.org/abs/1603.04246">Maryna Viazovska proved</a> that the E8 lattice is the densest packing of equal spheres in eight dimensions, by finding a Cohn–Elkies function built from modular forms. A week later she, <a href="https://arxiv.org/abs/1603.06518">Henry Cohn, Abhinav Kumar, Stephen D. Miller and Danylo Radchenko</a> did the same for the Leech lattice in 24 dimensions.</p><p>Viazovska received the Fields Medal in 2022. <a href="https://arxiv.org/abs/2604.23468">In 2026 both proofs were formalized in Lean</a>, by a project begun in 2024 and finished with help from an automated system, Math Inc.'s Gauss, according to EPFL.</p></div></div>
+</section>
+
+<section class="k-sheet z-spread " data-title="What is known, in one place" data-part="Higher">
+<h2 class="k-note k-quiet">What is known, in one place</h2><dl class="k-dl z-end"><dt>Equal circles, plane</dt><dd>Hexagonal packing, density π/√12, proved (Thue, Fejes Tóth 1940).</dd><dt>Equal circles in a square</dt><dd>Proved optimal for every n up to 33, and 36. Records beyond.</dd><dt>Equal circles in a circle</dt><dd>Proved for n up to 14, and 19. Records beyond.</dd><dt>Sum of radii</dt><dd>Records only. 26 circles near 2.635983, 32 near 2.93957.</dd><dt>Apollonian curvatures</dt><dd>Local-global conjecture false (2023); true for almost all numbers (2014).</dd><dt>Circle domains</dt><dd>Countably many holes proved (1993). General case claimed in a 2026 preprint.</dd><dt>Fourier bound in 2D</dt><dd>Claimed sharp in a 2026 preprint.</dd><dt>Spheres</dt><dd>Proved in dimensions 3, 8 and 24 only.</dd></dl>
+</section>
+
+<section class="k-sheet z-spread " data-title="Records and proofs" data-part="Higher" data-theme="signal">
+<h2 class="k-note">Records and proofs</h2><k-display class="z-end k-tone" text="A RECORD|IS NOT|A PROOF" indent="0 3 1 2" gap="0.4" weight="1.4" aria-hidden="true"></k-display>
+</section>
+
+<section class="k-sheet z-spread " data-title="Sources">
+<h2 class="k-note k-quiet">Sources</h2><dl class="k-dl z-end"><dt>The plane</dt><dd>Chang and Wang, <a href="https://arxiv.org/abs/1009.4322">A Simple Proof of Thue's Theorem on Circle Packing</a>, 2010</dd><dt>Squares and circles</dt><dd>Nurmela and Östergård, <a href="https://doi.org/10.1007/PL00009472">More Optimal Packings of Equal Circles in a Square</a>, 1999. Markót and Csendes, <a href="https://doi.org/10.1137/S1052623403425617">A New Verified Optimization Technique for the Packing Circles in a Unit Square Problems</a>, 2005. Markót, <a href="https://doi.org/10.1007/s10898-021-01086-z">Improved Interval Methods for Solving Circle Packing Problems in the Unit Square</a>, 2021. <a href="http://www.packomania.com/">Packomania</a></dd><dt>Sum of radii</dt><dd>AlphaEvolve, 2025. <a href="https://arxiv.org/abs/2509.19349">ShinkaEvolve, 2025</a>. <a href="https://arxiv.org/abs/2511.02864">Mathematical Exploration and Discovery at Scale</a>, 2025. <a href="https://arxiv.org/abs/2605.04850">Out-of-the-Box Global Optimization for Packing Problems</a>, 2026</dd><dt>Apollonian</dt><dd><a href="https://arxiv.org/abs/math/0009113">Apollonian Circle Packings: Number Theory</a>, 2003. <a href="https://arxiv.org/abs/1205.4416">On the Local-Global Conjecture for Integral Apollonian Gaskets</a>, 2014. <a href="https://arxiv.org/abs/2307.02749">The Local-Global Conjecture for Apollonian Circle Packings is False</a>, 2024</dd><dt>Conformal</dt><dd>He and Schramm, <a href="https://doi.org/10.2307/2946541">Fixed Points, Koebe Uniformization and Circle Packings</a>, 1993. <a href="https://arxiv.org/abs/2603.15098">Uniformization Problems in the Plane: A Survey</a>, 2026</dd><dt>New preprints</dt><dd><a href="https://github.com/openai/math/tree/main/preprints/A-sharp-Fourier-certificate-for-planar-circle-packing-September-23-2026">A sharp Fourier certificate for planar circle packing</a>. <a href="https://github.com/openai/math/tree/main/preprints/Koebes-Circle-Domain-Conjecture-September-23-2026">Koebe's Circle-Domain Conjecture</a>. Both OpenAI Math Release, September 23, 2026</dd><dt>Spheres</dt><dd>Cohn and Elkies, <a href="https://arxiv.org/abs/math/0110009">New Upper Bounds on Sphere Packings I</a>, 2003. Viazovska, <a href="https://arxiv.org/abs/1603.04246">The Sphere Packing Problem in Dimension 8</a>, 2016. Cohn, Kumar, Miller, Radchenko and Viazovska, <a href="https://arxiv.org/abs/1603.06518">The Sphere Packing Problem in Dimension 24</a>, 2016</dd></dl>
+</section>
+
+<section class="k-sheet z-spread" data-title="Colophon" data-unlisted>
+  <h2 class="k-note k-quiet">Colophon</h2>
+  <dl class="k-dl z-end" style="max-width:720px">
+    <dt>Article</dt><dd>bitfilter 0.08, November 3, 2026</dd>
+    <dt>Editors</dt><dd>Aleksandar Bradic</dd>
+    <dt>Text</dt><dd>Written for this article from the sources linked throughout.</dd>
+    <dt>Computation</dt><dd>The lattices, small packings, gasket and conformal picture are computed. The 26-circle packing is our own SLSQP run, checked exactly.</dd>
+    <dt>Next</dt><dd><a href="/">All articles</a></dd>
+  </dl>
+</section>
+
+<script type="module" src="../../../../dist/zine-SGNSO7RR.js"></script>
+</body>
+</html>

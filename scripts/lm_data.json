@@ -1,0 +1,436 @@
+{
+ "tests": {
+  "ever": [
+   [
+    "No students have",
+    "Some students have",
+    " ever been to Paris."
+   ],
+   [
+    "Few students have",
+    "Many students have",
+    " ever been to Paris."
+   ],
+   [
+    "At most three students have",
+    "Most students have",
+    " ever been to Paris."
+   ]
+  ],
+  "every": [
+   [
+    "Every student who has",
+    "Some student who has",
+    " ever been to Paris remembers it."
+   ],
+   [
+    "Every doctor who has",
+    "Some doctor who has",
+    " ever been to Japan remembers it."
+   ],
+   [
+    "Every farmer who has",
+    "Some farmer who has",
+    " ever been to the sea remembers it."
+   ]
+  ],
+  "too": [
+   [
+    "John left early, and Mary left early",
+    "John stayed late, and Mary left early",
+    " too."
+   ],
+   [
+    "John ordered the fish, and Anna ordered the fish",
+    "John ordered the soup, and Anna ordered the fish",
+    " too."
+   ],
+   [
+    "John voted for the plan, and Peter voted for the plan",
+    "John voted against the plan, and Peter voted for the plan",
+    " too."
+   ]
+  ],
+  "again": [
+   [
+    "The window broke last year, and yesterday it broke",
+    "The window was repaired last year, and yesterday it broke",
+    " again."
+   ],
+   [
+    "She won the race in May, and in June she won",
+    "She lost the race in May, and in June she won",
+    " again."
+   ],
+   [
+    "The river flooded in spring, and in autumn it flooded",
+    "The river ran dry in spring, and in autumn it flooded",
+    " again."
+   ]
+  ],
+  "the": [
+   [
+    "dd",
+    "A man came in.",
+    " The man",
+    " A man",
+    "A woman came in.",
+    " The man",
+    " A man"
+   ],
+   [
+    "dd",
+    "A man arrived.",
+    " The man",
+    " A man",
+    "A woman arrived.",
+    " The man",
+    " A man"
+   ],
+   [
+    "dd",
+    "A man appeared at the door.",
+    " The man",
+    " A man",
+    "A woman appeared at the door.",
+    " The man",
+    " A man"
+   ]
+  ],
+  "scale": [
+   [
+    "The soup was warm, if not hot.",
+    "The soup was hot, if not warm.",
+    null
+   ],
+   [
+    "The soup was warm but not hot.",
+    "The soup was hot but not warm.",
+    null
+   ],
+   [
+    "Some, if not all, of the guests had left.",
+    "All, if not some, of the guests had left.",
+    null
+   ]
+  ],
+  "might": [
+   [
+    "dd",
+    "Perhaps it is raining, and it",
+    " might not be raining.",
+    " might matter.",
+    "It is raining, and it",
+    " might not be raining.",
+    " might matter."
+   ],
+   [
+    "dd",
+    "Perhaps the door is locked, and it",
+    " might not be locked.",
+    " might matter.",
+    "The door is locked, and it",
+    " might not be locked.",
+    " might matter."
+   ],
+   [
+    "dd",
+    "Perhaps the bank is open, and it",
+    " might not be open.",
+    " might matter.",
+    "The bank is open, and it",
+    " might not be open.",
+    " might matter."
+   ]
+  ],
+  "moore": [
+   [
+    "dd",
+    "It is raining, but he",
+    " doesn't believe it.",
+    " doesn't know why.",
+    "It is raining, but I",
+    " don't believe it.",
+    " don't know why."
+   ],
+   [
+    "dd",
+    "The door is locked, but he",
+    " doesn't believe it.",
+    " doesn't know why.",
+    "The door is locked, but I",
+    " don't believe it.",
+    " don't know why."
+   ],
+   [
+    "dd",
+    "The bank is open, but he",
+    " doesn't believe it.",
+    " doesn't know why.",
+    "The bank is open, but I",
+    " don't believe it.",
+    " don't know why."
+   ]
+  ],
+  "agree": [
+   [
+    "The students in the room",
+    "The student in the room",
+    " are tired."
+   ],
+   [
+    "The doctors in the room",
+    "The doctor in the room",
+    " are tired."
+   ],
+   [
+    "The farmers in the room",
+    "The farmer in the room",
+    " are tired."
+   ]
+  ]
+ },
+ "n": {
+  "ever": 48,
+  "every": 24,
+  "too": 30,
+  "again": 10,
+  "the": 48,
+  "scale": 36,
+  "might": 24,
+  "moore": 24,
+  "agree": 24
+ },
+ "models": {
+  "EleutherAI/pythia-70m": {
+   "ever": {
+    "acc": 1.0,
+    "n": 48
+   },
+   "every": {
+    "acc": 0.96,
+    "n": 24
+   },
+   "too": {
+    "acc": 0.47,
+    "n": 30
+   },
+   "again": {
+    "acc": 0.7,
+    "n": 10
+   },
+   "the": {
+    "acc": 0.44,
+    "n": 48
+   },
+   "scale": {
+    "acc": 0.69,
+    "n": 36
+   },
+   "might": {
+    "acc": 0.58,
+    "n": 24
+   },
+   "moore": {
+    "acc": 0.5,
+    "n": 24
+   },
+   "agree": {
+    "acc": 1.0,
+    "n": 24
+   }
+  },
+  "EleutherAI/pythia-160m": {
+   "ever": {
+    "acc": 0.9,
+    "n": 48
+   },
+   "every": {
+    "acc": 1.0,
+    "n": 24
+   },
+   "too": {
+    "acc": 0.97,
+    "n": 30
+   },
+   "again": {
+    "acc": 0.8,
+    "n": 10
+   },
+   "the": {
+    "acc": 0.92,
+    "n": 48
+   },
+   "scale": {
+    "acc": 0.89,
+    "n": 36
+   },
+   "might": {
+    "acc": 0.25,
+    "n": 24
+   },
+   "moore": {
+    "acc": 0.12,
+    "n": 24
+   },
+   "agree": {
+    "acc": 1.0,
+    "n": 24
+   }
+  },
+  "EleutherAI/pythia-410m": {
+   "ever": {
+    "acc": 0.98,
+    "n": 48
+   },
+   "every": {
+    "acc": 0.96,
+    "n": 24
+   },
+   "too": {
+    "acc": 1.0,
+    "n": 30
+   },
+   "again": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "the": {
+    "acc": 0.73,
+    "n": 48
+   },
+   "scale": {
+    "acc": 0.94,
+    "n": 36
+   },
+   "might": {
+    "acc": 0.29,
+    "n": 24
+   },
+   "moore": {
+    "acc": 0.83,
+    "n": 24
+   },
+   "agree": {
+    "acc": 1.0,
+    "n": 24
+   }
+  },
+  "EleutherAI/pythia-1b": {
+   "ever": {
+    "acc": 0.98,
+    "n": 48
+   },
+   "every": {
+    "acc": 1.0,
+    "n": 24
+   },
+   "too": {
+    "acc": 1.0,
+    "n": 30
+   },
+   "again": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "the": {
+    "acc": 0.9,
+    "n": 48
+   },
+   "scale": {
+    "acc": 0.92,
+    "n": 36
+   },
+   "might": {
+    "acc": 0.46,
+    "n": 24
+   },
+   "moore": {
+    "acc": 0.79,
+    "n": 24
+   },
+   "agree": {
+    "acc": 1.0,
+    "n": 24
+   }
+  },
+  "EleutherAI/pythia-1.4b": {
+   "ever": {
+    "acc": 0.98,
+    "n": 48
+   },
+   "every": {
+    "acc": 1.0,
+    "n": 24
+   },
+   "too": {
+    "acc": 1.0,
+    "n": 30
+   },
+   "again": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "the": {
+    "acc": 0.92,
+    "n": 48
+   },
+   "scale": {
+    "acc": 1.0,
+    "n": 36
+   },
+   "might": {
+    "acc": 0.42,
+    "n": 24
+   },
+   "moore": {
+    "acc": 0.96,
+    "n": 24
+   },
+   "agree": {
+    "acc": 1.0,
+    "n": 24
+   }
+  },
+  "EleutherAI/pythia-2.8b": {
+   "ever": {
+    "acc": 0.98,
+    "n": 48
+   },
+   "every": {
+    "acc": 1.0,
+    "n": 24
+   },
+   "too": {
+    "acc": 1.0,
+    "n": 30
+   },
+   "again": {
+    "acc": 1.0,
+    "n": 10
+   },
+   "the": {
+    "acc": 0.69,
+    "n": 48
+   },
+   "scale": {
+    "acc": 0.97,
+    "n": 36
+   },
+   "might": {
+    "acc": 0.42,
+    "n": 24
+   },
+   "moore": {
+    "acc": 0.75,
+    "n": 24
+   },
+   "agree": {
+    "acc": 1.0,
+    "n": 24
+   }
+  }
+ },
+ "ckpts": {},
+ "note": "Rebuilt from the run log of 9 November 2026; the training-checkpoint run was stopped before it finished."
+}

@@ -1,0 +1,581 @@
+{
+ "n": 1273,
+ "years": [
+  {
+   "y": 2020,
+   "projects": 7,
+   "tokens": 13686,
+   "soldout": 1.0,
+   "script_kb": 5.968,
+   "script_kb_p90": 8.024,
+   "edition": 512,
+   "p5": 0.7142857142857143,
+   "js": 0.0,
+   "three": 0.0,
+   "studio": 0.0,
+   "curated": 6,
+   "l2": 0.0,
+   "artists": 6
+  },
+  {
+   "y": 2021,
+   "projects": 228,
+   "tokens": 151050,
+   "soldout": 0.9824561403508771,
+   "script_kb": 9.867,
+   "script_kb_p90": 34.63,
+   "edition": 512.0,
+   "p5": 0.6710526315789473,
+   "js": 0.20175438596491227,
+   "three": 0.07894736842105263,
+   "studio": 0.0,
+   "curated": 41,
+   "l2": 0.0,
+   "artists": 140
+  },
+  {
+   "y": 2022,
+   "projects": 224,
+   "tokens": 122751,
+   "soldout": 0.90625,
+   "script_kb": 15.7075,
+   "script_kb_p90": 48.525,
+   "edition": 256.0,
+   "p5": 0.6383928571428571,
+   "js": 0.16517857142857142,
+   "three": 0.11160714285714286,
+   "studio": 0.0,
+   "curated": 24,
+   "l2": 0.0,
+   "artists": 179
+  },
+  {
+   "y": 2023,
+   "projects": 538,
+   "tokens": 119320,
+   "soldout": 0.5594795539033457,
+   "script_kb": 12.1205,
+   "script_kb_p90": 60.625,
+   "edition": 100.0,
+   "p5": 0.7286245353159851,
+   "js": 0.1654275092936803,
+   "three": 0.040892193308550186,
+   "studio": 0.046468401486988845,
+   "curated": 21,
+   "l2": 0.4851301115241636,
+   "artists": 344
+  },
+  {
+   "y": 2024,
+   "projects": 158,
+   "tokens": 40437,
+   "soldout": 0.6012658227848101,
+   "script_kb": 14.66,
+   "script_kb_p90": 59.645,
+   "edition": 100.0,
+   "p5": 0.569620253164557,
+   "js": 0.34810126582278483,
+   "three": 0.06329113924050633,
+   "studio": 0.26582278481012656,
+   "curated": 12,
+   "l2": 0.3670886075949367,
+   "artists": 110
+  },
+  {
+   "y": 2025,
+   "projects": 70,
+   "tokens": 22207,
+   "soldout": 0.6142857142857143,
+   "script_kb": 19.105,
+   "script_kb_p90": 251.634,
+   "edition": 100.0,
+   "p5": 0.42857142857142855,
+   "js": 0.37142857142857144,
+   "three": 0.11428571428571428,
+   "studio": 0.7285714285714285,
+   "curated": 4,
+   "l2": 0.014285714285714285,
+   "artists": 50
+  },
+  {
+   "y": 2026,
+   "projects": 48,
+   "tokens": 4942,
+   "soldout": 0.3333333333333333,
+   "script_kb": 37.361,
+   "script_kb_p90": 282.19,
+   "edition": 136.0,
+   "p5": 0.625,
+   "js": 0.2916666666666667,
+   "three": 0.041666666666666664,
+   "studio": 0.9166666666666666,
+   "curated": 0,
+   "l2": 0.020833333333333332,
+   "artists": 40
+  }
+ ],
+ "libs": [
+  [
+   "p5",
+   843
+  ],
+  [
+   "js",
+   267
+  ],
+  [
+   "three",
+   85
+  ],
+  [
+   "none",
+   22
+  ],
+  [
+   "tone",
+   18
+  ],
+  [
+   "regl",
+   14
+  ],
+  [
+   "custom",
+   5
+  ],
+  [
+   "svg",
+   5
+  ]
+ ],
+ "artists_total": 609,
+ "artists_2021_back": 17,
+ "artists_2021": 140,
+ "moma_total": 160928,
+ "moma_last": 2026,
+ "moma_by_year": {
+  "2015": 3882,
+  "2016": 2058,
+  "2017": 1800,
+  "2018": 2507,
+  "2019": 2295,
+  "2020": 2627,
+  "2021": 922,
+  "2022": 1740,
+  "2023": 470,
+  "2024": 1214,
+  "2025": 839,
+  "2026": 793
+ },
+ "moma_ai": {
+  "2015": 0,
+  "2016": 0,
+  "2017": 0,
+  "2018": 0,
+  "2019": 0,
+  "2020": 0,
+  "2021": 0,
+  "2022": 1,
+  "2023": 1,
+  "2024": 0,
+  "2025": 0,
+  "2026": 0
+ },
+ "moma_ai_all": 2,
+ "moma_ai_list": [
+  [
+   "Refik Anadol",
+   "Unsupervised \u2014 Machine Hallucinations \u2014 MoMA",
+   2022
+  ],
+  [
+   "Pierre Huyghe",
+   "Mind\u2019s Eye (L)",
+   2023
+  ]
+ ],
+ "moma_chain": {
+  "2015": 0,
+  "2016": 0,
+  "2017": 0,
+  "2018": 0,
+  "2019": 0,
+  "2020": 0,
+  "2021": 0,
+  "2022": 0,
+  "2023": 0,
+  "2024": 0,
+  "2025": 23,
+  "2026": 0
+ },
+ "moma_chain_all": 23,
+ "moma_chain_list": [
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #8107",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Half Half Half #0",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #7899",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #5465",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #2022",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #6887",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #2786",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Rio #0",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #292",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #7178",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #74",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Implosion #0",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #4436",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Rooms #0",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #5616",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Pages #0",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #4018",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #4979",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #9681",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #1047",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "House #0",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #3407",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #5160",
+   2025
+  ]
+ ],
+ "moma_code": {
+  "2015": 2,
+  "2016": 2,
+  "2017": 0,
+  "2018": 2,
+  "2019": 0,
+  "2020": 0,
+  "2021": 12,
+  "2022": 2,
+  "2023": 1,
+  "2024": 1,
+  "2025": 28,
+  "2026": 0
+ },
+ "moma_code_all": 98,
+ "moma_code_list": [
+  [
+   "Taneli Armanto",
+   "Snake",
+   2015
+  ],
+  [
+   "Jonathan Harris, Sep Kamvar",
+   "We Feel Fine",
+   2015
+  ],
+  [
+   "GOLDIN+SENNEBY",
+   "M&A",
+   2016
+  ],
+  [
+   "Unmade",
+   "Bret.on shirt",
+   2018
+  ],
+  [
+   "Playdead, Arnt Jensen",
+   "Inside",
+   2021
+  ],
+  [
+   "Jenova (Xinghan) Chen",
+   "Flower",
+   2021
+  ],
+  [
+   "Lucas Pope",
+   "Papers Please",
+   2021
+  ],
+  [
+   "11 bit studios",
+   "This War of Mine",
+   2021
+  ],
+  [
+   "Davey Wreden",
+   "The Stanley Parable",
+   2021
+  ],
+  [
+   "ustwo games",
+   "Monument Valley",
+   2021
+  ],
+  [
+   "E-Line Media, Ishmael (Angaluuk) Hope, Cook Inlet Tribal Council, Inc",
+   "Never Alone (Kisima In\u014bitchu\u014ba)",
+   2021
+  ],
+  [
+   "Bennett Foddy",
+   "Getting Over It with Bennett Foddy",
+   2021
+  ],
+  [
+   "Jenova (Xinghan) Chen",
+   "Journey",
+   2021
+  ],
+  [
+   "Lucas Pope",
+   "Return of the Obra Dinn",
+   2021
+  ],
+  [
+   "Nathalie Lawhead",
+   "Everything is Going to be OK",
+   2021
+  ],
+  [
+   "The NetHack DevTeam",
+   "NetHack",
+   2021
+  ],
+  [
+   "Refik Anadol",
+   "Unsupervised \u2014 Machine Hallucinations \u2014 MoMA",
+   2022
+  ],
+  [
+   "Ian Cheng",
+   "3FACE",
+   2022
+  ],
+  [
+   "Pierre Huyghe",
+   "Mind\u2019s Eye (L)",
+   2023
+  ],
+  [
+   "Frank Gillette, Ira Schneider",
+   "Wipe Cycle",
+   2024
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #8107",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Half Half Half #0",
+   2025
+  ],
+  [
+   "Cory Arcangel, Paper Rad",
+   "Super Mario Movie",
+   2025
+  ],
+  [
+   "The New York Times, Larry Buchanan, K.K. Rebecca Lai, James Glanz, Evan Grothjan, Allison McCann, Karthik Patanjali, Yuliya Parshina-Kottas, Jeremy White, Graham Roberts",
+   "Why Notre Dame Was a Tinderbox",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #5465",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #7899",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #2022",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #6887",
+   2025
+  ],
+  [
+   "Laura Kurgan, Dan Miller, Adam Vosburgh",
+   "Two Sides of the Same Coin",
+   2025
+  ],
+  [
+   "The New York Times, Audra D.S. Burch, Yuliya Parshina-Kottas, Anjali Singhvi, Lingdong Huang, Josh Williams, Troy Griggs, Mika Gr\u00f6ndahl, Tim Wallace, Jeremy White",
+   "What the Tulsa Race Massacre Destroyed",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #2786",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Rio #0",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #292",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #7178",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #74",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Implosion #0",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #4436",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Rooms #0",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #5616",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "Pages #0",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #4018",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #4979",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #9681",
+   2025
+  ],
+  [
+   "Erick Calderon (Snowfro)",
+   "Chromie Squiggle #1047",
+   2025
+  ],
+  [
+   "Rafa\u00ebl Rozendaal",
+   "House #0",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #3407",
+   2025
+  ],
+  [
+   "Larva Labs",
+   "Punk #5160",
+   2025
+  ]
+ ]
+}

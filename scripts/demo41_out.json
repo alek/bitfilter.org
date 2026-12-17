@@ -1,0 +1,246 @@
+{
+ "blocking": {
+  "first 3 letters of normalized name": {
+   "pairs": 100257,
+   "reduction": 24.53694006403543,
+   "recall": 0.9653225806451613
+  },
+  "ZIP code": {
+   "pairs": 1161,
+   "reduction": 2118.863049095607,
+   "recall": 0.9129032258064517
+  },
+  "name prefix OR ZIP (union)": {
+   "pairs": 100323,
+   "reduction": 24.520797823031607,
+   "recall": 0.9967741935483871
+  },
+  "all pairs": {
+   "pairs": 2460000,
+   "reduction": 1.0,
+   "recall": 1.0
+  }
+ },
+ "linkage": {
+  "records_A": 1500,
+  "records_B": 1640,
+  "true_matches": 1240,
+  "candidates": 100323,
+  "exact_name": {
+   "precision": 0.28515625,
+   "recall": 0.05887096774193548,
+   "f1": 0.09759358288770054
+  },
+  "normalized_name": {
+   "precision": 0.2830472749171936,
+   "recall": 0.7580645161290323,
+   "f1": 0.41219030914273186
+  },
+  "fellegi_sunter": {
+   "precision": 0.9809372517871326,
+   "recall": 0.9959677419354839,
+   "f1": 0.9883953581432573
+  },
+  "m": {
+   "name": [
+    0.0,
+    0.012,
+    0.988
+   ],
+   "city": [
+    0.04,
+    0.96
+   ],
+   "zip": [
+    0.081,
+    0.919
+   ],
+   "phone": [
+    0.0,
+    0.708,
+    0.292
+   ]
+  },
+  "u": {
+   "name": [
+    0.9349,
+    0.0347,
+    0.0304
+   ],
+   "city": [
+    0.897,
+    0.103
+   ],
+   "zip": [
+    0.9997,
+    0.0003
+   ],
+   "phone": [
+    0.7071,
+    0.0,
+    0.293
+   ]
+  },
+  "weights_match": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   30,
+   0,
+   0,
+   0,
+   19,
+   2,
+   0,
+   316,
+   72,
+   0,
+   0
+  ],
+  "weights_non": [
+   0,
+   24318,
+   1948,
+   225,
+   2839,
+   269,
+   0,
+   7,
+   958,
+   0,
+   722,
+   107,
+   0,
+   73,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "linking": {
+  "concepts": 12,
+  "synonyms": 48,
+  "mentions": 50,
+  "methods": {
+   "exact string match": {
+    "acc": 0.02,
+    "abstain": 0.98,
+    "wrong": []
+   },
+   "normalized exact match": {
+    "acc": 0.24,
+    "abstain": 0.76,
+    "wrong": []
+   },
+   "character n-gram nearest synonym": {
+    "acc": 0.98,
+    "abstain": 0.0,
+    "wrong": [
+     "CAP"
+    ]
+   },
+   "n-gram over sub-spans": {
+    "acc": 0.98,
+    "abstain": 0.0,
+    "wrong": [
+     "CAP"
+    ]
+   }
+  },
+  "still_wrong": [
+   "CAP"
+  ]
+ },
+ "dates": {
+  "n": 2000,
+  "parsed_first_choice_correct": 0.9445,
+  "ambiguous": 0.2325,
+  "ambiguous_slash_share": 0.4115566037735849
+ },
+ "quantities": {
+  "5 lbs": 2267.96,
+  "2.3kg": 2300.0,
+  "16 oz": 453.592,
+  "1,250 g": 1250.0,
+  "0.5 kilograms": 500.0,
+  "3 lb 4 oz": null,
+  "12 ozs": null,
+  "two pounds": null,
+  "1.5e3 mg": 1.5,
+  "7 st": null,
+  "4,5 kg": 45000.0,
+  "500gr": null
+ },
+ "constrained": {
+  "unconstrained_valid_rate": 0.12000000000000001,
+  "target": {
+   "A2": 0.12499999999999999,
+   "A1": 0.12499999999999999,
+   "B7": 0.75
+  },
+  "token_masking": {
+   "A1": 0.37499999999999994,
+   "A2": 0.37499999999999994,
+   "B7": 0.25
+  },
+  "kl": 0.549306144334055
+ },
+ "weak": {
+  "n": 5000,
+  "positives": 0.3058,
+  "majority": {
+   "accuracy": 0.6826835902085222,
+   "coverage": 0.8824,
+   "accuracy_all": 0.6846
+  },
+  "label_model": {
+   "accuracy": 0.6689071986123157,
+   "coverage": 0.9224,
+   "accuracy_all": 0.6714
+  },
+  "majority_without_copies": {
+   "accuracy": 0.8079140461215933,
+   "coverage": 0.7632,
+   "accuracy_all": 0.7812
+  },
+  "label_model_without_copies": {
+   "accuracy": 0.8269731136166523,
+   "coverage": 0.9224,
+   "accuracy_all": 0.8172
+  },
+  "estimated_acc": [
+   0.637,
+   0.593,
+   0.99,
+   0.947,
+   0.95,
+   0.575
+  ],
+  "true_acc": [
+   0.9240407204385278,
+   0.8399458972046889,
+   0.6154282473057289,
+   0.605218377765173,
+   0.5967101531480431,
+   0.7535981577432355
+  ]
+ },
+ "seconds": 5.8
+}

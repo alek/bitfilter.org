@@ -1,0 +1,137 @@
+{
+ "machine": "macOS-26.2-arm64-arm-64bit",
+ "cpu": "arm",
+ "start": {
+  "thread start + join": 8.419435450000001e-05,
+  "fork + exit (no exec)": 0.0016208576400000001,
+  "fork + exec /usr/bin/true": 0.003271041499999905,
+  "python3 -c pass": 0.04914660400000004,
+  "python3 -c \"import numpy\"": 0.12409175000000006,
+  "python3 -c \"import torch\"": 1.2866188330000004
+ },
+ "coldstart": {
+  "assumptions": {
+   "image_gb": 12.0,
+   "registry_gbs": 1.0,
+   "weights_gb": 140.0,
+   "init_s": 15.0,
+   "warmup_s": 30.0
+  },
+  "rows": {
+   "full pull, weights from object store": {
+    "pull": 12.0,
+    "init": 15.0,
+    "weights": 70.0,
+    "warm": 30.0,
+    "total": 127.0
+   },
+   "lazy pull (90% read), weights from object store": {
+    "pull": 10.8,
+    "init": 15.0,
+    "weights": 70.0,
+    "warm": 30.0,
+    "total": 125.8
+   },
+   "image cached on node, weights from object store": {
+    "pull": 0.0,
+    "init": 15.0,
+    "weights": 70.0,
+    "warm": 30.0,
+    "total": 115.0
+   },
+   "image cached, weights from local NVMe": {
+    "pull": 0.0,
+    "init": 15.0,
+    "weights": 23.333333333333332,
+    "warm": 30.0,
+    "total": 68.33333333333333
+   },
+   "image cached, weights from a peer over RDMA": {
+    "pull": 0.0,
+    "init": 15.0,
+    "weights": 2.8,
+    "warm": 30.0,
+    "total": 47.8
+   },
+   "image cached, weights over RDMA, warm snapshot": {
+    "pull": 0.0,
+    "init": 0.0,
+    "weights": 2.8,
+    "warm": 3.0,
+    "total": 5.8
+   }
+  },
+  "fleet": {
+   "nodes": 64,
+   "registry_cap_gbs": 25.0,
+   "central_image_s": 30.72,
+   "p2p_image_s": 19.200000000000003,
+   "central_weights_s": 89.6
+  }
+ },
+ "gang": {
+  "nodes": 128,
+  "gpus_per_node": 8,
+  "nodes_per_rack": 8,
+  "jobs": 3000,
+  "load": 0.9,
+  "slowdown_per_extra_rack": 0.1,
+  "policies": {
+   "A": {
+    "completed": 333,
+    "deadlock": true,
+    "stuck_jobs": 1493,
+    "mean_wait": 4.29744065806002,
+    "mean_jct": 10.12976000882285,
+    "busy": 0.19117485080584398,
+    "idle_held": 0.7856845094582388,
+    "mean_racks_16plus": 9.082191780821917,
+    "seconds": 0.21
+   },
+   "B": {
+    "completed": 3000,
+    "deadlock": false,
+    "stuck_jobs": 0,
+    "mean_wait": 60.90550171150399,
+    "mean_jct": 65.93467062267082,
+    "busy": 0.8563828017259788,
+    "idle_held": 0.0,
+    "mean_racks_16plus": 4.522848034006376,
+    "seconds": 0.3
+   },
+   "C": {
+    "completed": 3000,
+    "deadlock": false,
+    "stuck_jobs": 0,
+    "mean_wait": 24.307628703119747,
+    "mean_jct": 29.012659957124608,
+    "busy": 0.8187263791468463,
+    "idle_held": 0.0,
+    "mean_racks_16plus": 2.293304994686504,
+    "seconds": 0.18
+   }
+  },
+  "no_slowdown": {
+   "B": {
+    "completed": 3000,
+    "deadlock": false,
+    "stuck_jobs": 0,
+    "mean_wait": 2.7811027026778876,
+    "mean_jct": 7.326807993962562,
+    "busy": 0.7477636244830285,
+    "idle_held": 0.0,
+    "mean_racks_16plus": 4.262486716259299
+   },
+   "C": {
+    "completed": 3000,
+    "deadlock": false,
+    "stuck_jobs": 0,
+    "mean_wait": 3.322909556223121,
+    "mean_jct": 7.868614847507794,
+    "busy": 0.74678753830063,
+    "idle_held": 0.0,
+    "mean_racks_16plus": 1.9723698193411265
+   }
+  }
+ }
+}

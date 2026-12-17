@@ -1,0 +1,52 @@
+{
+ "mosaic": [
+  {
+   "patch": 24,
+   "cuttings_available": 1127,
+   "cuts": 64,
+   "distinct_sources": 39,
+   "top_share": 0.140625,
+   "entropy_bits": 4.8374433125951875,
+   "max_entropy_bits": 6.0,
+   "share_wave": 0.234375,
+   "corr": 0.8989604645633293,
+   "rmse": 0.13098209319633042
+  },
+  {
+   "patch": 12,
+   "cuttings_available": 4702,
+   "cuts": 272,
+   "distinct_sources": 108,
+   "top_share": 0.1213235294117647,
+   "entropy_bits": 5.809568681278265,
+   "max_entropy_bits": 8.087462841250339,
+   "share_wave": 0.2610294117647059,
+   "corr": 0.9470323506421799,
+   "rmse": 0.09115994146550341
+  },
+  {
+   "patch": 6,
+   "cuttings_available": 19202,
+   "cuts": 1120,
+   "distinct_sources": 455,
+   "top_share": 0.08660714285714285,
+   "entropy_bits": 7.662560009411916,
+   "max_entropy_bits": 10.129283016944967,
+   "share_wave": 0.29196428571428573,
+   "corr": 0.9772395195700803,
+   "rmse": 0.059720675071702055
+  },
+  {
+   "patch": 3,
+   "cuttings_available": 174724,
+   "cuts": 4544,
+   "distinct_sources": 2380,
+   "top_share": 0.05501760563380282,
+   "entropy_bits": 9.875014096811682,
+   "max_entropy_bits": 12.149747119504681,
+   "share_wave": 0.2832306338028169,
+   "corr": 0.9946630213861396,
+   "rmse": 0.028960412629837312
+  }
+ ]
+}

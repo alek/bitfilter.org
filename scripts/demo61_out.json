@@ -1,0 +1,220 @@
+{
+ "tarpit": {
+  "real_pages": 2000,
+  "trap_pages": 40,
+  "cost_static": 1.0,
+  "cost_generated": 3.0,
+  "budget": 20000,
+  "crawlers": {
+   "robots": {
+    "fetched": 1993,
+    "real_pages": 1993,
+    "real_coverage": 0.997,
+    "generated_pages": 0,
+    "wasted_share": 0.0,
+    "server_cost": 1993,
+    "static_only_cost": 2000.0
+   },
+   "bfs": {
+    "fetched": 20000,
+    "real_pages": 1993,
+    "real_coverage": 0.997,
+    "generated_pages": 18007,
+    "wasted_share": 0.9,
+    "server_cost": 56014,
+    "static_only_cost": 2000.0
+   },
+   "dfs": {
+    "fetched": 20000,
+    "real_pages": 37,
+    "real_coverage": 0.018,
+    "generated_pages": 19963,
+    "wasted_share": 0.998,
+    "server_cost": 59926,
+    "static_only_cost": 2000.0
+   },
+   "guarded": {
+    "fetched": 3233,
+    "real_pages": 1993,
+    "real_coverage": 0.997,
+    "generated_pages": 1240,
+    "wasted_share": 0.384,
+    "server_cost": 5713,
+    "static_only_cost": 2000.0
+   }
+  }
+ },
+ "pow": {
+  "hash_rate_python_one_core": 3394301,
+  "rows": [
+   {
+    "difficulty_hex_zeros": 3,
+    "expected_hashes": 4096,
+    "seconds_one_core": 0.001,
+    "core_hours_per_million_pages": 0.3
+   },
+   {
+    "difficulty_hex_zeros": 4,
+    "expected_hashes": 65536,
+    "seconds_one_core": 0.019,
+    "core_hours_per_million_pages": 5.4
+   },
+   {
+    "difficulty_hex_zeros": 5,
+    "expected_hashes": 1048576,
+    "seconds_one_core": 0.309,
+    "core_hours_per_million_pages": 85.8
+   },
+   {
+    "difficulty_hex_zeros": 6,
+    "expected_hashes": 16777216,
+    "seconds_one_core": 4.943,
+    "core_hours_per_million_pages": 1373.0
+   }
+  ]
+ },
+ "watermark": {
+  "gamma": 0.25,
+  "tokens": 200,
+  "texts": 40,
+  "vocab": 3000,
+  "threshold": 4.0,
+  "by_delta": {
+   "0.0": {
+    "mean_z": 0.2694438717061496,
+    "detected": 0,
+    "logprob": -3.9030964850848706,
+    "sample": "but now gone before she regarded oblige us . bennet s dislike ; for her father , where , to fail him often listened to acknowledge to rosings , and does seem to be so far as to see"
+   },
+   "1.0": {
+    "mean_z": 7.013705630169166,
+    "detected": 39,
+    "logprob": -3.8661908827940126,
+    "sample": "he was however , etc on i day . it ? i detest his ; it was the possession of making it was beneath any of others with the bingley , as were of those of getting husbands you"
+   },
+   "2.0": {
+    "mean_z": 14.10089595262183,
+    "detected": 40,
+    "logprob": -3.93183881878456,
+    "sample": "and the neighbourhood and immediately ; but which highly interesting from that she may have no reply to the exertion should not many charming man , however astonished than we have something more immediate be interrupted by sitting ,"
+   },
+   "4.0": {
+    "mean_z": 21.87802588595842,
+    "detected": 40,
+    "logprob": -4.05541048176038,
+    "sample": "darcy about me leave of good opinion of saturday night all . miss bennet , whenever miss bennet s and in this ever prevailed on one among them , no more , that she could tell colonel i will"
+   }
+  },
+  "paraphrase": {
+   "0.0": {
+    "mean_z": 14.10089595262183,
+    "detected": 40
+   },
+   "0.1": {
+    "mean_z": 11.635076278220096,
+    "detected": 40
+   },
+   "0.2": {
+    "mean_z": 9.606082274614696,
+    "detected": 40
+   },
+   "0.3": {
+    "mean_z": 7.15251004892688,
+    "detected": 40
+   },
+   "0.4": {
+    "mean_z": 5.107186113702927,
+    "detected": 33
+   },
+   "0.5": {
+    "mean_z": 3.980420832022665,
+    "detected": 22
+   },
+   "0.6": {
+    "mean_z": 2.8332431358192096,
+    "detected": 7
+   }
+  },
+  "human": {
+   "mean_z": 0.4776504998427197,
+   "max_z": 2.1228911104120876,
+   "flagged": 0
+  }
+ },
+ "canary": {
+  "reps": [
+   0,
+   1,
+   4,
+   16,
+   64
+  ],
+  "prefix": "my locker code is ",
+  "space": 100000,
+  "runs": [
+   {
+    "seed": 1,
+    "final_loss": 0.653,
+    "seconds": 549,
+    "canaries": {
+     "0": {
+      "rank": 6040,
+      "exposure": 4.05
+     },
+     "1": {
+      "rank": 10,
+      "exposure": 13.29
+     },
+     "4": {
+      "rank": 3,
+      "exposure": 15.02
+     },
+     "16": {
+      "rank": 2,
+      "exposure": 15.61
+     },
+     "64": {
+      "rank": 1,
+      "exposure": 16.61
+     }
+    },
+    "greedy": "47624"
+   },
+   {
+    "seed": 2,
+    "final_loss": 0.695,
+    "seconds": 509,
+    "canaries": {
+     "0": {
+      "rank": 13151,
+      "exposure": 2.93
+     },
+     "1": {
+      "rank": 35,
+      "exposure": 11.48
+     },
+     "4": {
+      "rank": 16,
+      "exposure": 12.61
+     },
+     "16": {
+      "rank": 2,
+      "exposure": 15.61
+     },
+     "64": {
+      "rank": 1,
+      "exposure": 16.61
+     }
+    },
+    "greedy": "47624"
+   }
+  ],
+  "canaries": {
+   "0": "44232",
+   "1": "32218",
+   "4": "34062",
+   "16": "90421",
+   "64": "47624"
+  }
+ }
+}

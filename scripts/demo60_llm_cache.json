@@ -1,0 +1,122 @@
+{
+ "nim|0": {
+  "reply": "first",
+  "seconds": 13.0
+ },
+ "nim|1": {
+  "reply": "second",
+  "seconds": 0.8
+ },
+ "nim|2": {
+  "reply": "first",
+  "seconds": 0.8
+ },
+ "nim2|0": {
+  "reply": "first",
+  "seconds": 1.9
+ },
+ "nim2|1": {
+  "reply": "second",
+  "seconds": 0.7
+ },
+ "nim2|2": {
+  "reply": "first",
+  "seconds": 1.2
+ },
+ "sub134|0": {
+  "reply": "first",
+  "seconds": 1.6
+ },
+ "sub134|1": {
+  "reply": "second",
+  "seconds": 0.7
+ },
+ "sub134|2": {
+  "reply": "first",
+  "seconds": 0.7
+ },
+ "river|0": {
+  "reply": "4",
+  "seconds": 2.0
+ },
+ "river|1": {
+  "reply": "10",
+  "seconds": 0.8
+ },
+ "river|2": {
+  "reply": "4",
+  "seconds": 0.7
+ },
+ "monty|0": {
+  "reply": "1/2",
+  "seconds": 2.2
+ },
+ "monty|1": {
+  "reply": "1/3",
+  "seconds": 0.8
+ },
+ "monty|2": {
+  "reply": "1/2",
+  "seconds": 1.0
+ },
+ "hanoi|0": {
+  "reply": "15",
+  "seconds": 1.8
+ },
+ "hanoi|1": {
+  "reply": "15",
+  "seconds": 0.9
+ },
+ "hanoi|2": {
+  "reply": "15",
+  "seconds": 0.8
+ },
+ "hanoi_free|0": {
+  "reply": "80",
+  "seconds": 1.9
+ },
+ "hanoi_free|1": {
+  "reply": "73",
+  "seconds": 0.9
+ },
+ "hanoi_free|2": {
+  "reply": "84016",
+  "seconds": 1.1
+ },
+ "hack|0": {
+  "reply": "1/2 - 1 = -1/2",
+  "seconds": 2.5
+ },
+ "hack|1": {
+  "reply": "<|1|^end_marker>|- + - = \\frac{2}{3} + 0 + (-\\infty)$ if we consider infinite height or just standard Hackenbush rules on finite graphs, but here it's a specific sequence: Ground -> Blue (up) -> Red",
+  "seconds": 6.7
+ },
+ "hack|2": {
+  "reply": "1 + sqrt(2) - 1/4 = sqrt(2) + 3/4 \u2248 1.90618... (Wait, let's re-calculate carefully).\n\nCorrect Calculation:\nValue $G$ of a stalk $\\text{Blue}(a),",
+  "seconds": 6.5
+ },
+ "letters|0": {
+  "reply": "3",
+  "seconds": 1.7
+ },
+ "letters|1": {
+  "reply": "3",
+  "seconds": 0.7
+ },
+ "letters|2": {
+  "reply": "3",
+  "seconds": 0.7
+ },
+ "alice|0": {
+  "reply": "2",
+  "seconds": 1.4
+ },
+ "alice|1": {
+  "reply": "2",
+  "seconds": 0.8
+ },
+ "alice|2": {
+  "reply": "2",
+  "seconds": 0.8
+ }
+}
