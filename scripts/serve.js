@@ -1,16 +1,29 @@
 // Dependency-free static server. ES modules need http://, not file://.
+// Listens on all interfaces by default (HOST=127.0.0.1 for local only), so it serves
+// only what deploy.sh publishes: source, server code, caches and dotfiles stay private.
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
-import { extname, join, normalize, resolve } from 'node:path';
+import { networkInterfaces } from 'node:os';
+import { extname, join, normalize, resolve, sep } from 'node:path';
 
 const root = resolve(process.argv[2] ?? '.');
 const port = Number(process.env.PORT ?? 4173);
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.otf': 'font/otf', '.svg': 'image/svg+xml', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg' };
+const host = process.env.HOST ?? '0.0.0.0';
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.otf': 'font/otf', '.svg': 'image/svg+xml', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.mp4': 'video/mp4', '.ico': 'image/x-icon' };
+// Mirrors the excludes in deploy.sh, plus dotfiles (.git, .claude, .gitignore).
+const privateTop = new Set(['scripts', 'server', 'node_modules', 'undefined', 'README.md', 'package.json', 'package-lock.json']);
+const privateFiles = new Set(['bft/CLAUDE.md', 'bft/STYLE.md', 'bft/index.html']);
+
+function isPrivate(rel) {
+  const parts = rel.split(sep).filter(Boolean);
+  return parts.some((p) => p.startsWith('.') || p === '_blank') || privateTop.has(parts[0]) || privateFiles.has(parts.join('/'));
+}
 
 createServer(async (req, res) => {
-  const path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname));
+  let path;
+  try { path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)); } catch { return res.writeHead(400).end(); }
   let file = join(root, path);
-  if (!file.startsWith(root)) return res.writeHead(403).end();
+  if (!file.startsWith(root) || isPrivate(file.slice(root.length))) return res.writeHead(404).end('Not found');
   try {
     if ((await stat(file)).isDirectory()) file = join(file, 'index.html');
     const body = await readFile(file);
@@ -18,4 +31,8 @@ createServer(async (req, res) => {
   } catch {
     res.writeHead(404).end('Not found');
   }
-}).listen(port, '127.0.0.1', () => console.log(`http://localhost:${port}`));
+}).listen(port, host, () => {
+  console.log(`http://localhost:${port}`);
+  if (host === '0.0.0.0') for (const a of Object.values(networkInterfaces()).flat())
+    if (a.family === 'IPv4' && !a.internal) console.log(`http://${a.address}:${port}`);
+});
