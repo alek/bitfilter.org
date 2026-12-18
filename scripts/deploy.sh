@@ -1,14 +1,27 @@
 #!/bin/bash
-# Publishes this folder to bitfilter.org. Needs scripts/setup-server.sh to have run once on the server.
+# Publishes bitfilter.org. Production (since December 17, 2026) is a git clone of
+# github.com/alek/bitfilter.org at claw@45.55.206.69:~/bitfilter.org, served by the systemd unit
+# `bitfilter` (node scripts/serve.js on 127.0.0.1:4190) behind nginx with TLS.
+# So deploying = build, commit, push to GitHub, then fast-forward the server's clone.
+# Only commit finished articles: drafts in progress must stay out of the commit.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+HOST=${BITFILTER_HOST:-claw@45.55.206.69}
 [ -d node_modules/esbuild ] || npm install --silent
 node scripts/build.mjs
-rsync -az --delete --exclude _blank --exclude scripts --exclude README.md --exclude package.json --exclude package-lock.json --exclude node_modules --exclude server --exclude '*.mp4' \
-  --exclude bft/CLAUDE.md --exclude bft/index.html --exclude bft/STYLE.md \
-  ./ alek@bitfilter.org:/usr/share/nginx/bitfilter.org/
-# The mailing-list service lives outside the web root; its data folder is never overwritten.
-rsync -az --exclude data server/ alek@bitfilter.org:bitfilter-list/
-# Restart the list service if it is running, so it picks up new code. scripts/setup-list-service.sh starts it the first time.
-ssh alek@bitfilter.org 'pgrep -f "^/usr/local/bin/node list.js" > /dev/null && pkill -f "^/usr/local/bin/node list.js" && cd ~/bitfilter-list && (nohup /usr/local/bin/node list.js >> list.log 2>&1 < /dev/null &) ; true'
-echo "Published to https://bitfilter.org"
+# Untracked files (drafts being written) are fine; changes to tracked files must be committed first.
+if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
+  echo "Uncommitted changes to tracked files; commit them before deploying:" >&2
+  git status --short --untracked-files=no >&2
+  exit 1
+fi
+git push -q origin main
+before=$(ssh "$HOST" 'cd ~/bitfilter.org && git rev-parse HEAD')
+ssh "$HOST" 'cd ~/bitfilter.org && git pull -q --ff-only origin main'
+# Pages are read from disk on each request; only a change to the server script needs a restart.
+# systemd (Restart=always) brings the service back within a few seconds.
+if ! ssh "$HOST" "cd ~/bitfilter.org && git diff --quiet $before HEAD -- scripts/serve.js"; then
+  ssh "$HOST" 'pkill -u "$USER" -f "^/usr/bin/node scripts/serve.js" || true'
+  sleep 5
+fi
+curl -fsS -o /dev/null https://bitfilter.org/ && echo "Published to https://bitfilter.org"

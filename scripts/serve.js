@@ -1,6 +1,7 @@
 // Dependency-free static server. ES modules need http://, not file://.
-// Listens on all interfaces by default (HOST=127.0.0.1 for local only), so it serves
-// only what deploy.sh publishes: source, server code, caches and dotfiles stay private.
+// Listens on localhost by default, which is what production uses behind nginx. `npm start` sets
+// HOST=0.0.0.0 to share a preview on the local network. Either way it serves only what is published:
+// source, server code, caches and dotfiles stay private.
 import { createServer } from 'node:http';
 import { readFile, stat } from 'node:fs/promises';
 import { networkInterfaces } from 'node:os';
@@ -8,7 +9,7 @@ import { extname, join, normalize, resolve, sep } from 'node:path';
 
 const root = resolve(process.argv[2] ?? '.');
 const port = Number(process.env.PORT ?? 4173);
-const host = process.env.HOST ?? '0.0.0.0';
+const host = process.env.HOST ?? '127.0.0.1';
 const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.woff2': 'font/woff2', '.otf': 'font/otf', '.svg': 'image/svg+xml', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg', '.mp4': 'video/mp4', '.ico': 'image/x-icon' };
 // Mirrors the excludes in deploy.sh, plus dotfiles (.git, .claude, .gitignore).
 const privateTop = new Set(['scripts', 'server', 'node_modules', 'undefined', 'README.md', 'package.json', 'package-lock.json']);

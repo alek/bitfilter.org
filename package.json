@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "PORT=4190 node scripts/serve.js .",
+    "start": "HOST=0.0.0.0 PORT=4190 node scripts/serve.js .",
     "theme": "node scripts/theme.js",
     "deploy": "bash scripts/deploy.sh",
     "lint": "node ../system/bin/bitfilter.js lint index.html zine issues",
