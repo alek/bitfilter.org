@@ -11,7 +11,14 @@ export function writeIssues(root) {
   const { per_issue: per, articles } = JSON.parse(readFileSync(join(root, 'scripts/articles.json'), 'utf8'));
   const issues = [...new Set(articles.map((a) => a.issue))].sort((a, b) => b - a);
   const byIssue = (i) => articles.filter((a) => a.issue === i).sort((a, b) => b.number - a.number);
-  const row = (a, prefix) => `        <li><a href="${prefix}issues/${a.issue}/articles/${two(a.number)}/"><span class="k-data">${a.issue}.${two(a.number)}</span><span>${esc(a.title)}</span><span class="k-note k-quiet">${a.date}</span></a></li>`;
+  // Long titles are split at the first colon: the topic stays large, the rest becomes a one-line subtitle,
+  // so a screen shows several articles instead of two. The full title stays available as a tooltip.
+  const title = (t) => {
+    const i = t.indexOf(': ');
+    if (i < 0) return `<span class="z-toc-title">${esc(t)}</span>`;
+    return `<span class="z-toc-title" title="${esc(t).replace(/"/g, '&quot;')}">${esc(t.slice(0, i))}<span class="z-toc-sub">${esc(t.slice(i + 2))}</span></span>`;
+  };
+  const row = (a, prefix) => `        <li><a href="${prefix}issues/${a.issue}/articles/${two(a.number)}/"><span class="k-data">${a.issue}.${two(a.number)}</span>${title(a.title)}<span class="k-note k-quiet">${a.date}</span></a></li>`;
   const count = (i) => { const n = byIssue(i).length; return n < per ? `${n} of ${per} articles` : `${per} articles`; };
 
   // Homepage: newest issue first, each introduced by a row that links to the issue's page.
