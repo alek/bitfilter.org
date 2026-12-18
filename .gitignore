@@ -16,3 +16,4 @@ scripts/demo70_geo/*.geojson
 scripts/demo70_geo/geo.log
 # temp files of scripts/demo71.py (deleted after each run)
 scripts/demo71_tmp/
+scripts/demo73_cache/

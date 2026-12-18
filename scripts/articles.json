@@ -432,6 +432,12 @@
    "number": 12,
    "title": "Human and AI proofs of the classic open problems: a guide to the 2026 mathocalypse, from the Riemann hypothesis and abc to Navier–Stokes, Kakeya and the Jacobian conjecture",
    "date": "December 18, 2026"
+  },
+  {
+   "issue": 6,
+   "number": 1,
+   "title": "Self-distillation in language-model post-training: from born-again networks to on-policy self-teaching with privileged context, and where it fails",
+   "date": "December 18, 2026"
   }
  ]
 }
