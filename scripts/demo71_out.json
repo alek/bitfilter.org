@@ -43,7 +43,7 @@
   "solid_uniq_z3": 15823252,
   "solid_uniq_z19": 11423884,
   "solid_uniq_z19long": 6175022,
-  "decompress_MBps_z19": 1263.0104890558403,
+  "decompress_MBps_z19": 1234.7131443902392,
   "solid_uniq_xz9": 5974784
  },
  "trigram": {
@@ -55,47 +55,47 @@
   "varint_bytes": 3928080,
   "ef_bytes": 2224910,
   "positional_occurrences": 35959604,
-  "secs": 4.315318822860718,
+  "secs": 4.643156051635742,
   "queries": [
    {
-    "q": "TokenLists",
-    "cand": 2,
+    "q": "value_parts",
+    "cand": 59,
     "true": 1
    },
    {
-    "q": "test_nargs_oneormore_metavar_length0",
+    "q": "ccccccccccccccccccccccccc",
+    "cand": 18,
+    "true": 1
+   },
+   {
+    "q": "tsgroup",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "test_is_active",
-    "cand": 35,
-    "true": 1
-   },
-   {
-    "q": "frame_3_jit",
-    "cand": 1,
-    "true": 1
-   },
-   {
-    "q": "cosine",
-    "cand": 38,
+    "q": "test_sys_flags",
+    "cand": 15,
     "true": 2
    },
    {
-    "q": "keyname",
-    "cand": 7,
-    "true": 6
+    "q": "Certificate",
+    "cand": 15,
+    "true": 9
    },
    {
-    "q": "oldest",
-    "cand": 115,
-    "true": 8
+    "q": "denotes",
+    "cand": 175,
+    "true": 4
    },
    {
-    "q": "coroutine",
-    "cand": 79,
-    "true": 66
+    "q": "set_name",
+    "cand": 354,
+    "true": 24
+   },
+   {
+    "q": "incorrect",
+    "cand": 233,
+    "true": 76
    },
    {
     "q": "stdout",
@@ -103,73 +103,73 @@
     "true": 266
    },
    {
-    "q": "_special_labels",
-    "cand": 7,
+    "q": "_post_message_hooks",
+    "cand": 3,
     "true": 1
    },
    {
-    "q": "s_longlong",
-    "cand": 46,
-    "true": 1
-   },
-   {
-    "q": "reconnecting",
-    "cand": 103,
-    "true": 1
-   },
-   {
-    "q": "TestCopyFileObj",
+    "q": "PackedPoint",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "setlocale",
-    "cand": 27,
+    "q": "addrstring",
+    "cand": 22,
+    "true": 1
+   },
+   {
+    "q": "test_rmtree_uses_safe_fd_version_if_available",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "xmlcharrefreplace",
+    "cand": 17,
     "true": 17
    },
    {
-    "q": "parse_message_ids",
-    "cand": 15,
+    "q": "unquoting",
+    "cand": 14,
     "true": 3
    },
    {
-    "q": "all_sequences",
-    "cand": 79,
+    "q": "temp_key",
+    "cand": 3,
     "true": 1
    },
    {
-    "q": "rerun_bad",
-    "cand": 4,
+    "q": "testsuite_xml",
+    "cand": 2,
     "true": 1
    },
    {
-    "q": "NotRequired",
-    "cand": 7,
+    "q": "__supertype__",
+    "cand": 37,
     "true": 2
    },
    {
-    "q": "test_acquire_fifo_order_3",
+    "q": "num_done",
+    "cand": 9,
+    "true": 1
+   },
+   {
+    "q": "test_remove_closure",
+    "cand": 14,
+    "true": 1
+   },
+   {
+    "q": "PyFloat_Unpack4",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "makeref",
-    "cand": 117,
-    "true": 1
-   },
-   {
-    "q": "PyFloat_Unpack2",
+    "q": "obj__dir__tuple",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "test_bool_notimplemented",
-    "cand": 8,
-    "true": 1
-   },
-   {
-    "q": "VERSION_ID",
-    "cand": 5,
+    "q": "RtlAreLongPathsEnabled",
+    "cand": 2,
     "true": 2
    },
    {
@@ -178,38 +178,38 @@
     "true": 13
    },
    {
-    "q": "func_lines",
-    "cand": 17,
-    "true": 1
-   },
-   {
-    "q": "Horizontal",
-    "cand": 5,
-    "true": 5
-   },
-   {
-    "q": "Erroneous",
-    "cand": 31,
-    "true": 1
-   },
-   {
-    "q": "PyMemDefaultTests",
+    "q": "test_multi_line_lambda_as_argument",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "filter2",
-    "cand": 15,
+    "q": "LettersOnly",
+    "cand": 2,
+    "true": 2
+   },
+   {
+    "q": "test_get_core_keys",
+    "cand": 16,
     "true": 1
    },
    {
-    "q": "ACCESS",
-    "cand": 37,
-    "true": 29
+    "q": "PyMemDebugTests",
+    "cand": 1,
+    "true": 1
    },
    {
-    "q": "test_round_trip_1",
-    "cand": 3,
+    "q": "test_get_object_traceback",
+    "cand": 24,
+    "true": 1
+   },
+   {
+    "q": "py_ini",
+    "cand": 37,
+    "true": 1
+   },
+   {
+    "q": "test_destination_does_not_exist",
+    "cand": 27,
     "true": 1
    },
    {
@@ -218,99 +218,99 @@
     "true": 203
    },
    {
-    "q": "OpenSSLHashFunctionsTrait",
+    "q": "NamedHashFunctionsTrait",
     "cand": 2,
     "true": 2
    },
    {
-    "q": "test_invalid_char_quotes",
+    "q": "test_line_and_col",
+    "cand": 65,
+    "true": 1
+   },
+   {
+    "q": "global_enum_repr",
     "cand": 4,
     "true": 1
    },
    {
-    "q": "convert_class",
-    "cand": 112,
-    "true": 1
+    "q": "_get_method",
+    "cand": 148,
+    "true": 3
    },
    {
-    "q": "_mock_from_kall",
+    "q": "test_LC_ALL_set_to_C",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "stream_encoding",
-    "cand": 13,
-    "true": 2
+    "q": "repeat_second_arg",
+    "cand": 34,
+    "true": 1
    },
    {
-    "q": "test_pdb_alias_command",
+    "q": "version_set",
+    "cand": 133,
+    "true": 1
+   },
+   {
+    "q": "mock_showsyntaxerror",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "wwwsearch",
+    "q": "test_nested_const_foldings",
+    "cand": 22,
+    "true": 1
+   },
+   {
+    "q": "cf_from_file",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "test_runsource_shows_syntax_error_for_failed_compilation",
-    "cand": 1,
+    "q": "learning",
+    "cand": 258,
     "true": 1
    },
    {
-    "q": "test_elim_jump_to_uncond_jump3",
-    "cand": 1,
-    "true": 1
-   },
-   {
-    "q": "test_inconsistent_converters_state",
-    "cand": 16,
-    "true": 1
-   },
-   {
-    "q": "turtle_docstringdict_",
-    "cand": 1,
-    "true": 1
-   },
-   {
-    "q": "GetUserCfgDir",
+    "q": "KP_Enter",
     "cand": 2,
     "true": 2
    },
    {
-    "q": "AttacHmenT",
+    "q": "_MIME_Version_adding_CM",
     "cand": 1,
     "true": 1
    },
    {
-    "q": "test_generic_extending",
-    "cand": 8,
+    "q": "test_0_field_compare",
+    "cand": 1,
     "true": 1
    },
    {
-    "q": "custom_ctx",
-    "cand": 5,
-    "true": 1
-   },
-   {
-    "q": "test_users",
-    "cand": 113,
+    "q": "mapping_methods",
+    "cand": 15,
     "true": 2
    },
    {
-    "q": "innermost",
-    "cand": 15,
-    "true": 8
+    "q": "test_communicate_stdin",
+    "cand": 25,
+    "true": 1
    },
    {
-    "q": "test_click_ok",
+    "q": "displayhook",
     "cand": 9,
+    "true": 9
+   },
+   {
+    "q": "selection_anchor",
+    "cand": 12,
     "true": 2
    }
   ],
-  "mean_precision": 0.502328922170332,
-  "median_cand_frac": 0.004056246619794483,
-  "mean_cand_frac": 0.019459167117360735
+  "mean_precision": 0.47209324919015566,
+  "median_cand_frac": 0.007842076798269334,
+  "mean_cand_frac": 0.027301243915630068
  },
  "filters": {
   "keys": 200000,
@@ -365,25 +365,141 @@
    {
     "bpk": 4,
     "filter_bytes": 669715.0,
-    "shards_needed": 5.78,
-    "shards_exact": 29.7,
-    "shards_via_filter": 31.56
+    "shards_needed": 5.84,
+    "shards_exact": 32.2,
+    "shards_via_filter": 34.16
    },
    {
     "bpk": 8,
     "filter_bytes": 1339430.0,
-    "shards_needed": 5.78,
-    "shards_exact": 29.7,
-    "shards_via_filter": 29.9
+    "shards_needed": 5.84,
+    "shards_exact": 32.2,
+    "shards_via_filter": 32.48
    },
    {
     "bpk": 12,
     "filter_bytes": 2009145.0,
-    "shards_needed": 5.78,
-    "shards_exact": 29.7,
-    "shards_via_filter": 29.72
+    "shards_needed": 5.84,
+    "shards_exact": 32.2,
+    "shards_via_filter": 32.28
+   }
+  ],
+  "variants": [
+   {
+    "shards": "random",
+    "n": 3,
+    "keys_per_shard": 20928.59375,
+    "kept": 32.2,
+    "needed": 5.84
+   },
+   {
+    "shards": "random",
+    "n": 5,
+    "keys_per_shard": 81997.03125,
+    "kept": 8.12,
+    "needed": 5.84
+   },
+   {
+    "shards": "by path",
+    "n": 3,
+    "keys_per_shard": 18050.296875,
+    "kept": 27.4,
+    "needed": 5.24
+   },
+   {
+    "shards": "by path",
+    "n": 5,
+    "keys_per_shard": 72176.4375,
+    "kept": 7.28,
+    "needed": 5.24
    }
   ]
  },
- "seconds": 115.68102812767029
+ "heaps": [
+  {
+   "n": 3,
+   "points": [
+    [
+     1048576,
+     30363
+    ],
+    [
+     4194304,
+     48120
+    ],
+    [
+     16777216,
+     98877
+    ],
+    [
+     35965106,
+     146996
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "points": [
+    [
+     1048576,
+     81281
+    ],
+    [
+     4194304,
+     148994
+    ],
+    [
+     16777216,
+     374113
+    ],
+    [
+     35965105,
+     607463
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "points": [
+    [
+     1048576,
+     145328
+    ],
+    [
+     4194304,
+     292798
+    ],
+    [
+     16777216,
+     834308
+    ],
+    [
+     35965104,
+     1415990
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "points": [
+    [
+     1048576,
+     338406
+    ],
+    [
+     4194304,
+     831473
+    ],
+    [
+     16777216,
+     2835636
+    ],
+    [
+     35965101,
+     5130397
+    ]
+   ]
+  }
+ ],
+ "seconds": 151.51736998558044
 }

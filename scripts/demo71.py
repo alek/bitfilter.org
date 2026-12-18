@@ -305,6 +305,19 @@ for sname, shs in (('random', shards), ('by path', [by_path[i * N // S:(i + 1) *
 OUT['routing']['variants'] = variants
 print('routing', OUT['routing'])
 
+# ---------- growth of distinct n-grams with corpus size (Heaps-style), over the concatenated 3.14 corpus ----------
+cat = np.frombuffer(b'\n'.join(docs), dtype=np.uint8).astype(np.uint64)
+heaps = []
+for n in (3, 4, 5, 8):
+    g = np.zeros(len(cat) - n + 1, dtype=np.uint64)
+    for j in range(n): g = (g << np.uint64(8)) | cat[j:len(cat) - n + 1 + j]
+    row = {'n': n, 'points': []}
+    for size in (1 << 20, 1 << 22, 1 << 24, len(g)):
+        row['points'].append([int(size), int(len(np.unique(g[:size])))])
+    heaps.append(row)
+OUT['heaps'] = heaps
+print('heaps', heaps)
+
 shutil.rmtree(TMP, ignore_errors=True)
 OUT['seconds'] = time.time() - t0
 json.dump(OUT, open(f'{HERE}/demo71_out.json', 'w'), indent=1)
