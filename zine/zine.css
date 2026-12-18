@@ -154,6 +154,14 @@ html { scroll-padding-bottom: 48px; }
 .z-toc--large li.z-toc-issue a > span:nth-child(2) { font-size: var(--k-t-note); font-weight: 400; }
 .z-toc li.z-toc-issue { border-top-color: var(--k-fg); }
 
+/* Homepage: on short windows the masthead gives up height so the article list still fits without scrolling. */
+.z-spread:has([data-paginate="fit"]) k-display svg { max-height: min(calc(100svh - 170px), 30svh); }
+@media (max-height: 820px) and (min-width: 721px) {
+  .z-spread:has([data-paginate="fit"]) { gap: calc(var(--k-u) * 3); }
+  .z-spread:has([data-paginate="fit"]) k-display svg { max-height: 18svh; }
+  .z-spread:has([data-paginate="fit"]) .z-toc--large a { padding-block: 8px; }
+}
+
 /* Long titles: the topic before the colon in lead type, the rest as one quiet line. */
 .z-toc-title { display: block; min-width: 0; }
 .z-toc--large .z-toc-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }

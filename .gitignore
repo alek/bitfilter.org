@@ -14,3 +14,5 @@ scripts/demo70_cache/
 # public NYC boundary files, re-downloadable by demo70_geo.py
 scripts/demo70_geo/*.geojson
 scripts/demo70_geo/geo.log
+# temp files of scripts/demo71.py (deleted after each run)
+scripts/demo71_tmp/

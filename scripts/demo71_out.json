@@ -1,0 +1,389 @@
+{
+ "corpus": {
+  "3.9": {
+   "files": 682,
+   "bytes": 11392752
+  },
+  "3.11": {
+   "files": 1825,
+   "bytes": 32022643
+  },
+  "3.14": {
+   "files": 1849,
+   "bytes": 35963260
+  },
+  "total_bytes": 79378655
+ },
+ "dedup": {
+  "total": 79378655,
+  "file_unique": 74288783,
+  "files": 4356,
+  "unique_files": 3429,
+  "fixed4k_unique": 73083229,
+  "fixed4k_chunks": 21849,
+  "cdc_unique": 65616787,
+  "cdc_chunks": 18715,
+  "cdc_unique_chunks": 14098,
+  "cdc_avg_chunk": 4241.4456318461125,
+  "single_314_file_unique": 35960336
+ },
+ "compression": {
+  "unique_raw": 74288783,
+  "per_file_z3": 17721463,
+  "per_file_z19": 15158486,
+  "dict_bytes": 112640,
+  "per_file_z3_dict": 16684910,
+  "small_files": 1132,
+  "small_raw": 1801900,
+  "small_z3": 710578,
+  "small_z3_dict": 577063,
+  "solid_all_z3": 9129771,
+  "solid_all_z19": 6418035,
+  "solid_all_z19long": 6238726,
+  "solid_uniq_z3": 15823252,
+  "solid_uniq_z19": 11423884,
+  "solid_uniq_z19long": 6175022,
+  "decompress_MBps_z19": 1263.0104890558403,
+  "solid_uniq_xz9": 5974784
+ },
+ "trigram": {
+  "docs": 1849,
+  "corpus_bytes": 35963260,
+  "distinct_trigrams": 146990,
+  "postings": 3621966,
+  "raw32_bytes": 14487864,
+  "varint_bytes": 3928080,
+  "ef_bytes": 2224910,
+  "positional_occurrences": 35959604,
+  "secs": 4.315318822860718,
+  "queries": [
+   {
+    "q": "TokenLists",
+    "cand": 2,
+    "true": 1
+   },
+   {
+    "q": "test_nargs_oneormore_metavar_length0",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "test_is_active",
+    "cand": 35,
+    "true": 1
+   },
+   {
+    "q": "frame_3_jit",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "cosine",
+    "cand": 38,
+    "true": 2
+   },
+   {
+    "q": "keyname",
+    "cand": 7,
+    "true": 6
+   },
+   {
+    "q": "oldest",
+    "cand": 115,
+    "true": 8
+   },
+   {
+    "q": "coroutine",
+    "cand": 79,
+    "true": 66
+   },
+   {
+    "q": "stdout",
+    "cand": 272,
+    "true": 266
+   },
+   {
+    "q": "_special_labels",
+    "cand": 7,
+    "true": 1
+   },
+   {
+    "q": "s_longlong",
+    "cand": 46,
+    "true": 1
+   },
+   {
+    "q": "reconnecting",
+    "cand": 103,
+    "true": 1
+   },
+   {
+    "q": "TestCopyFileObj",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "setlocale",
+    "cand": 27,
+    "true": 17
+   },
+   {
+    "q": "parse_message_ids",
+    "cand": 15,
+    "true": 3
+   },
+   {
+    "q": "all_sequences",
+    "cand": 79,
+    "true": 1
+   },
+   {
+    "q": "rerun_bad",
+    "cand": 4,
+    "true": 1
+   },
+   {
+    "q": "NotRequired",
+    "cand": 7,
+    "true": 2
+   },
+   {
+    "q": "test_acquire_fifo_order_3",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "makeref",
+    "cand": 117,
+    "true": 1
+   },
+   {
+    "q": "PyFloat_Unpack2",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "test_bool_notimplemented",
+    "cand": 8,
+    "true": 1
+   },
+   {
+    "q": "VERSION_ID",
+    "cand": 5,
+    "true": 2
+   },
+   {
+    "q": "_basename",
+    "cand": 151,
+    "true": 13
+   },
+   {
+    "q": "func_lines",
+    "cand": 17,
+    "true": 1
+   },
+   {
+    "q": "Horizontal",
+    "cand": 5,
+    "true": 5
+   },
+   {
+    "q": "Erroneous",
+    "cand": 31,
+    "true": 1
+   },
+   {
+    "q": "PyMemDefaultTests",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "filter2",
+    "cand": 15,
+    "true": 1
+   },
+   {
+    "q": "ACCESS",
+    "cand": 37,
+    "true": 29
+   },
+   {
+    "q": "test_round_trip_1",
+    "cand": 3,
+    "true": 1
+   },
+   {
+    "q": "override",
+    "cand": 262,
+    "true": 203
+   },
+   {
+    "q": "OpenSSLHashFunctionsTrait",
+    "cand": 2,
+    "true": 2
+   },
+   {
+    "q": "test_invalid_char_quotes",
+    "cand": 4,
+    "true": 1
+   },
+   {
+    "q": "convert_class",
+    "cand": 112,
+    "true": 1
+   },
+   {
+    "q": "_mock_from_kall",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "stream_encoding",
+    "cand": 13,
+    "true": 2
+   },
+   {
+    "q": "test_pdb_alias_command",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "wwwsearch",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "test_runsource_shows_syntax_error_for_failed_compilation",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "test_elim_jump_to_uncond_jump3",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "test_inconsistent_converters_state",
+    "cand": 16,
+    "true": 1
+   },
+   {
+    "q": "turtle_docstringdict_",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "GetUserCfgDir",
+    "cand": 2,
+    "true": 2
+   },
+   {
+    "q": "AttacHmenT",
+    "cand": 1,
+    "true": 1
+   },
+   {
+    "q": "test_generic_extending",
+    "cand": 8,
+    "true": 1
+   },
+   {
+    "q": "custom_ctx",
+    "cand": 5,
+    "true": 1
+   },
+   {
+    "q": "test_users",
+    "cand": 113,
+    "true": 2
+   },
+   {
+    "q": "innermost",
+    "cand": 15,
+    "true": 8
+   },
+   {
+    "q": "test_click_ok",
+    "cand": 9,
+    "true": 2
+   }
+  ],
+  "mean_precision": 0.502328922170332,
+  "median_cand_frac": 0.004056246619794483,
+  "mean_cand_frac": 0.019459167117360735
+ },
+ "filters": {
+  "keys": 200000,
+  "probes": 1000000,
+  "bloom": [
+   {
+    "bpk": 8,
+    "k": 6,
+    "bloom": 0.021347,
+    "blocked512": 0.023508,
+    "bloom_theory": 0.021577141463219263
+   },
+   {
+    "bpk": 10,
+    "k": 7,
+    "bloom": 0.008097,
+    "blocked512": 0.009685,
+    "bloom_theory": 0.008193722065862417
+   },
+   {
+    "bpk": 12,
+    "k": 8,
+    "bloom": 0.003103,
+    "blocked512": 0.004219,
+    "bloom_theory": 0.003142350345702593
+   },
+   {
+    "bpk": 16,
+    "k": 11,
+    "bloom": 0.000444,
+    "blocked512": 0.001049,
+    "bloom_theory": 0.0004587107308146284
+   }
+  ],
+  "xor": {
+   "8": {
+    "fpr": 0.003877,
+    "bpk": 9.8412,
+    "no_false_neg": true
+   },
+   "16": {
+    "fpr": 1.9e-05,
+    "bpk": 19.6824,
+    "no_false_neg": true
+   }
+  }
+ },
+ "routing": {
+  "shards": 64,
+  "distinct_trigrams_per_shard": 20928.59375,
+  "rows": [
+   {
+    "bpk": 4,
+    "filter_bytes": 669715.0,
+    "shards_needed": 5.78,
+    "shards_exact": 29.7,
+    "shards_via_filter": 31.56
+   },
+   {
+    "bpk": 8,
+    "filter_bytes": 1339430.0,
+    "shards_needed": 5.78,
+    "shards_exact": 29.7,
+    "shards_via_filter": 29.9
+   },
+   {
+    "bpk": 12,
+    "filter_bytes": 2009145.0,
+    "shards_needed": 5.78,
+    "shards_exact": 29.7,
+    "shards_via_filter": 29.72
+   }
+  ]
+ },
+ "seconds": 115.68102812767029
+}

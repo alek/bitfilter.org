@@ -307,11 +307,31 @@ function openLinksInNewTabs() {
 
 // A long list shows a page at a time: <ul data-paginate="8">. Two arrows go after the list's heading
 // (the element named by data-paginate-label, or the list's previous sibling). Without JavaScript every item shows.
+// data-paginate="fit" sizes each page to what fits in the window without scrolling (at least one row),
+// and recomputes the pages when the window is resized.
+function fitBreaks(items) {
+  const fits = () => document.documentElement.scrollHeight <= innerHeight + 1;
+  const breaks = [0];
+  items.forEach((li) => { li.hidden = true; });
+  for (let i = 0, start = 0; i < items.length; i++) {
+    items[i].hidden = false;
+    if (i > start && !fits()) {
+      for (let j = start; j < i; j++) items[j].hidden = true;
+      breaks.push(start = i);
+    }
+  }
+  return breaks;
+}
+
 function paginate(list) {
   const items = [...list.children];
+  const fit = list.dataset.paginate === 'fit';
   const size = Number(list.dataset.paginate) || 8;
-  const pages = Math.ceil(items.length / size);
-  if (pages < 2) return;
+  // starts[p] is the index of the first item on page p + 1.
+  const evenStarts = () => Array.from({ length: Math.ceil(items.length / size) }, (_, p) => p * size);
+  let starts = fit ? [0] : evenStarts();
+  if (!fit && starts.length < 2) return;
+  let pages = starts.length;
   const label = document.getElementById(list.dataset.paginateLabel) ?? list.previousElementSibling;
   const nav = document.createElement('span');
   nav.className = 'z-pager';
@@ -321,9 +341,12 @@ function paginate(list) {
   nav.append(newer, older);
   label.classList.add('z-pager-host');
   label.append(nav);
-  let page = Math.min(pages, Math.max(1, Number(new URLSearchParams(location.search).get('page')) || 1));
+  let page = Math.max(1, Number(new URLSearchParams(location.search).get('page')) || 1);
   const show = () => {
-    items.forEach((li, i) => { li.hidden = Math.floor(i / size) !== page - 1; });
+    page = Math.min(page, pages);
+    const from = starts[page - 1], to = starts[page] ?? items.length;
+    items.forEach((li, i) => { li.hidden = i < from || i >= to; });
+    nav.hidden = pages < 2;
     newer.disabled = page === 1;
     older.disabled = page === pages;
     const url = new URL(location.href);
@@ -347,7 +370,24 @@ function paginate(list) {
       if (!target.disabled) target.click();
     });
   }
-  show();
+  if (fit) {
+    // Keep the reader on the same first article when the page boundaries move.
+    let fitted = false;
+    const refit = () => {
+      const first = starts[page - 1] ?? 0;
+      starts = fitBreaks(items);
+      pages = starts.length;
+      // The first fit keeps the ?page= from the address; later ones keep the first visible article.
+      if (fitted) page = starts.findLastIndex((s) => s <= first) + 1;
+      fitted = true;
+      show();
+    };
+    let timer;
+    addEventListener('resize', () => { clearTimeout(timer); timer = setTimeout(refit, 150); });
+    // Fonts change row heights, so fit again once they have loaded.
+    document.fonts?.ready.then(refit);
+    refit();
+  } else show();
 }
 
 buildContents();
