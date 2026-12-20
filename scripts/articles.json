@@ -438,6 +438,12 @@
    "number": 1,
    "title": "Self-distillation in language-model post-training: from born-again networks to on-policy self-teaching with privileged context, and where it fails",
    "date": "December 18, 2026"
+  },
+  {
+   "issue": 6,
+   "number": 2,
+   "title": "Training small language models on a budget: scaling laws for overtraining, data, optimizers, low precision, low-bandwidth training, adaptation and decision rules",
+   "date": "December 20, 2026"
   }
  ]
 }
