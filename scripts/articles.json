@@ -444,6 +444,12 @@
    "number": 2,
    "title": "Training small language models on a budget: scaling laws for overtraining, data, optimizers, low precision, low-bandwidth training, adaptation and decision rules",
    "date": "December 20, 2026"
+  },
+  {
+   "issue": 6,
+   "number": 3,
+   "title": "Formal methods for the age of generated code: model checkers, provers, solvers and their fit to software, protocols, hardware, cyber-physical systems and numerics",
+   "date": "December 21, 2026"
   }
  ]
 }

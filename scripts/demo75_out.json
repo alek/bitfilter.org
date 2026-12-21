@@ -1,0 +1,159 @@
+{
+ "z3_version": "5.5.0",
+ "explicit": {
+  "correct": {
+   "states": 20,
+   "violation": false,
+   "trace": [],
+   "sec": 0.0
+  },
+  "reordered": {
+   "states": 30,
+   "violation": true,
+   "trace": [
+    "P0",
+    "P1",
+    "P1",
+    "P1",
+    "P0",
+    "P0"
+   ],
+   "sec": 0.0
+  }
+ },
+ "bmc": {
+  "correct": {
+   "depth": 12,
+   "found": false,
+   "sec": 0.198
+  },
+  "reordered": {
+   "depth": 6,
+   "found": true,
+   "sec": 0.037
+  }
+ },
+ "kinduction": {
+  "correct": {
+   "k": 17,
+   "proved": true,
+   "cti_at_k1": [
+    {
+     "pc0": 3,
+     "pc1": 2,
+     "f0": 1,
+     "f1": 1,
+     "turn": 1
+    },
+    {
+     "pc0": 3,
+     "pc1": 3,
+     "f0": 1,
+     "f1": 1,
+     "turn": 1
+    }
+   ],
+   "sec": 0.352
+  }
+ },
+ "strengthened": {
+  "mutex_alone": {
+   "initiation": true,
+   "consecution": false,
+   "implies_safety": true
+  },
+  "spacer_invariant": {
+   "initiation": true,
+   "consecution": true,
+   "implies_safety": true
+  }
+ },
+ "spacer": {
+  "correct": {
+   "result": "safe",
+   "sec": 0.101,
+   "invariant": "And(Err ==     (Exists([k!2, k!0],             And(Not(k!0 <= 0), Not(k!2 <= 0), Not(k!0 >= 1)))),     ForAll([A, B, C, D, E],            Inv(A, B, C, D, E) ==            And(Or(Not(C <= 0), Not(A >= 1)),                Or(Not(B >= 1), D == 1),                Or(Not(A >= 3), Not(B >= 2), Not(E >= 1)),                Or(Not(A >= 2), Not(E <= 0), Not(B >= 3)))))",
+   "invariant_size": 362
+  },
+  "reordered": {
+   "result": "unsafe",
+   "sec": 0.071
+  }
+ },
+ "explosion": [
+  {
+   "N": 2,
+   "states": 11,
+   "violation": false,
+   "sec": 0.0
+  },
+  {
+   "N": 3,
+   "states": 178,
+   "violation": false,
+   "sec": 0.0
+  },
+  {
+   "N": 4,
+   "states": 3157,
+   "violation": false,
+   "sec": 0.01
+  },
+  {
+   "N": 5,
+   "states": 59956,
+   "violation": false,
+   "sec": 0.18
+  }
+ ],
+ "vacuity": {
+  "no_assumption": {
+   "violation_found": true,
+   "cover_reachable": true
+  },
+  "overconstrained": {
+   "violation_found": false,
+   "cover_reachable": false
+  }
+ },
+ "weak_spec": {
+  "weak_spec_proved": true,
+  "strong_spec_counterexample": [
+   -4,
+   -1,
+   -3,
+   -2
+  ]
+ },
+ "float": {
+  "assoc": {
+   "a": -1.006613016128,
+   "b": 1.005576252937,
+   "c": 0.001043082214
+  },
+  "assoc_sec": 0.06,
+  "recip": 1.12499988079,
+  "recip_sec": 0.22
+ },
+ "braking": [
+  {
+   "modeled_T": 0.1,
+   "real_T": 0.1,
+   "proved": true,
+   "sec": 0.003
+  },
+  {
+   "modeled_T": 0.1,
+   "real_T": 0.2,
+   "proved": false,
+   "sec": 0.001,
+   "cex": {
+    "g": 0.0156,
+    "v": 0.0,
+    "t": 0.125,
+    "g_after": 0.0,
+    "v_after": 0.25
+   }
+  }
+ ]
+}
