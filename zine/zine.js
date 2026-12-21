@@ -299,7 +299,7 @@ function setUpImage(img) {
 function openLinksInNewTabs() {
   for (const a of document.querySelectorAll('a[href]')) {
     const href = a.getAttribute('href');
-    if (href.startsWith('#') || href === '/' || a.closest('.z-folio, [data-contents], [data-paginate]')) continue;
+    if (href.startsWith('#') || href === '/' || /^\/?search\//.test(href) || a.closest('.z-folio, [data-contents], [data-paginate]')) continue;
     a.target = '_blank';
     a.rel = 'noopener';
   }
@@ -403,8 +403,97 @@ function paginate(list) {
   } else show();
 }
 
+// Search. Pressing / on any page opens /search/ (with the selected text, if any, as the query).
+// The search page asks the server's /api/search as you type and lists pages, each linked to its spread.
+function searchShortcut() {
+  addEventListener('keydown', (e) => {
+    if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input, textarea, select, [contenteditable]')) return;
+    e.preventDefault();
+    const input = document.querySelector('[data-search] input[type="search"]');
+    if (input) { input.focus(); input.select(); return; }
+    const selected = String(getSelection?.() ?? '').trim().slice(0, 120);
+    location.href = '/search/' + (selected ? `?q=${encodeURIComponent(selected)}` : '');
+  });
+}
+
+function setUpSearch(box) {
+  const input = box.querySelector('input[type="search"]');
+  const modeField = box.querySelector('input[name="mode"]');
+  const modes = [...box.querySelectorAll('[data-mode]')];
+  const status = box.querySelector('[data-search-status]');
+  const list = box.querySelector('[data-search-results]');
+  const hint = status.textContent;
+  const params = new URLSearchParams(location.search);
+  let mode = modes.some((b) => b.dataset.mode === params.get('mode')) ? params.get('mode') : 'words';
+  input.value = params.get('q') ?? '';
+  let timer, seq = 0;
+
+  const marked = (snippet) => {
+    const span = document.createElement('span');
+    span.className = 'z-search-snippet';
+    let at = 0;
+    for (const [a, z] of snippet.marks) {
+      if (a < at) continue;
+      span.append(snippet.text.slice(at, a));
+      const m = document.createElement('mark');
+      m.textContent = snippet.text.slice(a, z);
+      span.append(m);
+      at = z;
+    }
+    span.append(snippet.text.slice(at));
+    return span;
+  };
+  const row = (r) => {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = r.url;
+    const n = Object.assign(document.createElement('span'), { className: 'k-data', textContent: r.n });
+    const title = Object.assign(document.createElement('span'), { className: 'z-toc-title' });
+    title.append(r.page);
+    title.append(Object.assign(document.createElement('span'), { className: 'z-toc-sub', textContent: r.part && r.part !== r.page ? `${r.article} · ${r.part}` : r.article }));
+    title.append(marked(r.snippet));
+    a.append(n, title);
+    li.append(a);
+    return li;
+  };
+  const run = async () => {
+    const q = input.value.trim();
+    const url = new URL(location.href);
+    q ? url.searchParams.set('q', q) : url.searchParams.delete('q');
+    mode === 'words' ? url.searchParams.delete('mode') : url.searchParams.set('mode', mode);
+    history.replaceState(null, '', url);
+    const mine = ++seq;
+    if (!q) { list.replaceChildren(); status.textContent = hint; return; }
+    try {
+      const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&mode=${mode}`);
+      const data = await res.json();
+      if (mine !== seq) return;
+      if (!res.ok) throw new Error(data.error);
+      list.replaceChildren(...data.results.map(row));
+      const shown = data.results.length;
+      status.textContent = !shown ? 'No pages match. Try Fuzzy for near spellings, or Concepts for the idea in other words.'
+        : `${data.total > shown ? `Top ${shown} of ${data.total}` : shown} ${data.total === 1 ? 'page' : 'pages'}, at most three per article.`;
+    } catch (err) {
+      if (mine === seq) { list.replaceChildren(); status.textContent = err?.message || 'Search is not available right now.'; }
+    }
+  };
+  const setMode = (m) => {
+    mode = m;
+    modeField.value = m;
+    modes.forEach((b) => b.setAttribute('aria-checked', String(b.dataset.mode === m)));
+  };
+  modes.forEach((b) => b.addEventListener('click', () => { setMode(b.dataset.mode); run(); input.focus(); }));
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 180); });
+  box.querySelector('form').addEventListener('submit', (e) => { e.preventDefault(); clearTimeout(timer); run(); });
+  setMode(mode);
+  if (input.value) run();
+  input.focus();
+}
+
 buildContents();
 drawSprites();
+searchShortcut();
+document.querySelectorAll('[data-search]').forEach(setUpSearch);
 if (spreads.length) buildFolio();
 document.querySelectorAll('img[data-bit]').forEach(setUpImage);
 enableGridOverlay();

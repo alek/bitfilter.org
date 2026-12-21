@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="ink">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search bitfilter</title>
+<meta name="description" content="Search every bitfilter article by words, exact phrase, near spelling or concept.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="../bft/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../bft/fonts/dm-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../dist/site-8313478b3b.css">
+</head>
+<body>
+<main class="k-sheet z-spread z-search-page">
+  <div class="k-grid k-note z-notes">
+    <p class="k-ruled" style="--c:3;--m:6"><a href="/">bitfilter</a></p>
+    <p class="k-ruled k-quiet" style="--c:3;--m:6">Search</p>
+  </div>
+  <section class="z-search" data-search aria-label="Search the articles">
+    <form role="search" action="/search/" method="get">
+      <label class="z-hide" for="search-q">Search every article</label>
+      <input class="z-search-input" id="search-q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search every article" enterkeyhint="search">
+      <input type="hidden" name="mode" value="words">
+    </form>
+    <p class="k-note k-quiet z-search-modes" role="radiogroup" aria-label="How to match">
+      <button type="button" role="radio" data-mode="words" aria-checked="true" title="Keywords, ranked together with related meaning">Words</button>
+      <button type="button" role="radio" data-mode="exact" aria-checked="false" title="The phrase exactly as typed, ignoring case and accents">Exact</button>
+      <button type="button" role="radio" data-mode="fuzzy" aria-checked="false" title="Also near spellings and longer words that start the same">Fuzzy</button>
+      <button type="button" role="radio" data-mode="concept" aria-checked="false" title="Pages about the same idea, even in other words">Concepts</button>
+    </p>
+    <p class="k-note k-quiet z-search-status" data-search-status aria-live="polite">Quotes match a phrase exactly in any mode. Press / on any page to come back here.</p>
+    <ol class="z-toc z-search-results" data-search-results></ol>
+  </section>
+</main>
+<script type="module" src="../dist/zine-K2762LPQ.js"></script>
+</body>
+</html>

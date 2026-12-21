@@ -18,9 +18,11 @@ fi
 git push -q origin main
 before=$(ssh "$HOST" 'cd ~/bitfilter.org && git rev-parse HEAD')
 ssh "$HOST" 'cd ~/bitfilter.org && git pull -q --ff-only origin main'
-# Pages are read from disk on each request; only a change to the server script needs a restart.
+# The search index is generated, not committed: rebuild it on the server (the model downloads once, then is reused).
+ssh "$HOST" 'cd ~/bitfilter.org && node scripts/search-model.mjs && node --input-type=module -e "import { buildSearchIndex } from \"./scripts/search.mjs\"; console.log(\"search index:\", buildSearchIndex(process.cwd()))"'
+# Pages and the search index are read from disk; only a change to the server or search code needs a restart.
 # systemd (Restart=always) brings the service back within a few seconds.
-if ! ssh "$HOST" "cd ~/bitfilter.org && git diff --quiet $before HEAD -- scripts/serve.js"; then
+if ! ssh "$HOST" "cd ~/bitfilter.org && git diff --quiet $before HEAD -- scripts/serve.js scripts/search.mjs"; then
   ssh "$HOST" 'pkill -u "$USER" -f "^/usr/bin/node scripts/serve.js" || true'
   sleep 5
 fi

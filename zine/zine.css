@@ -180,3 +180,23 @@ html { scroll-padding-bottom: 48px; }
   .z-spread:has([data-paginate="fit"]) .z-toc--large a { padding-block: 8px; }
   [data-paginate="fit"] .z-toc-sub { -webkit-line-clamp: 1; }
 }
+
+/* Search page (/search/): an input, four quiet match modes, and results in the contents style. */
+.z-search-page { justify-content: flex-start; }
+.z-search { max-width: 78ch; width: 100%; }
+.z-search-input { appearance: none; width: 100%; font: inherit; font-size: var(--k-t-lead); font-weight: 300; color: var(--k-fg); background: transparent; border: 0; border-bottom: var(--k-hair) solid var(--k-rule); border-radius: 0; padding: 6px 0; }
+.z-search-input::placeholder { color: var(--k-quiet); opacity: 1; }
+.z-search-input:focus-visible { outline: none; border-bottom-color: var(--k-fg); }
+.z-search-input::-webkit-search-cancel-button { display: none; }
+.z-search-modes { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 10px; }
+.z-search-modes button { font: inherit; color: inherit; background: none; border: 0; padding: 2px 0; cursor: pointer; text-decoration: none; }
+.z-search-modes button:hover { color: var(--k-fg); }
+.z-search-modes button[aria-checked="true"] { color: var(--k-fg); text-decoration: underline; text-decoration-thickness: var(--k-hair); text-underline-offset: 0.25em; }
+.z-search-modes button:focus-visible { outline: 2px solid var(--k-fg); outline-offset: 2px; }
+.z-search-status { margin-block: 14px 8px; min-height: 1.4em; }
+.z-search-results a { grid-template-columns: 4ch minmax(0, 1fr); padding-block: 10px; }
+.z-search-results .z-toc-sub { white-space: normal; }
+.z-search-snippet { display: block; margin-top: 6px; font-size: var(--k-t-note); line-height: 1.5; color: var(--k-fg); }
+.z-search-snippet mark { background: none; color: inherit; text-decoration: underline; text-decoration-color: var(--k-signal-text); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.z-search-results a:hover mark, .z-search-results a:focus-visible mark { text-decoration-color: currentColor; }
+.z-about-link .z-quiet-link + .z-quiet-link { margin-left: 1.25em; }

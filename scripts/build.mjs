@@ -10,6 +10,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync, existsSync, copyFileSync } from 'node:fs';
 import katex from 'katex';
 import { writeIssues } from './issues.mjs';
+import { buildSearchIndex } from './search.mjs';
+import { ensureModel } from './search-model.mjs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -59,7 +61,7 @@ const renderMath = (s, page) => s.replace(TEX, (_, open, tag, tex) => {
 // Homepage list and issue pages come from scripts/articles.json. Articles live at issues/N/articles/MM/.
 const issuePages = writeIssues(root);
 const ISSUES = readdirSync(join(root, 'issues')).filter((d) => /^\d+$/.test(d) && existsSync(join(root, 'issues', d, 'articles')));
-const pages = ['index.html', 'about/index.html', ...issuePages,
+const pages = ['index.html', 'about/index.html', 'search/index.html', ...issuePages,
   ...ISSUES.flatMap((i) => readdirSync(join(root, 'issues', i, 'articles')).map((d) => `issues/${i}/articles/${d}/index.html`))]
   .filter((p) => existsSync(join(root, p)) && !p.includes('_blank'));
 const ASSET_LINK = /[ \t]*<link rel="(?:stylesheet|preload|modulepreload)" href="[./]*(?:bft\/bft\.css|zine\/zine\.css|dist\/site-[0-9a-f]+\.css|dist\/katex-[0-9a-f]+\.css|dist\/zine-\w+\.js|bft\/fonts\/[^"]+)[^>]*>\n?/g;
@@ -81,3 +83,7 @@ for (const page of pages) {
   if (out !== s) writeFileSync(file, out);
 }
 console.log(`dist/${cssName} ${cssMin.length} B, dist/${jsName} ${Object.values(js.metafile.outputs).map((o) => o.bytes).join(' + ')} B, ${pages.length} pages`);
+// Search: server/search/index.json and vectors.bin, read by the server's /api/search (scripts/search.mjs).
+await ensureModel();
+const indexed = buildSearchIndex(root);
+console.log(`search index: ${indexed.pages} pages from ${indexed.articles} articles`);
