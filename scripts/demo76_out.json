@@ -1,0 +1,4578 @@
+{
+ "catalog": [
+  {
+   "title": "Affects & Dreams: a Manual for Becoming",
+   "author": "niko mas",
+   "year": 2023,
+   "theme": "press manifesto",
+   "named": [],
+   "curated": [
+    "Gilles Deleuze",
+    "Félix Guattari",
+    "Jacques Derrida"
+   ]
+  },
+  {
+   "title": "Where Does a Body Begin? Biology’s Function in Contemporary Capitalism",
+   "author": "Meltdown Your Books (M.Y.B.)",
+   "year": 2023,
+   "theme": "body & capital",
+   "named": [
+    "Land"
+   ],
+   "curated": [
+    "Nick Land",
+    "Body without organs",
+    "Karl Marx"
+   ]
+  },
+  {
+   "title": "Technically Man Dwells upon this Earth",
+   "author": "Ulysse Carrière",
+   "year": 2023,
+   "theme": "AI & art",
+   "named": [],
+   "curated": [
+    "Martin Heidegger",
+    "The Question Concerning Technology"
+   ]
+  },
+  {
+   "title": "Christian Eschatology of Artificial Intelligence: Pastoral Technologies of Cybernetic Flesh",
+   "author": "Giorgi Vachnadze",
+   "year": 2024,
+   "theme": "AI & power",
+   "named": [],
+   "curated": [
+    "Michel Foucault",
+    "Biopower",
+    "Governmentality"
+   ]
+  },
+  {
+   "title": "Dialogues on CoreCore & the Contemporary Online Avant-Garde",
+   "author": "0nty and OnMyComputer (eds.)",
+   "year": 2024,
+   "theme": "online avant-garde",
+   "named": [],
+   "curated": [
+    "Corecore",
+    "Dada"
+   ]
+  },
+  {
+   "title": "Semiotics of the End: Essays on Capitalism and the Apocalypse",
+   "author": "Alessandro Sbordoni",
+   "year": 2024,
+   "theme": "simulation & the end",
+   "named": [
+    "Fisher",
+    "Jameson"
+   ],
+   "curated": [
+    "Mark Fisher",
+    "Capitalist Realism",
+    "Fredric Jameson",
+    "Slavoj Žižek",
+    "Franco Berardi"
+   ]
+  },
+  {
+   "title": "Unconscious/Television",
+   "author": "Lucas Ferraço Nassif",
+   "year": 2025,
+   "theme": "desire & media",
+   "named": [
+    "Ferenczi",
+    "Guattari",
+    "Lacan",
+    "Lamarre",
+    "Viveiros de Castro"
+   ],
+   "curated": [
+    "Félix Guattari",
+    "Jacques Lacan",
+    "Sándor Ferenczi",
+    "Thomas Lamarre",
+    "Eduardo Viveiros de Castro"
+   ]
+  },
+  {
+   "title": "In the Delirium of the Simulation: Baudrillard Revisited",
+   "author": "Achim Szepanski",
+   "year": 2025,
+   "theme": "simulation & the end",
+   "named": [
+    "Baudrillard",
+    "Beller",
+    "Deleuze",
+    "Laruelle",
+    "Marx"
+   ],
+   "curated": [
+    "Jean Baudrillard",
+    "Simulacra and Simulation",
+    "François Laruelle",
+    "Gilles Deleuze",
+    "Karl Marx"
+   ]
+  },
+  {
+   "title": "Exocapitalism: Economies with Absolutely No Limits",
+   "author": "Marek Poliks and Roberto Alonso Trillo",
+   "year": 2025,
+   "theme": "capital as agent",
+   "named": [],
+   "curated": [
+    "Anti-Oedipus",
+    "Nick Land",
+    "Accelerationism",
+    "Karl Marx",
+    "McKenzie Wark"
+   ]
+  },
+  {
+   "title": "Multiplication of Organs Manifesto: Body, Technology, Identity, Desire",
+   "author": "Christian Nirvana Damato",
+   "year": 2025,
+   "theme": "desire & media",
+   "named": [
+    "Berardi"
+   ],
+   "curated": [
+    "Gilles Deleuze",
+    "J. G. Ballard",
+    "Georges Bataille",
+    "Paul B. Preciado",
+    "Slavoj Žižek",
+    "Franco Berardi"
+   ]
+  },
+  {
+   "title": "SIAHKAL 2.0: An A.I. Resurrected Discourse on Marxism & Islam",
+   "author": "Parham Ghalamdar",
+   "year": 2025,
+   "theme": "AI & power",
+   "named": [
+    "Karatani",
+    "Marx"
+   ],
+   "curated": [
+    "Karl Marx",
+    "Kojin Karatani",
+    "Accelerationism"
+   ]
+  },
+  {
+   "title": "Empires Over Skin: How We Fashioned Our World",
+   "author": "Meltdown Your Books (M.Y.B.)",
+   "year": 2025,
+   "theme": "body & capital",
+   "named": [],
+   "curated": [
+    "Karl Marx",
+    "Nick Land"
+   ]
+  },
+  {
+   "title": "Retrograde Prometheus: Subjectivity & Computation",
+   "author": "Christian Nirvana Damato",
+   "year": 2026,
+   "theme": "desire & media",
+   "named": [
+    "Freud",
+    "Guattari",
+    "Lacan"
+   ],
+   "curated": [
+    "Sigmund Freud",
+    "Jacques Lacan",
+    "Anti-Oedipus",
+    "Ontological turn"
+   ]
+  },
+  {
+   "title": "Of Enemies & Venison: First Materials for an Aztec Cosmotechnic",
+   "author": "Lou Manuel Arsenault",
+   "year": 2026,
+   "theme": "cosmotechnics & space",
+   "named": [
+    "Descola",
+    "Heidegger",
+    "Viveiros de Castro",
+    "Yuk Hui"
+   ],
+   "curated": [
+    "Yuk Hui",
+    "Martin Heidegger",
+    "Philippe Descola",
+    "Eduardo Viveiros de Castro",
+    "Ontological turn",
+    "Georges Bataille"
+   ]
+  },
+  {
+   "title": "The Future Is Not Lost: On Music, Technology and the Creation of New Worlds",
+   "author": "Matt Bluemink",
+   "year": 2026,
+   "theme": "simulation & the end",
+   "named": [
+    "Fisher",
+    "Simondon",
+    "Stiegler"
+   ],
+   "curated": [
+    "Mark Fisher",
+    "Hauntology",
+    "Bernard Stiegler",
+    "Gilbert Simondon",
+    "Accelerationism"
+   ]
+  },
+  {
+   "title": "The Mouth That Eats Itself: Geography & the Problem of Space",
+   "author": "Carl Olsson",
+   "year": 2026,
+   "theme": "cosmotechnics & space",
+   "named": [
+    "Kant"
+   ],
+   "curated": [
+    "Immanuel Kant"
+   ]
+  },
+  {
+   "title": "Traumachine: Artificial Intelligence & Techno-Fascism",
+   "author": "Frédéric Neyrat (trans. 0nty)",
+   "year": 2026,
+   "theme": "AI & power",
+   "named": [
+    "Freud",
+    "Musk/Thiel"
+   ],
+   "curated": [
+    "Sigmund Freud",
+    "Accelerationism",
+    "Frédéric Neyrat"
+   ]
+  },
+  {
+   "title": "Will We Be Beautiful?",
+   "author": "Meltdown Your Books (M.Y.B.)",
+   "year": 2026,
+   "theme": "body & capital",
+   "named": [
+    "Land",
+    "Marx"
+   ],
+   "curated": [
+    "Karl Marx",
+    "Nick Land"
+   ]
+  }
+ ],
+ "tally": {
+  "Marx": 3,
+  "Land": 2,
+  "Fisher": 2,
+  "Guattari": 2,
+  "Lacan": 2,
+  "Viveiros de Castro": 2,
+  "Freud": 2,
+  "Jameson": 1,
+  "Ferenczi": 1,
+  "Lamarre": 1,
+  "Baudrillard": 1,
+  "Beller": 1,
+  "Deleuze": 1,
+  "Laruelle": 1,
+  "Berardi": 1,
+  "Karatani": 1,
+  "Descola": 1,
+  "Heidegger": 1,
+  "Yuk Hui": 1,
+  "Simondon": 1,
+  "Stiegler": 1,
+  "Kant": 1,
+  "Musk/Thiel": 1
+ },
+ "graph": {
+  "nodes": [
+   "Gilles Deleuze",
+   "Félix Guattari",
+   "Anti-Oedipus",
+   "A Thousand Plateaus",
+   "Schizoanalysis",
+   "Body without organs",
+   "Jean Baudrillard",
+   "Simulacra and Simulation",
+   "Hyperreality",
+   "Jean-François Lyotard",
+   "Libidinal Economy",
+   "Nick Land",
+   "Cybernetic Culture Research Unit",
+   "Accelerationism",
+   "Hyperstition",
+   "Mark Fisher",
+   "Capitalist Realism",
+   "Hauntology",
+   "Franco Berardi",
+   "Bernard Stiegler",
+   "Gilbert Simondon",
+   "Yuk Hui",
+   "Martin Heidegger",
+   "The Question Concerning Technology",
+   "Jacques Lacan",
+   "Sigmund Freud",
+   "Sándor Ferenczi",
+   "Paul B. Preciado",
+   "Michel Foucault",
+   "Biopower",
+   "Governmentality",
+   "François Laruelle",
+   "Non-philosophy",
+   "Karl Marx",
+   "Slavoj Žižek",
+   "Fredric Jameson",
+   "Eduardo Viveiros de Castro",
+   "Philippe Descola",
+   "Ontological turn",
+   "Jacques Derrida",
+   "Specters of Marx",
+   "Georges Bataille",
+   "J. G. Ballard",
+   "Kojin Karatani",
+   "Corecore",
+   "Dada",
+   "Situationist International",
+   "Xenofeminism",
+   "Technofeudalism",
+   "Immanuel Kant",
+   "Roger Caillois",
+   "Thomas Lamarre",
+   "Frédéric Neyrat",
+   "Benjamin Noys",
+   "Steven Shaviro",
+   "McKenzie Wark"
+  ],
+  "resolved": {
+   "Gilles Deleuze": "Gilles Deleuze",
+   "Félix Guattari": "Félix Guattari",
+   "Anti-Oedipus": "Anti-Oedipus",
+   "A Thousand Plateaus": "A Thousand Plateaus",
+   "Schizoanalysis": "Schizoanalysis",
+   "Body without organs": "Body without organs",
+   "Jean Baudrillard": "Jean Baudrillard",
+   "Simulacra and Simulation": "Simulacra and Simulation",
+   "Hyperreality": "Hyperreality",
+   "Jean-François Lyotard": "Jean-François Lyotard",
+   "Libidinal Economy": "Libidinal Economy",
+   "Nick Land": "Nick Land",
+   "Cybernetic Culture Research Unit": "Cybernetic Culture Research Unit",
+   "Accelerationism": "Accelerationism",
+   "Hyperstition": "Hyperstition",
+   "Mark Fisher": "Mark Fisher",
+   "Capitalist Realism": "Capitalist Realism",
+   "Hauntology": "Hauntology",
+   "Franco Berardi": "Franco Berardi",
+   "Bernard Stiegler": "Bernard Stiegler",
+   "Gilbert Simondon": "Gilbert Simondon",
+   "Yuk Hui": "Yuk Hui",
+   "Martin Heidegger": "Martin Heidegger",
+   "The Question Concerning Technology": "The Question Concerning Technology",
+   "Jacques Lacan": "Jacques Lacan",
+   "Sigmund Freud": "Sigmund Freud",
+   "Sándor Ferenczi": "Sándor Ferenczi",
+   "Paul B. Preciado": "Paul B. Preciado",
+   "Michel Foucault": "Michel Foucault",
+   "Biopower": "Biopower",
+   "Governmentality": "Governmentality",
+   "François Laruelle": "François Laruelle",
+   "Non-philosophy": "Non-philosophy",
+   "Karl Marx": "Karl Marx",
+   "Slavoj Žižek": "Slavoj Žižek",
+   "Fredric Jameson": "Fredric Jameson",
+   "Eduardo Viveiros de Castro": "Eduardo Viveiros de Castro",
+   "Philippe Descola": "Philippe Descola",
+   "Ontological turn": "Ontological turn",
+   "Jacques Derrida": "Jacques Derrida",
+   "Specters of Marx": "Specters of Marx",
+   "Georges Bataille": "Georges Bataille",
+   "J. G. Ballard": "J. G. Ballard",
+   "Kojin Karatani": "Kojin Karatani",
+   "Corecore": "Corecore",
+   "Dada": "Dada",
+   "Situationist International": "Situationist International",
+   "Xenofeminism": "Cyberfeminism",
+   "Technofeudalism": "Technofeudalism",
+   "Immanuel Kant": "Immanuel Kant",
+   "Roger Caillois": "Roger Caillois",
+   "Thomas Lamarre": "Thomas Lamarre",
+   "Frédéric Neyrat": "Frédéric Neyrat",
+   "Benjamin Noys": "Benjamin Noys",
+   "Steven Shaviro": "Steven Shaviro",
+   "McKenzie Wark": "McKenzie Wark"
+  },
+  "edges": [
+   [
+    "A Thousand Plateaus",
+    "Anti-Oedipus"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Body without organs"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Félix Guattari"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Gilbert Simondon"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Gilles Deleuze"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Jacques Lacan"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Jean-François Lyotard"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Michel Foucault"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Schizoanalysis"
+   ],
+   [
+    "A Thousand Plateaus",
+    "Sigmund Freud"
+   ],
+   [
+    "Accelerationism",
+    "Anti-Oedipus"
+   ],
+   [
+    "Accelerationism",
+    "Benjamin Noys"
+   ],
+   [
+    "Accelerationism",
+    "Body without organs"
+   ],
+   [
+    "Accelerationism",
+    "Capitalist Realism"
+   ],
+   [
+    "Accelerationism",
+    "Cybernetic Culture Research Unit"
+   ],
+   [
+    "Accelerationism",
+    "Franco Berardi"
+   ],
+   [
+    "Accelerationism",
+    "Fredric Jameson"
+   ],
+   [
+    "Accelerationism",
+    "Félix Guattari"
+   ],
+   [
+    "Accelerationism",
+    "Georges Bataille"
+   ],
+   [
+    "Accelerationism",
+    "Gilles Deleuze"
+   ],
+   [
+    "Accelerationism",
+    "Hauntology"
+   ],
+   [
+    "Accelerationism",
+    "Hyperstition"
+   ],
+   [
+    "Accelerationism",
+    "Immanuel Kant"
+   ],
+   [
+    "Accelerationism",
+    "J. G. Ballard"
+   ],
+   [
+    "Accelerationism",
+    "Jean Baudrillard"
+   ],
+   [
+    "Accelerationism",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Accelerationism",
+    "Karl Marx"
+   ],
+   [
+    "Accelerationism",
+    "Libidinal Economy"
+   ],
+   [
+    "Accelerationism",
+    "Mark Fisher"
+   ],
+   [
+    "Accelerationism",
+    "Martin Heidegger"
+   ],
+   [
+    "Accelerationism",
+    "McKenzie Wark"
+   ],
+   [
+    "Accelerationism",
+    "Nick Land"
+   ],
+   [
+    "Accelerationism",
+    "Schizoanalysis"
+   ],
+   [
+    "Accelerationism",
+    "Slavoj Žižek"
+   ],
+   [
+    "Accelerationism",
+    "Steven Shaviro"
+   ],
+   [
+    "Accelerationism",
+    "Xenofeminism"
+   ],
+   [
+    "Accelerationism",
+    "Yuk Hui"
+   ],
+   [
+    "Anti-Oedipus",
+    "A Thousand Plateaus"
+   ],
+   [
+    "Anti-Oedipus",
+    "Accelerationism"
+   ],
+   [
+    "Anti-Oedipus",
+    "Body without organs"
+   ],
+   [
+    "Anti-Oedipus",
+    "Fredric Jameson"
+   ],
+   [
+    "Anti-Oedipus",
+    "Félix Guattari"
+   ],
+   [
+    "Anti-Oedipus",
+    "Georges Bataille"
+   ],
+   [
+    "Anti-Oedipus",
+    "Gilles Deleuze"
+   ],
+   [
+    "Anti-Oedipus",
+    "Immanuel Kant"
+   ],
+   [
+    "Anti-Oedipus",
+    "Jacques Lacan"
+   ],
+   [
+    "Anti-Oedipus",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Anti-Oedipus",
+    "Libidinal Economy"
+   ],
+   [
+    "Anti-Oedipus",
+    "Michel Foucault"
+   ],
+   [
+    "Anti-Oedipus",
+    "Schizoanalysis"
+   ],
+   [
+    "Anti-Oedipus",
+    "Sigmund Freud"
+   ],
+   [
+    "Benjamin Noys",
+    "Accelerationism"
+   ],
+   [
+    "Benjamin Noys",
+    "Nick Land"
+   ],
+   [
+    "Bernard Stiegler",
+    "François Laruelle"
+   ],
+   [
+    "Bernard Stiegler",
+    "Fredric Jameson"
+   ],
+   [
+    "Bernard Stiegler",
+    "Félix Guattari"
+   ],
+   [
+    "Bernard Stiegler",
+    "Georges Bataille"
+   ],
+   [
+    "Bernard Stiegler",
+    "Gilbert Simondon"
+   ],
+   [
+    "Bernard Stiegler",
+    "Gilles Deleuze"
+   ],
+   [
+    "Bernard Stiegler",
+    "Hauntology"
+   ],
+   [
+    "Bernard Stiegler",
+    "Immanuel Kant"
+   ],
+   [
+    "Bernard Stiegler",
+    "Jacques Derrida"
+   ],
+   [
+    "Bernard Stiegler",
+    "Jacques Lacan"
+   ],
+   [
+    "Bernard Stiegler",
+    "Jean Baudrillard"
+   ],
+   [
+    "Bernard Stiegler",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Bernard Stiegler",
+    "Karl Marx"
+   ],
+   [
+    "Bernard Stiegler",
+    "Mark Fisher"
+   ],
+   [
+    "Bernard Stiegler",
+    "Martin Heidegger"
+   ],
+   [
+    "Bernard Stiegler",
+    "Michel Foucault"
+   ],
+   [
+    "Bernard Stiegler",
+    "Non-philosophy"
+   ],
+   [
+    "Bernard Stiegler",
+    "Sigmund Freud"
+   ],
+   [
+    "Bernard Stiegler",
+    "Situationist International"
+   ],
+   [
+    "Bernard Stiegler",
+    "Slavoj Žižek"
+   ],
+   [
+    "Bernard Stiegler",
+    "Yuk Hui"
+   ],
+   [
+    "Biopower",
+    "Governmentality"
+   ],
+   [
+    "Biopower",
+    "Michel Foucault"
+   ],
+   [
+    "Body without organs",
+    "A Thousand Plateaus"
+   ],
+   [
+    "Body without organs",
+    "Anti-Oedipus"
+   ],
+   [
+    "Body without organs",
+    "Félix Guattari"
+   ],
+   [
+    "Body without organs",
+    "Gilles Deleuze"
+   ],
+   [
+    "Body without organs",
+    "Immanuel Kant"
+   ],
+   [
+    "Body without organs",
+    "Nick Land"
+   ],
+   [
+    "Body without organs",
+    "Schizoanalysis"
+   ],
+   [
+    "Body without organs",
+    "Sigmund Freud"
+   ],
+   [
+    "Capitalist Realism",
+    "Cybernetic Culture Research Unit"
+   ],
+   [
+    "Capitalist Realism",
+    "Fredric Jameson"
+   ],
+   [
+    "Capitalist Realism",
+    "Jacques Lacan"
+   ],
+   [
+    "Capitalist Realism",
+    "Mark Fisher"
+   ],
+   [
+    "Capitalist Realism",
+    "Nick Land"
+   ],
+   [
+    "Capitalist Realism",
+    "Slavoj Žižek"
+   ],
+   [
+    "Corecore",
+    "Dada"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "A Thousand Plateaus"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Accelerationism"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Anti-Oedipus"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Capitalist Realism"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Félix Guattari"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Gilles Deleuze"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Hyperstition"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "J. G. Ballard"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Mark Fisher"
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    "Nick Land"
+   ],
+   [
+    "Dada",
+    "Corecore"
+   ],
+   [
+    "Dada",
+    "Situationist International"
+   ],
+   [
+    "Eduardo Viveiros de Castro",
+    "Ontological turn"
+   ],
+   [
+    "Franco Berardi",
+    "Félix Guattari"
+   ],
+   [
+    "Franco Berardi",
+    "Karl Marx"
+   ],
+   [
+    "Franco Berardi",
+    "Schizoanalysis"
+   ],
+   [
+    "Franco Berardi",
+    "Situationist International"
+   ],
+   [
+    "François Laruelle",
+    "Bernard Stiegler"
+   ],
+   [
+    "François Laruelle",
+    "Fredric Jameson"
+   ],
+   [
+    "François Laruelle",
+    "Félix Guattari"
+   ],
+   [
+    "François Laruelle",
+    "Georges Bataille"
+   ],
+   [
+    "François Laruelle",
+    "Gilbert Simondon"
+   ],
+   [
+    "François Laruelle",
+    "Gilles Deleuze"
+   ],
+   [
+    "François Laruelle",
+    "Hauntology"
+   ],
+   [
+    "François Laruelle",
+    "Jacques Derrida"
+   ],
+   [
+    "François Laruelle",
+    "Jacques Lacan"
+   ],
+   [
+    "François Laruelle",
+    "Jean Baudrillard"
+   ],
+   [
+    "François Laruelle",
+    "Jean-François Lyotard"
+   ],
+   [
+    "François Laruelle",
+    "Karl Marx"
+   ],
+   [
+    "François Laruelle",
+    "Mark Fisher"
+   ],
+   [
+    "François Laruelle",
+    "Martin Heidegger"
+   ],
+   [
+    "François Laruelle",
+    "Michel Foucault"
+   ],
+   [
+    "François Laruelle",
+    "Non-philosophy"
+   ],
+   [
+    "François Laruelle",
+    "Slavoj Žižek"
+   ],
+   [
+    "Fredric Jameson",
+    "Bernard Stiegler"
+   ],
+   [
+    "Fredric Jameson",
+    "François Laruelle"
+   ],
+   [
+    "Fredric Jameson",
+    "Félix Guattari"
+   ],
+   [
+    "Fredric Jameson",
+    "Georges Bataille"
+   ],
+   [
+    "Fredric Jameson",
+    "Gilbert Simondon"
+   ],
+   [
+    "Fredric Jameson",
+    "Gilles Deleuze"
+   ],
+   [
+    "Fredric Jameson",
+    "Hauntology"
+   ],
+   [
+    "Fredric Jameson",
+    "Jacques Derrida"
+   ],
+   [
+    "Fredric Jameson",
+    "Jacques Lacan"
+   ],
+   [
+    "Fredric Jameson",
+    "Jean Baudrillard"
+   ],
+   [
+    "Fredric Jameson",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Fredric Jameson",
+    "Karl Marx"
+   ],
+   [
+    "Fredric Jameson",
+    "Mark Fisher"
+   ],
+   [
+    "Fredric Jameson",
+    "Martin Heidegger"
+   ],
+   [
+    "Fredric Jameson",
+    "Michel Foucault"
+   ],
+   [
+    "Fredric Jameson",
+    "Non-philosophy"
+   ],
+   [
+    "Fredric Jameson",
+    "Slavoj Žižek"
+   ],
+   [
+    "Félix Guattari",
+    "A Thousand Plateaus"
+   ],
+   [
+    "Félix Guattari",
+    "Anti-Oedipus"
+   ],
+   [
+    "Félix Guattari",
+    "Bernard Stiegler"
+   ],
+   [
+    "Félix Guattari",
+    "Body without organs"
+   ],
+   [
+    "Félix Guattari",
+    "François Laruelle"
+   ],
+   [
+    "Félix Guattari",
+    "Fredric Jameson"
+   ],
+   [
+    "Félix Guattari",
+    "Georges Bataille"
+   ],
+   [
+    "Félix Guattari",
+    "Gilbert Simondon"
+   ],
+   [
+    "Félix Guattari",
+    "Gilles Deleuze"
+   ],
+   [
+    "Félix Guattari",
+    "Hauntology"
+   ],
+   [
+    "Félix Guattari",
+    "Jacques Derrida"
+   ],
+   [
+    "Félix Guattari",
+    "Jacques Lacan"
+   ],
+   [
+    "Félix Guattari",
+    "Jean Baudrillard"
+   ],
+   [
+    "Félix Guattari",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Félix Guattari",
+    "Karl Marx"
+   ],
+   [
+    "Félix Guattari",
+    "Mark Fisher"
+   ],
+   [
+    "Félix Guattari",
+    "Martin Heidegger"
+   ],
+   [
+    "Félix Guattari",
+    "Michel Foucault"
+   ],
+   [
+    "Félix Guattari",
+    "Non-philosophy"
+   ],
+   [
+    "Félix Guattari",
+    "Schizoanalysis"
+   ],
+   [
+    "Félix Guattari",
+    "Sigmund Freud"
+   ],
+   [
+    "Félix Guattari",
+    "Slavoj Žižek"
+   ],
+   [
+    "Georges Bataille",
+    "Bernard Stiegler"
+   ],
+   [
+    "Georges Bataille",
+    "François Laruelle"
+   ],
+   [
+    "Georges Bataille",
+    "Fredric Jameson"
+   ],
+   [
+    "Georges Bataille",
+    "Félix Guattari"
+   ],
+   [
+    "Georges Bataille",
+    "Gilbert Simondon"
+   ],
+   [
+    "Georges Bataille",
+    "Gilles Deleuze"
+   ],
+   [
+    "Georges Bataille",
+    "Hauntology"
+   ],
+   [
+    "Georges Bataille",
+    "Jacques Derrida"
+   ],
+   [
+    "Georges Bataille",
+    "Jacques Lacan"
+   ],
+   [
+    "Georges Bataille",
+    "Jean Baudrillard"
+   ],
+   [
+    "Georges Bataille",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Georges Bataille",
+    "Karl Marx"
+   ],
+   [
+    "Georges Bataille",
+    "Mark Fisher"
+   ],
+   [
+    "Georges Bataille",
+    "Martin Heidegger"
+   ],
+   [
+    "Georges Bataille",
+    "Michel Foucault"
+   ],
+   [
+    "Georges Bataille",
+    "Nick Land"
+   ],
+   [
+    "Georges Bataille",
+    "Non-philosophy"
+   ],
+   [
+    "Georges Bataille",
+    "Roger Caillois"
+   ],
+   [
+    "Georges Bataille",
+    "Slavoj Žižek"
+   ],
+   [
+    "Gilbert Simondon",
+    "Bernard Stiegler"
+   ],
+   [
+    "Gilbert Simondon",
+    "François Laruelle"
+   ],
+   [
+    "Gilbert Simondon",
+    "Fredric Jameson"
+   ],
+   [
+    "Gilbert Simondon",
+    "Félix Guattari"
+   ],
+   [
+    "Gilbert Simondon",
+    "Georges Bataille"
+   ],
+   [
+    "Gilbert Simondon",
+    "Gilles Deleuze"
+   ],
+   [
+    "Gilbert Simondon",
+    "Hauntology"
+   ],
+   [
+    "Gilbert Simondon",
+    "Jacques Derrida"
+   ],
+   [
+    "Gilbert Simondon",
+    "Jacques Lacan"
+   ],
+   [
+    "Gilbert Simondon",
+    "Jean Baudrillard"
+   ],
+   [
+    "Gilbert Simondon",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Gilbert Simondon",
+    "Karl Marx"
+   ],
+   [
+    "Gilbert Simondon",
+    "Mark Fisher"
+   ],
+   [
+    "Gilbert Simondon",
+    "Martin Heidegger"
+   ],
+   [
+    "Gilbert Simondon",
+    "Michel Foucault"
+   ],
+   [
+    "Gilbert Simondon",
+    "Non-philosophy"
+   ],
+   [
+    "Gilbert Simondon",
+    "Slavoj Žižek"
+   ],
+   [
+    "Gilbert Simondon",
+    "Thomas Lamarre"
+   ],
+   [
+    "Gilbert Simondon",
+    "Yuk Hui"
+   ],
+   [
+    "Gilles Deleuze",
+    "A Thousand Plateaus"
+   ],
+   [
+    "Gilles Deleuze",
+    "Anti-Oedipus"
+   ],
+   [
+    "Gilles Deleuze",
+    "Bernard Stiegler"
+   ],
+   [
+    "Gilles Deleuze",
+    "Body without organs"
+   ],
+   [
+    "Gilles Deleuze",
+    "François Laruelle"
+   ],
+   [
+    "Gilles Deleuze",
+    "Fredric Jameson"
+   ],
+   [
+    "Gilles Deleuze",
+    "Félix Guattari"
+   ],
+   [
+    "Gilles Deleuze",
+    "Georges Bataille"
+   ],
+   [
+    "Gilles Deleuze",
+    "Gilbert Simondon"
+   ],
+   [
+    "Gilles Deleuze",
+    "Hauntology"
+   ],
+   [
+    "Gilles Deleuze",
+    "Immanuel Kant"
+   ],
+   [
+    "Gilles Deleuze",
+    "Jacques Derrida"
+   ],
+   [
+    "Gilles Deleuze",
+    "Jacques Lacan"
+   ],
+   [
+    "Gilles Deleuze",
+    "Jean Baudrillard"
+   ],
+   [
+    "Gilles Deleuze",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Gilles Deleuze",
+    "Karl Marx"
+   ],
+   [
+    "Gilles Deleuze",
+    "Mark Fisher"
+   ],
+   [
+    "Gilles Deleuze",
+    "Martin Heidegger"
+   ],
+   [
+    "Gilles Deleuze",
+    "Michel Foucault"
+   ],
+   [
+    "Gilles Deleuze",
+    "Nick Land"
+   ],
+   [
+    "Gilles Deleuze",
+    "Non-philosophy"
+   ],
+   [
+    "Gilles Deleuze",
+    "Schizoanalysis"
+   ],
+   [
+    "Gilles Deleuze",
+    "Sigmund Freud"
+   ],
+   [
+    "Gilles Deleuze",
+    "Simulacra and Simulation"
+   ],
+   [
+    "Gilles Deleuze",
+    "Slavoj Žižek"
+   ],
+   [
+    "Governmentality",
+    "Biopower"
+   ],
+   [
+    "Governmentality",
+    "Michel Foucault"
+   ],
+   [
+    "Hauntology",
+    "Bernard Stiegler"
+   ],
+   [
+    "Hauntology",
+    "François Laruelle"
+   ],
+   [
+    "Hauntology",
+    "Fredric Jameson"
+   ],
+   [
+    "Hauntology",
+    "Félix Guattari"
+   ],
+   [
+    "Hauntology",
+    "Georges Bataille"
+   ],
+   [
+    "Hauntology",
+    "Gilbert Simondon"
+   ],
+   [
+    "Hauntology",
+    "Gilles Deleuze"
+   ],
+   [
+    "Hauntology",
+    "Immanuel Kant"
+   ],
+   [
+    "Hauntology",
+    "Jacques Derrida"
+   ],
+   [
+    "Hauntology",
+    "Jacques Lacan"
+   ],
+   [
+    "Hauntology",
+    "Jean Baudrillard"
+   ],
+   [
+    "Hauntology",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Hauntology",
+    "Karl Marx"
+   ],
+   [
+    "Hauntology",
+    "Mark Fisher"
+   ],
+   [
+    "Hauntology",
+    "Martin Heidegger"
+   ],
+   [
+    "Hauntology",
+    "Michel Foucault"
+   ],
+   [
+    "Hauntology",
+    "Non-philosophy"
+   ],
+   [
+    "Hauntology",
+    "Slavoj Žižek"
+   ],
+   [
+    "Hauntology",
+    "Specters of Marx"
+   ],
+   [
+    "Hyperreality",
+    "Cybernetic Culture Research Unit"
+   ],
+   [
+    "Hyperreality",
+    "Gilles Deleuze"
+   ],
+   [
+    "Hyperreality",
+    "Hyperstition"
+   ],
+   [
+    "Hyperreality",
+    "Jean Baudrillard"
+   ],
+   [
+    "Hyperreality",
+    "Karl Marx"
+   ],
+   [
+    "Hyperreality",
+    "Nick Land"
+   ],
+   [
+    "Hyperreality",
+    "Simulacra and Simulation"
+   ],
+   [
+    "Hyperstition",
+    "Accelerationism"
+   ],
+   [
+    "Hyperstition",
+    "Benjamin Noys"
+   ],
+   [
+    "Hyperstition",
+    "Cybernetic Culture Research Unit"
+   ],
+   [
+    "Hyperstition",
+    "Nick Land"
+   ],
+   [
+    "Immanuel Kant",
+    "Georges Bataille"
+   ],
+   [
+    "Immanuel Kant",
+    "Gilles Deleuze"
+   ],
+   [
+    "Immanuel Kant",
+    "Hauntology"
+   ],
+   [
+    "Immanuel Kant",
+    "Jean Baudrillard"
+   ],
+   [
+    "Immanuel Kant",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Immanuel Kant",
+    "Karl Marx"
+   ],
+   [
+    "Immanuel Kant",
+    "Mark Fisher"
+   ],
+   [
+    "Immanuel Kant",
+    "Martin Heidegger"
+   ],
+   [
+    "Immanuel Kant",
+    "Michel Foucault"
+   ],
+   [
+    "Immanuel Kant",
+    "Nick Land"
+   ],
+   [
+    "Immanuel Kant",
+    "Simulacra and Simulation"
+   ],
+   [
+    "Immanuel Kant",
+    "Slavoj Žižek"
+   ],
+   [
+    "J. G. Ballard",
+    "Jean Baudrillard"
+   ],
+   [
+    "J. G. Ballard",
+    "Simulacra and Simulation"
+   ],
+   [
+    "Jacques Derrida",
+    "Bernard Stiegler"
+   ],
+   [
+    "Jacques Derrida",
+    "Dada"
+   ],
+   [
+    "Jacques Derrida",
+    "François Laruelle"
+   ],
+   [
+    "Jacques Derrida",
+    "Fredric Jameson"
+   ],
+   [
+    "Jacques Derrida",
+    "Félix Guattari"
+   ],
+   [
+    "Jacques Derrida",
+    "Georges Bataille"
+   ],
+   [
+    "Jacques Derrida",
+    "Gilbert Simondon"
+   ],
+   [
+    "Jacques Derrida",
+    "Gilles Deleuze"
+   ],
+   [
+    "Jacques Derrida",
+    "Hauntology"
+   ],
+   [
+    "Jacques Derrida",
+    "Jacques Lacan"
+   ],
+   [
+    "Jacques Derrida",
+    "Jean Baudrillard"
+   ],
+   [
+    "Jacques Derrida",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Jacques Derrida",
+    "Karl Marx"
+   ],
+   [
+    "Jacques Derrida",
+    "Mark Fisher"
+   ],
+   [
+    "Jacques Derrida",
+    "Martin Heidegger"
+   ],
+   [
+    "Jacques Derrida",
+    "Michel Foucault"
+   ],
+   [
+    "Jacques Derrida",
+    "Non-philosophy"
+   ],
+   [
+    "Jacques Derrida",
+    "Sigmund Freud"
+   ],
+   [
+    "Jacques Derrida",
+    "Slavoj Žižek"
+   ],
+   [
+    "Jacques Derrida",
+    "Specters of Marx"
+   ],
+   [
+    "Jacques Lacan",
+    "Anti-Oedipus"
+   ],
+   [
+    "Jacques Lacan",
+    "Bernard Stiegler"
+   ],
+   [
+    "Jacques Lacan",
+    "François Laruelle"
+   ],
+   [
+    "Jacques Lacan",
+    "Fredric Jameson"
+   ],
+   [
+    "Jacques Lacan",
+    "Félix Guattari"
+   ],
+   [
+    "Jacques Lacan",
+    "Georges Bataille"
+   ],
+   [
+    "Jacques Lacan",
+    "Gilbert Simondon"
+   ],
+   [
+    "Jacques Lacan",
+    "Gilles Deleuze"
+   ],
+   [
+    "Jacques Lacan",
+    "Hauntology"
+   ],
+   [
+    "Jacques Lacan",
+    "Jacques Derrida"
+   ],
+   [
+    "Jacques Lacan",
+    "Jean Baudrillard"
+   ],
+   [
+    "Jacques Lacan",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Jacques Lacan",
+    "Karl Marx"
+   ],
+   [
+    "Jacques Lacan",
+    "Mark Fisher"
+   ],
+   [
+    "Jacques Lacan",
+    "Martin Heidegger"
+   ],
+   [
+    "Jacques Lacan",
+    "Michel Foucault"
+   ],
+   [
+    "Jacques Lacan",
+    "Non-philosophy"
+   ],
+   [
+    "Jacques Lacan",
+    "Sigmund Freud"
+   ],
+   [
+    "Jacques Lacan",
+    "Slavoj Žižek"
+   ],
+   [
+    "Jacques Lacan",
+    "Sándor Ferenczi"
+   ],
+   [
+    "Jean Baudrillard",
+    "Bernard Stiegler"
+   ],
+   [
+    "Jean Baudrillard",
+    "François Laruelle"
+   ],
+   [
+    "Jean Baudrillard",
+    "Fredric Jameson"
+   ],
+   [
+    "Jean Baudrillard",
+    "Félix Guattari"
+   ],
+   [
+    "Jean Baudrillard",
+    "Georges Bataille"
+   ],
+   [
+    "Jean Baudrillard",
+    "Gilbert Simondon"
+   ],
+   [
+    "Jean Baudrillard",
+    "Gilles Deleuze"
+   ],
+   [
+    "Jean Baudrillard",
+    "Hauntology"
+   ],
+   [
+    "Jean Baudrillard",
+    "Hyperreality"
+   ],
+   [
+    "Jean Baudrillard",
+    "Immanuel Kant"
+   ],
+   [
+    "Jean Baudrillard",
+    "J. G. Ballard"
+   ],
+   [
+    "Jean Baudrillard",
+    "Jacques Derrida"
+   ],
+   [
+    "Jean Baudrillard",
+    "Jacques Lacan"
+   ],
+   [
+    "Jean Baudrillard",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Jean Baudrillard",
+    "Karl Marx"
+   ],
+   [
+    "Jean Baudrillard",
+    "Libidinal Economy"
+   ],
+   [
+    "Jean Baudrillard",
+    "Mark Fisher"
+   ],
+   [
+    "Jean Baudrillard",
+    "Martin Heidegger"
+   ],
+   [
+    "Jean Baudrillard",
+    "McKenzie Wark"
+   ],
+   [
+    "Jean Baudrillard",
+    "Michel Foucault"
+   ],
+   [
+    "Jean Baudrillard",
+    "Nick Land"
+   ],
+   [
+    "Jean Baudrillard",
+    "Non-philosophy"
+   ],
+   [
+    "Jean Baudrillard",
+    "Simulacra and Simulation"
+   ],
+   [
+    "Jean Baudrillard",
+    "Slavoj Žižek"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Bernard Stiegler"
+   ],
+   [
+    "Jean-François Lyotard",
+    "François Laruelle"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Fredric Jameson"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Félix Guattari"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Georges Bataille"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Gilbert Simondon"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Gilles Deleuze"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Hauntology"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Immanuel Kant"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Jacques Derrida"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Jacques Lacan"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Jean Baudrillard"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Karl Marx"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Libidinal Economy"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Mark Fisher"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Martin Heidegger"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Michel Foucault"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Non-philosophy"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Sigmund Freud"
+   ],
+   [
+    "Jean-François Lyotard",
+    "Slavoj Žižek"
+   ],
+   [
+    "Karl Marx",
+    "Anti-Oedipus"
+   ],
+   [
+    "Karl Marx",
+    "Bernard Stiegler"
+   ],
+   [
+    "Karl Marx",
+    "Capitalist Realism"
+   ],
+   [
+    "Karl Marx",
+    "François Laruelle"
+   ],
+   [
+    "Karl Marx",
+    "Fredric Jameson"
+   ],
+   [
+    "Karl Marx",
+    "Félix Guattari"
+   ],
+   [
+    "Karl Marx",
+    "Georges Bataille"
+   ],
+   [
+    "Karl Marx",
+    "Gilbert Simondon"
+   ],
+   [
+    "Karl Marx",
+    "Gilles Deleuze"
+   ],
+   [
+    "Karl Marx",
+    "Hauntology"
+   ],
+   [
+    "Karl Marx",
+    "Immanuel Kant"
+   ],
+   [
+    "Karl Marx",
+    "Jacques Derrida"
+   ],
+   [
+    "Karl Marx",
+    "Jacques Lacan"
+   ],
+   [
+    "Karl Marx",
+    "Jean Baudrillard"
+   ],
+   [
+    "Karl Marx",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Karl Marx",
+    "Mark Fisher"
+   ],
+   [
+    "Karl Marx",
+    "Martin Heidegger"
+   ],
+   [
+    "Karl Marx",
+    "Michel Foucault"
+   ],
+   [
+    "Karl Marx",
+    "Nick Land"
+   ],
+   [
+    "Karl Marx",
+    "Non-philosophy"
+   ],
+   [
+    "Karl Marx",
+    "Slavoj Žižek"
+   ],
+   [
+    "Kojin Karatani",
+    "Fredric Jameson"
+   ],
+   [
+    "Kojin Karatani",
+    "Immanuel Kant"
+   ],
+   [
+    "Kojin Karatani",
+    "Jacques Derrida"
+   ],
+   [
+    "Kojin Karatani",
+    "Slavoj Žižek"
+   ],
+   [
+    "Libidinal Economy",
+    "Accelerationism"
+   ],
+   [
+    "Libidinal Economy",
+    "Anti-Oedipus"
+   ],
+   [
+    "Libidinal Economy",
+    "Benjamin Noys"
+   ],
+   [
+    "Libidinal Economy",
+    "Félix Guattari"
+   ],
+   [
+    "Libidinal Economy",
+    "Georges Bataille"
+   ],
+   [
+    "Libidinal Economy",
+    "Gilles Deleuze"
+   ],
+   [
+    "Libidinal Economy",
+    "Jacques Derrida"
+   ],
+   [
+    "Libidinal Economy",
+    "Jacques Lacan"
+   ],
+   [
+    "Libidinal Economy",
+    "Jean Baudrillard"
+   ],
+   [
+    "Libidinal Economy",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Libidinal Economy",
+    "Karl Marx"
+   ],
+   [
+    "Libidinal Economy",
+    "Nick Land"
+   ],
+   [
+    "Libidinal Economy",
+    "Sigmund Freud"
+   ],
+   [
+    "Mark Fisher",
+    "Bernard Stiegler"
+   ],
+   [
+    "Mark Fisher",
+    "Capitalist Realism"
+   ],
+   [
+    "Mark Fisher",
+    "Cybernetic Culture Research Unit"
+   ],
+   [
+    "Mark Fisher",
+    "François Laruelle"
+   ],
+   [
+    "Mark Fisher",
+    "Fredric Jameson"
+   ],
+   [
+    "Mark Fisher",
+    "Félix Guattari"
+   ],
+   [
+    "Mark Fisher",
+    "Georges Bataille"
+   ],
+   [
+    "Mark Fisher",
+    "Gilbert Simondon"
+   ],
+   [
+    "Mark Fisher",
+    "Gilles Deleuze"
+   ],
+   [
+    "Mark Fisher",
+    "Hauntology"
+   ],
+   [
+    "Mark Fisher",
+    "Jacques Derrida"
+   ],
+   [
+    "Mark Fisher",
+    "Jacques Lacan"
+   ],
+   [
+    "Mark Fisher",
+    "Jean Baudrillard"
+   ],
+   [
+    "Mark Fisher",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Mark Fisher",
+    "Karl Marx"
+   ],
+   [
+    "Mark Fisher",
+    "Martin Heidegger"
+   ],
+   [
+    "Mark Fisher",
+    "Michel Foucault"
+   ],
+   [
+    "Mark Fisher",
+    "Nick Land"
+   ],
+   [
+    "Mark Fisher",
+    "Non-philosophy"
+   ],
+   [
+    "Mark Fisher",
+    "Slavoj Žižek"
+   ],
+   [
+    "Mark Fisher",
+    "Specters of Marx"
+   ],
+   [
+    "Martin Heidegger",
+    "Bernard Stiegler"
+   ],
+   [
+    "Martin Heidegger",
+    "François Laruelle"
+   ],
+   [
+    "Martin Heidegger",
+    "Fredric Jameson"
+   ],
+   [
+    "Martin Heidegger",
+    "Félix Guattari"
+   ],
+   [
+    "Martin Heidegger",
+    "Georges Bataille"
+   ],
+   [
+    "Martin Heidegger",
+    "Gilbert Simondon"
+   ],
+   [
+    "Martin Heidegger",
+    "Gilles Deleuze"
+   ],
+   [
+    "Martin Heidegger",
+    "Hauntology"
+   ],
+   [
+    "Martin Heidegger",
+    "Immanuel Kant"
+   ],
+   [
+    "Martin Heidegger",
+    "Jacques Derrida"
+   ],
+   [
+    "Martin Heidegger",
+    "Jacques Lacan"
+   ],
+   [
+    "Martin Heidegger",
+    "Jean Baudrillard"
+   ],
+   [
+    "Martin Heidegger",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Martin Heidegger",
+    "Karl Marx"
+   ],
+   [
+    "Martin Heidegger",
+    "Mark Fisher"
+   ],
+   [
+    "Martin Heidegger",
+    "Michel Foucault"
+   ],
+   [
+    "Martin Heidegger",
+    "Nick Land"
+   ],
+   [
+    "Martin Heidegger",
+    "Non-philosophy"
+   ],
+   [
+    "Martin Heidegger",
+    "Ontological turn"
+   ],
+   [
+    "Martin Heidegger",
+    "Simulacra and Simulation"
+   ],
+   [
+    "Martin Heidegger",
+    "Slavoj Žižek"
+   ],
+   [
+    "Martin Heidegger",
+    "The Question Concerning Technology"
+   ],
+   [
+    "Martin Heidegger",
+    "Yuk Hui"
+   ],
+   [
+    "McKenzie Wark",
+    "Gilles Deleuze"
+   ],
+   [
+    "McKenzie Wark",
+    "Situationist International"
+   ],
+   [
+    "Michel Foucault",
+    "Anti-Oedipus"
+   ],
+   [
+    "Michel Foucault",
+    "Bernard Stiegler"
+   ],
+   [
+    "Michel Foucault",
+    "Biopower"
+   ],
+   [
+    "Michel Foucault",
+    "François Laruelle"
+   ],
+   [
+    "Michel Foucault",
+    "Fredric Jameson"
+   ],
+   [
+    "Michel Foucault",
+    "Félix Guattari"
+   ],
+   [
+    "Michel Foucault",
+    "Georges Bataille"
+   ],
+   [
+    "Michel Foucault",
+    "Gilbert Simondon"
+   ],
+   [
+    "Michel Foucault",
+    "Gilles Deleuze"
+   ],
+   [
+    "Michel Foucault",
+    "Governmentality"
+   ],
+   [
+    "Michel Foucault",
+    "Hauntology"
+   ],
+   [
+    "Michel Foucault",
+    "Immanuel Kant"
+   ],
+   [
+    "Michel Foucault",
+    "Jacques Derrida"
+   ],
+   [
+    "Michel Foucault",
+    "Jacques Lacan"
+   ],
+   [
+    "Michel Foucault",
+    "Jean Baudrillard"
+   ],
+   [
+    "Michel Foucault",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Michel Foucault",
+    "Karl Marx"
+   ],
+   [
+    "Michel Foucault",
+    "Mark Fisher"
+   ],
+   [
+    "Michel Foucault",
+    "Martin Heidegger"
+   ],
+   [
+    "Michel Foucault",
+    "Nick Land"
+   ],
+   [
+    "Michel Foucault",
+    "Non-philosophy"
+   ],
+   [
+    "Michel Foucault",
+    "Sigmund Freud"
+   ],
+   [
+    "Michel Foucault",
+    "Slavoj Žižek"
+   ],
+   [
+    "Nick Land",
+    "Accelerationism"
+   ],
+   [
+    "Nick Land",
+    "Capitalist Realism"
+   ],
+   [
+    "Nick Land",
+    "Cybernetic Culture Research Unit"
+   ],
+   [
+    "Nick Land",
+    "Georges Bataille"
+   ],
+   [
+    "Nick Land",
+    "Gilles Deleuze"
+   ],
+   [
+    "Nick Land",
+    "Hyperstition"
+   ],
+   [
+    "Nick Land",
+    "Immanuel Kant"
+   ],
+   [
+    "Nick Land",
+    "Jean Baudrillard"
+   ],
+   [
+    "Nick Land",
+    "Karl Marx"
+   ],
+   [
+    "Nick Land",
+    "Mark Fisher"
+   ],
+   [
+    "Nick Land",
+    "Martin Heidegger"
+   ],
+   [
+    "Nick Land",
+    "Michel Foucault"
+   ],
+   [
+    "Nick Land",
+    "Slavoj Žižek"
+   ],
+   [
+    "Non-philosophy",
+    "Bernard Stiegler"
+   ],
+   [
+    "Non-philosophy",
+    "François Laruelle"
+   ],
+   [
+    "Non-philosophy",
+    "Fredric Jameson"
+   ],
+   [
+    "Non-philosophy",
+    "Félix Guattari"
+   ],
+   [
+    "Non-philosophy",
+    "Georges Bataille"
+   ],
+   [
+    "Non-philosophy",
+    "Gilbert Simondon"
+   ],
+   [
+    "Non-philosophy",
+    "Gilles Deleuze"
+   ],
+   [
+    "Non-philosophy",
+    "Hauntology"
+   ],
+   [
+    "Non-philosophy",
+    "Immanuel Kant"
+   ],
+   [
+    "Non-philosophy",
+    "Jacques Derrida"
+   ],
+   [
+    "Non-philosophy",
+    "Jacques Lacan"
+   ],
+   [
+    "Non-philosophy",
+    "Jean Baudrillard"
+   ],
+   [
+    "Non-philosophy",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Non-philosophy",
+    "Karl Marx"
+   ],
+   [
+    "Non-philosophy",
+    "Mark Fisher"
+   ],
+   [
+    "Non-philosophy",
+    "Martin Heidegger"
+   ],
+   [
+    "Non-philosophy",
+    "Michel Foucault"
+   ],
+   [
+    "Non-philosophy",
+    "Slavoj Žižek"
+   ],
+   [
+    "Ontological turn",
+    "Eduardo Viveiros de Castro"
+   ],
+   [
+    "Ontological turn",
+    "Martin Heidegger"
+   ],
+   [
+    "Ontological turn",
+    "Philippe Descola"
+   ],
+   [
+    "Paul B. Preciado",
+    "Jacques Derrida"
+   ],
+   [
+    "Philippe Descola",
+    "Ontological turn"
+   ],
+   [
+    "Roger Caillois",
+    "Jacques Lacan"
+   ],
+   [
+    "Schizoanalysis",
+    "A Thousand Plateaus"
+   ],
+   [
+    "Schizoanalysis",
+    "Anti-Oedipus"
+   ],
+   [
+    "Schizoanalysis",
+    "Body without organs"
+   ],
+   [
+    "Schizoanalysis",
+    "Cybernetic Culture Research Unit"
+   ],
+   [
+    "Schizoanalysis",
+    "Dada"
+   ],
+   [
+    "Schizoanalysis",
+    "Félix Guattari"
+   ],
+   [
+    "Schizoanalysis",
+    "Gilles Deleuze"
+   ],
+   [
+    "Schizoanalysis",
+    "Jacques Lacan"
+   ],
+   [
+    "Schizoanalysis",
+    "Nick Land"
+   ],
+   [
+    "Sigmund Freud",
+    "Anti-Oedipus"
+   ],
+   [
+    "Sigmund Freud",
+    "Félix Guattari"
+   ],
+   [
+    "Sigmund Freud",
+    "Gilles Deleuze"
+   ],
+   [
+    "Sigmund Freud",
+    "Jacques Lacan"
+   ],
+   [
+    "Sigmund Freud",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Sigmund Freud",
+    "Karl Marx"
+   ],
+   [
+    "Sigmund Freud",
+    "Slavoj Žižek"
+   ],
+   [
+    "Sigmund Freud",
+    "Sándor Ferenczi"
+   ],
+   [
+    "Simulacra and Simulation",
+    "Hyperreality"
+   ],
+   [
+    "Simulacra and Simulation",
+    "Jean Baudrillard"
+   ],
+   [
+    "Simulacra and Simulation",
+    "Michel Foucault"
+   ],
+   [
+    "Situationist International",
+    "Dada"
+   ],
+   [
+    "Situationist International",
+    "Jacques Derrida"
+   ],
+   [
+    "Situationist International",
+    "Karl Marx"
+   ],
+   [
+    "Situationist International",
+    "McKenzie Wark"
+   ],
+   [
+    "Slavoj Žižek",
+    "Bernard Stiegler"
+   ],
+   [
+    "Slavoj Žižek",
+    "François Laruelle"
+   ],
+   [
+    "Slavoj Žižek",
+    "Fredric Jameson"
+   ],
+   [
+    "Slavoj Žižek",
+    "Félix Guattari"
+   ],
+   [
+    "Slavoj Žižek",
+    "Georges Bataille"
+   ],
+   [
+    "Slavoj Žižek",
+    "Gilbert Simondon"
+   ],
+   [
+    "Slavoj Žižek",
+    "Gilles Deleuze"
+   ],
+   [
+    "Slavoj Žižek",
+    "Hauntology"
+   ],
+   [
+    "Slavoj Žižek",
+    "Immanuel Kant"
+   ],
+   [
+    "Slavoj Žižek",
+    "Jacques Derrida"
+   ],
+   [
+    "Slavoj Žižek",
+    "Jacques Lacan"
+   ],
+   [
+    "Slavoj Žižek",
+    "Jean Baudrillard"
+   ],
+   [
+    "Slavoj Žižek",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Slavoj Žižek",
+    "Karl Marx"
+   ],
+   [
+    "Slavoj Žižek",
+    "Mark Fisher"
+   ],
+   [
+    "Slavoj Žižek",
+    "Martin Heidegger"
+   ],
+   [
+    "Slavoj Žižek",
+    "McKenzie Wark"
+   ],
+   [
+    "Slavoj Žižek",
+    "Michel Foucault"
+   ],
+   [
+    "Slavoj Žižek",
+    "Nick Land"
+   ],
+   [
+    "Slavoj Žižek",
+    "Non-philosophy"
+   ],
+   [
+    "Slavoj Žižek",
+    "Sigmund Freud"
+   ],
+   [
+    "Specters of Marx",
+    "Fredric Jameson"
+   ],
+   [
+    "Specters of Marx",
+    "Hauntology"
+   ],
+   [
+    "Specters of Marx",
+    "Jacques Derrida"
+   ],
+   [
+    "Specters of Marx",
+    "Karl Marx"
+   ],
+   [
+    "Specters of Marx",
+    "Mark Fisher"
+   ],
+   [
+    "Steven Shaviro",
+    "Jacques Lacan"
+   ],
+   [
+    "Steven Shaviro",
+    "Sigmund Freud"
+   ],
+   [
+    "Sándor Ferenczi",
+    "Anti-Oedipus"
+   ],
+   [
+    "Sándor Ferenczi",
+    "Félix Guattari"
+   ],
+   [
+    "Sándor Ferenczi",
+    "Jacques Lacan"
+   ],
+   [
+    "Sándor Ferenczi",
+    "Sigmund Freud"
+   ],
+   [
+    "Sándor Ferenczi",
+    "Slavoj Žižek"
+   ],
+   [
+    "The Question Concerning Technology",
+    "Martin Heidegger"
+   ],
+   [
+    "Yuk Hui",
+    "Bernard Stiegler"
+   ],
+   [
+    "Yuk Hui",
+    "François Laruelle"
+   ],
+   [
+    "Yuk Hui",
+    "Fredric Jameson"
+   ],
+   [
+    "Yuk Hui",
+    "Félix Guattari"
+   ],
+   [
+    "Yuk Hui",
+    "Georges Bataille"
+   ],
+   [
+    "Yuk Hui",
+    "Gilbert Simondon"
+   ],
+   [
+    "Yuk Hui",
+    "Gilles Deleuze"
+   ],
+   [
+    "Yuk Hui",
+    "Hauntology"
+   ],
+   [
+    "Yuk Hui",
+    "Immanuel Kant"
+   ],
+   [
+    "Yuk Hui",
+    "Jacques Derrida"
+   ],
+   [
+    "Yuk Hui",
+    "Jacques Lacan"
+   ],
+   [
+    "Yuk Hui",
+    "Jean Baudrillard"
+   ],
+   [
+    "Yuk Hui",
+    "Jean-François Lyotard"
+   ],
+   [
+    "Yuk Hui",
+    "Karl Marx"
+   ],
+   [
+    "Yuk Hui",
+    "Mark Fisher"
+   ],
+   [
+    "Yuk Hui",
+    "Martin Heidegger"
+   ],
+   [
+    "Yuk Hui",
+    "Michel Foucault"
+   ],
+   [
+    "Yuk Hui",
+    "Non-philosophy"
+   ],
+   [
+    "Yuk Hui",
+    "Slavoj Žižek"
+   ],
+   [
+    "Yuk Hui",
+    "The Question Concerning Technology"
+   ]
+  ],
+  "pagerank": [
+   [
+    "Gilles Deleuze",
+    0.0446
+   ],
+   [
+    "Michel Foucault",
+    0.0437
+   ],
+   [
+    "Jacques Lacan",
+    0.0414
+   ],
+   [
+    "Martin Heidegger",
+    0.0412
+   ],
+   [
+    "Karl Marx",
+    0.041
+   ],
+   [
+    "Jean Baudrillard",
+    0.0395
+   ],
+   [
+    "Félix Guattari",
+    0.0382
+   ],
+   [
+    "Slavoj Žižek",
+    0.0374
+   ],
+   [
+    "Jacques Derrida",
+    0.0367
+   ],
+   [
+    "Mark Fisher",
+    0.0356
+   ],
+   [
+    "Jean-François Lyotard",
+    0.0351
+   ],
+   [
+    "Georges Bataille",
+    0.0337
+   ],
+   [
+    "Fredric Jameson",
+    0.0329
+   ],
+   [
+    "Hauntology",
+    0.0317
+   ],
+   [
+    "Gilbert Simondon",
+    0.0295
+   ],
+   [
+    "Bernard Stiegler",
+    0.0288
+   ],
+   [
+    "Non-philosophy",
+    0.0286
+   ],
+   [
+    "François Laruelle",
+    0.0285
+   ],
+   [
+    "Nick Land",
+    0.0261
+   ],
+   [
+    "Immanuel Kant",
+    0.0226
+   ],
+   [
+    "Sigmund Freud",
+    0.0209
+   ],
+   [
+    "Anti-Oedipus",
+    0.0188
+   ],
+   [
+    "Ontological turn",
+    0.0179
+   ],
+   [
+    "Dada",
+    0.0177
+   ],
+   [
+    "Situationist International",
+    0.0163
+   ],
+   [
+    "Simulacra and Simulation",
+    0.0122
+   ],
+   [
+    "Cybernetic Culture Research Unit",
+    0.0109
+   ],
+   [
+    "Accelerationism",
+    0.0108
+   ],
+   [
+    "Corecore",
+    0.0104
+   ],
+   [
+    "A Thousand Plateaus",
+    0.0098
+   ],
+   [
+    "Schizoanalysis",
+    0.0098
+   ],
+   [
+    "McKenzie Wark",
+    0.0096
+   ],
+   [
+    "Body without organs",
+    0.0091
+   ],
+   [
+    "Capitalist Realism",
+    0.009
+   ],
+   [
+    "Eduardo Viveiros de Castro",
+    0.008
+   ],
+   [
+    "Philippe Descola",
+    0.008
+   ],
+   [
+    "Biopower",
+    0.0078
+   ],
+   [
+    "Governmentality",
+    0.0078
+   ],
+   [
+    "Hyperreality",
+    0.0077
+   ],
+   [
+    "Specters of Marx",
+    0.0073
+   ],
+   [
+    "Libidinal Economy",
+    0.0072
+   ],
+   [
+    "Yuk Hui",
+    0.0072
+   ],
+   [
+    "Sándor Ferenczi",
+    0.0069
+   ],
+   [
+    "Hyperstition",
+    0.0068
+   ],
+   [
+    "J. G. Ballard",
+    0.0055
+   ],
+   [
+    "Benjamin Noys",
+    0.0051
+   ],
+   [
+    "The Question Concerning Technology",
+    0.0047
+   ],
+   [
+    "Roger Caillois",
+    0.0044
+   ],
+   [
+    "Thomas Lamarre",
+    0.0042
+   ],
+   [
+    "Franco Berardi",
+    0.0032
+   ],
+   [
+    "Xenofeminism",
+    0.0032
+   ],
+   [
+    "Steven Shaviro",
+    0.0032
+   ],
+   [
+    "Paul B. Preciado",
+    0.0029
+   ],
+   [
+    "Kojin Karatani",
+    0.0029
+   ],
+   [
+    "Technofeudalism",
+    0.0029
+   ],
+   [
+    "Frédéric Neyrat",
+    0.0029
+   ]
+  ],
+  "indegree": {
+   "Gilles Deleuze": 30,
+   "Félix Guattari": 28,
+   "Anti-Oedipus": 13,
+   "A Thousand Plateaus": 6,
+   "Schizoanalysis": 7,
+   "Body without organs": 6,
+   "Jean Baudrillard": 25,
+   "Simulacra and Simulation": 6,
+   "Hyperreality": 2,
+   "Jean-François Lyotard": 24,
+   "Libidinal Economy": 4,
+   "Nick Land": 18,
+   "Cybernetic Culture Research Unit": 7,
+   "Accelerationism": 6,
+   "Hyperstition": 4,
+   "Mark Fisher": 24,
+   "Capitalist Realism": 5,
+   "Hauntology": 21,
+   "Franco Berardi": 1,
+   "Bernard Stiegler": 18,
+   "Gilbert Simondon": 19,
+   "Yuk Hui": 4,
+   "Martin Heidegger": 23,
+   "The Question Concerning Technology": 2,
+   "Jacques Lacan": 27,
+   "Sigmund Freud": 14,
+   "Sándor Ferenczi": 2,
+   "Paul B. Preciado": 0,
+   "Michel Foucault": 25,
+   "Biopower": 2,
+   "Governmentality": 2,
+   "François Laruelle": 18,
+   "Non-philosophy": 18,
+   "Karl Marx": 27,
+   "Slavoj Žižek": 25,
+   "Fredric Jameson": 23,
+   "Eduardo Viveiros de Castro": 1,
+   "Philippe Descola": 1,
+   "Ontological turn": 3,
+   "Jacques Derrida": 23,
+   "Specters of Marx": 3,
+   "Georges Bataille": 23,
+   "J. G. Ballard": 3,
+   "Kojin Karatani": 0,
+   "Corecore": 1,
+   "Dada": 4,
+   "Situationist International": 4,
+   "Xenofeminism": 1,
+   "Technofeudalism": 0,
+   "Immanuel Kant": 16,
+   "Roger Caillois": 1,
+   "Thomas Lamarre": 1,
+   "Frédéric Neyrat": 0,
+   "Benjamin Noys": 3,
+   "Steven Shaviro": 1,
+   "McKenzie Wark": 4
+  }
+ },
+ "curated_hits": {
+  "Karl Marx": 6,
+  "Nick Land": 4,
+  "Accelerationism": 4,
+  "Gilles Deleuze": 3,
+  "Félix Guattari": 2,
+  "Martin Heidegger": 2,
+  "Mark Fisher": 2,
+  "Slavoj Žižek": 2,
+  "Franco Berardi": 2,
+  "Jacques Lacan": 2,
+  "Eduardo Viveiros de Castro": 2,
+  "Anti-Oedipus": 2,
+  "Georges Bataille": 2,
+  "Sigmund Freud": 2,
+  "Ontological turn": 2,
+  "Jacques Derrida": 1,
+  "Body without organs": 1,
+  "The Question Concerning Technology": 1,
+  "Michel Foucault": 1,
+  "Biopower": 1,
+  "Governmentality": 1,
+  "Corecore": 1,
+  "Dada": 1,
+  "Capitalist Realism": 1,
+  "Fredric Jameson": 1,
+  "Sándor Ferenczi": 1,
+  "Thomas Lamarre": 1,
+  "Jean Baudrillard": 1,
+  "Simulacra and Simulation": 1,
+  "François Laruelle": 1,
+  "McKenzie Wark": 1,
+  "J. G. Ballard": 1,
+  "Paul B. Preciado": 1,
+  "Kojin Karatani": 1,
+  "Yuk Hui": 1,
+  "Philippe Descola": 1,
+  "Hauntology": 1,
+  "Bernard Stiegler": 1,
+  "Gilbert Simondon": 1,
+  "Immanuel Kant": 1,
+  "Frédéric Neyrat": 1
+ },
+ "views_yearly": {
+  "Accelerationism": {
+   "2015": 33071,
+   "2016": 114800,
+   "2017": 132051,
+   "2018": 157611,
+   "2019": 252697,
+   "2020": 478455,
+   "2021": 377580,
+   "2022": 334198,
+   "2023": 363250,
+   "2024": 460226,
+   "2025": 642617,
+   "2026": 364363
+  },
+  "Hauntology": {
+   "2015": 15581,
+   "2016": 44490,
+   "2017": 91183,
+   "2018": 108361,
+   "2019": 165894,
+   "2020": 119388,
+   "2021": 143382,
+   "2022": 125937,
+   "2023": 118181,
+   "2024": 131698,
+   "2025": 117653,
+   "2026": 116036
+  },
+  "Capitalist_Realism": {
+   "2018": 42295,
+   "2019": 121889,
+   "2020": 173918,
+   "2021": 251589,
+   "2022": 201297,
+   "2023": 209741,
+   "2024": 207060,
+   "2025": 198089,
+   "2026": 162034,
+   "2015": 9543,
+   "2016": 18696,
+   "2017": 31352
+  },
+  "Corecore": {
+   "2023": 41762,
+   "2024": 77666,
+   "2025": 41339,
+   "2026": 25989
+  },
+  "Hyperstition": {
+   "2021": 72,
+   "2022": 265,
+   "2023": 328,
+   "2024": 438,
+   "2025": 6488,
+   "2026": 54764
+  },
+  "Technofeudalism": {
+   "2023": 72,
+   "2024": 2495,
+   "2025": 14493,
+   "2026": 42433
+  },
+  "Nick_Land": {
+   "2015": 22157,
+   "2016": 56455,
+   "2017": 102547,
+   "2018": 115882,
+   "2019": 149227,
+   "2020": 231619,
+   "2021": 275541,
+   "2022": 233589,
+   "2023": 232854,
+   "2024": 264093,
+   "2025": 467891,
+   "2026": 353345
+  },
+  "Mark_Fisher": {
+   "2015": 6186,
+   "2016": 23497,
+   "2017": 177538,
+   "2018": 161876,
+   "2019": 205277,
+   "2020": 249462,
+   "2021": 332021,
+   "2022": 272194,
+   "2023": 276888,
+   "2024": 295141,
+   "2025": 299432,
+   "2026": 306728
+  },
+  "Jean_Baudrillard": {
+   "2015": 111704,
+   "2016": 226821,
+   "2017": 235873,
+   "2018": 243095,
+   "2019": 245324,
+   "2020": 279495,
+   "2021": 289683,
+   "2022": 251450,
+   "2023": 243344,
+   "2024": 234403,
+   "2025": 257028,
+   "2026": 245358
+  },
+  "Yuk_Hui": {
+   "2022": 11118,
+   "2023": 18436,
+   "2024": 25513,
+   "2025": 30615,
+   "2026": 28891
+  },
+  "Gilles_Deleuze": {
+   "2015": 110357,
+   "2016": 224755,
+   "2017": 238144,
+   "2018": 249808,
+   "2019": 278501,
+   "2020": 312058,
+   "2021": 350997,
+   "2022": 305421,
+   "2023": 300790,
+   "2024": 288520,
+   "2025": 294369,
+   "2026": 259138
+  },
+  "Hyperreality": {
+   "2015": 73235,
+   "2016": 162605,
+   "2017": 173336,
+   "2018": 169948,
+   "2019": 164116,
+   "2020": 184122,
+   "2021": 175926,
+   "2022": 154545,
+   "2023": 164567,
+   "2024": 164386,
+   "2025": 165258,
+   "2026": 125581
+  }
+ },
+ "views_monthly": {
+  "Accelerationism": {
+   "201507": 4375,
+   "201508": 4759,
+   "201509": 4197,
+   "201510": 6636,
+   "201511": 6795,
+   "201512": 6309,
+   "201601": 5596,
+   "201602": 6956,
+   "201603": 9876,
+   "201604": 7115,
+   "201605": 7168,
+   "201606": 8374,
+   "201607": 9412,
+   "201608": 6441,
+   "201609": 6736,
+   "201610": 8139,
+   "201611": 28391,
+   "201612": 10596,
+   "201701": 15094,
+   "201702": 11564,
+   "201703": 9997,
+   "201704": 8689,
+   "201705": 14263,
+   "201706": 11453,
+   "201707": 8093,
+   "201708": 10611,
+   "201709": 9556,
+   "201710": 10282,
+   "201711": 10071,
+   "201712": 12378,
+   "201801": 11639,
+   "201802": 11584,
+   "201803": 10673,
+   "201804": 9858,
+   "201805": 11912,
+   "201806": 13738,
+   "201807": 17832,
+   "201808": 14969,
+   "201809": 14025,
+   "201810": 13990,
+   "201811": 15550,
+   "201812": 11841,
+   "201901": 13071,
+   "201902": 13267,
+   "201903": 34341,
+   "201904": 18555,
+   "201905": 15288,
+   "201906": 14160,
+   "201907": 17126,
+   "201908": 21357,
+   "201909": 33306,
+   "201910": 21457,
+   "201911": 26212,
+   "201912": 24557,
+   "202001": 24181,
+   "202002": 27211,
+   "202003": 41384,
+   "202004": 38735,
+   "202005": 42882,
+   "202006": 66171,
+   "202007": 43930,
+   "202008": 47930,
+   "202009": 39391,
+   "202010": 36760,
+   "202011": 41607,
+   "202012": 28273,
+   "202101": 46194,
+   "202102": 27242,
+   "202103": 34568,
+   "202104": 29548,
+   "202105": 33723,
+   "202106": 34787,
+   "202107": 28172,
+   "202108": 28365,
+   "202109": 31202,
+   "202110": 28332,
+   "202111": 24563,
+   "202112": 30884,
+   "202201": 27806,
+   "202202": 25028,
+   "202203": 22128,
+   "202204": 26699,
+   "202205": 27297,
+   "202206": 32308,
+   "202207": 38636,
+   "202208": 26915,
+   "202209": 21487,
+   "202210": 25912,
+   "202211": 30811,
+   "202212": 29171,
+   "202301": 25085,
+   "202302": 23801,
+   "202303": 34445,
+   "202304": 29385,
+   "202305": 31049,
+   "202306": 27414,
+   "202307": 33184,
+   "202308": 28810,
+   "202309": 28513,
+   "202310": 28064,
+   "202311": 35851,
+   "202312": 37649,
+   "202401": 34898,
+   "202402": 33065,
+   "202403": 30417,
+   "202404": 30194,
+   "202405": 30823,
+   "202406": 33913,
+   "202407": 58772,
+   "202408": 34586,
+   "202409": 31068,
+   "202410": 37177,
+   "202411": 64142,
+   "202412": 41171,
+   "202501": 61387,
+   "202502": 78322,
+   "202503": 61003,
+   "202504": 54860,
+   "202505": 40264,
+   "202506": 36368,
+   "202507": 37856,
+   "202508": 45974,
+   "202509": 69595,
+   "202510": 60120,
+   "202511": 54552,
+   "202512": 42316,
+   "202601": 38472,
+   "202602": 36123,
+   "202603": 33970,
+   "202604": 31753,
+   "202605": 40824,
+   "202606": 33201,
+   "202607": 28219,
+   "202608": 28156,
+   "202609": 31253,
+   "202610": 33204,
+   "202611": 29188
+  },
+  "Hauntology": {
+   "201507": 2262,
+   "201508": 2286,
+   "201509": 2617,
+   "201510": 2937,
+   "201511": 2720,
+   "201512": 2759,
+   "201601": 2712,
+   "201602": 2962,
+   "201603": 4349,
+   "201604": 3917,
+   "201605": 3932,
+   "201606": 3604,
+   "201607": 3371,
+   "201608": 3739,
+   "201609": 3695,
+   "201610": 3965,
+   "201611": 4326,
+   "201612": 3918,
+   "201701": 9055,
+   "201702": 7106,
+   "201703": 7199,
+   "201704": 6606,
+   "201705": 7153,
+   "201706": 6348,
+   "201707": 6463,
+   "201708": 7313,
+   "201709": 7550,
+   "201710": 9363,
+   "201711": 8319,
+   "201712": 8708,
+   "201801": 9117,
+   "201802": 8955,
+   "201803": 9477,
+   "201804": 8604,
+   "201805": 8327,
+   "201806": 7154,
+   "201807": 8985,
+   "201808": 8375,
+   "201809": 8353,
+   "201810": 10854,
+   "201811": 9951,
+   "201812": 10209,
+   "201901": 10978,
+   "201902": 9999,
+   "201903": 17337,
+   "201904": 13487,
+   "201905": 12188,
+   "201906": 10483,
+   "201907": 32910,
+   "201908": 12112,
+   "201909": 10614,
+   "201910": 12231,
+   "201911": 11861,
+   "201912": 11694,
+   "202001": 10465,
+   "202002": 10156,
+   "202003": 9197,
+   "202004": 9934,
+   "202005": 10315,
+   "202006": 8277,
+   "202007": 9491,
+   "202008": 8956,
+   "202009": 9022,
+   "202010": 11119,
+   "202011": 11607,
+   "202012": 10849,
+   "202101": 17863,
+   "202102": 13423,
+   "202103": 14785,
+   "202104": 14117,
+   "202105": 11319,
+   "202106": 9461,
+   "202107": 9101,
+   "202108": 9316,
+   "202109": 10201,
+   "202110": 12085,
+   "202111": 11277,
+   "202112": 10434,
+   "202201": 11796,
+   "202202": 10624,
+   "202203": 11735,
+   "202204": 10724,
+   "202205": 10761,
+   "202206": 9943,
+   "202207": 9402,
+   "202208": 9146,
+   "202209": 9467,
+   "202210": 11394,
+   "202211": 11198,
+   "202212": 9747,
+   "202301": 11055,
+   "202302": 9914,
+   "202303": 10784,
+   "202304": 10304,
+   "202305": 9551,
+   "202306": 8715,
+   "202307": 8632,
+   "202308": 9270,
+   "202309": 9494,
+   "202310": 10416,
+   "202311": 10690,
+   "202312": 9356,
+   "202401": 11406,
+   "202402": 10237,
+   "202403": 10885,
+   "202404": 11932,
+   "202405": 10937,
+   "202406": 10123,
+   "202407": 10560,
+   "202408": 9946,
+   "202409": 10656,
+   "202410": 12109,
+   "202411": 12126,
+   "202412": 10781,
+   "202501": 10730,
+   "202502": 10291,
+   "202503": 10854,
+   "202504": 9649,
+   "202505": 9632,
+   "202506": 8369,
+   "202507": 9013,
+   "202508": 8802,
+   "202509": 9772,
+   "202510": 10530,
+   "202511": 9466,
+   "202512": 10545,
+   "202601": 10722,
+   "202602": 9324,
+   "202603": 9600,
+   "202604": 10602,
+   "202605": 13198,
+   "202606": 11209,
+   "202607": 9971,
+   "202608": 8996,
+   "202609": 10408,
+   "202610": 11014,
+   "202611": 10992
+  },
+  "Capitalist_Realism": {
+   "201812": 7848,
+   "201901": 9229,
+   "201902": 9476,
+   "201903": 9421,
+   "201904": 9214,
+   "201905": 9403,
+   "201906": 8092,
+   "201907": 11762,
+   "201908": 10321,
+   "201909": 9468,
+   "201910": 10928,
+   "201911": 12809,
+   "201912": 11766,
+   "202001": 12011,
+   "202002": 10090,
+   "202003": 12492,
+   "202004": 14426,
+   "202005": 14348,
+   "202006": 12960,
+   "202007": 13715,
+   "202008": 14057,
+   "202009": 13942,
+   "202010": 16364,
+   "202011": 19213,
+   "202012": 20300,
+   "202101": 21701,
+   "202102": 18411,
+   "202103": 21311,
+   "202104": 17509,
+   "202105": 16771,
+   "202106": 14230,
+   "202107": 15928,
+   "202108": 15161,
+   "202109": 44291,
+   "202110": 27138,
+   "202111": 20761,
+   "202112": 18377,
+   "202201": 21393,
+   "202202": 17492,
+   "202203": 16158,
+   "202204": 16239,
+   "202205": 16039,
+   "202206": 16299,
+   "202207": 17180,
+   "202208": 14494,
+   "202209": 14476,
+   "202210": 16925,
+   "202211": 15431,
+   "202212": 19171,
+   "202301": 21495,
+   "202302": 18463,
+   "202303": 19926,
+   "202304": 17049,
+   "202305": 15579,
+   "202306": 13738,
+   "202307": 15445,
+   "202308": 16485,
+   "202309": 18252,
+   "202310": 17534,
+   "202311": 19309,
+   "202312": 16466,
+   "202401": 22677,
+   "202402": 20148,
+   "202403": 17150,
+   "202404": 15947,
+   "202405": 15833,
+   "202406": 18998,
+   "202407": 16563,
+   "202408": 15606,
+   "202409": 14553,
+   "202410": 16608,
+   "202411": 16374,
+   "202412": 16603,
+   "202501": 19777,
+   "202502": 17793,
+   "202503": 17554,
+   "202504": 15558,
+   "202505": 15866,
+   "202506": 14438,
+   "202507": 15841,
+   "202508": 16660,
+   "202509": 15233,
+   "202510": 16494,
+   "202511": 16947,
+   "202512": 15928,
+   "202601": 15206,
+   "202602": 14723,
+   "202603": 14219,
+   "202604": 18035,
+   "202605": 15600,
+   "202606": 12762,
+   "202607": 13321,
+   "202608": 15321,
+   "202609": 14617,
+   "202610": 15560,
+   "202611": 12670,
+   "201507": 1396,
+   "201508": 1383,
+   "201509": 1489,
+   "201510": 1749,
+   "201511": 1779,
+   "201512": 1747,
+   "201601": 1553,
+   "201602": 1619,
+   "201603": 1873,
+   "201604": 1905,
+   "201605": 1760,
+   "201606": 1391,
+   "201607": 1106,
+   "201608": 1315,
+   "201609": 1410,
+   "201610": 1577,
+   "201611": 1561,
+   "201612": 1626,
+   "201701": 6083,
+   "201702": 3151,
+   "201703": 2817,
+   "201704": 2236,
+   "201705": 2391,
+   "201706": 1909,
+   "201707": 1878,
+   "201708": 1779,
+   "201709": 1974,
+   "201710": 2658,
+   "201711": 2375,
+   "201712": 2101,
+   "201801": 2364,
+   "201802": 2242,
+   "201803": 2319,
+   "201804": 2374,
+   "201805": 2647,
+   "201806": 2061,
+   "201807": 2028,
+   "201808": 2004,
+   "201809": 2310,
+   "201810": 6550,
+   "201811": 7548
+  },
+  "Corecore": {
+   "202304": 94,
+   "202305": 2200,
+   "202306": 3847,
+   "202307": 5696,
+   "202308": 6771,
+   "202309": 5153,
+   "202310": 5213,
+   "202311": 6767,
+   "202312": 6021,
+   "202401": 6507,
+   "202402": 5191,
+   "202403": 19575,
+   "202404": 8149,
+   "202405": 5905,
+   "202406": 4495,
+   "202407": 5124,
+   "202408": 4958,
+   "202409": 4693,
+   "202410": 4743,
+   "202411": 4022,
+   "202412": 4304,
+   "202501": 4054,
+   "202502": 3519,
+   "202503": 4487,
+   "202504": 2916,
+   "202505": 3407,
+   "202506": 4102,
+   "202507": 3738,
+   "202508": 3566,
+   "202509": 2721,
+   "202510": 3072,
+   "202511": 3234,
+   "202512": 2523,
+   "202601": 2737,
+   "202602": 2507,
+   "202603": 3046,
+   "202604": 2621,
+   "202605": 2538,
+   "202606": 2182,
+   "202607": 2007,
+   "202608": 2037,
+   "202609": 2012,
+   "202610": 1957,
+   "202611": 2345
+  },
+  "Hyperstition": {
+   "202108": 2,
+   "202109": 9,
+   "202110": 17,
+   "202111": 27,
+   "202112": 17,
+   "202201": 16,
+   "202202": 13,
+   "202203": 30,
+   "202204": 15,
+   "202205": 15,
+   "202206": 20,
+   "202207": 38,
+   "202208": 30,
+   "202209": 27,
+   "202210": 19,
+   "202211": 25,
+   "202212": 17,
+   "202301": 18,
+   "202302": 13,
+   "202303": 108,
+   "202304": 23,
+   "202305": 15,
+   "202306": 21,
+   "202307": 22,
+   "202308": 18,
+   "202309": 17,
+   "202310": 22,
+   "202311": 19,
+   "202312": 32,
+   "202401": 31,
+   "202402": 21,
+   "202403": 23,
+   "202404": 119,
+   "202405": 28,
+   "202406": 34,
+   "202407": 27,
+   "202408": 25,
+   "202409": 21,
+   "202410": 40,
+   "202411": 43,
+   "202412": 26,
+   "202501": 29,
+   "202502": 40,
+   "202503": 38,
+   "202504": 24,
+   "202505": 46,
+   "202506": 84,
+   "202507": 46,
+   "202508": 175,
+   "202509": 184,
+   "202510": 610,
+   "202511": 1370,
+   "202512": 3842,
+   "202601": 4054,
+   "202602": 3911,
+   "202603": 4282,
+   "202604": 4395,
+   "202605": 4636,
+   "202606": 4429,
+   "202607": 4071,
+   "202608": 4404,
+   "202609": 6369,
+   "202610": 6599,
+   "202611": 7614
+  },
+  "Technofeudalism": {
+   "202310": 24,
+   "202311": 24,
+   "202312": 24,
+   "202401": 28,
+   "202402": 40,
+   "202403": 43,
+   "202404": 753,
+   "202405": 632,
+   "202406": 329,
+   "202407": 357,
+   "202408": 66,
+   "202409": 58,
+   "202410": 36,
+   "202411": 69,
+   "202412": 84,
+   "202501": 130,
+   "202502": 3861,
+   "202503": 2589,
+   "202504": 948,
+   "202505": 859,
+   "202506": 979,
+   "202507": 731,
+   "202508": 393,
+   "202509": 639,
+   "202510": 859,
+   "202511": 1176,
+   "202512": 1329,
+   "202601": 1684,
+   "202602": 1240,
+   "202603": 1356,
+   "202604": 1013,
+   "202605": 1167,
+   "202606": 997,
+   "202607": 486,
+   "202608": 3171,
+   "202609": 9049,
+   "202610": 10368,
+   "202611": 11902
+  },
+  "Nick_Land": {
+   "201507": 3853,
+   "201508": 3349,
+   "201509": 3406,
+   "201510": 4210,
+   "201511": 3528,
+   "201512": 3811,
+   "201601": 3462,
+   "201602": 3461,
+   "201603": 4228,
+   "201604": 5101,
+   "201605": 4825,
+   "201606": 4561,
+   "201607": 4660,
+   "201608": 4635,
+   "201609": 3693,
+   "201610": 4764,
+   "201611": 7231,
+   "201612": 5834,
+   "201701": 6976,
+   "201702": 11829,
+   "201703": 8306,
+   "201704": 8283,
+   "201705": 11601,
+   "201706": 8755,
+   "201707": 7222,
+   "201708": 7428,
+   "201709": 6737,
+   "201710": 8415,
+   "201711": 7449,
+   "201712": 9546,
+   "201801": 9721,
+   "201802": 9002,
+   "201803": 7815,
+   "201804": 8409,
+   "201805": 11133,
+   "201806": 9886,
+   "201807": 10248,
+   "201808": 9515,
+   "201809": 9901,
+   "201810": 9524,
+   "201811": 10381,
+   "201812": 10347,
+   "201901": 10303,
+   "201902": 9576,
+   "201903": 11364,
+   "201904": 10800,
+   "201905": 11183,
+   "201906": 9672,
+   "201907": 14247,
+   "201908": 13842,
+   "201909": 13690,
+   "201910": 14645,
+   "201911": 16358,
+   "201912": 13547,
+   "202001": 14058,
+   "202002": 17238,
+   "202003": 16383,
+   "202004": 19196,
+   "202005": 19240,
+   "202006": 20512,
+   "202007": 20038,
+   "202008": 19437,
+   "202009": 19041,
+   "202010": 19665,
+   "202011": 24860,
+   "202012": 21951,
+   "202101": 27850,
+   "202102": 22827,
+   "202103": 27272,
+   "202104": 25063,
+   "202105": 21129,
+   "202106": 19637,
+   "202107": 25198,
+   "202108": 24469,
+   "202109": 24214,
+   "202110": 21078,
+   "202111": 18497,
+   "202112": 18307,
+   "202201": 18295,
+   "202202": 18066,
+   "202203": 17530,
+   "202204": 19311,
+   "202205": 19390,
+   "202206": 18057,
+   "202207": 26566,
+   "202208": 22496,
+   "202209": 17557,
+   "202210": 18043,
+   "202211": 18582,
+   "202212": 19696,
+   "202301": 17691,
+   "202302": 16034,
+   "202303": 19643,
+   "202304": 19728,
+   "202305": 21256,
+   "202306": 16820,
+   "202307": 19809,
+   "202308": 21329,
+   "202309": 17836,
+   "202310": 19273,
+   "202311": 18705,
+   "202312": 24730,
+   "202401": 23026,
+   "202402": 19817,
+   "202403": 19143,
+   "202404": 19977,
+   "202405": 18005,
+   "202406": 17884,
+   "202407": 29779,
+   "202408": 23261,
+   "202409": 20880,
+   "202410": 25148,
+   "202411": 25039,
+   "202412": 22134,
+   "202501": 31178,
+   "202502": 53440,
+   "202503": 46711,
+   "202504": 33112,
+   "202505": 29656,
+   "202506": 30942,
+   "202507": 28310,
+   "202508": 28760,
+   "202509": 29843,
+   "202510": 91831,
+   "202511": 35049,
+   "202512": 29059,
+   "202601": 31388,
+   "202602": 38448,
+   "202603": 35994,
+   "202604": 32850,
+   "202605": 28821,
+   "202606": 26123,
+   "202607": 24388,
+   "202608": 25355,
+   "202609": 34166,
+   "202610": 37648,
+   "202611": 38164
+  },
+  "Mark_Fisher": {
+   "201507": 496,
+   "201508": 565,
+   "201509": 825,
+   "201510": 1235,
+   "201511": 1332,
+   "201512": 1733,
+   "201601": 2320,
+   "201602": 1703,
+   "201603": 1707,
+   "201604": 1858,
+   "201605": 1930,
+   "201606": 1654,
+   "201607": 1702,
+   "201608": 1917,
+   "201609": 1871,
+   "201610": 2073,
+   "201611": 2304,
+   "201612": 2458,
+   "201701": 76531,
+   "201702": 15278,
+   "201703": 10226,
+   "201704": 7470,
+   "201705": 8231,
+   "201706": 9410,
+   "201707": 9399,
+   "201708": 7298,
+   "201709": 7049,
+   "201710": 8621,
+   "201711": 8157,
+   "201712": 9868,
+   "201801": 16485,
+   "201802": 13548,
+   "201803": 11458,
+   "201804": 10413,
+   "201805": 10979,
+   "201806": 10737,
+   "201807": 11271,
+   "201808": 11569,
+   "201809": 13702,
+   "201810": 14061,
+   "201811": 19277,
+   "201812": 18376,
+   "201901": 18676,
+   "201902": 14690,
+   "201903": 16877,
+   "201904": 17590,
+   "201905": 17684,
+   "201906": 14127,
+   "201907": 18711,
+   "201908": 17681,
+   "201909": 16200,
+   "201910": 16990,
+   "201911": 17884,
+   "201912": 18167,
+   "202001": 20193,
+   "202002": 15609,
+   "202003": 16483,
+   "202004": 19358,
+   "202005": 20603,
+   "202006": 19343,
+   "202007": 22195,
+   "202008": 19951,
+   "202009": 20932,
+   "202010": 21609,
+   "202011": 25795,
+   "202012": 27391,
+   "202101": 34290,
+   "202102": 28977,
+   "202103": 34007,
+   "202104": 28251,
+   "202105": 27165,
+   "202106": 23274,
+   "202107": 25114,
+   "202108": 21557,
+   "202109": 34866,
+   "202110": 27269,
+   "202111": 23936,
+   "202112": 23315,
+   "202201": 35534,
+   "202202": 21431,
+   "202203": 20605,
+   "202204": 19651,
+   "202205": 20391,
+   "202206": 21011,
+   "202207": 23638,
+   "202208": 21407,
+   "202209": 21862,
+   "202210": 21710,
+   "202211": 21516,
+   "202212": 23438,
+   "202301": 26595,
+   "202302": 21575,
+   "202303": 23579,
+   "202304": 24255,
+   "202305": 22828,
+   "202306": 19330,
+   "202307": 20516,
+   "202308": 21547,
+   "202309": 23832,
+   "202310": 23184,
+   "202311": 25634,
+   "202312": 24013,
+   "202401": 28556,
+   "202402": 22717,
+   "202403": 21155,
+   "202404": 20423,
+   "202405": 19337,
+   "202406": 26976,
+   "202407": 25620,
+   "202408": 24066,
+   "202409": 30487,
+   "202410": 26779,
+   "202411": 25399,
+   "202412": 23626,
+   "202501": 26255,
+   "202502": 23134,
+   "202503": 23615,
+   "202504": 21265,
+   "202505": 21835,
+   "202506": 22613,
+   "202507": 23039,
+   "202508": 25400,
+   "202509": 27470,
+   "202510": 30055,
+   "202511": 26098,
+   "202512": 28653,
+   "202601": 27453,
+   "202602": 31722,
+   "202603": 24986,
+   "202604": 40944,
+   "202605": 28392,
+   "202606": 24083,
+   "202607": 22861,
+   "202608": 22972,
+   "202609": 25873,
+   "202610": 29802,
+   "202611": 27640
+  },
+  "Jean_Baudrillard": {
+   "201507": 14545,
+   "201508": 16248,
+   "201509": 17849,
+   "201510": 20303,
+   "201511": 22620,
+   "201512": 20139,
+   "201601": 19447,
+   "201602": 19182,
+   "201603": 20690,
+   "201604": 19302,
+   "201605": 20080,
+   "201606": 15501,
+   "201607": 15100,
+   "201608": 15653,
+   "201609": 17141,
+   "201610": 20961,
+   "201611": 23001,
+   "201612": 20763,
+   "201701": 21642,
+   "201702": 19268,
+   "201703": 23061,
+   "201704": 20489,
+   "201705": 20466,
+   "201706": 15392,
+   "201707": 17450,
+   "201708": 17270,
+   "201709": 18003,
+   "201710": 22598,
+   "201711": 21927,
+   "201712": 18307,
+   "201801": 18749,
+   "201802": 17881,
+   "201803": 19586,
+   "201804": 19804,
+   "201805": 22479,
+   "201806": 19532,
+   "201807": 19851,
+   "201808": 21367,
+   "201809": 20035,
+   "201810": 21127,
+   "201811": 22673,
+   "201812": 20011,
+   "201901": 20191,
+   "201902": 18579,
+   "201903": 21501,
+   "201904": 21969,
+   "201905": 20790,
+   "201906": 17193,
+   "201907": 17778,
+   "201908": 18275,
+   "201909": 24175,
+   "201910": 23462,
+   "201911": 22470,
+   "201912": 18941,
+   "202001": 19805,
+   "202002": 18964,
+   "202003": 19733,
+   "202004": 24171,
+   "202005": 25177,
+   "202006": 20828,
+   "202007": 21254,
+   "202008": 21383,
+   "202009": 31471,
+   "202010": 26964,
+   "202011": 25493,
+   "202012": 24252,
+   "202101": 26244,
+   "202102": 25358,
+   "202103": 28354,
+   "202104": 24793,
+   "202105": 22765,
+   "202106": 19198,
+   "202107": 19300,
+   "202108": 21075,
+   "202109": 27726,
+   "202110": 23015,
+   "202111": 23092,
+   "202112": 28763,
+   "202201": 25147,
+   "202202": 22953,
+   "202203": 25150,
+   "202204": 21968,
+   "202205": 19947,
+   "202206": 18426,
+   "202207": 19887,
+   "202208": 18038,
+   "202209": 18382,
+   "202210": 21098,
+   "202211": 21025,
+   "202212": 19429,
+   "202301": 21141,
+   "202302": 20244,
+   "202303": 22284,
+   "202304": 20790,
+   "202305": 20287,
+   "202306": 19621,
+   "202307": 18869,
+   "202308": 18659,
+   "202309": 18889,
+   "202310": 20166,
+   "202311": 21399,
+   "202312": 20995,
+   "202401": 20868,
+   "202402": 19117,
+   "202403": 20934,
+   "202404": 19430,
+   "202405": 20789,
+   "202406": 16968,
+   "202407": 17701,
+   "202408": 17810,
+   "202409": 17906,
+   "202410": 20815,
+   "202411": 21004,
+   "202412": 21061,
+   "202501": 21383,
+   "202502": 18932,
+   "202503": 20753,
+   "202504": 21173,
+   "202505": 21045,
+   "202506": 19327,
+   "202507": 19215,
+   "202508": 22116,
+   "202509": 22662,
+   "202510": 24726,
+   "202511": 24002,
+   "202512": 21694,
+   "202601": 22785,
+   "202602": 19066,
+   "202603": 25386,
+   "202604": 28660,
+   "202605": 24064,
+   "202606": 20258,
+   "202607": 19481,
+   "202608": 19283,
+   "202609": 23503,
+   "202610": 21960,
+   "202611": 20912
+  },
+  "Yuk_Hui": {
+   "202204": 1032,
+   "202205": 1284,
+   "202206": 1081,
+   "202207": 1050,
+   "202208": 1213,
+   "202209": 1258,
+   "202210": 1340,
+   "202211": 1394,
+   "202212": 1466,
+   "202301": 1252,
+   "202302": 1177,
+   "202303": 1606,
+   "202304": 1493,
+   "202305": 1670,
+   "202306": 1418,
+   "202307": 1603,
+   "202308": 1410,
+   "202309": 1668,
+   "202310": 1760,
+   "202311": 1846,
+   "202312": 1533,
+   "202401": 1913,
+   "202402": 2041,
+   "202403": 1864,
+   "202404": 2050,
+   "202405": 2405,
+   "202406": 1649,
+   "202407": 1842,
+   "202408": 2292,
+   "202409": 2081,
+   "202410": 2650,
+   "202411": 2624,
+   "202412": 2102,
+   "202501": 2356,
+   "202502": 2598,
+   "202503": 2428,
+   "202504": 2705,
+   "202505": 2365,
+   "202506": 2263,
+   "202507": 2222,
+   "202508": 2143,
+   "202509": 2702,
+   "202510": 3345,
+   "202511": 2891,
+   "202512": 2597,
+   "202601": 2799,
+   "202602": 2693,
+   "202603": 2890,
+   "202604": 2683,
+   "202605": 2926,
+   "202606": 2567,
+   "202607": 2410,
+   "202608": 2484,
+   "202609": 2524,
+   "202610": 2364,
+   "202611": 2551
+  },
+  "Gilles_Deleuze": {
+   "201507": 14753,
+   "201508": 15693,
+   "201509": 17314,
+   "201510": 20851,
+   "201511": 21899,
+   "201512": 19847,
+   "201601": 19103,
+   "201602": 18626,
+   "201603": 20398,
+   "201604": 19887,
+   "201605": 19324,
+   "201606": 15920,
+   "201607": 15360,
+   "201608": 16279,
+   "201609": 17951,
+   "201610": 20028,
+   "201611": 21763,
+   "201612": 20116,
+   "201701": 21115,
+   "201702": 20205,
+   "201703": 22704,
+   "201704": 20366,
+   "201705": 21182,
+   "201706": 16954,
+   "201707": 18193,
+   "201708": 17099,
+   "201709": 18123,
+   "201710": 21291,
+   "201711": 21781,
+   "201712": 19131,
+   "201801": 21787,
+   "201802": 20300,
+   "201803": 22654,
+   "201804": 20961,
+   "201805": 20858,
+   "201806": 17871,
+   "201807": 18405,
+   "201808": 18655,
+   "201809": 19508,
+   "201810": 21531,
+   "201811": 23429,
+   "201812": 23849,
+   "201901": 23020,
+   "201902": 23309,
+   "201903": 24242,
+   "201904": 25749,
+   "201905": 22000,
+   "201906": 19622,
+   "201907": 20525,
+   "201908": 21100,
+   "201909": 21911,
+   "201910": 26377,
+   "201911": 28426,
+   "201912": 22220,
+   "202001": 23567,
+   "202002": 23076,
+   "202003": 23842,
+   "202004": 30309,
+   "202005": 28009,
+   "202006": 23071,
+   "202007": 24649,
+   "202008": 25268,
+   "202009": 26262,
+   "202010": 27756,
+   "202011": 28682,
+   "202012": 27567,
+   "202101": 30384,
+   "202102": 29598,
+   "202103": 34718,
+   "202104": 33659,
+   "202105": 30737,
+   "202106": 26336,
+   "202107": 26484,
+   "202108": 27729,
+   "202109": 27520,
+   "202110": 28205,
+   "202111": 28074,
+   "202112": 27553,
+   "202201": 30088,
+   "202202": 26790,
+   "202203": 26787,
+   "202204": 25615,
+   "202205": 26803,
+   "202206": 23779,
+   "202207": 23675,
+   "202208": 23362,
+   "202209": 24285,
+   "202210": 24933,
+   "202211": 24681,
+   "202212": 24623,
+   "202301": 27923,
+   "202302": 29125,
+   "202303": 26196,
+   "202304": 24418,
+   "202305": 24737,
+   "202306": 22429,
+   "202307": 23347,
+   "202308": 24835,
+   "202309": 24457,
+   "202310": 24268,
+   "202311": 24344,
+   "202312": 24711,
+   "202401": 27084,
+   "202402": 23674,
+   "202403": 25707,
+   "202404": 23656,
+   "202405": 24103,
+   "202406": 21062,
+   "202407": 21170,
+   "202408": 21950,
+   "202409": 25571,
+   "202410": 25404,
+   "202411": 25189,
+   "202412": 23950,
+   "202501": 27474,
+   "202502": 24829,
+   "202503": 26007,
+   "202504": 24410,
+   "202505": 23735,
+   "202506": 23358,
+   "202507": 23498,
+   "202508": 22558,
+   "202509": 22991,
+   "202510": 27036,
+   "202511": 25009,
+   "202512": 23464,
+   "202601": 23949,
+   "202602": 22272,
+   "202603": 22756,
+   "202604": 23998,
+   "202605": 24078,
+   "202606": 22246,
+   "202607": 21356,
+   "202608": 22019,
+   "202609": 28664,
+   "202610": 24417,
+   "202611": 23383
+  },
+  "Hyperreality": {
+   "201507": 8164,
+   "201508": 12750,
+   "201509": 12306,
+   "201510": 13172,
+   "201511": 14431,
+   "201512": 12412,
+   "201601": 11894,
+   "201602": 12251,
+   "201603": 12673,
+   "201604": 14360,
+   "201605": 13701,
+   "201606": 10189,
+   "201607": 9945,
+   "201608": 11584,
+   "201609": 11383,
+   "201610": 18824,
+   "201611": 20071,
+   "201612": 15730,
+   "201701": 16481,
+   "201702": 14073,
+   "201703": 16741,
+   "201704": 17108,
+   "201705": 15553,
+   "201706": 11749,
+   "201707": 12121,
+   "201708": 11578,
+   "201709": 12005,
+   "201710": 15653,
+   "201711": 16120,
+   "201712": 14154,
+   "201801": 14774,
+   "201802": 14664,
+   "201803": 15573,
+   "201804": 15600,
+   "201805": 15481,
+   "201806": 12357,
+   "201807": 12464,
+   "201808": 11513,
+   "201809": 14026,
+   "201810": 14731,
+   "201811": 15174,
+   "201812": 13591,
+   "201901": 13412,
+   "201902": 12363,
+   "201903": 15752,
+   "201904": 17252,
+   "201905": 14452,
+   "201906": 11616,
+   "201907": 10947,
+   "201908": 10950,
+   "201909": 13096,
+   "201910": 15255,
+   "201911": 15257,
+   "201912": 13764,
+   "202001": 13023,
+   "202002": 12139,
+   "202003": 12560,
+   "202004": 15580,
+   "202005": 19225,
+   "202006": 17154,
+   "202007": 19140,
+   "202008": 12073,
+   "202009": 15570,
+   "202010": 16418,
+   "202011": 16101,
+   "202012": 15139,
+   "202101": 15802,
+   "202102": 14229,
+   "202103": 18307,
+   "202104": 14188,
+   "202105": 14503,
+   "202106": 13061,
+   "202107": 13585,
+   "202108": 11967,
+   "202109": 18645,
+   "202110": 13988,
+   "202111": 14089,
+   "202112": 13562,
+   "202201": 13496,
+   "202202": 12107,
+   "202203": 15189,
+   "202204": 13904,
+   "202205": 14484,
+   "202206": 12359,
+   "202207": 11373,
+   "202208": 11361,
+   "202209": 11204,
+   "202210": 11164,
+   "202211": 14597,
+   "202212": 13307,
+   "202301": 14291,
+   "202302": 15067,
+   "202303": 15554,
+   "202304": 13562,
+   "202305": 14075,
+   "202306": 12843,
+   "202307": 12255,
+   "202308": 12131,
+   "202309": 12257,
+   "202310": 14549,
+   "202311": 13923,
+   "202312": 14060,
+   "202401": 15447,
+   "202402": 14542,
+   "202403": 16706,
+   "202404": 13837,
+   "202405": 15942,
+   "202406": 12545,
+   "202407": 12659,
+   "202408": 11637,
+   "202409": 11573,
+   "202410": 13600,
+   "202411": 13398,
+   "202412": 12500,
+   "202501": 12744,
+   "202502": 13225,
+   "202503": 29989,
+   "202504": 14184,
+   "202505": 12418,
+   "202506": 10306,
+   "202507": 10533,
+   "202508": 13713,
+   "202509": 13849,
+   "202510": 13224,
+   "202511": 11117,
+   "202512": 9956,
+   "202601": 11091,
+   "202602": 10382,
+   "202603": 14215,
+   "202604": 12357,
+   "202605": 11747,
+   "202606": 10422,
+   "202607": 10054,
+   "202608": 10431,
+   "202609": 12172,
+   "202610": 12075,
+   "202611": 10635
+  }
+ },
+ "views_peak": {
+  "Accelerationism": [
+   "202502",
+   78322
+  ],
+  "Hauntology": [
+   "201907",
+   32910
+  ],
+  "Capitalist_Realism": [
+   "202109",
+   44291
+  ],
+  "Corecore": [
+   "202403",
+   19575
+  ],
+  "Hyperstition": [
+   "202611",
+   7614
+  ],
+  "Technofeudalism": [
+   "202611",
+   11902
+  ],
+  "Nick_Land": [
+   "202510",
+   91831
+  ],
+  "Mark_Fisher": [
+   "201701",
+   76531
+  ],
+  "Jean_Baudrillard": [
+   "202009",
+   31471
+  ],
+  "Yuk_Hui": [
+   "202510",
+   3345
+  ],
+  "Gilles_Deleuze": [
+   "202103",
+   34718
+  ],
+  "Hyperreality": [
+   "202503",
+   29989
+  ]
+ },
+ "fetched": "December 21, 2026"
+}
