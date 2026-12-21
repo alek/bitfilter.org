@@ -309,17 +309,30 @@ function openLinksInNewTabs() {
 // (the element named by data-paginate-label, or the list's previous sibling). Without JavaScript every item shows.
 // data-paginate="fit" sizes each page to what fits in the window without scrolling (at least one row),
 // and recomputes the pages when the window is resized.
-function fitBreaks(items) {
-  const fits = () => document.documentElement.scrollHeight <= innerHeight + 1;
+// Every page shows at least FIT_MIN articles (issue rows don't count), even if that means scrolling.
+const FIT_MIN = 4;
+function fitBreaks(items, host) {
+  const root = document.documentElement;
+  // Measure the content's own height against the layout viewport. The spread's min-height (in svh) is
+  // switched off while measuring: iOS Safari can size svh differently from the viewport, which made
+  // every row look like overflow and left one article per page on iPad.
+  const saved = host?.style.minHeight;
+  if (host) host.style.minHeight = '0px';
+  const viewport = root.clientHeight || innerHeight;
+  const fits = () => root.scrollHeight <= viewport + 1;
+  const isArticle = (li) => !li.classList.contains('z-toc-issue');
   const breaks = [0];
   items.forEach((li) => { li.hidden = true; });
-  for (let i = 0, start = 0; i < items.length; i++) {
+  for (let i = 0, start = 0, articles = 0; i < items.length; i++) {
     items[i].hidden = false;
-    if (i > start && !fits()) {
+    if (i > start && articles >= FIT_MIN && !fits()) {
       for (let j = start; j < i; j++) items[j].hidden = true;
       breaks.push(start = i);
+      articles = 0;
     }
+    if (isArticle(items[i])) articles++;
   }
+  if (host) host.style.minHeight = saved;
   return breaks;
 }
 
@@ -375,7 +388,7 @@ function paginate(list) {
     let fitted = false;
     const refit = () => {
       const first = starts[page - 1] ?? 0;
-      starts = fitBreaks(items);
+      starts = fitBreaks(items, list.closest('.z-spread'));
       pages = starts.length;
       // The first fit keeps the ?page= from the address; later ones keep the first visible article.
       if (fitted) page = starts.findLastIndex((s) => s <= first) + 1;

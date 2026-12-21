@@ -156,7 +156,7 @@ html { scroll-padding-bottom: 48px; }
 
 /* Homepage: on short windows the masthead gives up height so the article list still fits without scrolling. */
 .z-spread:has([data-paginate="fit"]) k-display svg { max-height: min(calc(100svh - 170px), 30svh); }
-@media (max-height: 820px) and (min-width: 721px) {
+@media (max-height: 900px) and (min-width: 721px) {
   .z-spread:has([data-paginate="fit"]) { gap: calc(var(--k-u) * 3); }
   .z-spread:has([data-paginate="fit"]) k-display svg { max-height: 18svh; }
   .z-spread:has([data-paginate="fit"]) .z-toc--large a { padding-block: 8px; }
@@ -172,4 +172,11 @@ html { scroll-padding-bottom: 48px; }
   .z-toc a { grid-template-columns: 4ch minmax(0, 1fr); row-gap: 2px; }
   .z-toc a > .k-note:last-child { grid-column: 2; }
   .z-toc-sub { white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+}
+/* Phones: a smaller masthead and one-line subtitles so the list shows at least four articles. */
+@media (max-width: 720px) {
+  .z-spread:has([data-paginate="fit"]) { gap: calc(var(--k-u) * 3); }
+  .z-spread:has([data-paginate="fit"]) k-display svg { max-height: 14svh; }
+  .z-spread:has([data-paginate="fit"]) .z-toc--large a { padding-block: 8px; }
+  [data-paginate="fit"] .z-toc-sub { -webkit-line-clamp: 1; }
 }
