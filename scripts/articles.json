@@ -474,6 +474,12 @@
    "number": 7,
    "title": "NeurIPS 2026, read for newcomers: the three-city conference, the review flood, reasoning by reinforcement, agents, interpretability, flows and diffusion language models, world models, learning theory, science and the new science of evaluation",
    "date": "December 21, 2026"
+  },
+  {
+   "issue": 6,
+   "number": 9,
+   "title": "Where long-running agents break: compounding error, context rot, goal drift, specification gaming, coordination failure and what the evidence says works",
+   "date": "December 21, 2026"
   }
  ]
 }
