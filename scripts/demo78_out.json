@@ -1,0 +1,1052 @@
+{
+ "thread": {
+  "id": 50977627,
+  "title": "Ask HN: What are your predictions for 2027?",
+  "author": "csomar",
+  "created_at": "2026-12-20T15:06:01.000Z",
+  "points": 681,
+  "comments": 1395,
+  "top_level": 485,
+  "authors": 944,
+  "max_depth": 14,
+  "words": 82930,
+  "top_words": 38508,
+  "largest_subthreads": [
+   [
+    "a_f",
+    169
+   ],
+   [
+    "burger_moon",
+    151
+   ],
+   [
+    "jrflo",
+    55
+   ],
+   [
+    "bananaflag",
+    54
+   ],
+   [
+    "eclipticplane",
+    54
+   ],
+   [
+    "ilamont",
+    25
+   ],
+   [
+    "losvedir",
+    22
+   ],
+   [
+    "criemen",
+    20
+   ]
+  ],
+  "prediction_items": 1828,
+  "items_mentioning_ai": 765,
+  "top_level_mentioning_ai": 326,
+  "items_with_number": 387,
+  "items_hedged": 133
+ },
+ "topics": [
+  {
+   "key": "capability",
+   "name": "Capability, RSI and AGI",
+   "items": 75,
+   "items_mentioning_ai": 64,
+   "authors": 63
+  },
+  {
+   "key": "math",
+   "name": "Mathematics, proof and complexity",
+   "items": 92,
+   "items_mentioning_ai": 44,
+   "authors": 68
+  },
+  {
+   "key": "science",
+   "name": "Science, medicine and energy",
+   "items": 87,
+   "items_mentioning_ai": 54,
+   "authors": 70
+  },
+  {
+   "key": "security",
+   "name": "Cybersecurity",
+   "items": 115,
+   "items_mentioning_ai": 46,
+   "authors": 95
+  },
+  {
+   "key": "crypto",
+   "name": "Cryptography",
+   "items": 26,
+   "items_mentioning_ai": 4,
+   "authors": 16
+  },
+  {
+   "key": "local",
+   "name": "Local and open-weight models",
+   "items": 71,
+   "items_mentioning_ai": 65,
+   "authors": 60
+  },
+  {
+   "key": "hardware",
+   "name": "Chips, memory, energy and data centers",
+   "items": 101,
+   "items_mentioning_ai": 54,
+   "authors": 77
+  },
+  {
+   "key": "economy",
+   "name": "The AI economy and the bubble",
+   "items": 123,
+   "items_mentioning_ai": 65,
+   "authors": 90
+  },
+  {
+   "key": "labor",
+   "name": "Jobs and software engineering",
+   "items": 142,
+   "items_mentioning_ai": 68,
+   "authors": 108
+  },
+  {
+   "key": "agents",
+   "name": "Agents and interfaces",
+   "items": 76,
+   "items_mentioning_ai": 70,
+   "authors": 62
+  },
+  {
+   "key": "robotics",
+   "name": "Robots, vehicles and drones",
+   "items": 63,
+   "items_mentioning_ai": 16,
+   "authors": 48
+  },
+  {
+   "key": "information",
+   "name": "Scams, slop, identity and trust",
+   "items": 66,
+   "items_mentioning_ai": 28,
+   "authors": 50
+  },
+  {
+   "key": "governance",
+   "name": "Regulation and governance of AI",
+   "items": 91,
+   "items_mentioning_ai": 64,
+   "authors": 74
+  },
+  {
+   "key": "safety",
+   "name": "Catastrophe, alignment and misuse",
+   "items": 37,
+   "items_mentioning_ai": 28,
+   "authors": 31
+  },
+  {
+   "key": "culture",
+   "name": "Media and culture",
+   "items": 54,
+   "items_mentioning_ai": 36,
+   "authors": 45
+  },
+  {
+   "key": "geopolitics",
+   "name": "Politics and geopolitics (not about AI)",
+   "items": 146,
+   "items_mentioning_ai": 21,
+   "authors": 92
+  }
+ ],
+ "history": [
+  {
+   "year": 2010,
+   "id": 1025681,
+   "top_level": 43,
+   "all": 189,
+   "ai_share": 0.046511627906976744,
+   "security_share": 0.06976744186046512,
+   "crypto_share": 0.023255813953488372
+  },
+  {
+   "year": 2011,
+   "id": 1970023,
+   "top_level": 17,
+   "all": 66,
+   "ai_share": 0.0,
+   "security_share": 0.058823529411764705,
+   "crypto_share": 0.0
+  },
+  {
+   "year": 2012,
+   "id": 3395201,
+   "top_level": 17,
+   "all": 27,
+   "ai_share": 0.058823529411764705,
+   "security_share": 0.0,
+   "crypto_share": 0.058823529411764705
+  },
+  {
+   "year": 2014,
+   "id": 6994370,
+   "top_level": 32,
+   "all": 61,
+   "ai_share": 0.03125,
+   "security_share": 0.125,
+   "crypto_share": 0.3125
+  },
+  {
+   "year": 2015,
+   "id": 8822723,
+   "top_level": 33,
+   "all": 66,
+   "ai_share": 0.12121212121212122,
+   "security_share": 0.12121212121212122,
+   "crypto_share": 0.06060606060606061
+  },
+  {
+   "year": 2016,
+   "id": 10809767,
+   "top_level": 5,
+   "all": 6,
+   "ai_share": 0.2,
+   "security_share": 0.0,
+   "crypto_share": 0.0
+  },
+  {
+   "year": 2018,
+   "id": 16007988,
+   "top_level": 5,
+   "all": 13,
+   "ai_share": 0.2,
+   "security_share": 0.4,
+   "crypto_share": 0.4
+  },
+  {
+   "year": 2019,
+   "id": 18753859,
+   "top_level": 0,
+   "all": 0,
+   "ai_share": null,
+   "security_share": null,
+   "crypto_share": null
+  },
+  {
+   "year": 2020,
+   "id": 21802596,
+   "top_level": 8,
+   "all": 9,
+   "ai_share": 0.25,
+   "security_share": 0.125,
+   "crypto_share": 0.125
+  },
+  {
+   "year": 2021,
+   "id": 25594068,
+   "top_level": 132,
+   "all": 427,
+   "ai_share": 0.05303030303030303,
+   "security_share": 0.06818181818181818,
+   "crypto_share": 0.20454545454545456
+  },
+  {
+   "year": 2022,
+   "id": 29746236,
+   "top_level": 85,
+   "all": 233,
+   "ai_share": 0.11764705882352941,
+   "security_share": 0.07058823529411765,
+   "crypto_share": 0.2823529411764706
+  },
+  {
+   "year": 2023,
+   "id": 34125628,
+   "top_level": 227,
+   "all": 747,
+   "ai_share": 0.3964757709251101,
+   "security_share": 0.039647577092511016,
+   "crypto_share": 0.1762114537444934
+  },
+  {
+   "year": 2024,
+   "id": 38777115,
+   "top_level": 43,
+   "all": 137,
+   "ai_share": 0.3953488372093023,
+   "security_share": 0.0,
+   "crypto_share": 0.11627906976744186
+  },
+  {
+   "year": 2025,
+   "id": 42490343,
+   "top_level": 168,
+   "all": 576,
+   "ai_share": 0.47023809523809523,
+   "security_share": 0.05952380952380952,
+   "crypto_share": 0.15476190476190477
+  },
+  {
+   "year": 2026,
+   "id": 46297348,
+   "top_level": 71,
+   "all": 198,
+   "ai_share": 0.5211267605633803,
+   "security_share": 0.014084507042253521,
+   "crypto_share": 0.09859154929577464
+  },
+  {
+   "year": 2027,
+   "id": 50977627,
+   "top_level": 473,
+   "all": 1395,
+   "ai_share": 0.6342494714587738,
+   "security_share": 0.18604651162790697,
+   "crypto_share": 0.046511627906976744
+  }
+ ],
+ "metr": {
+  "points": [
+   {
+    "model": "gpt2",
+    "date": "2019-02-14",
+    "sota": true,
+    "p50_min": 0.053778,
+    "lo": 0.009994,
+    "hi": 0.141825,
+    "p80_min": 0.0128
+   },
+   {
+    "model": "davinci_002",
+    "date": "2020-05-28",
+    "sota": true,
+    "p50_min": 0.144057,
+    "lo": 0.093319,
+    "hi": 0.221209,
+    "p80_min": 0.056238
+   },
+   {
+    "model": "gpt_3_5_turbo_instruct",
+    "date": "2022-03-15",
+    "sota": true,
+    "p50_min": 0.599247,
+    "lo": 0.255148,
+    "hi": 1.115905,
+    "p80_min": 0.25538
+   },
+   {
+    "model": "gpt_4",
+    "date": "2023-03-14",
+    "sota": true,
+    "p50_min": 3.987428,
+    "lo": 1.93292,
+    "hi": 7.995283,
+    "p80_min": 0.889561
+   },
+   {
+    "model": "gpt_4_1106_inspect",
+    "date": "2023-11-06",
+    "sota": true,
+    "p50_min": 4.044959,
+    "lo": 1.866859,
+    "hi": 8.443226,
+    "p80_min": 0.783032
+   },
+   {
+    "model": "claude_3_opus_inspect",
+    "date": "2024-03-04",
+    "sota": false,
+    "p50_min": 3.952262,
+    "lo": 1.706313,
+    "hi": 8.76484,
+    "p80_min": 0.638973
+   },
+   {
+    "model": "gpt_4_turbo_inspect",
+    "date": "2024-04-09",
+    "sota": false,
+    "p50_min": 3.732787,
+    "lo": 1.980046,
+    "hi": 6.736613,
+    "p80_min": 0.927933
+   },
+   {
+    "model": "gpt_4o_inspect",
+    "date": "2024-05-13",
+    "sota": true,
+    "p50_min": 6.991195,
+    "lo": 4.001482,
+    "hi": 12.905741,
+    "p80_min": 1.267009
+   },
+   {
+    "model": "claude_3_5_sonnet_20240620_inspect",
+    "date": "2024-06-20",
+    "sota": true,
+    "p50_min": 11.395377,
+    "lo": 5.489734,
+    "hi": 22.384214,
+    "p80_min": 1.671757
+   },
+   {
+    "model": "o1_preview",
+    "date": "2024-09-12",
+    "sota": true,
+    "p50_min": 20.326586,
+    "lo": 11.716193,
+    "hi": 33.379877,
+    "p80_min": 4.420545
+   },
+   {
+    "model": "claude_3_5_sonnet_20241022_inspect",
+    "date": "2024-10-22",
+    "sota": true,
+    "p50_min": 20.522872,
+    "lo": 10.144026,
+    "hi": 40.82028,
+    "p80_min": 2.595677
+   },
+   {
+    "model": "o1_inspect",
+    "date": "2024-12-05",
+    "sota": true,
+    "p50_min": 38.831588,
+    "lo": 21.164512,
+    "hi": 64.95249,
+    "p80_min": 7.090121
+   },
+   {
+    "model": "claude_3_7_sonnet_inspect",
+    "date": "2025-02-24",
+    "sota": true,
+    "p50_min": 60.388937,
+    "lo": 33.006168,
+    "hi": 104.226017,
+    "p80_min": 12.09179
+   },
+   {
+    "model": "o3_inspect",
+    "date": "2025-04-16",
+    "sota": true,
+    "p50_min": 119.732634,
+    "lo": 74.615398,
+    "hi": 190.943818,
+    "p80_min": 29.981603
+   },
+   {
+    "model": "claude_4_opus_inspect",
+    "date": "2025-05-22",
+    "sota": false,
+    "p50_min": 100.366123,
+    "lo": 59.994073,
+    "hi": 163.454074,
+    "p80_min": 20.429752
+   },
+   {
+    "model": "claude_4_1_opus_inspect",
+    "date": "2025-08-05",
+    "sota": false,
+    "p50_min": 100.472004,
+    "lo": 59.272391,
+    "hi": 159.451918,
+    "p80_min": 23.455761
+   },
+   {
+    "model": "gpt_5_2025_08_07_inspect",
+    "date": "2025-08-07",
+    "sota": true,
+    "p50_min": 203.012577,
+    "lo": 112.641357,
+    "hi": 405.551565,
+    "p80_min": 38.312431
+   },
+   {
+    "model": "gemini_3_pro",
+    "date": "2025-11-18",
+    "sota": true,
+    "p50_min": 224.325884,
+    "lo": 139.565157,
+    "hi": 379.235434,
+    "p80_min": 54.142849
+   },
+   {
+    "model": "gpt_5_1_codex_max_inspect",
+    "date": "2025-11-19",
+    "sota": false,
+    "p50_min": 223.714694,
+    "lo": 134.31077,
+    "hi": 396.206723,
+    "p80_min": 50.632499
+   },
+   {
+    "model": "claude_opus_4_5_inspect",
+    "date": "2025-11-24",
+    "sota": true,
+    "p50_min": 292.994594,
+    "lo": 161.717714,
+    "hi": 623.704698,
+    "p80_min": 49.430584
+   },
+   {
+    "model": "gpt_5_2",
+    "date": "2025-12-11",
+    "sota": true,
+    "p50_min": 352.249302,
+    "lo": 198.067494,
+    "hi": 815.177445,
+    "p80_min": 66.002649
+   },
+   {
+    "model": "claude_opus_4_6_inspect",
+    "date": "2026-02-05",
+    "sota": true,
+    "p50_min": 718.80683,
+    "lo": 316.685725,
+    "hi": 3633.786163,
+    "p80_min": 69.874587
+   },
+   {
+    "model": "gpt_5_3_codex",
+    "date": "2026-02-05",
+    "sota": false,
+    "p50_min": 349.530732,
+    "lo": 194.913134,
+    "hi": 816.351994,
+    "p80_min": 54.739407
+   },
+   {
+    "model": "gemini_3_1_pro",
+    "date": "2026-02-19",
+    "sota": false,
+    "p50_min": 384.147435,
+    "lo": 233.50073,
+    "hi": 694.750898,
+    "p80_min": 89.801503
+   },
+   {
+    "model": "gpt_5_4",
+    "date": "2026-03-05",
+    "sota": false,
+    "p50_min": 341.735276,
+    "lo": 186.581591,
+    "hi": 768.779526,
+    "p80_min": 53.877851
+   },
+   {
+    "model": "claude_mythos_preview_early_inspect",
+    "date": "2026-04-07",
+    "sota": true,
+    "p50_min": 1044.780145,
+    "lo": 508.876789,
+    "hi": 3304.261235,
+    "p80_min": 185.911829
+   }
+  ],
+  "fit_n": 14,
+  "doubling_days_point": 128.66540380634743,
+  "doubling_days_p10_p50_p90": [
+   103.55297596150562,
+   127.26046475031325,
+   151.4132088711038
+  ],
+  "metr_published": {
+   "all_time_stitched": {
+    "point_estimate": 187.778
+   },
+   "from_2023_on": {
+    "ci_high": 158.012,
+    "ci_low": 104.428,
+    "point_estimate": 128.744
+   }
+  },
+  "horizon_hours_end2026": [
+   22.641343744326996,
+   43.3898561622245,
+   94.3316212420419
+  ],
+  "horizon_hours_mid2027": [
+   52.764260624519785,
+   116.9134320550736,
+   317.68166313220695
+  ],
+  "horizon_hours_end2027": [
+   122.65635156555246,
+   318.49883871209227,
+   1080.3448591996505
+  ],
+  "factor_per_year_at_3p6_months": 10.079368399158984,
+  "factor_per_year_at_fit": 7.154041227187907
+ },
+ "nvd_quarterly": [
+  {
+   "quarter": "2016Q1",
+   "published": 1397,
+   "partial": false
+  },
+  {
+   "quarter": "2016Q2",
+   "published": 1791,
+   "partial": false
+  },
+  {
+   "quarter": "2016Q3",
+   "published": 1725,
+   "partial": false
+  },
+  {
+   "quarter": "2016Q4",
+   "published": 1604,
+   "partial": false
+  },
+  {
+   "quarter": "2017Q1",
+   "published": 3587,
+   "partial": false
+  },
+  {
+   "quarter": "2017Q2",
+   "published": 6790,
+   "partial": false
+  },
+  {
+   "quarter": "2017Q3",
+   "published": 4108,
+   "partial": false
+  },
+  {
+   "quarter": "2017Q4",
+   "published": 3628,
+   "partial": false
+  },
+  {
+   "quarter": "2018Q1",
+   "published": 5359,
+   "partial": false
+  },
+  {
+   "quarter": "2018Q2",
+   "published": 4678,
+   "partial": false
+  },
+  {
+   "quarter": "2018Q3",
+   "published": 4452,
+   "partial": false
+  },
+  {
+   "quarter": "2018Q4",
+   "published": 3665,
+   "partial": false
+  },
+  {
+   "quarter": "2019Q1",
+   "published": 4156,
+   "partial": false
+  },
+  {
+   "quarter": "2019Q2",
+   "published": 4163,
+   "partial": false
+  },
+  {
+   "quarter": "2019Q3",
+   "published": 5237,
+   "partial": false
+  },
+  {
+   "quarter": "2019Q4",
+   "published": 5382,
+   "partial": false
+  },
+  {
+   "quarter": "2020Q1",
+   "published": 5140,
+   "partial": false
+  },
+  {
+   "quarter": "2020Q2",
+   "published": 5123,
+   "partial": false
+  },
+  {
+   "quarter": "2020Q3",
+   "published": 4329,
+   "partial": false
+  },
+  {
+   "quarter": "2020Q4",
+   "published": 4630,
+   "partial": false
+  },
+  {
+   "quarter": "2021Q1",
+   "published": 5030,
+   "partial": false
+  },
+  {
+   "quarter": "2021Q2",
+   "published": 5375,
+   "partial": false
+  },
+  {
+   "quarter": "2021Q3",
+   "published": 5779,
+   "partial": false
+  },
+  {
+   "quarter": "2021Q4",
+   "published": 5766,
+   "partial": false
+  },
+  {
+   "quarter": "2022Q1",
+   "published": 6316,
+   "partial": false
+  },
+  {
+   "quarter": "2022Q2",
+   "published": 6429,
+   "partial": false
+  },
+  {
+   "quarter": "2022Q3",
+   "published": 6888,
+   "partial": false
+  },
+  {
+   "quarter": "2022Q4",
+   "published": 6798,
+   "partial": false
+  },
+  {
+   "quarter": "2023Q1",
+   "published": 7822,
+   "partial": false
+  },
+  {
+   "quarter": "2023Q2",
+   "published": 7502,
+   "partial": false
+  },
+  {
+   "quarter": "2023Q3",
+   "published": 7709,
+   "partial": false
+  },
+  {
+   "quarter": "2023Q4",
+   "published": 7916,
+   "partial": false
+  },
+  {
+   "quarter": "2024Q1",
+   "published": 8905,
+   "partial": false
+  },
+  {
+   "quarter": "2024Q2",
+   "published": 12011,
+   "partial": false
+  },
+  {
+   "quarter": "2024Q3",
+   "published": 8659,
+   "partial": false
+  },
+  {
+   "quarter": "2024Q4",
+   "published": 11129,
+   "partial": false
+  },
+  {
+   "quarter": "2025Q1",
+   "published": 12412,
+   "partial": false
+  },
+  {
+   "quarter": "2025Q2",
+   "published": 12205,
+   "partial": false
+  },
+  {
+   "quarter": "2025Q3",
+   "published": 12207,
+   "partial": false
+  },
+  {
+   "quarter": "2025Q4",
+   "published": 13148,
+   "partial": false
+  },
+  {
+   "quarter": "2026Q1",
+   "published": 16255,
+   "partial": false
+  },
+  {
+   "quarter": "2026Q2",
+   "published": 20871,
+   "partial": false
+  },
+  {
+   "quarter": "2026Q3",
+   "published": 37712,
+   "partial": false
+  },
+  {
+   "quarter": "2026Q4",
+   "published": 50748,
+   "partial": true
+  }
+ ],
+ "nvd_yearly": {
+  "2016": 6517,
+  "2017": 18113,
+  "2018": 18154,
+  "2019": 18938,
+  "2020": 19222,
+  "2021": 21950,
+  "2022": 26431,
+  "2023": 30949,
+  "2024": 40704,
+  "2025": 49972,
+  "2026": 125586
+ },
+ "kev_yearly": {
+  "2021": 311,
+  "2022": 555,
+  "2023": 187,
+  "2024": 186,
+  "2025": 245,
+  "2026": 377
+ },
+ "kev_catalog": {
+  "version": "2026.12.18",
+  "released": "2026-12-18T19:46:51.5617Z",
+  "count": 1861
+ },
+ "kev_same_year_cve": {
+  "2021": 120,
+  "2022": 91,
+  "2023": 121,
+  "2024": 116,
+  "2025": 151,
+  "2026": 270
+ },
+ "track_record_hnpredictions": [
+  {
+   "year": 2009,
+   "graded": 57,
+   "true": 23,
+   "partial": 5,
+   "false": 29,
+   "clean_rate": 0.40350877192982454,
+   "half_credit_rate": 0.4473684210526316,
+   "wilson95": [
+    0.28617323526539984,
+    0.5330294155524615
+   ]
+  },
+  {
+   "year": 2011,
+   "graded": 42,
+   "true": 16,
+   "partial": 9,
+   "false": 17,
+   "clean_rate": 0.38095238095238093,
+   "half_credit_rate": 0.4880952380952381,
+   "wilson95": [
+    0.24999520898785943,
+    0.5318623178000363
+   ]
+  },
+  {
+   "year": 2012,
+   "graded": 42,
+   "true": 19,
+   "partial": 1,
+   "false": 22,
+   "clean_rate": 0.4523809523809524,
+   "half_credit_rate": 0.4642857142857143,
+   "wilson95": [
+    0.3122316381863852,
+    0.6005113725287732
+   ]
+  },
+  {
+   "year": 2013,
+   "graded": 48,
+   "true": 20,
+   "partial": 6,
+   "false": 22,
+   "clean_rate": 0.4166666666666667,
+   "half_credit_rate": 0.4791666666666667,
+   "wilson95": [
+    0.28849459734577015,
+    0.5571891778463536
+   ]
+  },
+  {
+   "year": 2014,
+   "graded": 202,
+   "true": 84,
+   "partial": 14,
+   "false": 104,
+   "clean_rate": 0.4158415841584158,
+   "half_credit_rate": 0.4504950495049505,
+   "wilson95": [
+    0.3500623320532141,
+    0.484762115483144
+   ]
+  },
+  {
+   "year": 2015,
+   "graded": 165,
+   "true": 74,
+   "partial": 16,
+   "false": 75,
+   "clean_rate": 0.4484848484848485,
+   "half_credit_rate": 0.49696969696969695,
+   "wilson95": [
+    0.3746292007371486,
+    0.5246847124216936
+   ]
+  },
+  {
+   "year": 2016,
+   "graded": 208,
+   "true": 82,
+   "partial": 25,
+   "false": 101,
+   "clean_rate": 0.3942307692307692,
+   "half_credit_rate": 0.4543269230769231,
+   "wilson95": [
+    0.33031278087288396,
+    0.4619848603836021
+   ]
+  },
+  {
+   "year": 2017,
+   "graded": 52,
+   "true": 24,
+   "partial": 9,
+   "false": 19,
+   "clean_rate": 0.46153846153846156,
+   "half_credit_rate": 0.5480769230769231,
+   "wilson95": [
+    0.3334025986239788,
+    0.5949662160231659
+   ]
+  },
+  {
+   "year": 2018,
+   "graded": 104,
+   "true": 56,
+   "partial": 9,
+   "false": 39,
+   "clean_rate": 0.5384615384615384,
+   "half_credit_rate": 0.5817307692307693,
+   "wilson95": [
+    0.4429913038287475,
+    0.6311915717962432
+   ]
+  },
+  {
+   "year": 2019,
+   "graded": 186,
+   "true": 87,
+   "partial": 18,
+   "false": 81,
+   "clean_rate": 0.46774193548387094,
+   "half_credit_rate": 0.5161290322580645,
+   "wilson95": [
+    0.39741355505347903,
+    0.539375852536849
+   ]
+  },
+  {
+   "year": 2020,
+   "graded": 224,
+   "true": 89,
+   "partial": 29,
+   "false": 106,
+   "clean_rate": 0.39732142857142855,
+   "half_credit_rate": 0.46205357142857145,
+   "wilson95": [
+    0.3354881847279615,
+    0.4626171656558139
+   ]
+  },
+  {
+   "year": 2021,
+   "graded": 517,
+   "true": 214,
+   "partial": 61,
+   "false": 242,
+   "clean_rate": 0.41392649903288203,
+   "half_credit_rate": 0.47292069632495165,
+   "wilson95": [
+    0.37225654066319064,
+    0.4568661715011219
+   ]
+  },
+  {
+   "year": 2022,
+   "graded": 830,
+   "true": 313,
+   "partial": 109,
+   "false": 408,
+   "clean_rate": 0.37710843373493974,
+   "half_credit_rate": 0.4427710843373494,
+   "wilson95": [
+    0.3447729380248166,
+    0.4105762793805034
+   ]
+  },
+  {
+   "year": 2023,
+   "graded": 1522,
+   "true": 517,
+   "partial": 197,
+   "false": 808,
+   "clean_rate": 0.3396846254927727,
+   "half_credit_rate": 0.4044021024967148,
+   "wilson95": [
+    0.316321071654244,
+    0.36385542897334405
+   ]
+  },
+  {
+   "year": 2024,
+   "graded": 537,
+   "true": 211,
+   "partial": 54,
+   "false": 272,
+   "clean_rate": 0.3929236499068901,
+   "half_credit_rate": 0.44320297951582865,
+   "wilson95": [
+    0.35251515916575576,
+    0.43485326811498587
+   ]
+  },
+  {
+   "year": 2025,
+   "graded": 714,
+   "true": 302,
+   "partial": 98,
+   "false": 314,
+   "clean_rate": 0.42296918767507,
+   "half_credit_rate": 0.49159663865546216,
+   "wilson95": [
+    0.3872384522186656,
+    0.4595243990844631
+   ]
+  }
+ ]
+}
