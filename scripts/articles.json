@@ -486,6 +486,12 @@
    "number": 9,
    "title": "Where long-running agents break: compounding error, context rot, goal drift, specification gaming, coordination failure and what the evidence says works",
    "date": "December 21, 2026"
+  },
+  {
+   "issue": 6,
+   "number": 10,
+   "title": "Site operators against AI crawlers and agents: tarpits, labyrinths, proof of work, poisoning, deception and in-band signals, and what the measurements show",
+   "date": "December 21, 2026"
   }
  ]
 }
