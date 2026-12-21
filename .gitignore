@@ -30,3 +30,4 @@ server/search/index.json
 server/search/vectors.bin
 server/search/model/
 scripts/demo82_cache/
+scripts/demo81_cache/

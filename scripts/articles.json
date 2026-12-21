@@ -477,6 +477,12 @@
   },
   {
    "issue": 6,
+   "number": 8,
+   "title": "Modular learning and model composition: mixtures of experts, adapter libraries, weight-space merging, routers over models and the question of whether networks really come apart",
+   "date": "December 21, 2026"
+  },
+  {
+   "issue": 6,
    "number": 9,
    "title": "Where long-running agents break: compounding error, context rot, goal drift, specification gaming, coordination failure and what the evidence says works",
    "date": "December 21, 2026"
