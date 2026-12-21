@@ -468,6 +468,12 @@
    "number": 6,
    "title": "Models that do not generate: joint-embedding predictive architectures, typed judgment models and the other alternatives to next-token prediction",
    "date": "December 21, 2026"
+  },
+  {
+   "issue": 6,
+   "number": 7,
+   "title": "NeurIPS 2026, read for newcomers: the three-city conference, the review flood, reasoning by reinforcement, agents, interpretability, flows and diffusion language models, world models, learning theory, science and the new science of evaluation",
+   "date": "December 21, 2026"
   }
  ]
 }
