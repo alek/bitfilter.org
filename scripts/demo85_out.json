@@ -1,0 +1,8052 @@
+{
+ "thread": {
+  "id": 51008021,
+  "title": "Ask HN: Best book you read in 2026?",
+  "posted": "2026-12-22T15:24:53.000Z",
+  "points": 283,
+  "comments": 437,
+  "top_level": 201,
+  "authors": 300,
+  "words": 20675,
+  "max_depth": 6,
+  "fetched": "2026-12-23"
+ },
+ "books": {
+  "catalog": 404,
+  "named": 404,
+  "pairs": 615,
+  "single_user_books": 301,
+  "top10_pair_share": 0.12845528455284552,
+  "missing_from_text": []
+ },
+ "ranked": [
+  {
+   "title": "Dungeon Crawler Carl",
+   "author": "Matt Dinniman",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 15,
+   "users": 14,
+   "top_users": 9,
+   "ids": [
+    51013183,
+    51013456,
+    51016600,
+    51014587,
+    51015871,
+    51016445,
+    51016794,
+    51013723,
+    51014172,
+    51014221,
+    51015785,
+    51016860
+   ],
+   "year": 2020,
+   "ol": "/works/OL24593432W"
+  },
+  {
+   "title": "The Power Broker",
+   "author": "Robert A. Caro",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 9,
+   "users": 8,
+   "top_users": 1,
+   "ids": [
+    51012875,
+    51013009,
+    51014446,
+    51014813,
+    51015698,
+    51017313,
+    51018433,
+    51015760,
+    51013845
+   ],
+   "year": 1974,
+   "ol": "/works/OL4195860W"
+  },
+  {
+   "title": "Lonesome Dove",
+   "author": "Larry McMurtry",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 8,
+   "users": 8,
+   "top_users": 6,
+   "ids": [
+    51013541,
+    51014236,
+    51015487,
+    51014812,
+    51015008,
+    51015185,
+    51016801,
+    51017585
+   ],
+   "year": 1985,
+   "ol": "/works/OL134601W"
+  },
+  {
+   "title": "The Culture novels",
+   "author": "Iain M. Banks",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 8,
+   "users": 8,
+   "top_users": 2,
+   "ids": [
+    51013992,
+    51015118,
+    51015834,
+    51016214,
+    51017320,
+    51017622,
+    51017702,
+    51016265
+   ],
+   "year": 1987,
+   "ol": null
+  },
+  {
+   "title": "The Years of Lyndon Johnson",
+   "author": "Robert A. Caro",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 8,
+   "users": 8,
+   "top_users": 1,
+   "ids": [
+    51013009,
+    51013055,
+    51014446,
+    51015698,
+    51017313,
+    51018433,
+    51013108,
+    51013845
+   ],
+   "year": 1982,
+   "ol": "/works/OL4195870W"
+  },
+  {
+   "title": "There Is No Antimemetics Division",
+   "author": "qntm",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 8,
+   "users": 8,
+   "top_users": 6,
+   "ids": [
+    51013500,
+    51013888,
+    51014065,
+    51014368,
+    51014455,
+    51014874,
+    51015103,
+    51018581
+   ],
+   "year": 2008,
+   "ol": "/works/OL24726867W"
+  },
+  {
+   "title": "Children of Time",
+   "author": "Adrian Tchaikovsky",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 8,
+   "users": 7,
+   "top_users": 4,
+   "ids": [
+    51014233,
+    51015551,
+    51018290,
+    51015414,
+    51015674,
+    51017072,
+    51017457,
+    51017471
+   ],
+   "year": 2015,
+   "ol": "/works/OL17373843W"
+  },
+  {
+   "title": "East of Eden",
+   "author": "John Steinbeck",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 7,
+   "users": 7,
+   "top_users": 4,
+   "ids": [
+    51013056,
+    51013280,
+    51014575,
+    51015488,
+    51015674,
+    51017720,
+    51017585
+   ],
+   "year": 1952,
+   "ol": "/works/OL23166W"
+  },
+  {
+   "title": "Ficciones",
+   "author": "Jorge Luis Borges",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "es",
+   "comments": 6,
+   "users": 6,
+   "top_users": 3,
+   "ids": [
+    51013722,
+    51014874,
+    51015550,
+    51015675,
+    51017450,
+    51016745
+   ],
+   "year": 1944,
+   "ol": "/works/OL110971W"
+  },
+  {
+   "title": "Anathem",
+   "author": "Neal Stephenson",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 5,
+   "users": 5,
+   "top_users": 3,
+   "ids": [
+    51013405,
+    51015432,
+    51015687,
+    51017582,
+    51016037
+   ],
+   "year": 2008,
+   "ol": "/works/OL14911626W"
+  },
+  {
+   "title": "Diaspora",
+   "author": "Greg Egan",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 5,
+   "users": 5,
+   "top_users": 3,
+   "ids": [
+    51014233,
+    51014874,
+    51015492,
+    51017484,
+    51016135
+   ],
+   "year": 1997,
+   "ol": "/works/OL115341W"
+  },
+  {
+   "title": "Hyperion Cantos",
+   "author": "Dan Simmons",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 5,
+   "users": 5,
+   "top_users": 2,
+   "ids": [
+    51015414,
+    51015520,
+    51015630,
+    51017334,
+    51017582
+   ],
+   "year": 1989,
+   "ol": "/works/OL19325227W"
+  },
+  {
+   "title": "The Soul of a New Machine",
+   "author": "Tracy Kidder",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 5,
+   "users": 5,
+   "top_users": 4,
+   "ids": [
+    51012901,
+    51014079,
+    51018323,
+    51014441,
+    51016623
+   ],
+   "year": 1981,
+   "ol": "/works/OL98218W"
+  },
+  {
+   "title": "1Q84",
+   "author": "Haruki Murakami",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ja",
+   "comments": 4,
+   "users": 4,
+   "top_users": 1,
+   "ids": [
+    51015674,
+    51016603,
+    51016661,
+    51017720
+   ],
+   "year": 2009,
+   "ol": "/works/OL15029001W"
+  },
+  {
+   "title": "All the Pretty Horses",
+   "author": "Cormac McCarthy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 3,
+   "ids": [
+    51013541,
+    51015487,
+    51018248,
+    51018388
+   ],
+   "year": 1992,
+   "ol": "/works/OL40882W"
+  },
+  {
+   "title": "Bobiverse",
+   "author": "Dennis E. Taylor",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 4,
+   "ids": [
+    51015528,
+    51016233,
+    51016736,
+    51018581
+   ],
+   "year": 2016,
+   "ol": "/works/OL22116961W"
+  },
+  {
+   "title": "Cat's Cradle",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 2,
+   "ids": [
+    51011886,
+    51016863,
+    51018304,
+    51016265
+   ],
+   "year": 1963,
+   "ol": "/works/OL98454W"
+  },
+  {
+   "title": "Dune (sequels)",
+   "author": "Frank Herbert",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 1,
+   "ids": [
+    51014457,
+    51014704,
+    51017247,
+    51017100
+   ],
+   "year": 1969,
+   "ol": "/works/OL893414W"
+  },
+  {
+   "title": "Flowers for Algernon",
+   "author": "Daniel Keyes",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 1,
+   "ids": [
+    51014233,
+    51014332,
+    51015551,
+    51018290
+   ],
+   "year": 1959,
+   "ol": "/works/OL515754W"
+  },
+  {
+   "title": "Never Let Me Go",
+   "author": "Kazuo Ishiguro",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 0,
+   "ids": [
+    51014034,
+    51015556,
+    51013836,
+    51014555
+   ],
+   "year": 2005,
+   "ol": "/works/OL59038W"
+  },
+  {
+   "title": "Permutation City",
+   "author": "Greg Egan",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 3,
+   "ids": [
+    51014233,
+    51014874,
+    51015492,
+    51017093
+   ],
+   "year": 1994,
+   "ol": "/works/OL115336W"
+  },
+  {
+   "title": "Player Piano",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 0,
+   "ids": [
+    51013096,
+    51013955,
+    51018120,
+    51016863
+   ],
+   "year": 1952,
+   "ol": "/works/OL98484W"
+  },
+  {
+   "title": "The Dresden Files",
+   "author": "Jim Butcher",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 1,
+   "ids": [
+    51012995,
+    51017446,
+    51017623,
+    51018055
+   ],
+   "year": 2000,
+   "ol": "/works/OL11967334W"
+  },
+  {
+   "title": "The Lord of the Rings",
+   "author": "J. R. R. Tolkien",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 4,
+   "top_users": 1,
+   "ids": [
+    51014368,
+    51017348,
+    51017624,
+    51015630
+   ],
+   "year": 1954,
+   "ol": "/works/OL27448W"
+  },
+  {
+   "title": "The Wind-Up Bird Chronicle",
+   "author": "Haruki Murakami",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ja",
+   "comments": 4,
+   "users": 4,
+   "top_users": 2,
+   "ids": [
+    51015674,
+    51016661,
+    51017720,
+    51018409
+   ],
+   "year": 1994,
+   "ol": null
+  },
+  {
+   "title": "Cicero trilogy",
+   "author": "Robert Harris",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 3,
+   "top_users": 1,
+   "ids": [
+    51013159,
+    51013534,
+    51014545,
+    51017225
+   ],
+   "year": 2006,
+   "ol": "/works/OL25206517W"
+  },
+  {
+   "title": "Red Rising",
+   "author": "Pierce Brown",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 4,
+   "users": 3,
+   "top_users": 2,
+   "ids": [
+    51009686,
+    51016375,
+    51015465,
+    51015414
+   ],
+   "year": 2014,
+   "ol": "/works/OL17076473W"
+  },
+  {
+   "title": "A Short Stay in Hell",
+   "author": "Steven L. Peck",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 2,
+   "ids": [
+    51011793,
+    51013541,
+    51013722
+   ],
+   "year": 2012,
+   "ol": "/works/OL16653954W"
+  },
+  {
+   "title": "Elric of Melniboné",
+   "author": "Michael Moorcock",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 1,
+   "ids": [
+    51015273,
+    51017348,
+    51017624
+   ],
+   "year": 1972,
+   "ol": "/works/OL2697666W"
+  },
+  {
+   "title": "Fahrenheit 451",
+   "author": "Ray Bradbury",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 1,
+   "ids": [
+    51013597,
+    51015674,
+    51017072
+   ],
+   "year": 1953,
+   "ol": "/works/OL103123W"
+  },
+  {
+   "title": "Klara and the Sun",
+   "author": "Kazuo Ishiguro",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 0,
+   "ids": [
+    51014034,
+    51013379,
+    51017978
+   ],
+   "year": 2021,
+   "ol": "/works/OL20883297W"
+  },
+  {
+   "title": "London Falling",
+   "author": "Patrick Radden Keefe",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 3,
+   "ids": [
+    51016135,
+    51016815,
+    51017730
+   ],
+   "year": 2026,
+   "ol": "/works/OL45399274W"
+  },
+  {
+   "title": "Neuromancer",
+   "author": "William Gibson",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 1,
+   "ids": [
+    51014079,
+    51014755,
+    51016605
+   ],
+   "year": 1984,
+   "ol": "/works/OL27258W"
+  },
+  {
+   "title": "Shōgun",
+   "author": "James Clavell",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 1,
+   "ids": [
+    51014233,
+    51017094,
+    51017496
+   ],
+   "year": 1975,
+   "ol": "/works/OL2918756W"
+  },
+  {
+   "title": "Slaughterhouse-Five",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 0,
+   "ids": [
+    51012995,
+    51015468,
+    51013028
+   ],
+   "year": 1969,
+   "ol": "/works/OL98459W"
+  },
+  {
+   "title": "The Black Company",
+   "author": "Glen Cook",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 1,
+   "ids": [
+    51014079,
+    51018205,
+    51017624
+   ],
+   "year": 1984,
+   "ol": "/works/OL16032768W"
+  },
+  {
+   "title": "The Book of the New Sun",
+   "author": "Gene Wolfe",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 0,
+   "ids": [
+    51015630,
+    51017186,
+    51017582
+   ],
+   "year": 1980,
+   "ol": "/works/OL14871946W"
+  },
+  {
+   "title": "The Farseer Trilogy",
+   "author": "Robin Hobb",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 1,
+   "ids": [
+    51015878,
+    51017475,
+    51017687
+   ],
+   "year": 1995,
+   "ol": "/works/OL27688114W"
+  },
+  {
+   "title": "The Fountainhead",
+   "author": "Ayn Rand",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 3,
+   "ids": [
+    51013399,
+    51015456,
+    51016220
+   ],
+   "year": 1943,
+   "ol": "/works/OL731663W"
+  },
+  {
+   "title": "The Infinity Machine",
+   "author": "Sebastian Mallaby",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 3,
+   "ids": [
+    51013098,
+    51013525,
+    51015790
+   ],
+   "year": 2026,
+   "ol": "/works/OL45068494W"
+  },
+  {
+   "title": "The Sirens of Titan",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 3,
+   "top_users": 0,
+   "ids": [
+    51012995,
+    51015468,
+    51014027
+   ],
+   "year": 1959,
+   "ol": "/works/OL98485W"
+  },
+  {
+   "title": "Bluebeard",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51013736,
+    51016863,
+    51013723
+   ],
+   "year": 1987,
+   "ol": "/works/OL98476W"
+  },
+  {
+   "title": "I, Claudius",
+   "author": "Robert Graves",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51013534,
+    51013949,
+    51014525
+   ],
+   "year": 1934,
+   "ol": "/works/OL7708502W"
+  },
+  {
+   "title": "Isles of the Emberdark",
+   "author": "Brandon Sanderson",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51009686,
+    51016375,
+    51016088
+   ],
+   "year": 2025,
+   "ol": "/works/OL43650021W"
+  },
+  {
+   "title": "The Captive's War",
+   "author": "James S. A. Corey",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51014221,
+    51018416,
+    51018451
+   ],
+   "year": 2023,
+   "ol": null
+  },
+  {
+   "title": "The First Fifteen Lives of Harry August",
+   "author": "Claire North",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 3,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014715,
+    51014993,
+    51015045
+   ],
+   "year": 2014,
+   "ol": "/works/OL19159115W"
+  },
+  {
+   "title": "The Remains of the Day",
+   "author": "Kazuo Ishiguro",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51013284,
+    51014034,
+    51017978
+   ],
+   "year": 1989,
+   "ol": "/works/OL59048W"
+  },
+  {
+   "title": "A Wild Sheep Chase",
+   "author": "Haruki Murakami",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ja",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51015939,
+    51016159
+   ],
+   "year": 1982,
+   "ol": null
+  },
+  {
+   "title": "America, América",
+   "author": "Greg Grandin",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51016801,
+    51017740
+   ],
+   "year": 2025,
+   "ol": "/works/OL42403068W"
+  },
+  {
+   "title": "American Kingpin",
+   "author": "Nick Bilton",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51016541,
+    51017730
+   ],
+   "year": 2017,
+   "ol": "/works/OL18203067W"
+  },
+  {
+   "title": "Angel Down",
+   "author": "Daniel Kraus",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51015099,
+    51018236
+   ],
+   "year": 2025,
+   "ol": "/works/OL42432023W"
+  },
+  {
+   "title": "Anthem / Atlas Shrugged",
+   "author": "Ayn Rand",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51015954,
+    51016220
+   ],
+   "year": 1938,
+   "ol": "/works/OL731737W"
+  },
+  {
+   "title": "Apple in China",
+   "author": "Patrick McGee",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014079,
+    51015174
+   ],
+   "year": 2025,
+   "ol": "/works/OL42444717W"
+  },
+  {
+   "title": "Beloved",
+   "author": "Toni Morrison",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51013125,
+    51017295
+   ],
+   "year": 1987,
+   "ol": "/works/OL50548W"
+  },
+  {
+   "title": "Bosch novels",
+   "author": "Michael Connelly",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51009558,
+    51017260
+   ],
+   "year": 1992,
+   "ol": "/works/OL446258W"
+  },
+  {
+   "title": "Breakfast of Champions",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51013349,
+    51014027
+   ],
+   "year": 1973,
+   "ol": "/works/OL98488W"
+  },
+  {
+   "title": "Breakneck",
+   "author": "Dan Wang",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51014079,
+    51017730
+   ],
+   "year": 2025,
+   "ol": "/works/OL42416011W"
+  },
+  {
+   "title": "Careless People",
+   "author": "Sarah Wynn-Williams",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51014455,
+    51018581
+   ],
+   "year": 2025,
+   "ol": "/works/OL42735465W"
+  },
+  {
+   "title": "Countdown to Zero Day",
+   "author": "Kim Zetter",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51015575,
+    51017730
+   ],
+   "year": 2014,
+   "ol": "/works/OL19323198W"
+  },
+  {
+   "title": "Don Quixote",
+   "author": "Miguel de Cervantes",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "es",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51013190,
+    51014581
+   ],
+   "year": 1605,
+   "ol": "/works/OL25543788W"
+  },
+  {
+   "title": "Eisenhower in War and Peace",
+   "author": "Jean Edward Smith",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014661,
+    51014798
+   ],
+   "year": 2012,
+   "ol": null
+  },
+  {
+   "title": "Fine Structure",
+   "author": "qntm",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51014121,
+    51016064
+   ],
+   "year": 2013,
+   "ol": "/works/OL27511562W"
+  },
+  {
+   "title": "Grapes of Wrath",
+   "author": "John Steinbeck",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51015768,
+    51017720
+   ],
+   "year": 1939,
+   "ol": "/works/OL23205W"
+  },
+  {
+   "title": "Gödel, Escher, Bach",
+   "author": "Douglas Hofstadter",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014079,
+    51017147
+   ],
+   "year": 1979,
+   "ol": "/works/OL716850W"
+  },
+  {
+   "title": "House of Leaves",
+   "author": "Mark Z. Danielewski",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51015487,
+    51015720
+   ],
+   "year": 2000,
+   "ol": "/works/OL32195W"
+  },
+  {
+   "title": "How the World Really Works",
+   "author": "Vaclav Smil",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51016627,
+    51017664
+   ],
+   "year": 2022,
+   "ol": "/works/OL25283119W"
+  },
+  {
+   "title": "Infinite Jest",
+   "author": "David Foster Wallace",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51013405,
+    51013789
+   ],
+   "year": 1996,
+   "ol": "/works/OL2943602W"
+  },
+  {
+   "title": "Inherent Vice / Vineland",
+   "author": "Thomas Pynchon",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51016256,
+    51016547
+   ],
+   "year": 2009,
+   "ol": "/works/OL2636648W"
+  },
+  {
+   "title": "Katabasis",
+   "author": "R. F. Kuang",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51014672,
+    51016054
+   ],
+   "year": 2025,
+   "ol": "/works/OL42397860W"
+  },
+  {
+   "title": "King Leopold's Ghost",
+   "author": "Adam Hochschild",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51013425,
+    51013463
+   ],
+   "year": 1998,
+   "ol": "/works/OL1869541W"
+  },
+  {
+   "title": "Malazan Book of the Fallen",
+   "author": "Steven Erikson",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51018205,
+    51016973
+   ],
+   "year": 1999,
+   "ol": "/works/OL5734770W"
+  },
+  {
+   "title": "Mathematica",
+   "author": "David Bessis",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "fr",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51014079,
+    51015726
+   ],
+   "year": 2022,
+   "ol": "/works/OL37833006W"
+  },
+  {
+   "title": "Moby-Dick",
+   "author": "Herman Melville",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51013125,
+    51017057
+   ],
+   "year": 1851,
+   "ol": "/works/OL102749W"
+  },
+  {
+   "title": "Mother Night",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51014027,
+    51018427
+   ],
+   "year": 1961,
+   "ol": "/works/OL98487W"
+  },
+  {
+   "title": "Mother of Learning",
+   "author": "nobody103 (Domagoj Kurmaić)",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51016794,
+    51016541
+   ],
+   "year": 2011,
+   "ol": "/works/OL26911545W"
+  },
+  {
+   "title": "Nineteen Eighty-Four",
+   "author": "George Orwell",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51012981,
+    51018305
+   ],
+   "year": 1949,
+   "ol": "/works/OL1167981W"
+  },
+  {
+   "title": "Nonviolent Communication",
+   "author": "Marshall B. Rosenberg",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51013112,
+    51013892
+   ],
+   "year": 1999,
+   "ol": "/works/OL2018966W"
+  },
+  {
+   "title": "Norwegian Wood",
+   "author": "Haruki Murakami",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ja",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51016661,
+    51018239
+   ],
+   "year": 1987,
+   "ol": "/works/OL34834857W"
+  },
+  {
+   "title": "One Hundred Years of Solitude",
+   "author": "Gabriel García Márquez",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "es",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51014157,
+    51015720
+   ],
+   "year": 1967,
+   "ol": "/works/OL43108828W"
+  },
+  {
+   "title": "Outliers",
+   "author": "Malcolm Gladwell",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51016005,
+    51017490
+   ],
+   "year": 2008,
+   "ol": "/works/OL5749847W"
+  },
+  {
+   "title": "Positively Fifth Street",
+   "author": "James McManus",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51016135,
+    51016263
+   ],
+   "year": 2003,
+   "ol": "/works/OL2976454W"
+  },
+  {
+   "title": "Remembrance of Earth's Past (The Three-Body Problem)",
+   "author": "Liu Cixin",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "zh",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51013565,
+    51015137
+   ],
+   "year": 2006,
+   "ol": "/works/OL26749808W"
+  },
+  {
+   "title": "Revelation Space",
+   "author": "Alastair Reynolds",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014368,
+    51014833
+   ],
+   "year": 2000,
+   "ol": "/works/OL42408081W"
+  },
+  {
+   "title": "Rome's Last Citizen",
+   "author": "Rob Goodman, Jimmy Soni",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51013949,
+    51014525
+   ],
+   "year": 2012,
+   "ol": "/works/OL16705364W"
+  },
+  {
+   "title": "SPQR",
+   "author": "Mary Beard",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51017730,
+    51017749
+   ],
+   "year": 2015,
+   "ol": "/works/OL17340134W"
+  },
+  {
+   "title": "Show Stopper!",
+   "author": "G. Pascal Zachary",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51018323,
+    51014441
+   ],
+   "year": 1994,
+   "ol": "/works/OL106726W"
+  },
+  {
+   "title": "Stoner",
+   "author": "John Williams",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51013056,
+    51015914
+   ],
+   "year": 1965,
+   "ol": "/works/OL3511459W"
+  },
+  {
+   "title": "Sublimation",
+   "author": "Isabel J. Kim",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51012846,
+    51013407
+   ],
+   "year": 2026,
+   "ol": "/works/OL44765638W"
+  },
+  {
+   "title": "Switzy",
+   "author": "Emma Cline",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51013159,
+    51015790
+   ],
+   "year": 2026,
+   "ol": "/works/OL45813669W"
+  },
+  {
+   "title": "The Border Trilogy",
+   "author": "Cormac McCarthy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014874,
+    51015151
+   ],
+   "year": 1992,
+   "ol": "/works/OL40868W"
+  },
+  {
+   "title": "The Buried Giant",
+   "author": "Kazuo Ishiguro",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51013836,
+    51015442
+   ],
+   "year": 2015,
+   "ol": "/works/OL17333499W"
+  },
+  {
+   "title": "The End of Everything",
+   "author": "M. John Harrison (as named in the thread)",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014874,
+    51015806
+   ],
+   "year": null,
+   "ol": "/works/OL21181790W"
+  },
+  {
+   "title": "The Great Divorce",
+   "author": "C. S. Lewis",
+   "kind": "F",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51013683,
+    51014126
+   ],
+   "year": 1945,
+   "ol": "/works/OL71014W"
+  },
+  {
+   "title": "The Murderbot Diaries",
+   "author": "Martha Wells",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51016741,
+    51018055
+   ],
+   "year": 2017,
+   "ol": null
+  },
+  {
+   "title": "The Raw Shark Texts",
+   "author": "Steven Hall",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 0,
+   "ids": [
+    51013834,
+    51013888
+   ],
+   "year": 2007,
+   "ol": "/works/OL7153987W"
+  },
+  {
+   "title": "The Road",
+   "author": "Cormac McCarthy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51010510,
+    51013056
+   ],
+   "year": 2006,
+   "ol": "/works/OL40873W"
+  },
+  {
+   "title": "The Stormlight Archive",
+   "author": "Brandon Sanderson",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51009686,
+    51011314
+   ],
+   "year": 2010,
+   "ol": "/works/OL19369957W"
+  },
+  {
+   "title": "The Tainted Cup",
+   "author": "Robert Jackson Bennett",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51014221,
+    51014605
+   ],
+   "year": 2024,
+   "ol": "/works/OL37628730W"
+  },
+  {
+   "title": "The Traveler",
+   "author": "Joseph Eckert",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51013501,
+    51016736
+   ],
+   "year": null,
+   "ol": "/works/OL53565W"
+  },
+  {
+   "title": "Tomorrow, and Tomorrow, and Tomorrow",
+   "author": "Gabrielle Zevin",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51015308,
+    51015790
+   ],
+   "year": 2022,
+   "ol": "/works/OL26004554W"
+  },
+  {
+   "title": "Transcription",
+   "author": "Ben Lerner",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 2,
+   "ids": [
+    51016633,
+    51017513
+   ],
+   "year": 2026,
+   "ol": "/works/OL45106894W"
+  },
+  {
+   "title": "Wolf Hall trilogy",
+   "author": "Hilary Mantel",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51015270,
+    51016290
+   ],
+   "year": 2009,
+   "ol": "/works/OL20890800W"
+  },
+  {
+   "title": "Zero K",
+   "author": "Don DeLillo",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 2,
+   "top_users": 1,
+   "ids": [
+    51014874,
+    51015806
+   ],
+   "year": 2016,
+   "ol": "/works/OL20693558W"
+  },
+  {
+   "title": "Codex Alera",
+   "author": "Jim Butcher",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 3,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015263,
+    51017378,
+    51017446
+   ],
+   "year": 2004,
+   "ol": "/works/OL5961774W"
+  },
+  {
+   "title": "Fafhrd and the Gray Mouser",
+   "author": "Fritz Leiber",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017624,
+    51017795
+   ],
+   "year": 1939,
+   "ol": "/works/OL15376904W"
+  },
+  {
+   "title": "Shadow Ticket",
+   "author": "Thomas Pynchon",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 2,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017486,
+    51017008
+   ],
+   "year": 2025,
+   "ol": "/works/OL44220096W"
+  },
+  {
+   "title": "10 Minutes 38 Seconds in This Strange World",
+   "author": "Elif Shafak",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015356
+   ],
+   "year": 2019,
+   "ol": "/works/OL20742668W"
+  },
+  {
+   "title": "10:04 / The Topeka School",
+   "author": "Ben Lerner",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017513
+   ],
+   "year": 2014,
+   "ol": "/works/OL17115245W"
+  },
+  {
+   "title": "2084",
+   "author": "John Lennox",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014108
+   ],
+   "year": 2020,
+   "ol": "/works/OL20917135W"
+  },
+  {
+   "title": "A Brief History of Seven Killings",
+   "author": "Marlon James",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016633
+   ],
+   "year": 2014,
+   "ol": "/works/OL17187702W"
+  },
+  {
+   "title": "A Canticle for Leibowitz",
+   "author": "Walter M. Miller Jr.",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016768
+   ],
+   "year": 1959,
+   "ol": "/works/OL2626638W"
+  },
+  {
+   "title": "A Course Called Home",
+   "author": "Tom Coyne",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016135
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "A Culture of Growth",
+   "author": "Joel Mokyr",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016256
+   ],
+   "year": 2016,
+   "ol": "/works/OL17838612W"
+  },
+  {
+   "title": "A Furious Devotion",
+   "author": "Richard Balls",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016135
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "A Man With One of Those Faces",
+   "author": "Caimh McDonnell",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017225
+   ],
+   "year": null,
+   "ol": "/works/OL21041983W"
+  },
+  {
+   "title": "A Memory Called Empire",
+   "author": "Arkady Martine",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018378
+   ],
+   "year": 2019,
+   "ol": "/works/OL20157046W"
+  },
+  {
+   "title": "A Short Bright Flash",
+   "author": "Theresa Levitt",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017691
+   ],
+   "year": null,
+   "ol": "/works/OL17575578W"
+  },
+  {
+   "title": "A Short History of Ancient Rome",
+   "author": "(as named in the thread)",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "x",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015294
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "A Short History of Nearly Everything",
+   "author": "Bill Bryson",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 2003,
+   "ol": "/works/OL74128W"
+  },
+  {
+   "title": "Accelerando",
+   "author": "Charles Stross",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015865
+   ],
+   "year": 2005,
+   "ol": "/works/OL2465670W"
+  },
+  {
+   "title": "Agrippa",
+   "author": "Robert Harris",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51013534
+   ],
+   "year": null,
+   "ol": "/works/OL47118342W"
+  },
+  {
+   "title": "Alice and Teddy",
+   "author": "Fiona Hardy",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016736
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "American War",
+   "author": "Omar El Akkad",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016054
+   ],
+   "year": 2017,
+   "ol": "/works/OL19349605W"
+  },
+  {
+   "title": "Among Others",
+   "author": "Jo Walton",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016054
+   ],
+   "year": 2011,
+   "ol": "/works/OL16419954W"
+  },
+  {
+   "title": "An Artist of the Floating World",
+   "author": "Kazuo Ishiguro",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51013836
+   ],
+   "year": 1986,
+   "ol": "/works/OL59041W"
+  },
+  {
+   "title": "An Illustrated Guide to AI Agents",
+   "author": "Maarten Grootendorst, Jay Alammar",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "An Island to Oneself",
+   "author": "Tom Neale",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014079
+   ],
+   "year": 1966,
+   "ol": "/works/OL3298091W"
+  },
+  {
+   "title": "Andrew Carnegie",
+   "author": "David Nasaw",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016016
+   ],
+   "year": 2006,
+   "ol": "/works/OL891762W"
+  },
+  {
+   "title": "Annihilation",
+   "author": "Jeff VanderMeer",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015806
+   ],
+   "year": 2014,
+   "ol": "/works/OL17268007W"
+  },
+  {
+   "title": "Applied Elite Theory / The Populist Delusion",
+   "author": "Neema Parvini",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015914
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Area 51: The Dreamland Chronicles",
+   "author": "David Darlington",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013880
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "As We Fall Through Time",
+   "author": "Claire North",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016736
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Astoria",
+   "author": "Peter Stark",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014748
+   ],
+   "year": 2014,
+   "ol": "/works/OL17276362W"
+  },
+  {
+   "title": "Astronaut!",
+   "author": "Oana Aristide",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51012893
+   ],
+   "year": null,
+   "ol": "/works/OL45986464W"
+  },
+  {
+   "title": "Aviary",
+   "author": "Maria Dong",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017786
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Barbarian Days",
+   "author": "William Finnegan",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017225
+   ],
+   "year": 2015,
+   "ol": "/works/OL20020207W"
+  },
+  {
+   "title": "Beast in the Machine",
+   "author": "George M. Dougherty",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51011292
+   ],
+   "year": null,
+   "ol": "/works/OL42434884W"
+  },
+  {
+   "title": "Benjamin Franklin: An American Life",
+   "author": "Walter Isaacson",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017585
+   ],
+   "year": 2003,
+   "ol": null
+  },
+  {
+   "title": "Best Loser Wins",
+   "author": "Tom Hougaard",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018388
+   ],
+   "year": null,
+   "ol": "/works/OL27938101W"
+  },
+  {
+   "title": "Between Two Fires",
+   "author": "Christopher Buehlman",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018236
+   ],
+   "year": null,
+   "ol": "/works/OL16585704W"
+  },
+  {
+   "title": "Black Bag",
+   "author": "Luke Kennard",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013159
+   ],
+   "year": null,
+   "ol": "/works/OL45863001W"
+  },
+  {
+   "title": "Blindsight",
+   "author": "Peter Watts",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016722
+   ],
+   "year": 2006,
+   "ol": "/works/OL8514692W"
+  },
+  {
+   "title": "Blood Over Bright Haven",
+   "author": "M. L. Wang",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018055
+   ],
+   "year": 2023,
+   "ol": "/works/OL37942515W"
+  },
+  {
+   "title": "Brave New World",
+   "author": "Aldous Huxley",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51013597
+   ],
+   "year": 1932,
+   "ol": "/works/OL64365W"
+  },
+  {
+   "title": "Chasing the Dragon",
+   "author": "Jackie Pullinger",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51013909
+   ],
+   "year": 1980,
+   "ol": "/works/OL5446945W"
+  },
+  {
+   "title": "Chip War",
+   "author": "Chris Miller",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013880
+   ],
+   "year": 2022,
+   "ol": "/works/OL27846746W"
+  },
+  {
+   "title": "Churchill",
+   "author": "Peter Caddick-Adams",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013159
+   ],
+   "year": null,
+   "ol": "/works/OL38614359W"
+  },
+  {
+   "title": "Citizen of the Galaxy",
+   "author": "Robert A. Heinlein",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018388
+   ],
+   "year": 1957,
+   "ol": "/works/OL59679W"
+  },
+  {
+   "title": "Coding Kids",
+   "author": "Natasha Singer",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017396
+   ],
+   "year": 2026,
+   "ol": "/works/OL20005268W"
+  },
+  {
+   "title": "Conquistador",
+   "author": "Buddy Levy",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": 2008,
+   "ol": "/works/OL1968651W"
+  },
+  {
+   "title": "Cosmos",
+   "author": "Carl Sagan",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 1980,
+   "ol": "/works/OL15829966W"
+  },
+  {
+   "title": "Cradle",
+   "author": "Will Wight",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016794
+   ],
+   "year": 2016,
+   "ol": "/works/OL19660611W"
+  },
+  {
+   "title": "Crone",
+   "author": "Keith Rosson",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51009577
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Crossing the Wine-Dark Sea",
+   "author": "Emily Wilson",
+   "kind": "N",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": 2026,
+   "ol": "/works/OL46092843W"
+  },
+  {
+   "title": "Dark Sun",
+   "author": "Richard Rhodes",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016801
+   ],
+   "year": 1995,
+   "ol": "/works/OL2617721W"
+  },
+  {
+   "title": "Darwin's Cathedral",
+   "author": "David Sloan Wilson",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018364
+   ],
+   "year": 2002,
+   "ol": "/works/OL6564785W"
+  },
+  {
+   "title": "Data-Oriented Programming in Java",
+   "author": "Chris Kiehl",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017888
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Days of Shattered Faith",
+   "author": "Adrian Tchaikovsky",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013438
+   ],
+   "year": null,
+   "ol": "/works/OL38014319W"
+  },
+  {
+   "title": "Death of the Author",
+   "author": "Nnedi Okorafor",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016736
+   ],
+   "year": null,
+   "ol": "/works/OL42398368W"
+  },
+  {
+   "title": "Deception Bay",
+   "author": "Vikki Petraitis",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016736
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Declaration of Independence Desk",
+   "author": "Silvio A. Bedini",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017553
+   ],
+   "year": null,
+   "ol": "/works/OL1897090W"
+  },
+  {
+   "title": "Definitely Maybe",
+   "author": "Arkady and Boris Strugatsky",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "ru",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015865
+   ],
+   "year": 1976,
+   "ol": "/works/OL265810W"
+  },
+  {
+   "title": "Democracy in America",
+   "author": "Alexis de Tocqueville",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "fr",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018325
+   ],
+   "year": 1835,
+   "ol": "/works/OL38842489W"
+  },
+  {
+   "title": "Demon Copperhead",
+   "author": "Barbara Kingsolver",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51009672
+   ],
+   "year": 2022,
+   "ol": "/works/OL27052926W"
+  },
+  {
+   "title": "Diary of a Very Bad Year",
+   "author": "n+1 / Keith Gessen (ed.)",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017513
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Difficult Conversations",
+   "author": "Douglas Stone, Bruce Patton, Sheila Heen",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010748
+   ],
+   "year": 1999,
+   "ol": "/works/OL13513526W"
+  },
+  {
+   "title": "Discipline and Punish",
+   "author": "Michel Foucault",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "fr",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017986
+   ],
+   "year": 1975,
+   "ol": "/works/OL26841W"
+  },
+  {
+   "title": "Do Androids Dream of Electric Sheep?",
+   "author": "Philip K. Dick",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017978
+   ],
+   "year": 1968,
+   "ol": "/works/OL2172356W"
+  },
+  {
+   "title": "Dominion",
+   "author": "Tom Holland",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014551
+   ],
+   "year": 2019,
+   "ol": "/works/OL20428369W"
+  },
+  {
+   "title": "Don't Call It Art",
+   "author": "Austin Kleon",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010199
+   ],
+   "year": null,
+   "ol": "/works/OL46154363W"
+  },
+  {
+   "title": "Eclipse",
+   "author": "Keiichiro Hirano",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ja",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013125
+   ],
+   "year": null,
+   "ol": "/works/OL38121382W"
+  },
+  {
+   "title": "Eileen",
+   "author": "Ottessa Moshfegh",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015270
+   ],
+   "year": 2015,
+   "ol": "/works/OL17625870W"
+  },
+  {
+   "title": "Empire of the Ants",
+   "author": "Bernard Werber",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "fr",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015865
+   ],
+   "year": 1991,
+   "ol": "/works/OL24262992W"
+  },
+  {
+   "title": "Empire of the Vampire",
+   "author": "Jay Kristoff",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017164
+   ],
+   "year": 2021,
+   "ol": "/works/OL24210358W"
+  },
+  {
+   "title": "Enquiry",
+   "author": "Dick Francis",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018388
+   ],
+   "year": 1969,
+   "ol": "/works/OL463340W"
+  },
+  {
+   "title": "Everybody Loses",
+   "author": "Danny Funt",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016135
+   ],
+   "year": null,
+   "ol": "/works/OL46198468W"
+  },
+  {
+   "title": "Everything in Its Place",
+   "author": "Dan Charnas",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017225
+   ],
+   "year": null,
+   "ol": "/works/OL22582250W"
+  },
+  {
+   "title": "Exit Party",
+   "author": "Emily St. John Mandel",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51009375
+   ],
+   "year": 2026,
+   "ol": "/works/OL15257828W"
+  },
+  {
+   "title": "Factfulness",
+   "author": "Hans Rosling",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": 2018,
+   "ol": "/works/OL17877260W"
+  },
+  {
+   "title": "Fate Is the Hunter",
+   "author": "Ernest K. Gann",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51008729
+   ],
+   "year": 1961,
+   "ol": "/works/OL4416196W"
+  },
+  {
+   "title": "Feeling Good",
+   "author": "David D. Burns",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016790
+   ],
+   "year": 1980,
+   "ol": "/works/OL4310025W"
+  },
+  {
+   "title": "Fiasco",
+   "author": "Stanisław Lem",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "pl",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018388
+   ],
+   "year": 1986,
+   "ol": "/works/OL28358043W"
+  },
+  {
+   "title": "Firestarter",
+   "author": "Stephen King",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017208
+   ],
+   "year": 1980,
+   "ol": "/works/OL81623W"
+  },
+  {
+   "title": "Football",
+   "author": "Chuck Klosterman",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015726
+   ],
+   "year": 2026,
+   "ol": "/works/OL26532868W"
+  },
+  {
+   "title": "For My Legionaries",
+   "author": "Corneliu Codreanu",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "ro",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013781
+   ],
+   "year": 1936,
+   "ol": "/works/OL29017340W"
+  },
+  {
+   "title": "Fortunata y Jacinta",
+   "author": "Benito Pérez Galdós",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "es",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014037
+   ],
+   "year": 1887,
+   "ol": "/works/OL815451W"
+  },
+  {
+   "title": "Future History",
+   "author": "Robert A. Heinlein",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013908
+   ],
+   "year": 1967,
+   "ol": null
+  },
+  {
+   "title": "Galápagos",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016863
+   ],
+   "year": 1985,
+   "ol": "/works/OL98471W"
+  },
+  {
+   "title": "Games People Play",
+   "author": "Eric Berne",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010455
+   ],
+   "year": 1964,
+   "ol": "/works/OL1593567W"
+  },
+  {
+   "title": "Gnomon",
+   "author": "Nick Harkaway",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015432
+   ],
+   "year": 2017,
+   "ol": "/works/OL19668212W"
+  },
+  {
+   "title": "Gravity's Rainbow",
+   "author": "Thomas Pynchon",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016290
+   ],
+   "year": 1973,
+   "ol": "/works/OL2636675W"
+  },
+  {
+   "title": "Guns, Germs, and Steel",
+   "author": "Jared Diamond",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013426
+   ],
+   "year": 1997,
+   "ol": "/works/OL276558W"
+  },
+  {
+   "title": "Hannah Coulter",
+   "author": "Wendell Berry",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015103
+   ],
+   "year": 2004,
+   "ol": "/works/OL13752597W"
+  },
+  {
+   "title": "Hard-Boiled Wonderland",
+   "author": "Haruki Murakami",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ja",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017720
+   ],
+   "year": 1985,
+   "ol": "/works/OL37863803W"
+  },
+  {
+   "title": "Harry Potter",
+   "author": "J. K. Rowling",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 1997,
+   "ol": "/works/OL82563W"
+  },
+  {
+   "title": "He Who Fights With Monsters",
+   "author": "Shirtaloon (Travis Deverell)",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016794
+   ],
+   "year": 2019,
+   "ol": "/works/OL35351521W"
+  },
+  {
+   "title": "Heart of Darkness",
+   "author": "Joseph Conrad",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51013463
+   ],
+   "year": 1899,
+   "ol": "/works/OL38663W"
+  },
+  {
+   "title": "Heavy",
+   "author": "Kiese Laymon",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017740
+   ],
+   "year": 2018,
+   "ol": "/works/OL19754790W"
+  },
+  {
+   "title": "Hench",
+   "author": "Natalie Zina Walschots",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016054
+   ],
+   "year": 2020,
+   "ol": "/works/OL20934839W"
+  },
+  {
+   "title": "How Apollo Flew to the Moon",
+   "author": "W. David Woods",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014661
+   ],
+   "year": 2008,
+   "ol": "/works/OL9287256W"
+  },
+  {
+   "title": "Human Acts",
+   "author": "Han Kang",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "ko",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013165
+   ],
+   "year": 2014,
+   "ol": "/works/OL16176918W"
+  },
+  {
+   "title": "I Who Have Never Known Men",
+   "author": "Jacqueline Harpman",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "fr",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016541
+   ],
+   "year": 1995,
+   "ol": null
+  },
+  {
+   "title": "Ilona Andrews novels",
+   "author": "Ilona Andrews",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018055
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "In Plain Sight",
+   "author": "Ross Coulthart",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013156
+   ],
+   "year": null,
+   "ol": "/works/OL25475827W"
+  },
+  {
+   "title": "Intermezzo",
+   "author": "Sally Rooney",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013841
+   ],
+   "year": 2024,
+   "ol": "/works/OL37949460W"
+  },
+  {
+   "title": "James",
+   "author": "Percival Everett",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013723
+   ],
+   "year": 2024,
+   "ol": "/works/OL2339747W"
+  },
+  {
+   "title": "Jayber Crow",
+   "author": "Wendell Berry",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017734
+   ],
+   "year": 2000,
+   "ol": "/works/OL14862002W"
+  },
+  {
+   "title": "Jerusalem",
+   "author": "Alan Moore",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014291
+   ],
+   "year": 2016,
+   "ol": "/works/OL1487506W"
+  },
+  {
+   "title": "Jesse Redpath",
+   "author": "Adrian Hyland",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016736
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Jumpnauts",
+   "author": "Hao Jingfang",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "zh",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51014755
+   ],
+   "year": null,
+   "ol": "/works/OL37570475W"
+  },
+  {
+   "title": "Just for Fun",
+   "author": "Linus Torvalds, David Diamond",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51018323
+   ],
+   "year": 2001,
+   "ol": "/works/OL12494344W"
+  },
+  {
+   "title": "King Sorrow",
+   "author": "Joe Hill",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018236
+   ],
+   "year": 2025,
+   "ol": "/works/OL42552307W"
+  },
+  {
+   "title": "Las Ratas",
+   "author": "Miguel Delibes",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "es",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014037
+   ],
+   "year": 1962,
+   "ol": "/works/OL1338305W"
+  },
+  {
+   "title": "Law and Economic Policy in America",
+   "author": "William Letwin",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016088
+   ],
+   "year": 1965,
+   "ol": "/works/OL3178367W"
+  },
+  {
+   "title": "Le Carré novels",
+   "author": "John le Carré",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015740
+   ],
+   "year": 1961,
+   "ol": "/works/OL28351104W"
+  },
+  {
+   "title": "Learned Optimism",
+   "author": "Martin Seligman",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016790
+   ],
+   "year": 1990,
+   "ol": "/works/OL2160406W"
+  },
+  {
+   "title": "Letter to a Christian Nation",
+   "author": "Sam Harris",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 2006,
+   "ol": "/works/OL3902907W"
+  },
+  {
+   "title": "Liar's Poker",
+   "author": "Michael Lewis",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": 1989,
+   "ol": "/works/OL7944812W"
+  },
+  {
+   "title": "Life A User's Manual",
+   "author": "Georges Perec",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "fr",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016880
+   ],
+   "year": 1978,
+   "ol": null
+  },
+  {
+   "title": "Lolita",
+   "author": "Vladimir Nabokov",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017423
+   ],
+   "year": 1955,
+   "ol": "/works/OL627084W"
+  },
+  {
+   "title": "Los Pazos de Ulloa",
+   "author": "Emilia Pardo Bazán",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "es",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014037
+   ],
+   "year": 1886,
+   "ol": "/works/OL637777W"
+  },
+  {
+   "title": "Lost in the Funhouse",
+   "author": "John Barth",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013541
+   ],
+   "year": 1968,
+   "ol": "/works/OL2974553W"
+  },
+  {
+   "title": "Love's Labor",
+   "author": "Stephen Grosz",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016815
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Lying for Money",
+   "author": "Dan Davies",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016088
+   ],
+   "year": 2018,
+   "ol": "/works/OL20810080W"
+  },
+  {
+   "title": "Mad Sisters of Esi",
+   "author": "Tashan Mehta",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017748
+   ],
+   "year": null,
+   "ol": "/works/OL42430057W"
+  },
+  {
+   "title": "Make: Physics",
+   "author": "Joan Horvath, Rich Cameron",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017553
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Man's Search for Meaning",
+   "author": "Viktor Frankl",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "de",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 1946,
+   "ol": "/works/OL24557376W"
+  },
+  {
+   "title": "Manhunt",
+   "author": "Peter Bergen",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": null,
+   "ol": "/works/OL16499523W"
+  },
+  {
+   "title": "Martyr!",
+   "author": "Kaveh Akbar",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014842
+   ],
+   "year": null,
+   "ol": "/works/OL37505411W"
+  },
+  {
+   "title": "Mason & Dixon",
+   "author": "Thomas Pynchon",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015270
+   ],
+   "year": 1997,
+   "ol": "/works/OL2636672W"
+  },
+  {
+   "title": "Mayhem",
+   "author": "(unidentified)",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "x",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": null,
+   "ol": "/works/OL47862W"
+  },
+  {
+   "title": "Memoirs Found in a Bathtub",
+   "author": "Stanisław Lem",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "pl",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015714
+   ],
+   "year": 1961,
+   "ol": "/works/OL24228205W"
+  },
+  {
+   "title": "Miami Purity",
+   "author": "Vicki Hendricks",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015159
+   ],
+   "year": 1995,
+   "ol": "/works/OL2042571W"
+  },
+  {
+   "title": "Middlemarch",
+   "author": "George Eliot",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014031
+   ],
+   "year": 1871,
+   "ol": "/works/OL20867W"
+  },
+  {
+   "title": "Moral Mazes",
+   "author": "Robert Jackall",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013443
+   ],
+   "year": 1988,
+   "ol": "/works/OL2651494W"
+  },
+  {
+   "title": "Mortality",
+   "author": "Christopher Hitchens",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 2012,
+   "ol": "/works/OL29072570W"
+  },
+  {
+   "title": "Mother Mary Comes to Me",
+   "author": "Arundhati Roy",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017513
+   ],
+   "year": 2025,
+   "ol": "/works/OL42542753W"
+  },
+  {
+   "title": "Mountains Beyond Mountains",
+   "author": "Tracy Kidder",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51013852
+   ],
+   "year": 2003,
+   "ol": "/works/OL98216W"
+  },
+  {
+   "title": "Mrs Dalloway",
+   "author": "Virginia Woolf",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51009762
+   ],
+   "year": 1925,
+   "ol": "/works/OL39349W"
+  },
+  {
+   "title": "My Brilliant Friend",
+   "author": "Elena Ferrante",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "it",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010455
+   ],
+   "year": 2011,
+   "ol": "/works/OL34947113W"
+  },
+  {
+   "title": "Nevada",
+   "author": "Imogen Binnie",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014692
+   ],
+   "year": 2013,
+   "ol": "/works/OL16807412W"
+  },
+  {
+   "title": "Nicomachean Ethics",
+   "author": "Aristotle",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "grc",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016088
+   ],
+   "year": -340,
+   "ol": "/works/OL8273964W"
+  },
+  {
+   "title": "No Country for Old Men",
+   "author": "Cormac McCarthy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017225
+   ],
+   "year": 2005,
+   "ol": "/works/OL40875W"
+  },
+  {
+   "title": "Norsemen series",
+   "author": "Griff Hosker",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017225
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Nothing to Envy",
+   "author": "Barbara Demick",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51012893
+   ],
+   "year": 2009,
+   "ol": "/works/OL3257622W"
+  },
+  {
+   "title": "Oklahoma City",
+   "author": "Andrew Gumbel, Roger G. Charles",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": null,
+   "ol": "/works/OL16240376W"
+  },
+  {
+   "title": "On the Calculation of Volume",
+   "author": "Solvej Balle",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "da",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51012619
+   ],
+   "year": 2020,
+   "ol": "/works/OL44549268W"
+  },
+  {
+   "title": "Pale Blue Dot",
+   "author": "Carl Sagan",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 1994,
+   "ol": "/works/OL2950948W"
+  },
+  {
+   "title": "Paradise Lost",
+   "author": "John Milton",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018388
+   ],
+   "year": 1667,
+   "ol": "/works/OL810991W"
+  },
+  {
+   "title": "Parakeet",
+   "author": "Marie-Helene Bertino",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014692
+   ],
+   "year": 2022,
+   "ol": "/works/OL20838761W"
+  },
+  {
+   "title": "Peak",
+   "author": "Anders Ericsson, Robert Pool",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016005
+   ],
+   "year": 2016,
+   "ol": "/works/OL21817078W"
+  },
+  {
+   "title": "Perdido Street Station",
+   "author": "China Miéville",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016064
+   ],
+   "year": 2000,
+   "ol": "/works/OL8718786W"
+  },
+  {
+   "title": "Perfection",
+   "author": "Vincenzo Latronico",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "it",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014031
+   ],
+   "year": 2022,
+   "ol": "/works/OL37574038W"
+  },
+  {
+   "title": "Philosophy of the Recent Past",
+   "author": "Ralph Barton Perry",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015011
+   ],
+   "year": 1926,
+   "ol": "/works/OL31342171W"
+  },
+  {
+   "title": "Piranesi",
+   "author": "Susanna Clarke",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016862
+   ],
+   "year": 2020,
+   "ol": "/works/OL20893680W"
+  },
+  {
+   "title": "Planet of Adventure",
+   "author": "Jack Vance",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015934
+   ],
+   "year": 1968,
+   "ol": "/works/OL2071467W"
+  },
+  {
+   "title": "Prisoners of Geography",
+   "author": "Tim Marshall",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013473
+   ],
+   "year": 2015,
+   "ol": "/works/OL20010115W"
+  },
+  {
+   "title": "Project Hail Mary",
+   "author": "Andy Weir",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015414
+   ],
+   "year": 2021,
+   "ol": "/works/OL21745884W"
+  },
+  {
+   "title": "Prophet",
+   "author": "Brandon Graham",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015540
+   ],
+   "year": 2012,
+   "ol": "/works/OL4971552W"
+  },
+  {
+   "title": "Prophet Song",
+   "author": "Paul Lynch",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018415
+   ],
+   "year": 2023,
+   "ol": "/works/OL34341539W"
+  },
+  {
+   "title": "Provenance",
+   "author": "Ann Leckie",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014302
+   ],
+   "year": 2017,
+   "ol": "/works/OL18149680W"
+  },
+  {
+   "title": "Queen of Angels",
+   "author": "Greg Bear",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014874
+   ],
+   "year": 1990,
+   "ol": "/works/OL16504W"
+  },
+  {
+   "title": "Ra",
+   "author": "qntm",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016064
+   ],
+   "year": 2016,
+   "ol": "/works/OL24726933W"
+  },
+  {
+   "title": "Recursion",
+   "author": "Blake Crouch",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015414
+   ],
+   "year": 2019,
+   "ol": "/works/OL20073906W"
+  },
+  {
+   "title": "Red Mars",
+   "author": "Kim Stanley Robinson",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017051
+   ],
+   "year": 1992,
+   "ol": "/works/OL81665W"
+  },
+  {
+   "title": "Red Tide",
+   "author": "M. P. Woodward",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016425
+   ],
+   "year": null,
+   "ol": "/works/OL44582011W"
+  },
+  {
+   "title": "Religion and Nothingness",
+   "author": "Keiji Nishitani",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "ja",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018469
+   ],
+   "year": 1961,
+   "ol": "/works/OL13335684W"
+  },
+  {
+   "title": "Resurrection",
+   "author": "Leo Tolstoy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ru",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013553
+   ],
+   "year": 1899,
+   "ol": "/works/OL40219938W"
+  },
+  {
+   "title": "Ringworld",
+   "author": "Larry Niven",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016406
+   ],
+   "year": 1970,
+   "ol": "/works/OL510405W"
+  },
+  {
+   "title": "Rivers of London",
+   "author": "Ben Aaronovitch",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018055
+   ],
+   "year": 2011,
+   "ol": "/works/OL20099796W"
+  },
+  {
+   "title": "Riverworld",
+   "author": "Philip José Farmer",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51018396
+   ],
+   "year": 1971,
+   "ol": "/works/OL1840413W"
+  },
+  {
+   "title": "Roadside Picnic",
+   "author": "Arkady and Boris Strugatsky",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "ru",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015806
+   ],
+   "year": 1972,
+   "ol": "/works/OL7967812W"
+  },
+  {
+   "title": "Rubicon",
+   "author": "Tom Holland",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51014545
+   ],
+   "year": 2003,
+   "ol": "/works/OL5188679W"
+  },
+  {
+   "title": "Sandworm",
+   "author": "Andy Greenberg",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": 2019,
+   "ol": "/works/OL20806093W"
+  },
+  {
+   "title": "Say Nothing",
+   "author": "Patrick Radden Keefe",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016263
+   ],
+   "year": 2018,
+   "ol": "/works/OL20153382W"
+  },
+  {
+   "title": "Schindler's Ark",
+   "author": "Thomas Keneally",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": 1982,
+   "ol": "/works/OL10619574W"
+  },
+  {
+   "title": "Scion",
+   "author": "James Islington",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015584
+   ],
+   "year": 2025,
+   "ol": "/works/OL45398812W"
+  },
+  {
+   "title": "Slow Gods",
+   "author": "Claire North",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018378
+   ],
+   "year": 2025,
+   "ol": "/works/OL45246981W"
+  },
+  {
+   "title": "Social Justice Fallacies",
+   "author": "Thomas Sowell",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": 2023,
+   "ol": "/works/OL31146632W"
+  },
+  {
+   "title": "Stella Maris",
+   "author": "Cormac McCarthy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010046
+   ],
+   "year": 2022,
+   "ol": "/works/OL28018177W"
+  },
+  {
+   "title": "Stolen Revolution",
+   "author": "Yeganeh Torbati",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015726
+   ],
+   "year": 2025,
+   "ol": null
+  },
+  {
+   "title": "Story",
+   "author": "Robert McKee",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016750
+   ],
+   "year": 1997,
+   "ol": "/works/OL273896W"
+  },
+  {
+   "title": "Strangers: A Memoir of Marriage",
+   "author": "Belle Burden",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": null,
+   "ol": "/works/OL45626621W"
+  },
+  {
+   "title": "Sátántangó",
+   "author": "László Krasznahorkai",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "hu",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": 1985,
+   "ol": "/works/OL3428975W"
+  },
+  {
+   "title": "Team of Rivals",
+   "author": "Doris Kearns Goodwin",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015038
+   ],
+   "year": 2005,
+   "ol": "/works/OL1856010W"
+  },
+  {
+   "title": "Tender Is the Flesh",
+   "author": "Agustina Bazterrica",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "es",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015270
+   ],
+   "year": 2017,
+   "ol": null
+  },
+  {
+   "title": "The 7½ Deaths of Evelyn Hardcastle",
+   "author": "Stuart Turton",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013298
+   ],
+   "year": 2018,
+   "ol": null
+  },
+  {
+   "title": "The AGI Chronicles",
+   "author": "Kevin Roose",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016153
+   ],
+   "year": 2026,
+   "ol": "/works/OL46198592W"
+  },
+  {
+   "title": "The Abominable",
+   "author": "Dan Simmons",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014748
+   ],
+   "year": 2013,
+   "ol": "/works/OL17189047W"
+  },
+  {
+   "title": "The Age of Innocence",
+   "author": "Edith Wharton",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014842
+   ],
+   "year": 1920,
+   "ol": "/works/OL98491W"
+  },
+  {
+   "title": "The Almanack of Naval Ravikant",
+   "author": "Eric Jorgenson",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014803
+   ],
+   "year": 2020,
+   "ol": "/works/OL22255847W"
+  },
+  {
+   "title": "The American Way of Killing",
+   "author": "Malcolm Gladwell",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015143
+   ],
+   "year": 2026,
+   "ol": "/works/OL47066026W"
+  },
+  {
+   "title": "The Architecture of Bathing",
+   "author": "Christie Pearson",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014692
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "The Art Thief",
+   "author": "Michael Finkel",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": 2023,
+   "ol": "/works/OL26510226W"
+  },
+  {
+   "title": "The Artist",
+   "author": "Lucy Steeds",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013159
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "The Bible",
+   "author": "(various)",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "x",
+   "lang": "he",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018505
+   ],
+   "year": -500,
+   "ol": "/works/OL17732W"
+  },
+  {
+   "title": "The Black Banners",
+   "author": "Ali Soufan",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018451
+   ],
+   "year": 2011,
+   "ol": "/works/OL16002703W"
+  },
+  {
+   "title": "The Body Speaks",
+   "author": "Lorna Marshall",
+   "kind": "N",
+   "cat": "self",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014692
+   ],
+   "year": 1997,
+   "ol": "/works/OL6044677W"
+  },
+  {
+   "title": "The Bonfire of the Vanities",
+   "author": "Tom Wolfe",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015294
+   ],
+   "year": 1987,
+   "ol": "/works/OL1925470W"
+  },
+  {
+   "title": "The Broken Earth",
+   "author": "N. K. Jemisin",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013805
+   ],
+   "year": 2015,
+   "ol": "/works/OL19627434W"
+  },
+  {
+   "title": "The Broken Sword",
+   "author": "Poul Anderson",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017348
+   ],
+   "year": 1954,
+   "ol": "/works/OL90556W"
+  },
+  {
+   "title": "The Buffalo Hunter Hunter",
+   "author": "Stephen Graham Jones",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014842
+   ],
+   "year": 2025,
+   "ol": "/works/OL42458393W"
+  },
+  {
+   "title": "The Call of the Wild",
+   "author": "Jack London",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015674
+   ],
+   "year": 1903,
+   "ol": "/works/OL14942956W"
+  },
+  {
+   "title": "The Clockwork Rocket",
+   "author": "Greg Egan",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015865
+   ],
+   "year": 2011,
+   "ol": "/works/OL17454086W"
+  },
+  {
+   "title": "The Coldest Winter",
+   "author": "David Halberstam",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015726
+   ],
+   "year": 2007,
+   "ol": "/works/OL109600W"
+  },
+  {
+   "title": "The Corrections",
+   "author": "Jonathan Franzen",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017865
+   ],
+   "year": 2001,
+   "ol": "/works/OL4082696W"
+  },
+  {
+   "title": "The Correspondent",
+   "author": "Virginia Evans",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018236
+   ],
+   "year": 2025,
+   "ol": "/works/OL42414694W"
+  },
+  {
+   "title": "The Cossacks",
+   "author": "Leo Tolstoy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "ru",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013445
+   ],
+   "year": 1863,
+   "ol": "/works/OL267100W"
+  },
+  {
+   "title": "The Crystal Trilogy",
+   "author": "Max Harms",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015865
+   ],
+   "year": 2016,
+   "ol": null
+  },
+  {
+   "title": "The Cuckoo's Egg",
+   "author": "Clifford Stoll",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016671
+   ],
+   "year": 1989,
+   "ol": "/works/OL3741565W"
+  },
+  {
+   "title": "The Demon-Haunted World",
+   "author": "Carl Sagan",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013438
+   ],
+   "year": 1995,
+   "ol": "/works/OL2950942W"
+  },
+  {
+   "title": "The Design of Everyday Things",
+   "author": "Don Norman",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016627
+   ],
+   "year": 1988,
+   "ol": null
+  },
+  {
+   "title": "The Dictator's Handbook",
+   "author": "Bruce Bueno de Mesquita, Alastair Smith",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017868
+   ],
+   "year": 2011,
+   "ol": "/works/OL15980652W"
+  },
+  {
+   "title": "The Disappearers",
+   "author": "Marlon James",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016633
+   ],
+   "year": 2026,
+   "ol": "/works/OL88104W"
+  },
+  {
+   "title": "The Discovery of France",
+   "author": "Graham Robb",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014661
+   ],
+   "year": 2007,
+   "ol": "/works/OL2153944W"
+  },
+  {
+   "title": "The Dispossessed",
+   "author": "Ursula K. Le Guin",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014302
+   ],
+   "year": 1974,
+   "ol": "/works/OL59863W"
+  },
+  {
+   "title": "The Dream Machine",
+   "author": "M. Mitchell Waldrop",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016581
+   ],
+   "year": 2001,
+   "ol": "/works/OL4300550W"
+  },
+  {
+   "title": "The Emperor Far Away",
+   "author": "David Eimer",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014578
+   ],
+   "year": null,
+   "ol": "/works/OL17375405W"
+  },
+  {
+   "title": "The End of Faith",
+   "author": "Sam Harris",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 2004,
+   "ol": "/works/OL3902908W"
+  },
+  {
+   "title": "The End of the Affair",
+   "author": "Graham Greene",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013445
+   ],
+   "year": 1951,
+   "ol": "/works/OL106013W"
+  },
+  {
+   "title": "The Ender Quartet",
+   "author": "Orson Scott Card",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015865
+   ],
+   "year": 1985,
+   "ol": null
+  },
+  {
+   "title": "The Essential Writings of B. R. Ambedkar",
+   "author": "B. R. Ambedkar",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018538
+   ],
+   "year": null,
+   "ol": "/works/OL63224W"
+  },
+  {
+   "title": "The Everywhere Millionaire",
+   "author": "Owen Zidar, Eric Zwick",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018566
+   ],
+   "year": 2026,
+   "ol": null
+  },
+  {
+   "title": "The Expanse",
+   "author": "James S. A. Corey",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014221
+   ],
+   "year": 2011,
+   "ol": "/works/OL20185071W"
+  },
+  {
+   "title": "The Fourth Turning Is Here",
+   "author": "Neil Howe",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017730
+   ],
+   "year": 2023,
+   "ol": "/works/OL29243970W"
+  },
+  {
+   "title": "The Game at Carousel",
+   "author": "(unidentified)",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "x",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014804
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "The Goal",
+   "author": "Eliyahu M. Goldratt",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015372
+   ],
+   "year": 1984,
+   "ol": "/works/OL2463051W"
+  },
+  {
+   "title": "The Greatest Show on Earth",
+   "author": "Richard Dawkins",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 2009,
+   "ol": "/works/OL1966487W"
+  },
+  {
+   "title": "The Guillotine and the Cross",
+   "author": "Warren H. Carroll",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013156
+   ],
+   "year": 1991,
+   "ol": "/works/OL8708080W"
+  },
+  {
+   "title": "The Havana Syndrome",
+   "author": "(as named in the thread)",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "x",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018581
+   ],
+   "year": null,
+   "ol": "/works/OL46093905W"
+  },
+  {
+   "title": "The History of the Decline and Fall of the Roman Empire",
+   "author": "Edward Gibbon",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017977
+   ],
+   "year": 1776,
+   "ol": "/works/OL35404997W"
+  },
+  {
+   "title": "The House of the Spirits",
+   "author": "Isabel Allende",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "es",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014157
+   ],
+   "year": 1982,
+   "ol": null
+  },
+  {
+   "title": "The Illuminatus! Trilogy",
+   "author": "Robert Shea, Robert Anton Wilson",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017978
+   ],
+   "year": 1975,
+   "ol": "/works/OL3809593W"
+  },
+  {
+   "title": "The Invincible",
+   "author": "Stanisław Lem",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "pl",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018388
+   ],
+   "year": 1964,
+   "ol": "/works/OL33913478W"
+  },
+  {
+   "title": "The KLF",
+   "author": "John Higgs",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014661
+   ],
+   "year": 2012,
+   "ol": "/works/OL20376413W"
+  },
+  {
+   "title": "The Kindly Ones",
+   "author": "Neil Gaiman",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018581
+   ],
+   "year": 1996,
+   "ol": "/works/OL14975250W"
+  },
+  {
+   "title": "The King in Yellow",
+   "author": "Robert W. Chambers",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015011
+   ],
+   "year": 1895,
+   "ol": "/works/OL8127201W"
+  },
+  {
+   "title": "The Laundry Files",
+   "author": "Charles Stross",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51016645
+   ],
+   "year": 2004,
+   "ol": "/works/OL19626258W"
+  },
+  {
+   "title": "The Left Hand of Darkness",
+   "author": "Ursula K. Le Guin",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014302
+   ],
+   "year": 1969,
+   "ol": "/works/OL59800W"
+  },
+  {
+   "title": "The Locked Tomb",
+   "author": "Tamsyn Muir",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013438
+   ],
+   "year": 2019,
+   "ol": null
+  },
+  {
+   "title": "The Making of the Atomic Bomb",
+   "author": "Richard Rhodes",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016801
+   ],
+   "year": 1986,
+   "ol": "/works/OL2617750W"
+  },
+  {
+   "title": "The Managerial Revolution",
+   "author": "James Burnham",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018521
+   ],
+   "year": 1941,
+   "ol": "/works/OL3272673W"
+  },
+  {
+   "title": "The Marriage of Heaven and Hell",
+   "author": "William Blake",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51014126
+   ],
+   "year": 1790,
+   "ol": "/works/OL575441W"
+  },
+  {
+   "title": "The Memory of Old Jack",
+   "author": "Wendell Berry",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018248
+   ],
+   "year": 1974,
+   "ol": "/works/OL14862076W"
+  },
+  {
+   "title": "The Metamorphosis",
+   "author": "Franz Kafka",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "de",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 1915,
+   "ol": "/works/OL15176533W"
+  },
+  {
+   "title": "The Midnight Library",
+   "author": "Matt Haig",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51014727
+   ],
+   "year": 2020,
+   "ol": "/works/OL20965973W"
+  },
+  {
+   "title": "The Militant Unemployment Experiment",
+   "author": "Peter Young",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013880
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "The Mission",
+   "author": "Tim Weiner",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": 2026,
+   "ol": "/works/OL42401687W"
+  },
+  {
+   "title": "The Mythical Man-Month",
+   "author": "Frederick P. Brooks Jr.",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013400
+   ],
+   "year": 1975,
+   "ol": "/works/OL3510570W"
+  },
+  {
+   "title": "The Name of the Rose",
+   "author": "Umberto Eco",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "it",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016054
+   ],
+   "year": 1980,
+   "ol": "/works/OL46719537W"
+  },
+  {
+   "title": "The New Jim Crow",
+   "author": "Michelle Alexander",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 2010,
+   "ol": "/works/OL13826369W"
+  },
+  {
+   "title": "The Nvidia Way",
+   "author": "Tae Kim",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017276
+   ],
+   "year": 2024,
+   "ol": null
+  },
+  {
+   "title": "The Old Man and the Sea",
+   "author": "Ernest Hemingway",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017861
+   ],
+   "year": 1952,
+   "ol": "/works/OL63073W"
+  },
+  {
+   "title": "The Old Way",
+   "author": "Elizabeth Marshall Thomas",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014763
+   ],
+   "year": 2006,
+   "ol": "/works/OL3295006W"
+  },
+  {
+   "title": "The Oregon Trail",
+   "author": "Rinker Buck",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016238
+   ],
+   "year": 2015,
+   "ol": "/works/OL20309401W"
+  },
+  {
+   "title": "The Organized Mind",
+   "author": "Daniel J. Levitin",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016627
+   ],
+   "year": 2014,
+   "ol": "/works/OL17067497W"
+  },
+  {
+   "title": "The Origins of Political Order / Political Order and Political Decay",
+   "author": "Francis Fukuyama",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017868
+   ],
+   "year": 2011,
+   "ol": "/works/OL15539013W"
+  },
+  {
+   "title": "The Passenger",
+   "author": "Cormac McCarthy",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010046
+   ],
+   "year": 2022,
+   "ol": "/works/OL20682827W"
+  },
+  {
+   "title": "The Philosophical Breakfast Club",
+   "author": "Laura J. Snyder",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015011
+   ],
+   "year": 2011,
+   "ol": "/works/OL15676633W"
+  },
+  {
+   "title": "The Pillars of the Earth",
+   "author": "Ken Follett",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016722
+   ],
+   "year": 1989,
+   "ol": "/works/OL1914022W"
+  },
+  {
+   "title": "The Prague Cemetery",
+   "author": "Umberto Eco",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "it",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015726
+   ],
+   "year": 2010,
+   "ol": null
+  },
+  {
+   "title": "The Principles of Quantum Mechanics",
+   "author": "P. A. M. Dirac",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015962
+   ],
+   "year": 1930,
+   "ol": "/works/OL1255103W"
+  },
+  {
+   "title": "The Priory of the Orange Tree",
+   "author": "Samantha Shannon",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018055
+   ],
+   "year": 2019,
+   "ol": "/works/OL20157354W"
+  },
+  {
+   "title": "The Racket",
+   "author": "Conor Niland",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013159
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "The Right Stuff",
+   "author": "Tom Wolfe",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013098
+   ],
+   "year": 1979,
+   "ol": "/works/OL1925474W"
+  },
+  {
+   "title": "The Road to Mecca",
+   "author": "Muhammad Asad",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014960
+   ],
+   "year": 1954,
+   "ol": "/works/OL5348607W"
+  },
+  {
+   "title": "The Safekeep",
+   "author": "Yael van der Wouden",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014203
+   ],
+   "year": 2024,
+   "ol": "/works/OL37572547W"
+  },
+  {
+   "title": "The Sellout",
+   "author": "Paul Beatty",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013841
+   ],
+   "year": 2015,
+   "ol": "/works/OL17616758W"
+  },
+  {
+   "title": "The Singularity of Being",
+   "author": "Mari Ruti",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017986
+   ],
+   "year": 2018,
+   "ol": "/works/OL16416289W"
+  },
+  {
+   "title": "The Spear Cuts Through Water",
+   "author": "Simon Jimenez",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017164
+   ],
+   "year": 2022,
+   "ol": "/works/OL25904440W"
+  },
+  {
+   "title": "The Stainless Steel Rat",
+   "author": "Harry Harrison",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016673
+   ],
+   "year": 1961,
+   "ol": "/works/OL467284W"
+  },
+  {
+   "title": "The Traitor Baru Cormorant",
+   "author": "Seth Dickinson",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018378
+   ],
+   "year": 2015,
+   "ol": "/works/OL17877492W"
+  },
+  {
+   "title": "The Unaccountability Machine",
+   "author": "Dan Davies",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016088
+   ],
+   "year": 2024,
+   "ol": "/works/OL37568651W"
+  },
+  {
+   "title": "The Untethered Soul",
+   "author": "Michael A. Singer",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017865
+   ],
+   "year": 2007,
+   "ol": "/works/OL15845722W"
+  },
+  {
+   "title": "The Wager",
+   "author": "David Grann",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018236
+   ],
+   "year": 2023,
+   "ol": null
+  },
+  {
+   "title": "The Wandering Inn",
+   "author": "pirateaba",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017795
+   ],
+   "year": 2016,
+   "ol": null
+  },
+  {
+   "title": "The Wayfinder",
+   "author": "Adam Johnson",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014455
+   ],
+   "year": 2025,
+   "ol": null
+  },
+  {
+   "title": "The Wheel of Time",
+   "author": "Robert Jordan",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51017457
+   ],
+   "year": 1990,
+   "ol": "/works/OL7924135W"
+  },
+  {
+   "title": "The Will of the Many (Hierarchy)",
+   "author": "James Islington",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014964
+   ],
+   "year": 2023,
+   "ol": "/works/OL31088394W"
+  },
+  {
+   "title": "The World the Plague Made",
+   "author": "James Belich",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016546
+   ],
+   "year": 2022,
+   "ol": "/works/OL26522294W"
+  },
+  {
+   "title": "The Wrong Stuff",
+   "author": "(unidentified)",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "x",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51018581
+   ],
+   "year": null,
+   "ol": "/works/OL121971W"
+  },
+  {
+   "title": "Things Fall Apart",
+   "author": "Chinua Achebe",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51010510
+   ],
+   "year": 1958,
+   "ol": "/works/OL891786W"
+  },
+  {
+   "title": "Think Weirder",
+   "author": "Joe Stech (ed.)",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014079
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Thunderstruck",
+   "author": "Erik Larson",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013098
+   ],
+   "year": 2006,
+   "ol": "/works/OL20260W"
+  },
+  {
+   "title": "Timequake",
+   "author": "Kurt Vonnegut",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51013096
+   ],
+   "year": 1997,
+   "ol": "/works/OL98479W"
+  },
+  {
+   "title": "Titanium Noir / Sleeper Beach",
+   "author": "Nick Harkaway",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014605
+   ],
+   "year": 2023,
+   "ol": "/works/OL28800081W"
+  },
+  {
+   "title": "Tlön, Uqbar, Orbis Tertius",
+   "author": "Jorge Luis Borges",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "es",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016745
+   ],
+   "year": 1940,
+   "ol": "/works/OL444914W"
+  },
+  {
+   "title": "Tom's Crossing",
+   "author": "Mark Z. Danielewski",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015487
+   ],
+   "year": null,
+   "ol": "/works/OL44588068W"
+  },
+  {
+   "title": "True Grit",
+   "author": "Charles Portis",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014748
+   ],
+   "year": 1968,
+   "ol": "/works/OL104535W"
+  },
+  {
+   "title": "Ulysses",
+   "author": "James Joyce",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013190
+   ],
+   "year": 1922,
+   "ol": "/works/OL86318W"
+  },
+  {
+   "title": "Unix: A History and a Memoir",
+   "author": "Brian Kernighan",
+   "kind": "N",
+   "cat": "tech",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51018323
+   ],
+   "year": 2019,
+   "ol": null
+  },
+  {
+   "title": "Valuable Humans in Transit",
+   "author": "qntm",
+   "kind": "F",
+   "cat": "sf",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51014159
+   ],
+   "year": 2022,
+   "ol": "/works/OL34037114W"
+  },
+  {
+   "title": "Visual Differential Geometry and Forms",
+   "author": "Tristan Needham",
+   "kind": "N",
+   "cat": "sci",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015270
+   ],
+   "year": 2021,
+   "ol": "/works/OL25464362W"
+  },
+  {
+   "title": "When Genius Failed",
+   "author": "Roger Lowenstein",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015790
+   ],
+   "year": 2000,
+   "ol": "/works/OL3268118W"
+  },
+  {
+   "title": "When We Were Gods",
+   "author": "Colin Falconer",
+   "kind": "F",
+   "cat": "gen",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51017225
+   ],
+   "year": null,
+   "ol": "/works/OL4334040W"
+  },
+  {
+   "title": "Who Paid the Piper?",
+   "author": "Frances Stonor Saunders",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51015914
+   ],
+   "year": 1999,
+   "ol": "/works/OL548260W"
+  },
+  {
+   "title": "Why Nothing Works",
+   "author": "Marc J. Dunkelman",
+   "kind": "N",
+   "cat": "pol",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51012875
+   ],
+   "year": 2025,
+   "ol": "/works/OL42536341W"
+  },
+  {
+   "title": "Why Translation Matters",
+   "author": "Edith Grossman",
+   "kind": "N",
+   "cat": "self",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015858
+   ],
+   "year": 2010,
+   "ol": "/works/OL15611369W"
+  },
+  {
+   "title": "Wilderness Dreams",
+   "author": "Mike Cawthorne",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51014874
+   ],
+   "year": null,
+   "ol": "/works/OL35276160W"
+  },
+  {
+   "title": "William Armstrong",
+   "author": "Henrietta Heald",
+   "kind": "N",
+   "cat": "hist",
+   "gender": "f",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51013159
+   ],
+   "year": null,
+   "ol": "/works/OL21045668W"
+  },
+  {
+   "title": "Wodehouse",
+   "author": "P. G. Wodehouse",
+   "kind": "F",
+   "cat": "lit",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51015934
+   ],
+   "year": 1902,
+   "ol": "/works/OL1336891W"
+  },
+  {
+   "title": "Working",
+   "author": "Robert A. Caro",
+   "kind": "N",
+   "cat": "self",
+   "gender": "m",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 0,
+   "ids": [
+    51014007
+   ],
+   "year": 2019,
+   "ol": "/works/OL20161697W"
+  },
+  {
+   "title": "Years of Apocalypse",
+   "author": "UraniumPhoenix",
+   "kind": "F",
+   "cat": "fan",
+   "gender": "x",
+   "lang": "en",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016541
+   ],
+   "year": null,
+   "ol": null
+  },
+  {
+   "title": "Zhuangzi",
+   "author": "Zhuangzi",
+   "kind": "N",
+   "cat": "phil",
+   "gender": "m",
+   "lang": "zh",
+   "comments": 1,
+   "users": 1,
+   "top_users": 1,
+   "ids": [
+    51016256
+   ],
+   "year": -300,
+   "ol": "/works/OL21678836W"
+  }
+ ],
+ "shares": {
+  "kind": {
+   "F": [
+    418,
+    0.6796747967479675
+   ],
+   "N": [
+    197,
+    0.3203252032520325
+   ]
+  },
+  "cat": {
+   "lit": [
+    178,
+    0.2894308943089431
+   ],
+   "sf": [
+    137,
+    0.22276422764227644
+   ],
+   "hist": [
+    80,
+    0.13008130081300814
+   ],
+   "fan": [
+    71,
+    0.11544715447154472
+   ],
+   "gen": [
+    31,
+    0.05040650406504065
+   ],
+   "pol": [
+    30,
+    0.04878048780487805
+   ],
+   "tech": [
+    30,
+    0.04878048780487805
+   ],
+   "self": [
+    21,
+    0.03414634146341464
+   ],
+   "sci": [
+    21,
+    0.03414634146341464
+   ],
+   "phil": [
+    16,
+    0.026016260162601626
+   ]
+  },
+  "gender": {
+   "m": [
+    515,
+    0.8373983739837398
+   ],
+   "f": [
+    93,
+    0.15121951219512195
+   ],
+   "x": [
+    7,
+    0.011382113821138212
+   ]
+  },
+  "lang": {
+   "en": [
+    554,
+    0.9008130081300812
+   ],
+   "es": [
+    16,
+    0.026016260162601626
+   ],
+   "ja": [
+    15,
+    0.024390243902439025
+   ],
+   "fr": [
+    7,
+    0.011382113821138212
+   ],
+   "it": [
+    4,
+    0.0065040650406504065
+   ],
+   "ru": [
+    4,
+    0.0065040650406504065
+   ],
+   "zh": [
+    4,
+    0.0065040650406504065
+   ],
+   "pl": [
+    3,
+    0.004878048780487805
+   ],
+   "de": [
+    2,
+    0.0032520325203252032
+   ],
+   "da": [
+    1,
+    0.0016260162601626016
+   ],
+   "ko": [
+    1,
+    0.0016260162601626016
+   ],
+   "ro": [
+    1,
+    0.0016260162601626016
+   ],
+   "grc": [
+    1,
+    0.0016260162601626016
+   ],
+   "hu": [
+    1,
+    0.0016260162601626016
+   ],
+   "he": [
+    1,
+    0.0016260162601626016
+   ]
+  }
+ },
+ "years": {
+  "median_first_published": 2000,
+  "pre1900": 18,
+  "by_decade": {
+   "1900": 2,
+   "1910": 1,
+   "1920": 4,
+   "1930": 10,
+   "1940": 16,
+   "1950": 33,
+   "1960": 34,
+   "1970": 30,
+   "1980": 74,
+   "1990": 54,
+   "2000": 76,
+   "2010": 98,
+   "2020": 103
+  },
+  "share_2020s": 0.18625678119349007,
+  "share_2025_26": 0.081374321880651,
+  "n_with_year": 553
+ },
+ "habits": {
+  "audiobook": 17,
+  "ereader": 6,
+  "reread": 28,
+  "ai": 23,
+  "hn_recommended": 9,
+  "translation": 6,
+  "tv_or_film": 23
+ },
+ "prev": {
+  "2010": {
+   "id": 1973516,
+   "title": "Ask HN: Best book you read in 2010 and briefly why",
+   "comments": 202,
+   "authors": 163,
+   "top": [
+    [
+     "The Culture novels",
+     5
+    ],
+    [
+     "Shōgun",
+     5
+    ],
+    [
+     "Anathem",
+     4
+    ],
+    [
+     "Harry Potter",
+     3
+    ],
+    [
+     "Liar's Poker",
+     1
+    ],
+    [
+     "Breakfast of Champions",
+     1
+    ],
+    [
+     "The Cuckoo's Egg",
+     1
+    ],
+    [
+     "One Hundred Years of Solitude",
+     1
+    ],
+    [
+     "Ficciones",
+     1
+    ],
+    [
+     "The Pillars of the Earth",
+     1
+    ],
+    [
+     "Guns, Germs, and Steel",
+     1
+    ],
+    [
+     "The Wheel of Time",
+     1
+    ]
+   ]
+  },
+  "2011": {
+   "id": 3395061,
+   "title": "Ask HN: Best book you read in 2011",
+   "comments": 307,
+   "authors": 241,
+   "top": [
+    [
+     "Anthem / Atlas Shrugged",
+     4
+    ],
+    [
+     "The Ender Quartet",
+     4
+    ],
+    [
+     "Hyperion Cantos",
+     2
+    ],
+    [
+     "Shōgun",
+     2
+    ],
+    [
+     "Dune (sequels)",
+     2
+    ],
+    [
+     "Things Fall Apart",
+     1
+    ],
+    [
+     "Nothing to Envy",
+     1
+    ],
+    [
+     "Liar's Poker",
+     1
+    ],
+    [
+     "Learned Optimism",
+     1
+    ],
+    [
+     "The Wheel of Time",
+     1
+    ],
+    [
+     "One Hundred Years of Solitude",
+     1
+    ],
+    [
+     "The Book of the New Sun",
+     1
+    ]
+   ]
+  },
+  "2012": {
+   "id": 4966230,
+   "title": "Ask HN: Best books you read in 2012",
+   "comments": 220,
+   "authors": 170,
+   "top": [
+    [
+     "Shōgun",
+     4
+    ],
+    [
+     "1Q84",
+     3
+    ],
+    [
+     "Neuromancer",
+     3
+    ],
+    [
+     "Hyperion Cantos",
+     3
+    ],
+    [
+     "Accelerando",
+     2
+    ],
+    [
+     "Gödel, Escher, Bach",
+     2
+    ],
+    [
+     "Diaspora",
+     1
+    ],
+    [
+     "Liar's Poker",
+     1
+    ],
+    [
+     "Moby-Dick",
+     1
+    ],
+    [
+     "The Fountainhead",
+     1
+    ],
+    [
+     "The Laundry Files",
+     1
+    ],
+    [
+     "The Expanse",
+     1
+    ]
+   ]
+  },
+  "2019": {
+   "id": 21900498,
+   "title": "Ask HN: Best books you read in the past decade?",
+   "comments": 416,
+   "authors": 289,
+   "top": [
+    [
+     "Factfulness",
+     7
+    ],
+    [
+     "Shōgun",
+     6
+    ],
+    [
+     "Remembrance of Earth's Past (The Three-Body Problem)",
+     6
+    ],
+    [
+     "Nonviolent Communication",
+     4
+    ],
+    [
+     "Dune (sequels)",
+     4
+    ],
+    [
+     "Man's Search for Meaning",
+     3
+    ],
+    [
+     "Outliers",
+     3
+    ],
+    [
+     "Anthem / Atlas Shrugged",
+     3
+    ],
+    [
+     "Revelation Space",
+     3
+    ],
+    [
+     "The Lord of the Rings",
+     3
+    ],
+    [
+     "The Illuminatus! Trilogy",
+     2
+    ],
+    [
+     "Flowers for Algernon",
+     2
+    ]
+   ]
+  },
+  "2021": {
+   "id": 29668228,
+   "title": "Ask HN: What's the best book you read in 2021?",
+   "comments": 628,
+   "authors": 421,
+   "top": [
+    [
+     "Project Hail Mary",
+     10
+    ],
+    [
+     "Remembrance of Earth's Past (The Three-Body Problem)",
+     6
+    ],
+    [
+     "Piranesi",
+     6
+    ],
+    [
+     "Anathem",
+     5
+    ],
+    [
+     "Dune (sequels)",
+     4
+    ],
+    [
+     "The Expanse",
+     4
+    ],
+    [
+     "The Dispossessed",
+     3
+    ],
+    [
+     "Children of Time",
+     3
+    ],
+    [
+     "Man's Search for Meaning",
+     3
+    ],
+    [
+     "Red Rising",
+     3
+    ],
+    [
+     "The Murderbot Diaries",
+     3
+    ],
+    [
+     "The Lord of the Rings",
+     3
+    ]
+   ]
+  },
+  "2022": {
+   "id": 33849267,
+   "title": "Ask HN: Best books read in 2022?",
+   "comments": 222,
+   "authors": 158,
+   "top": [
+    [
+     "Project Hail Mary",
+     5
+    ],
+    [
+     "Bobiverse",
+     3
+    ],
+    [
+     "Say Nothing",
+     2
+    ],
+    [
+     "Heart of Darkness",
+     2
+    ],
+    [
+     "Guns, Germs, and Steel",
+     1
+    ],
+    [
+     "The Principles of Quantum Mechanics",
+     1
+    ],
+    [
+     "The Power Broker",
+     1
+    ],
+    [
+     "Harry Potter",
+     1
+    ],
+    [
+     "Blindsight",
+     1
+    ],
+    [
+     "Man's Search for Meaning",
+     1
+    ],
+    [
+     "Chip War",
+     1
+    ],
+    [
+     "American War",
+     1
+    ]
+   ]
+  },
+  "2023": {
+   "id": 38556188,
+   "title": "Ask HN: Books you read in 2023 and recommend for 2024?",
+   "comments": 234,
+   "authors": 175,
+   "top": [
+    [
+     "Malazan Book of the Fallen",
+     8
+    ],
+    [
+     "Anthem / Atlas Shrugged",
+     4
+    ],
+    [
+     "Remembrance of Earth's Past (The Three-Body Problem)",
+     3
+    ],
+    [
+     "Tomorrow, and Tomorrow, and Tomorrow",
+     3
+    ],
+    [
+     "Piranesi",
+     3
+    ],
+    [
+     "Hyperion Cantos",
+     3
+    ],
+    [
+     "How the World Really Works",
+     2
+    ],
+    [
+     "The Stormlight Archive",
+     2
+    ],
+    [
+     "Chip War",
+     2
+    ],
+    [
+     "A Memory Called Empire",
+     2
+    ],
+    [
+     "The Invincible",
+     2
+    ],
+    [
+     "There Is No Antimemetics Division",
+     2
+    ]
+   ]
+  },
+  "2024": {
+   "id": 42268570,
+   "title": "Ask HN: What were the best books you read this year?",
+   "comments": 144,
+   "authors": 104,
+   "top": [
+    [
+     "Piranesi",
+     3
+    ],
+    [
+     "Hyperion Cantos",
+     3
+    ],
+    [
+     "Project Hail Mary",
+     3
+    ],
+    [
+     "Bobiverse",
+     2
+    ],
+    [
+     "The Making of the Atomic Bomb",
+     2
+    ],
+    [
+     "Benjamin Franklin: An American Life",
+     1
+    ],
+    [
+     "1Q84",
+     1
+    ],
+    [
+     "Shōgun",
+     1
+    ],
+    [
+     "The Stormlight Archive",
+     1
+    ],
+    [
+     "Fine Structure",
+     1
+    ],
+    [
+     "Diaspora",
+     1
+    ],
+    [
+     "There Is No Antimemetics Division",
+     1
+    ]
+   ]
+  },
+  "2025": {
+   "id": 46391572,
+   "title": "Ask HN: What did you read in 2025?",
+   "comments": 448,
+   "authors": 310,
+   "top": [
+    [
+     "Dungeon Crawler Carl",
+     16
+    ],
+    [
+     "Neuromancer",
+     11
+    ],
+    [
+     "Hyperion Cantos",
+     9
+    ],
+    [
+     "Careless People",
+     7
+    ],
+    [
+     "The Lord of the Rings",
+     7
+    ],
+    [
+     "Permutation City",
+     7
+    ],
+    [
+     "The Stormlight Archive",
+     6
+    ],
+    [
+     "The Murderbot Diaries",
+     6
+    ],
+    [
+     "Apple in China",
+     5
+    ],
+    [
+     "Moby-Dick",
+     5
+    ],
+    [
+     "Anathem",
+     5
+    ],
+    [
+     "Diaspora",
+     4
+    ]
+   ]
+  }
+ },
+ "persist": [
+  {
+   "title": "Dungeon Crawler Carl",
+   "users_2026": 14,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 16
+   }
+  },
+  {
+   "title": "The Power Broker",
+   "users_2026": 8,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 1,
+    "2023": 0,
+    "2024": 1,
+    "2025": 2
+   }
+  },
+  {
+   "title": "Lonesome Dove",
+   "users_2026": 8,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   }
+  },
+  {
+   "title": "The Culture novels",
+   "users_2026": 8,
+   "by_year": {
+    "2010": 5,
+    "2011": 1,
+    "2012": 1,
+    "2019": 1,
+    "2021": 2,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 2
+   }
+  },
+  {
+   "title": "The Years of Lyndon Johnson",
+   "users_2026": 8,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 1,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  {
+   "title": "There Is No Antimemetics Division",
+   "users_2026": 8,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 2
+   }
+  },
+  {
+   "title": "Children of Time",
+   "users_2026": 7,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 2,
+    "2021": 3,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "East of Eden",
+   "users_2026": 7,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 1,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "Ficciones",
+   "users_2026": 6,
+   "by_year": {
+    "2010": 1,
+    "2011": 0,
+    "2012": 0,
+    "2019": 1,
+    "2021": 1,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "Anathem",
+   "users_2026": 5,
+   "by_year": {
+    "2010": 4,
+    "2011": 1,
+    "2012": 1,
+    "2019": 0,
+    "2021": 5,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 5
+   }
+  },
+  {
+   "title": "Diaspora",
+   "users_2026": 5,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 1,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 1,
+    "2025": 4
+   }
+  },
+  {
+   "title": "Hyperion Cantos",
+   "users_2026": 5,
+   "by_year": {
+    "2010": 0,
+    "2011": 2,
+    "2012": 3,
+    "2019": 1,
+    "2021": 2,
+    "2022": 0,
+    "2023": 3,
+    "2024": 3,
+    "2025": 9
+   }
+  },
+  {
+   "title": "The Soul of a New Machine",
+   "users_2026": 5,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 1,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "1Q84",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 1,
+    "2012": 3,
+    "2019": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 0,
+    "2024": 1,
+    "2025": 0
+   }
+  },
+  {
+   "title": "All the Pretty Horses",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  {
+   "title": "Bobiverse",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 1,
+    "2022": 3,
+    "2023": 0,
+    "2024": 2,
+    "2025": 3
+   }
+  },
+  {
+   "title": "Cat's Cradle",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 1,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "Dune (sequels)",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 2,
+    "2012": 0,
+    "2019": 4,
+    "2021": 4,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 3
+   }
+  },
+  {
+   "title": "Flowers for Algernon",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 2,
+    "2021": 0,
+    "2022": 1,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "Never Let Me Go",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 2,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 1,
+    "2025": 0
+   }
+  },
+  {
+   "title": "Permutation City",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 1,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 7
+   }
+  },
+  {
+   "title": "Player Piano",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  {
+   "title": "The Dresden Files",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 3
+   }
+  },
+  {
+   "title": "The Lord of the Rings",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 1,
+    "2012": 0,
+    "2019": 3,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 0,
+    "2025": 7
+   }
+  },
+  {
+   "title": "The Wind-Up Bird Chronicle",
+   "users_2026": 4,
+   "by_year": {
+    "2010": 0,
+    "2011": 1,
+    "2012": 1,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  {
+   "title": "Cicero trilogy",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  {
+   "title": "Red Rising",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 1,
+    "2021": 3,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 3
+   }
+  },
+  {
+   "title": "A Short Stay in Hell",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 2
+   }
+  },
+  {
+   "title": "Elric of Melniboné",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "Fahrenheit 451",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "Klara and the Sun",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 2,
+    "2022": 1,
+    "2023": 0,
+    "2024": 1,
+    "2025": 0
+   }
+  },
+  {
+   "title": "London Falling",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  {
+   "title": "Neuromancer",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 1,
+    "2012": 3,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 11
+   }
+  },
+  {
+   "title": "Shōgun",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 5,
+    "2011": 2,
+    "2012": 4,
+    "2019": 6,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 1,
+    "2025": 0
+   }
+  },
+  {
+   "title": "Slaughterhouse-Five",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 1,
+    "2012": 0,
+    "2019": 0,
+    "2021": 1,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 3
+   }
+  },
+  {
+   "title": "The Black Company",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 1
+   }
+  },
+  {
+   "title": "The Book of the New Sun",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 1,
+    "2012": 1,
+    "2019": 0,
+    "2021": 2,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 2
+   }
+  },
+  {
+   "title": "The Farseer Trilogy",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 1,
+    "2024": 0,
+    "2025": 2
+   }
+  },
+  {
+   "title": "The Fountainhead",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 1,
+    "2019": 1,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   }
+  },
+  {
+   "title": "The Infinity Machine",
+   "users_2026": 3,
+   "by_year": {
+    "2010": 0,
+    "2011": 0,
+    "2012": 0,
+    "2019": 0,
+    "2021": 0,
+    "2022": 0,
+    "2023": 0,
+    "2024": 0,
+    "2025": 0
+   }
+  }
+ ],
+ "perennials": [
+  {
+   "title": "Neuromancer",
+   "threads": 8,
+   "in_2026": 3
+  },
+  {
+   "title": "Hyperion Cantos",
+   "threads": 7,
+   "in_2026": 5
+  },
+  {
+   "title": "The Culture novels",
+   "threads": 6,
+   "in_2026": 8
+  },
+  {
+   "title": "Harry Potter",
+   "threads": 6,
+   "in_2026": 1
+  },
+  {
+   "title": "The Lord of the Rings",
+   "threads": 6,
+   "in_2026": 4
+  },
+  {
+   "title": "Shōgun",
+   "threads": 5,
+   "in_2026": 3
+  },
+  {
+   "title": "Anathem",
+   "threads": 5,
+   "in_2026": 5
+  },
+  {
+   "title": "Liar's Poker",
+   "threads": 5,
+   "in_2026": 1
+  },
+  {
+   "title": "Anthem / Atlas Shrugged",
+   "threads": 5,
+   "in_2026": 2
+  },
+  {
+   "title": "Man's Search for Meaning",
+   "threads": 5,
+   "in_2026": 1
+  },
+  {
+   "title": "Remembrance of Earth's Past (The Three-Body Problem)",
+   "threads": 5,
+   "in_2026": 2
+  },
+  {
+   "title": "Blindsight",
+   "threads": 5,
+   "in_2026": 1
+  },
+  {
+   "title": "The Stormlight Archive",
+   "threads": 5,
+   "in_2026": 2
+  },
+  {
+   "title": "The Murderbot Diaries",
+   "threads": 5,
+   "in_2026": 2
+  }
+ ]
+}
