@@ -492,6 +492,12 @@
    "number": 10,
    "title": "Site operators against AI crawlers and agents: tarpits, labyrinths, proof of work, poisoning, deception and in-band signals, and what the measurements show",
    "date": "December 21, 2026"
+  },
+  {
+   "issue": 6,
+   "number": 11,
+   "title": "The state of cybersecurity at the end of 2026: exploitation at the edge, memory safety, extortion economics, identity, supply chains, state actors, spyware, AI on both sides, post-quantum migration and what to expect in 2027",
+   "date": "December 22, 2026"
   }
  ]
 }
