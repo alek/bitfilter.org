@@ -11,9 +11,9 @@ def DOI(d): return f'https://doi.org/{d}'
 # bitfilter
 BF_HN = '/issues/6/articles/05/'; BF_TARPIT = '/issues/6/articles/10/'; BF_AGENTS = '/issues/6/articles/09/'
 BF_PHRACK = '/issues/2/articles/09/'; BF_OBFUSC = '/issues/5/articles/01/'; BF_ZINES = '/issues/5/articles/03/'
-BF_RUST = '/issues/3/articles/01/'; BF_FORMAL = '/issues/6/articles/03/'; BF_MCP = '/issues/2/articles/07/'
-BF_KVSEC = '/issues/3/articles/02/'; BF_SRE = '/issues/5/articles/05/'; BF_CONTAINERS = '/issues/2/articles/10/'
-BF_SEL4 = '/issues/2/articles/16/'
+BF_RUST = '/issues/4/articles/01/'; BF_FORMAL = '/issues/6/articles/03/'; BF_MCP = '/issues/2/articles/07/'
+BF_KVSEC = '/issues/3/articles/02/'; BF_SRE = '/issues/5/articles/05/'; BF_CONTAINERS = '/issues/3/articles/06/'
+BF_SEL4 = '/issues/3/articles/12/'
 
 # Year reports
 DBIR = 'https://www.verizon.com/business/resources/reports/dbir/'

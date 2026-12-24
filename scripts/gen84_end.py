@@ -70,7 +70,7 @@ lines('Reading list', [
  ('States and spyware', a('CERT Polska', CERTPL) + '. ' + a('Volt Typhoon advisory', VOLT_ADV) + '. ' + a('KEV workarounds for OT', OT_KEV) + '. ' + a('Citizen Lab on Paragon', PARAGON_2025) + '.'),
  ('AI', a('SoK: AIxCC', AIXCC_SOK) + '. ' + a('CyberGym', CYBERGYM) + '. ' + a('CyberGym reliability', CYBERGYM_REL) + '. ' + a('Harness study', HARNESS) + '. ' + a('GTG-1002', GTG1002) + '. ' + a('ALERT-BENCH', ALERTBENCH) + '. ' + a('Delegation is the attack surface', DELEGATION) + '.'),
  ('Post-quantum and rules', a('Mind the Gap', PQ_GAP) + '. ' + a('PQC across email', PQ_EMAIL) + '. ' + a('Harvest-now, forge-later', HNFL) + '. ' + a('CRA reporting', CRA_REPORTING) + '. ' + a('Vulnerability coordination under the CRA', CRA_COORD) + '.'),
- ('In bitfilter', a('6.05 predictions for 2027', BF_HN) + '. ' + a('6.10 against AI crawlers and agents', BF_TARPIT) + '. ' + a('6.09 long-running agents', BF_AGENTS) + '. ' + a('2.09 Phrack 73', BF_PHRACK) + '. ' + a('3.01 Rust', BF_RUST) + '. ' + a('6.03 formal methods', BF_FORMAL) + '. ' + a('2.07 MCP security', BF_MCP) + '. ' + a('5.03 hacker zines', BF_ZINES) + '.')])
+ ('In bitfilter', a('6.05 predictions for 2027', BF_HN) + '. ' + a('6.10 against AI crawlers and agents', BF_TARPIT) + '. ' + a('6.09 long-running agents', BF_AGENTS) + '. ' + a('2.09 Phrack 73', BF_PHRACK) + '. ' + a('4.01 Rust', BF_RUST) + '. ' + a('6.03 formal methods', BF_FORMAL) + '. ' + a('2.07 MCP security', BF_MCP) + '. ' + a('5.03 hacker zines', BF_ZINES) + '.')])
 
 sec('Colophon', f'''<h2 class="k-note k-quiet">Colophon</h2>
   <dl class="k-dl z-end" style="max-width:720px">

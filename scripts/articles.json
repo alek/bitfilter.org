@@ -510,6 +510,12 @@
    "number": 1,
    "title": "The New York underground, 2024–2026: Dimes Square after the wake, the Mamdani mood, podcasts and little magazines, reading parties and sober raves, streetwear after Supreme, the new rooms and the closures, neighborhood by neighborhood",
    "date": "December 24, 2026"
+  },
+  {
+   "issue": 7,
+   "number": 2,
+   "title": "WebAssembly from the inside, 2026: the spec and its proofs, the proposal process and its polls, Wasm 3.0, engine internals, WASI 0.3 and components, the security and performance research, and the demoscene",
+   "date": "December 24, 2026"
   }
  ]
 }

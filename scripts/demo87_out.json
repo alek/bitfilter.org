@@ -1,0 +1,2648 @@
+{
+ "phases": {
+  "record_start": "2018-10-16",
+  "record_end": "2026-11-20",
+  "commits": 274,
+  "proposals_seen": 78,
+  "now": {
+   "5": 22,
+   "None": 27,
+   "3": 5,
+   "1": 13,
+   "4": 3,
+   "2": 8
+  },
+  "transitions": {
+   "4->5": {
+    "n": 19,
+    "median_days": 280,
+    "max": {
+     "key": "tail-call",
+     "days": 548
+    }
+   },
+   "3->4": {
+    "n": 20,
+    "median_days": 540.0,
+    "max": {
+     "key": "tail-call",
+     "days": 1541
+    }
+   },
+   "2->3": {
+    "n": 22,
+    "median_days": 244.0,
+    "max": {
+     "key": "esm-integration",
+     "days": 1848
+    }
+   },
+   "1->2": {
+    "n": 26,
+    "median_days": 238.5,
+    "max": {
+     "key": "extended-name-section",
+     "days": 1349
+    }
+   }
+  },
+  "proposals": [
+   {
+    "key": "mutable-global",
+    "name": "Import/Export of Mutable Globals",
+    "now": 5,
+    "first": {
+     "5": "2018-10-16"
+    }
+   },
+   {
+    "key": "nontrapping-float-to-int-conversions",
+    "name": "Non-trapping float-to-int conversions",
+    "now": 5,
+    "first": {
+     "4": "2018-10-16",
+     "5": "2020-04-09"
+    }
+   },
+   {
+    "key": "overview.md",
+    "name": "Module Types",
+    "now": null,
+    "first": {
+     "1": "2018-10-16",
+     "0": "2019-08-21"
+    }
+   },
+   {
+    "key": "multi-value",
+    "name": "Multi-value",
+    "now": 5,
+    "first": {
+     "3": "2018-10-16",
+     "4": "2020-02-12",
+     "5": "2020-04-09"
+    }
+   },
+   {
+    "key": "reference-types",
+    "name": "Reference Types",
+    "now": 5,
+    "first": {
+     "3": "2018-10-16",
+     "4": "2020-06-23",
+     "5": "2021-03-24"
+    }
+   },
+   {
+    "key": "js-bigint-integration",
+    "name": "JavaScript BigInt to WebAssembly i64 integration",
+    "now": 5,
+    "first": {
+     "2": "2018-10-16",
+     "3": "2019-11-12",
+     "5": "2020-06-10"
+    }
+   },
+   {
+    "key": "spec",
+    "name": "WebAssembly specification",
+    "now": null,
+    "first": {
+     "2": "2018-10-16",
+     "5": "2019-02-13"
+    }
+   },
+   {
+    "key": "bulk-memory-operations",
+    "name": "Bulk memory operations",
+    "now": 5,
+    "first": {
+     "1": "2018-10-16",
+     "2": "2018-10-29",
+     "3": "2019-03-05",
+     "4": "2020-06-23",
+     "5": "2021-03-24"
+    }
+   },
+   {
+    "key": "esm-integration",
+    "name": "ESM Integration",
+    "now": 3,
+    "first": {
+     "1": "2018-10-16",
+     "2": "2019-03-19",
+     "3": "2024-04-09"
+    }
+   },
+   {
+    "key": "level-1.md",
+    "name": "Exception handling",
+    "now": null,
+    "first": {
+     "1": "2018-10-16"
+    }
+   },
+   {
+    "key": "simd.md",
+    "name": "Fixed-width SIMD",
+    "now": null,
+    "first": {
+     "1": "2018-10-16",
+     "2": "2019-06-12"
+    }
+   },
+   {
+    "key": "host-bindings",
+    "name": "Host bindings",
+    "now": null,
+    "first": {
+     "1": "2018-10-16"
+    }
+   },
+   {
+    "key": "tail-call",
+    "name": "Tail call",
+    "now": 5,
+    "first": {
+     "1": "2018-10-16",
+     "3": "2018-10-29",
+     "4": "2023-01-17",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "1182",
+    "name": "Unmanaged closures",
+    "now": null,
+    "first": {
+     "0": "2018-10-16"
+    }
+   },
+   {
+    "key": "csp.md",
+    "name": "Web Content Security Policy",
+    "now": null,
+    "first": {
+     "0": "2018-10-16"
+    }
+   },
+   {
+    "key": "wasm-c-api",
+    "name": "WebAssembly C and C++ API",
+    "now": 1,
+    "first": {
+     "0": "2018-10-16",
+     "1": "2018-10-29"
+    }
+   },
+   {
+    "key": "funclets",
+    "name": "Funclets: Flexible Intraprocedural Control Flow",
+    "now": null,
+    "first": {
+     "0": "2018-11-20"
+    }
+   },
+   {
+    "key": "annotations",
+    "name": "Custom Annotation Syntax in the Text Format",
+    "now": 5,
+    "first": {
+     "0": "2018-11-20",
+     "1": "2019-12-06",
+     "2": "2020-02-16",
+     "3": "2020-04-01",
+     "4": "2024-06-10",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "6",
+    "name": "Unmanaged closures",
+    "now": null,
+    "first": {
+     "0": "2018-12-11"
+    }
+   },
+   {
+    "key": "exceptions.md",
+    "name": "Exception handling",
+    "now": null,
+    "first": {
+     "1": "2018-12-18"
+    }
+   },
+   {
+    "key": "function_references",
+    "name": "Typed Fucntion References",
+    "now": null,
+    "first": {
+     "0": "2019-02-12"
+    }
+   },
+   {
+    "key": "function-references",
+    "name": "Typed Function References",
+    "now": 5,
+    "first": {
+     "0": "2019-02-12",
+     "1": "2019-06-12",
+     "2": "2020-06-16",
+     "3": "2022-10-26",
+     "4": "2023-09-14",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "explainer.md",
+    "name": "Interface Types",
+    "now": null,
+    "first": {
+     "1": "2019-04-05"
+    }
+   },
+   {
+    "key": "proposal-type-imports",
+    "name": "Type Imports",
+    "now": 1,
+    "first": {
+     "0": "2019-06-26",
+     "1": "2019-06-27"
+    }
+   },
+   {
+    "key": "feature-detection",
+    "name": "Feature Detection",
+    "now": null,
+    "first": {
+     "1": "2019-07-10"
+    }
+   },
+   {
+    "key": "multi-memory",
+    "name": "Multiple memories",
+    "now": 5,
+    "first": {
+     "0": "2019-10-04",
+     "2": "2019-11-12",
+     "3": "2020-02-16",
+     "4": "2023-10-12",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "sign-extension-ops",
+    "name": "Sign-extension operators",
+    "now": 5,
+    "first": {
+     "4": "2019-12-06",
+     "5": "2020-04-09"
+    }
+   },
+   {
+    "key": "threads",
+    "name": "Threads",
+    "now": 4,
+    "first": {
+     "2": "2019-12-06",
+     "3": "2022-10-26",
+     "4": "2023-10-12"
+    }
+   },
+   {
+    "key": "simd",
+    "name": "Fixed-width SIMD",
+    "now": 5,
+    "first": {
+     "2": "2019-12-06",
+     "3": "2020-02-12",
+     "4": "2021-02-17",
+     "5": "2021-07-21"
+    }
+   },
+   {
+    "key": "exception-handling",
+    "name": "Exception handling",
+    "now": 5,
+    "first": {
+     "1": "2019-12-06",
+     "2": "2020-02-11",
+     "3": "2021-07-21",
+     "4": "2024-07-17",
+     "5": "2025-07-24"
+    }
+   },
+   {
+    "key": "gc",
+    "name": "Garbage collection",
+    "now": 5,
+    "first": {
+     "1": "2019-12-06",
+     "2": "2022-02-15",
+     "3": "2022-10-26",
+     "4": "2023-09-14",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "interface-types",
+    "name": "Interface Types",
+    "now": null,
+    "first": {
+     "1": "2019-12-06"
+    }
+   },
+   {
+    "key": "js-types",
+    "name": "Type Reflection for WebAssembly JavaScript API",
+    "now": 1,
+    "first": {
+     "1": "2019-12-06",
+     "2": "2020-02-16",
+     "3": "2022-12-09"
+    }
+   },
+   {
+    "key": "extended-name-section",
+    "name": "Extended Name Section",
+    "now": 3,
+    "first": {
+     "1": "2019-12-06",
+     "2": "2023-08-16",
+     "3": "2026-11-20"
+    }
+   },
+   {
+    "key": "content-security-policy",
+    "name": "Web Content Security Policy",
+    "now": 5,
+    "first": {
+     "0": "2019-12-06",
+     "1": "2021-02-17",
+     "3": "2021-11-09",
+     "4": "2025-08-20",
+     "5": "2026-07-22"
+    }
+   },
+   {
+    "key": "module-types",
+    "name": "Module Types",
+    "now": null,
+    "first": {
+     "0": "2019-12-06"
+    }
+   },
+   {
+    "key": "conditional-sections",
+    "name": "Conditional Sections",
+    "now": null,
+    "first": {
+     "1": "2020-01-28"
+    }
+   },
+   {
+    "key": "constant-time",
+    "name": "Constant Time",
+    "now": null,
+    "first": {
+     "0": "2020-02-20",
+     "1": "2021-07-21"
+    }
+   },
+   {
+    "key": "memory64",
+    "name": "Memory64",
+    "now": 5,
+    "first": {
+     "1": "2020-03-03",
+     "2": "2020-09-30",
+     "3": "2021-02-17",
+     "4": "2024-11-05",
+     "5": "2025-07-24"
+    }
+   },
+   {
+    "key": "flexible-vectors",
+    "name": "Flexible Vectors",
+    "now": 1,
+    "first": {
+     "1": "2020-05-05"
+    }
+   },
+   {
+    "key": "numeric-values-in-data-segments-wasm-proposal",
+    "name": "Numeric Values in WAT Data Segments",
+    "now": null,
+    "first": {
+     "1": "2020-06-23"
+    }
+   },
+   {
+    "key": "wat-numeric-values",
+    "name": "Numeric Values in WAT Data Segments",
+    "now": 2,
+    "first": {
+     "1": "2020-06-25",
+     "2": "2020-11-24"
+    }
+   },
+   {
+    "key": "instrument-tracing",
+    "name": "Instrument and Tracing Technology",
+    "now": null,
+    "first": {
+     "1": "2020-06-25",
+     "2": "2021-07-21"
+    }
+   },
+   {
+    "key": "dispatch-tags",
+    "name": "Dispatch Tags",
+    "now": null,
+    "first": {
+     "1": "2020-07-22"
+    }
+   },
+   {
+    "key": "call-tags",
+    "name": "Call Tags",
+    "now": null,
+    "first": {
+     "1": "2020-07-22"
+    }
+   },
+   {
+    "key": "1379",
+    "name": "Relaxed dead code validation",
+    "now": null,
+    "first": {
+     "1": "2020-09-30"
+    }
+   },
+   {
+    "key": "relaxed-dead-code-validation",
+    "name": "Relaxed dead code validation",
+    "now": 2,
+    "first": {
+     "1": "2020-10-01",
+     "2": "2020-11-10"
+    }
+   },
+   {
+    "key": "branch-hinting",
+    "name": "Branch Hinting",
+    "now": 5,
+    "first": {
+     "1": "2020-11-14",
+     "2": "2021-03-18",
+     "3": "2021-11-09",
+     "4": "2024-06-10",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "module-linking",
+    "name": "Module Linking",
+    "now": null,
+    "first": {
+     "1": "2020-11-25"
+    }
+   },
+   {
+    "key": "extended-const",
+    "name": "Extended Constant Expressions",
+    "now": 5,
+    "first": {
+     "1": "2021-01-26",
+     "3": "2022-03-16",
+     "4": "2023-01-31",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "relaxed-simd",
+    "name": "Relaxed SIMD",
+    "now": 5,
+    "first": {
+     "1": "2021-03-16",
+     "2": "2021-11-09",
+     "3": "2022-04-22",
+     "4": "2023-10-12",
+     "5": "2024-07-18"
+    }
+   },
+   {
+    "key": "stack-switching",
+    "name": "Stack Switching",
+    "now": 3,
+    "first": {
+     "1": "2021-03-30",
+     "2": "2024-08-28",
+     "3": "2026-01-12"
+    }
+   },
+   {
+    "key": "js-promise-integration",
+    "name": "JS Promise Integration",
+    "now": 5,
+    "first": {
+     "1": "2021-08-20",
+     "2": "2022-04-22",
+     "3": "2022-10-26",
+     "4": "2025-04-15",
+     "5": "2026-07-22"
+    }
+   },
+   {
+    "key": "gc-js-customization",
+    "name": "JS Customization for GC Objects",
+    "now": null,
+    "first": {
+     "1": "2022-03-15"
+    }
+   },
+   {
+    "key": "memory-control",
+    "name": "Memory control",
+    "now": 1,
+    "first": {
+     "1": "2022-04-22"
+    }
+   },
+   {
+    "key": "stringref",
+    "name": "Reference-Typed Strings",
+    "now": 1,
+    "first": {
+     "1": "2022-04-27"
+    }
+   },
+   {
+    "key": "component-model",
+    "name": "Component Model",
+    "now": 1,
+    "first": {
+     "1": "2022-05-01"
+    }
+   },
+   {
+    "key": "profiles",
+    "name": "Profiles",
+    "now": 1,
+    "first": {
+     "1": "2022-11-09"
+    }
+   },
+   {
+    "key": "js-string-builtins",
+    "name": "JS String Builtins",
+    "now": 5,
+    "first": {
+     "1": "2023-08-09",
+     "2": "2024-04-04",
+     "3": "2024-06-10",
+     "4": "2024-08-28",
+     "5": "2025-07-24"
+    }
+   },
+   {
+    "key": "rounding-mode-control",
+    "name": "Rounding Variants",
+    "now": 2,
+    "first": {
+     "1": "2023-10-12",
+     "2": "2025-01-28"
+    }
+   },
+   {
+    "key": "shared-everything-threads",
+    "name": "Shared-Everything Threads",
+    "now": 1,
+    "first": {
+     "1": "2023-11-22"
+    }
+   },
+   {
+    "key": "compilation-hints",
+    "name": "Compilation Hints",
+    "now": 2,
+    "first": {
+     "1": "2024-02-21",
+     "2": "2025-02-19"
+    }
+   },
+   {
+    "key": "frozen-values",
+    "name": "Frozen Values",
+    "now": 1,
+    "first": {
+     "1": "2024-02-21"
+    }
+   },
+   {
+    "key": "custom-page-sizes",
+    "name": "Custom Page Sizes",
+    "now": 3,
+    "first": {
+     "1": "2024-03-27",
+     "2": "2024-07-30",
+     "3": "2026-01-26"
+    }
+   },
+   {
+    "key": "half-precision",
+    "name": "FP16",
+    "now": 2,
+    "first": {
+     "1": "2024-04-03",
+     "2": "2026-08-06"
+    }
+   },
+   {
+    "key": "compact-import-section",
+    "name": "Compact Import Section",
+    "now": 4,
+    "first": {
+     "1": "2024-07-18",
+     "2": "2025-11-18",
+     "3": "2026-01-21",
+     "4": "2026-08-10"
+    }
+   },
+   {
+    "key": "128-bit-arithmetic",
+    "name": "128-Bit Arithmetic",
+    "now": null,
+    "first": {
+     "1": "2024-08-13"
+    }
+   },
+   {
+    "key": "wide-arithmetic",
+    "name": "Wide Arithmetic",
+    "now": 4,
+    "first": {
+     "2": "2024-10-08",
+     "3": "2025-02-14",
+     "4": "2026-08-10"
+    }
+   },
+   {
+    "key": "custom-rtts",
+    "name": "Custom RTTs and JS Interop",
+    "now": null,
+    "first": {
+     "1": "2025-02-14"
+    }
+   },
+   {
+    "key": "custom-descriptors",
+    "name": "Custom Descriptors and JS Interop",
+    "now": 3,
+    "first": {
+     "1": "2025-03-14",
+     "2": "2025-05-20",
+     "3": "2026-01-27"
+    }
+   },
+   {
+    "key": "mvp",
+    "name": "MVP",
+    "now": 5,
+    "first": {
+     "5": "2025-05-16"
+    }
+   },
+   {
+    "key": "js-primitive-builtins",
+    "name": "JS Primitive Builtins",
+    "now": 2,
+    "first": {
+     "1": "2025-07-14",
+     "2": "2025-11-18"
+    }
+   },
+   {
+    "key": "more-array-constructors",
+    "name": "More Array Constructors",
+    "now": 1,
+    "first": {
+     "1": "2025-10-28"
+    }
+   },
+   {
+    "key": "jit-interface",
+    "name": "JIT Interface",
+    "now": 1,
+    "first": {
+     "1": "2025-10-29"
+    }
+   },
+   {
+    "key": "multibyte-array-access",
+    "name": "Multibyte Array Access",
+    "now": 2,
+    "first": {
+     "1": "2025-11-04",
+     "2": "2026-07-22"
+    }
+   },
+   {
+    "key": "js-text-encoding-builtins",
+    "name": "JS Text Encoding Builtins",
+    "now": 1,
+    "first": {
+     "1": "2026-04-24"
+    }
+   },
+   {
+    "key": "relaxed-atomics",
+    "name": "Relaxed Atomics",
+    "now": null,
+    "first": {
+     "2": "2026-06-04"
+    }
+   },
+   {
+    "key": "acquire-release-atomics",
+    "name": "Acquire-Release Atomics",
+    "now": 2,
+    "first": {
+     "2": "2026-08-06"
+    }
+   }
+  ]
+ },
+ "meetings": {
+  "2017": {
+   "meetings": 1,
+   "median_attendees": null,
+   "polls": 0,
+   "words": 9376,
+   "topics": {
+    "garbage collection": 0,
+    "exception handling": 1,
+    "memory64": 0,
+    "stack switching / JSPI": 0,
+    "component model / WASI": 0,
+    "threads and shared memory": 1,
+    "strings": 0,
+    "SIMD": 1,
+    "profiles and determinism": 1,
+    "spec process and SpecTec": 1,
+    "ESM and JS integration": 0,
+    "branch and compilation hints": 0
+   }
+  },
+  "2018": {
+   "meetings": 18,
+   "median_attendees": 23,
+   "polls": 4,
+   "words": 20231,
+   "topics": {
+    "garbage collection": 4,
+    "exception handling": 4,
+    "memory64": 0,
+    "stack switching / JSPI": 0,
+    "component model / WASI": 0,
+    "threads and shared memory": 11,
+    "strings": 0,
+    "SIMD": 4,
+    "profiles and determinism": 1,
+    "spec process and SpecTec": 7,
+    "ESM and JS integration": 4,
+    "branch and compilation hints": 0
+   }
+  },
+  "2019": {
+   "meetings": 17,
+   "median_attendees": 31.0,
+   "polls": 9,
+   "words": 23235,
+   "topics": {
+    "garbage collection": 6,
+    "exception handling": 0,
+    "memory64": 0,
+    "stack switching / JSPI": 0,
+    "component model / WASI": 7,
+    "threads and shared memory": 4,
+    "strings": 0,
+    "SIMD": 5,
+    "profiles and determinism": 2,
+    "spec process and SpecTec": 4,
+    "ESM and JS integration": 1,
+    "branch and compilation hints": 0
+   }
+  },
+  "2020": {
+   "meetings": 19,
+   "median_attendees": 34,
+   "polls": 14,
+   "words": 35423,
+   "topics": {
+    "garbage collection": 11,
+    "exception handling": 7,
+    "memory64": 1,
+    "stack switching / JSPI": 4,
+    "component model / WASI": 1,
+    "threads and shared memory": 3,
+    "strings": 0,
+    "SIMD": 6,
+    "profiles and determinism": 2,
+    "spec process and SpecTec": 5,
+    "ESM and JS integration": 0,
+    "branch and compilation hints": 1
+   }
+  },
+  "2021": {
+   "meetings": 17,
+   "median_attendees": 41.0,
+   "polls": 14,
+   "words": 33659,
+   "topics": {
+    "garbage collection": 8,
+    "exception handling": 1,
+    "memory64": 1,
+    "stack switching / JSPI": 3,
+    "component model / WASI": 6,
+    "threads and shared memory": 4,
+    "strings": 1,
+    "SIMD": 8,
+    "profiles and determinism": 6,
+    "spec process and SpecTec": 4,
+    "ESM and JS integration": 2,
+    "branch and compilation hints": 7
+   }
+  },
+  "2022": {
+   "meetings": 12,
+   "median_attendees": 38,
+   "polls": 5,
+   "words": 22782,
+   "topics": {
+    "garbage collection": 8,
+    "exception handling": 2,
+    "memory64": 1,
+    "stack switching / JSPI": 3,
+    "component model / WASI": 1,
+    "threads and shared memory": 4,
+    "strings": 0,
+    "SIMD": 6,
+    "profiles and determinism": 3,
+    "spec process and SpecTec": 1,
+    "ESM and JS integration": 0,
+    "branch and compilation hints": 1
+   }
+  },
+  "2023": {
+   "meetings": 19,
+   "median_attendees": 42,
+   "polls": 4,
+   "words": 39926,
+   "topics": {
+    "garbage collection": 15,
+    "exception handling": 9,
+    "memory64": 1,
+    "stack switching / JSPI": 3,
+    "component model / WASI": 5,
+    "threads and shared memory": 6,
+    "strings": 4,
+    "SIMD": 10,
+    "profiles and determinism": 9,
+    "spec process and SpecTec": 6,
+    "ESM and JS integration": 1,
+    "branch and compilation hints": 1
+   }
+  },
+  "2024": {
+   "meetings": 20,
+   "median_attendees": 38,
+   "polls": 12,
+   "words": 30523,
+   "topics": {
+    "garbage collection": 6,
+    "exception handling": 6,
+    "memory64": 4,
+    "stack switching / JSPI": 2,
+    "component model / WASI": 2,
+    "threads and shared memory": 5,
+    "strings": 4,
+    "SIMD": 4,
+    "profiles and determinism": 5,
+    "spec process and SpecTec": 5,
+    "ESM and JS integration": 4,
+    "branch and compilation hints": 1
+   }
+  },
+  "2025": {
+   "meetings": 14,
+   "median_attendees": 38.0,
+   "polls": 6,
+   "words": 23629,
+   "topics": {
+    "garbage collection": 5,
+    "exception handling": 1,
+    "memory64": 1,
+    "stack switching / JSPI": 1,
+    "component model / WASI": 4,
+    "threads and shared memory": 3,
+    "strings": 5,
+    "SIMD": 3,
+    "profiles and determinism": 3,
+    "spec process and SpecTec": 1,
+    "ESM and JS integration": 5,
+    "branch and compilation hints": 0
+   }
+  },
+  "2026": {
+   "meetings": 9,
+   "median_attendees": 31.0,
+   "polls": 5,
+   "words": 20727,
+   "topics": {
+    "garbage collection": 3,
+    "exception handling": 3,
+    "memory64": 0,
+    "stack switching / JSPI": 2,
+    "component model / WASI": 2,
+    "threads and shared memory": 4,
+    "strings": 3,
+    "SIMD": 2,
+    "profiles and determinism": 1,
+    "spec process and SpecTec": 3,
+    "ESM and JS integration": 4,
+    "branch and compilation hints": 0
+   }
+  }
+ },
+ "sizes": {
+  "rand32": 116,
+  "rand64": 118,
+  "scan32": 141,
+  "scan64": 146,
+  "matmul": 272,
+  "big": 2883683
+ },
+ "node": "v26.0.0",
+ "v8": "14.6.202.33-node.19",
+ "features": {
+  "default": {
+   "bigInt": true,
+   "bulkMemory": true,
+   "exceptions": true,
+   "exceptionsFinal": true,
+   "extendedConst": true,
+   "gc": true,
+   "jsStringBuiltins": true,
+   "jspi": true,
+   "memory64": true,
+   "multiMemory": true,
+   "multiValue": true,
+   "mutableGlobals": true,
+   "referenceTypes": true,
+   "relaxedSimd": true,
+   "saturatedFloatToInt": true,
+   "signExtensions": true,
+   "simd": true,
+   "sourcePhaseImports": true,
+   "streamingCompilation": true,
+   "tailCall": true,
+   "threads": true,
+   "typeReflection": false,
+   "typedFunctionReferences": true,
+   "wideArithmetic": false
+  },
+  "staging": {
+   "bigInt": true,
+   "bulkMemory": true,
+   "exceptions": true,
+   "exceptionsFinal": true,
+   "extendedConst": true,
+   "gc": true,
+   "jsStringBuiltins": true,
+   "jspi": true,
+   "memory64": true,
+   "multiMemory": true,
+   "multiValue": true,
+   "mutableGlobals": true,
+   "referenceTypes": true,
+   "relaxedSimd": true,
+   "saturatedFloatToInt": true,
+   "signExtensions": true,
+   "simd": true,
+   "sourcePhaseImports": true,
+   "streamingCompilation": true,
+   "tailCall": true,
+   "threads": true,
+   "typeReflection": false,
+   "typedFunctionReferences": true,
+   "wideArithmetic": false
+  }
+ },
+ "bounds": {
+  "random 16 MiB": {
+   "mem32 guard regions": {
+    "median": 55.941125,
+    "min": 51.98195899999999,
+    "max": 67.17804200000003,
+    "n": 15
+   },
+   "mem32 explicit checks": {
+    "median": 58.147625000000005,
+    "min": 50.19708400000002,
+    "max": 76.15899999999999,
+    "n": 15
+   },
+   "mem64 guard regions": {
+    "median": 58.23208299999999,
+    "min": 52.412875000000014,
+    "max": 78.76100000000002,
+    "n": 15
+   },
+   "mem64 explicit checks": {
+    "median": 58.65975,
+    "min": 51.710375,
+    "max": 69.73804200000001,
+    "n": 15
+   },
+   "mem32 no checks (unsafe)": {
+    "median": 55.89879199999996,
+    "min": 51.194334000000026,
+    "max": 67.43633399999999,
+    "n": 15
+   }
+  },
+  "random 32 KiB": {
+   "mem32 guard regions": {
+    "median": 44.29849999999999,
+    "min": 41.44441699999999,
+    "max": 47.25091699999996,
+    "n": 15
+   },
+   "mem32 explicit checks": {
+    "median": 44.52037500000003,
+    "min": 41.95637500000001,
+    "max": 49.41958299999999,
+    "n": 15
+   },
+   "mem64 guard regions": {
+    "median": 46.109958000000006,
+    "min": 42.114374999999995,
+    "max": 50.061458999999985,
+    "n": 15
+   },
+   "mem64 explicit checks": {
+    "median": 44.87895800000001,
+    "min": 42.24841700000002,
+    "max": 48.350875,
+    "n": 15
+   },
+   "mem32 no checks (unsafe)": {
+    "median": 46.27725000000001,
+    "min": 42.45916599999998,
+    "max": 48.26820799999999,
+    "n": 15
+   }
+  },
+  "scan 32 KiB": {
+   "mem32 guard regions": {
+    "median": 32.69762499999999,
+    "min": 28.19475,
+    "max": 35.346417,
+    "n": 15
+   },
+   "mem32 explicit checks": {
+    "median": 60.20266700000002,
+    "min": 51.839291,
+    "max": 73.85450000000003,
+    "n": 15
+   },
+   "mem64 guard regions": {
+    "median": 60.143292,
+    "min": 52.19024999999999,
+    "max": 62.39841700000002,
+    "n": 15
+   },
+   "mem64 explicit checks": {
+    "median": 60.220500000000015,
+    "min": 46.78058299999998,
+    "max": 62.67149999999998,
+    "n": 15
+   },
+   "mem32 no checks (unsafe)": {
+    "median": 32.938125000000014,
+    "min": 28.127124999999992,
+    "max": 34.23441699999998,
+    "n": 15
+   }
+  }
+ },
+ "load": "{ 19.47 23.78 31.27 }",
+ "disasm": {
+  "mem32 guard regions": {
+   "bytes": 500,
+   "checks": 0
+  },
+  "mem32 explicit checks": {
+   "bytes": 760,
+   "checks": 16
+  },
+  "mem64 guard regions": {
+   "bytes": 788,
+   "checks": 16
+  }
+ },
+ "tiers": {
+  "dynamic tiering (default)": [
+   24.07220799999999,
+   4.114290999999994,
+   3.962292000000005,
+   3.5835830000000044,
+   3.6457910000000027,
+   4.105625000000003,
+   4.1113750000000095,
+   4.133166000000003,
+   4.130332999999993,
+   4.120249999999999,
+   4.113292000000001,
+   4.124082999999985,
+   4.11575000000002,
+   4.128833000000014,
+   4.125790999999992,
+   4.154750000000007,
+   4.159207999999978,
+   4.152540999999985,
+   4.134916000000004,
+   4.1430830000000185,
+   4.127499999999998,
+   4.140208000000001,
+   4.150375000000025,
+   4.167041999999981,
+   4.160124999999994,
+   4.186749999999989,
+   4.141415999999992,
+   4.134500000000003,
+   4.134042000000022,
+   4.117416999999989
+  ],
+  "Liftoff only": [
+   17.938208000000003,
+   17.030708000000004,
+   17.9165,
+   17.127666000000005,
+   18.225167,
+   18.29404199999999,
+   15.580749999999995,
+   17.092916000000002,
+   17.833709,
+   17.767583000000002,
+   18.150915999999995,
+   17.674290999999982,
+   18.429832999999974,
+   17.131417,
+   17.181583000000046,
+   17.737292000000025,
+   17.693542000000036,
+   18.24379200000004,
+   17.069332999999972,
+   17.05450000000002,
+   17.14212500000002,
+   17.10529200000002,
+   17.02195899999998,
+   17.101540999999997,
+   17.036790999999994,
+   17.148458000000005,
+   17.135249999999928,
+   17.03679199999999,
+   17.121792000000028,
+   17.30404199999998
+  ],
+  "optimizing only": [
+   4.489708000000007,
+   3.645957999999993,
+   3.7194999999999965,
+   3.6455409999999944,
+   3.6639589999999913,
+   3.759292000000002,
+   3.7717090000000013,
+   3.6534170000000046,
+   3.8938750000000084,
+   4.115083999999996,
+   4.104333999999994,
+   4.123208000000005,
+   4.106166999999999,
+   4.119,
+   3.618249999999989,
+   3.9994159999999965,
+   4.100083999999981,
+   4.099083000000007,
+   4.106542000000019,
+   4.102709000000004,
+   4.1127500000000055,
+   4.104874999999993,
+   4.116416999999984,
+   4.138958000000002,
+   4.114292000000006,
+   4.111457999999999,
+   4.1327090000000055,
+   4.099125000000015,
+   4.099166999999994,
+   4.113541999999995
+  ]
+ },
+ "compile": {
+  "lazy (default)": {
+   "compile": 3.7476249999999993,
+   "instantiate": 0.9378339999999952,
+   "firstCalls": 54.430667,
+   "total": 59.253917
+  },
+  "eager Liftoff": {
+   "compile": 17.30324999999999,
+   "instantiate": 1.0287080000000088,
+   "firstCalls": 1.9484589999999997,
+   "total": 20.68208299999999
+  },
+  "eager optimizing": {
+   "compile": 138.204375,
+   "instantiate": 1.1135419999999954,
+   "firstCalls": 1.3454160000000002,
+   "total": 140.719167
+  }
+ },
+ "cpu": "Apple M4",
+ "polls": {
+  "n": 111,
+  "with_against": 32,
+  "with_strongly_against": 8,
+  "total_votes_median": 28,
+  "by_year": {
+   "2017": 20,
+   "2018": 23,
+   "2019": 12,
+   "2020": 16,
+   "2021": 12,
+   "2022": 7,
+   "2023": 9,
+   "2024": 9,
+   "2026": 3
+  },
+  "most_contested": [
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should non-shared WebAssembly.Memory be serializable?",
+    "v": [
+     0,
+     0,
+     5,
+     9,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Use floating-point timeout for Wait?",
+    "v": [
+     1,
+     1,
+     4,
+     7,
+     3
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should this proposal include a `pick` operator?",
+    "v": [
+     0,
+     0,
+     11,
+     9,
+     1
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should we explore adding (page-level) shared memory and file mapping capabilities to WASM?",
+    "v": [
+     1,
+     0,
+     10,
+     2,
+     2
+    ]
+   },
+   {
+    "file": "2026/CG-2026-06-30.md",
+    "q": "TL: Straw poll for a temperature check?",
+    "v": [
+     2,
+     4,
+     9,
+     4,
+     1
+    ]
+   },
+   {
+    "file": "2020/CG-04-28.md",
+    "q": "Poll: Remove subtyping from the anyref proposal",
+    "v": [
+     7,
+     9,
+     8,
+     2,
+     5
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should multiple results be reflected as arrays at the JS API level?",
+    "v": [
+     2,
+     12,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Does the WebP port demonstrate sufficient performance consistency to obviate concern around performance cliffs?",
+    "v": [
+     5,
+     8,
+     3,
+     4,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-06.md",
+    "q": "Poll:",
+    "v": [
+     3,
+     15,
+     24,
+     7,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should this proposal include block parameters?",
+    "v": [
+     1,
+     14,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Dissent:",
+    "v": [
+     9,
+     5,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "Poll: Should we rename to WebIDL bindings",
+    "v": [
+     6,
+     5,
+     3,
+     2,
+     0
+    ]
+   }
+  ],
+  "all": [
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should this proposal include block parameters?",
+    "v": [
+     1,
+     14,
+     3,
+     2,
+     1
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should this proposal include a `pick` operator?",
+    "v": [
+     0,
+     0,
+     11,
+     9,
+     1
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should multiple results be reflected as arrays at the JS API level?",
+    "v": [
+     2,
+     12,
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Do we want to explore tail calls more?",
+    "v": [
+     14,
+     7,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Use floating-point timeout for Wait?",
+    "v": [
+     1,
+     1,
+     4,
+     7,
+     3
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should non-shared WebAssembly.Memory be serializable?",
+    "v": [
+     0,
+     0,
+     5,
+     9,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Assuming we perform measurements on various x86 and ARM we have access to, and do an honest effort to reach out to other architectures (MIPS, POWER), do we agree that we\u2019ve covered \u201cmultiple relevant architectures\u201d?",
+    "v": [
+     12,
+     8,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Does the WebP port demonstrate sufficient performance consistency to obviate concern around performance cliffs?",
+    "v": [
+     5,
+     8,
+     3,
+     4,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Does the WebP port demonstrate sufficient performance gain to justify adding integer SIMD opcodes (assuming there are no performance cliffs)?",
+    "v": [
+     9,
+     7,
+     3,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Dissent:",
+    "v": [
+     9,
+     5,
+     0,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Do we (now) think we want to explore the addition of managed types (without ruling out future enhancements to support user space approaches)?",
+    "v": [
+     15,
+     16,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "We should devise separate \"subsets\" to provide a way to talk about feature detection and compatibility.",
+    "v": [
+     8,
+     9,
+     11,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "SB: How would you feature detect this ?",
+    "v": [
+     10,
+     10,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "SB: Why implement a javascript version when we can already do this?",
+    "v": [
+     7,
+     13,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "We should focus on JS use cases for now, and assess how general the solution is after we have fully explored JS.",
+    "v": [
+     8,
+     11,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should we explore native support for memmove/memset?",
+    "v": [
+     13,
+     2,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should we explore adding virtual memory operations to WASM (madvise, zero page protection, read-only pages)?",
+    "v": [
+     4,
+     11,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/CG-07.md",
+    "q": "Should we explore adding (page-level) shared memory and file mapping capabilities to WASM?",
+    "v": [
+     1,
+     0,
+     10,
+     2,
+     2
+    ]
+   },
+   {
+    "file": "2017/CG-09-19.md",
+    "q": "POLL: We should adopt the phases proposal (with the modification above).",
+    "v": [
+     9,
+     10,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2017/WG-09-15.md",
+    "q": "POLL: We will open up WG meetings to all CG members (for observation).",
+    "v": [
+     4,
+     13,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-04.md",
+    "q": "Coerce the 0 value?",
+    "v": [
+     2,
+     10,
+     5,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-04.md",
+    "q": "POLL: move reference types to Stage 3.",
+    "v": [
+     9,
+     14,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-04.md",
+    "q": "Poll: The CG should have sub-groups.",
+    "v": [
+     9,
+     16,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-04.md",
+    "q": "POLL: we should move non-trapping float to int conversions to Stage 4.",
+    "v": [
+     10,
+     7,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-04.md",
+    "q": "Poll: Should we use the default value of the type as the default value of the global?",
+    "v": [
+     3,
+     9,
+     6,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-04.md",
+    "q": "POLL: We want to consider proceeding in a different direction than what Andreas has proposed, based on data that Michael will collect.",
+    "v": [
+     6,
+     4,
+     12,
+     3,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-04.md",
+    "q": "POLL: move JS type API to Stage 1.",
+    "v": [
+     19,
+     7,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-05-01.md",
+    "q": "POLL: support Ben Smith of Google as co-chair of the WebAssembly CG.",
+    "v": [
+     13,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-05-01.md",
+    "q": "POLL: Change `WebAssembly.Global` constructor to take value as second argument.",
+    "v": [
+     1,
+     5,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-11-13.md",
+    "q": "Poll: trap wait > 2<sup>32</sup> and unsigned semantics.",
+    "v": [
+     11,
+     6,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/CG-11-13.md",
+    "q": "Poll: Rename `atomics.wake` to `atomics.notify`",
+    "v": [
+     0,
+     15,
+     5,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: Add JS API for multi-values into this proposal?",
+    "v": [
+     4,
+     6,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: We should use the WebIDL sequence type for taking and returning multiple values.",
+    "v": [
+     0,
+     5,
+     7,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "Poll: Advance to Stage 2?",
+    "v": [
+     16,
+     0,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "Poll: Advance to Stage 3?",
+    "v": [
+     4,
+     6,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "Poll: Advance to stage 1?",
+    "v": [
+     7,
+     6,
+     5,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: Move bulk memory operations to stage 2:",
+    "v": [
+     8,
+     9,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: Change access observation of bounds checks to be unordered (relaxed), rather than sequentially consistent",
+    "v": [
+     1,
+     9,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: Move phase to stage 2? With the memory model spec appended to the current spec.",
+    "v": [
+     10,
+     5,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: Should do flavor 2\"",
+    "v": [
+     5,
+     5,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: splitting off funcref (ie funcref not a subtype of anyref yet)",
+    "v": [
+     4,
+     4,
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "POLL: should we include these 3 table instructions in this proposal?",
+    "v": [
+     5,
+     7,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2018/TPAC.md",
+    "q": "Poll: Should we rename to WebIDL bindings",
+    "v": [
+     6,
+     5,
+     3,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-02-05.md",
+    "q": "LW: Right, we have TypedArrays and typed arrays.",
+    "v": [
+     0,
+     11,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-03-05.md",
+    "q": "Poll: Move bulk memory to phase 3",
+    "v": [
+     15,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-04-02.md",
+    "q": "POLL: Create a CG subgroup for WASI",
+    "v": [
+     22,
+     5,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-04-16.md",
+    "q": "POLL: WASI subgroup chair",
+    "v": [
+     21,
+     2,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-06.md",
+    "q": "POLLS:",
+    "v": [
+     3,
+     10,
+     19,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-06.md",
+    "q": "DGo: Tests are in v8, or in spec test format?",
+    "v": [
+     21,
+     8,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-06.md",
+    "q": "JT: At this point we\u2019d be saying why isn\u2019t it separable.  But is this the right way to do closures?",
+    "v": [
+     16,
+     12,
+     8,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-06.md",
+    "q": "AR: Poll?",
+    "v": [
+     2,
+     15,
+     16,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-06.md",
+    "q": "POLL:",
+    "v": [
+     18,
+     12,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-08-06.md",
+    "q": "POLL: Stage 0 to create a repository",
+    "v": [
+     17,
+     6,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-08-20.md",
+    "q": "Poll: rename the proposal to \u201cInterface types\u201d",
+    "v": [
+     7,
+     10,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2019/CG-10-29.md",
+    "q": "DG: so this poll applies to all of the operations, to trap if any access would be out of bounds, before doing the write.",
+    "v": [
+     12,
+     11,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-01-21.md",
+    "q": "DG: The poll here is to allow all atomic operations on unshared memory. wait will trap, notify will return 0. Any objections are more discussion?",
+    "v": [
+     1,
+     10,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-02.md",
+    "q": "HA: Isn\u2019t that how intertwined frames work?",
+    "v": [
+     30,
+     14,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-02.md",
+    "q": "AR: It\u2019s interesting, we don\u2019t talk about tooling so far in Stage 4. Any concerns to move to stage 4 at this point?",
+    "v": [
+     34,
+     0,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-02.md",
+    "q": "KM: high level comment towards proposals, didn't notice this was being polled to go to phase 3, hard for someone to make a decision on this without more notice, future polls should have a lead time of maybe a week, make a note in the meeting agenda?",
+    "v": [
+     19,
+     18,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-02.md",
+    "q": "Move to Phase 2",
+    "v": [
+     10,
+     19,
+     12,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-02.md",
+    "q": "Move proposal to Phase 2?",
+    "v": [
+     11,
+     15,
+     14,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-02.md",
+    "q": "Move multiple memories proposal to Phase 3?",
+    "v": [
+     15,
+     27,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-04-28.md",
+    "q": "Poll: Should wasm-c-api pursue safety, as discussed in this issue?",
+    "v": [
+     6,
+     10,
+     18,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-04-28.md",
+    "q": "Poll: Remove subtyping from the anyref proposal",
+    "v": [
+     7,
+     9,
+     8,
+     2,
+     5
+    ]
+   },
+   {
+    "file": "2020/CG-05-12.md",
+    "q": "POLL: WebAssembly BigInt<->i64 conversion in JS API for phase 4",
+    "v": [
+     17,
+     10,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-05-26.md",
+    "q": "Poll results:",
+    "v": [
+     8,
+     11,
+     12,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-05-26.md",
+    "q": "Poll: move to phase 2",
+    "v": [
+     3,
+     21,
+     8,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-06-23.md",
+    "q": "Poll:",
+    "v": [
+     22,
+     18,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-09-15.md",
+    "q": "Potential poll: Should we make the change?",
+    "v": [
+     7,
+     14,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-09-29.md",
+    "q": "Poll: Memory64 to phase 2",
+    "v": [
+     13,
+     16,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2020/CG-09-29.md",
+    "q": "Poll: Relaxed dead code validation to phase 1",
+    "v": [
+     9,
+     15,
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-02-16.md",
+    "q": "POLL: Push the SIMD proposal to phase 4",
+    "v": [
+     17,
+     18,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-02-16.md",
+    "q": "POLL: CSP to phase 1",
+    "v": [
+     13,
+     10,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-02-16.md",
+    "q": "POLL: memory64 to phase 3",
+    "v": [
+     6,
+     22,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-03-16.md",
+    "q": "POLL: Relaxed SIMD to phase 1",
+    "v": [
+     11,
+     18,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-03-16.md",
+    "q": "POLL: Branch hinting proposal to phase 2",
+    "v": [
+     1,
+     17,
+     19,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-04-27.md",
+    "q": "[Poll on general interest, or general agreement with the high-level direction]",
+    "v": [
+     17,
+     6,
+     4,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-05-25.md",
+    "q": "POLL: Does the proposed direction sound good?",
+    "v": [
+     13,
+     18,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-05-25.md",
+    "q": "POLL: Should we proceed with proposed next steps?",
+    "v": [
+     10,
+     20,
+     8,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-08-03.md",
+    "q": "POLL: Poll for supporting [UTF-16](https://github.com/WebAssembly/interface-types/issues/136issuecomment-861799460) lifting and lowering",
+    "v": [
+     29,
+     15,
+     6,
+     2,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-08-03.md",
+    "q": "POLL: Poll for maintaining single list-of-USV `string` type",
+    "v": [
+     31,
+     8,
+     6,
+     0,
+     2
+    ]
+   },
+   {
+    "file": "2021/CG-11-09.md",
+    "q": "Poll Branch hinting to phase 3",
+    "v": [
+     7,
+     18,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2021/CG-11-09.md",
+    "q": "POLL: Relaxed-simd to Phase 2",
+    "v": [
+     10,
+     6,
+     7,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2022/CG-04-12.md",
+    "q": "Poll: Move relaxed-simd to Phase 3",
+    "v": [
+     4,
+     11,
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2022/CG-04-12.md",
+    "q": "POLL: Move JS Promise integration to phase 2",
+    "v": [
+     6,
+     14,
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2022/CG-10.md",
+    "q": "Poll: Typed Function references to Phase 3",
+    "v": [
+     18,
+     20,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2022/CG-10.md",
+    "q": "Poll: GC to phase 3",
+    "v": [
+     19,
+     16,
+     7,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2022/CG-10.md",
+    "q": "Poll: JSPI to phase 3",
+    "v": [
+     11,
+     20,
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2022/CG-10.md",
+    "q": "Poll: Threads to phase 3",
+    "v": [
+     26,
+     13,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2022/CG-10.md",
+    "q": "Poll: JS Type reflection for phase 3?",
+    "v": [
+     11,
+     14,
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-01-17.md",
+    "q": "BT: Should we do the poll then? Any other thoughts or concerns?",
+    "v": [
+     23,
+     8,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-01-31.md",
+    "q": "AR: I don\u2019t really see operations on operand stack?",
+    "v": [
+     6,
+     25,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-02-14.md",
+    "q": "Poll Relaxed-SIMD to Phase 4:",
+    "v": [
+     8,
+     23,
+     6,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-10.md",
+    "q": "Poll: Should multi-memory move to phase 4?",
+    "v": [
+     38,
+     4,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-10.md",
+    "q": "Poll: Should we move forward with experimenting with the profiles framework in the spec syntax?",
+    "v": [
+     13,
+     22,
+     9,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-10.md",
+    "q": "Poll: Add a deterministic profile that determines the result of the relaxed SIMD instructions as specified, allowing room for future refactoring. We are explicitly not voting on the relation between the deterministic profile and threads.",
+    "v": [
+     12,
+     18,
+     11,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-10.md",
+    "q": "Poll: Should we move relaxed SIMD to phase 4",
+    "v": [
+     18,
+     9,
+     15,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-10.md",
+    "q": "Poll: Should we update the exception handling proposal to include a `trytable` control construct, `throwref` and the `exnref` Wasm type?",
+    "v": [
+     24,
+     12,
+     4,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2023/CG-10.md",
+    "q": "Poll: Threads to Phase 4",
+    "v": [
+     37,
+     7,
+     2,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-01-16.md",
+    "q": "DG: Can pause to see if anyone has concerns about moving forward to phase 2?",
+    "v": [
+     17,
+     11,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-06.md",
+    "q": "POLL: Custom annotations to Phase 4",
+    "v": [
+     14,
+     30,
+     8,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-06.md",
+    "q": "DD: This seems kind of limiting. In terms of block frequencies, LLVM can say \"this block is unlikely\", but a JIT compiler gets real profiling data e.g. for PGO. I don't know if it's used today, though. I think it's incorporated a couple places in higher tiers. A static directive, plus real-time prof",
+    "v": [
+     6,
+     27,
+     16,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-06.md",
+    "q": "Poll:",
+    "v": [
+     3,
+     15,
+     24,
+     7,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-06.md",
+    "q": "RH: I will file an issue, you\u2019re all invited to comment. Phase 3 poll?",
+    "v": [
+     17,
+     14,
+     12,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-07-16.md",
+    "q": "Poll: Vote to advance the Exception handling proposal to phase 4:",
+    "v": [
+     25,
+     6,
+     3,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-07-30.md",
+    "q": "CW: let\u2019s do a full poll:",
+    "v": [
+     12,
+     19,
+     6,
+     1,
+     0
+    ]
+   },
+   {
+    "file": "2024/CG-08-13.md",
+    "q": "FM: Have you considered bit rolling operations like rotations, etc?",
+    "v": [
+     9,
+     11,
+     4,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2024/WG-07-10.md",
+    "q": "Let\u2019s do the vote:",
+    "v": [
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2026/CG-2026-01-27.md",
+    "q": "Poll Advance Custom Descriptors proposal to phase 3?",
+    "v": [
+     8,
+     14,
+     12,
+     0,
+     0
+    ]
+   },
+   {
+    "file": "2026/CG-2026-06-30.md",
+    "q": "TL: Straw poll for a temperature check?",
+    "v": [
+     2,
+     4,
+     9,
+     4,
+     1
+    ]
+   },
+   {
+    "file": "2026/CG-2026-09-22.md",
+    "q": "AR: Just one comment with the previous discussion about the spec. I mean, this is on top of the threads extension, right, which is not in the spec yet either?",
+    "v": [
+     10,
+     14,
+     5,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}
