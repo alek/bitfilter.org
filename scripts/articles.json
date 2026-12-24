@@ -516,6 +516,12 @@
    "number": 2,
    "title": "WebAssembly from the inside, 2026: the spec and its proofs, the proposal process and its polls, Wasm 3.0, engine internals, WASI 0.3 and components, the security and performance research, and the demoscene",
    "date": "December 24, 2026"
+  },
+  {
+   "issue": 7,
+   "number": 3,
+   "title": "Computational complexity after the 2026 proofs: what the year settled, what still stands — P versus NP, Boolean circuit lower bounds, time versus space, derandomization, one-way functions, the last fine-grained hypothesis, quantum classes — and what it means in practice",
+   "date": "December 24, 2026"
   }
  ]
 }

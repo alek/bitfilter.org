@@ -1,0 +1,1529 @@
+{
+ "started": "2026-12-24 16:19",
+ "load": 17.939453125,
+ "php": [
+  {
+   "result": false,
+   "seconds": 0.0005,
+   "conflicts": 137,
+   "decisions": 174,
+   "n": 5,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 5,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 0.0003,
+   "conflicts": 201,
+   "decisions": 254,
+   "n": 5,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 5,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 0.0027,
+   "conflicts": 994,
+   "decisions": 1221,
+   "n": 6,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 6,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 0.0049,
+   "conflicts": 2498,
+   "decisions": 3074,
+   "n": 6,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 6,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 0.0232,
+   "conflicts": 6383,
+   "decisions": 7803,
+   "n": 7,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 7,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 0.021,
+   "conflicts": 11530,
+   "decisions": 14613,
+   "n": 7,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 7,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 0.1585,
+   "conflicts": 37288,
+   "decisions": 43472,
+   "n": 8,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 8,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 0.0841,
+   "conflicts": 39063,
+   "decisions": 49135,
+   "n": 8,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 8,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 2.3942,
+   "conflicts": 319668,
+   "decisions": 365834,
+   "n": 9,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 9,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 1.5629,
+   "conflicts": 510308,
+   "decisions": 623806,
+   "n": 9,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 9,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": false,
+   "seconds": 37.5427,
+   "conflicts": 2657952,
+   "decisions": 2995808,
+   "n": 10,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 10,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 20.0692,
+   "conflicts": 3000000,
+   "decisions": 3669150,
+   "n": 10,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 10,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 46.5742,
+   "conflicts": 3000002,
+   "decisions": 3382922,
+   "n": 11,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 11,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 22.976,
+   "conflicts": 3000000,
+   "decisions": 3793408,
+   "n": 11,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 11,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 51.9775,
+   "conflicts": 3000001,
+   "decisions": 3422581,
+   "n": 12,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 12,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 33.2237,
+   "conflicts": 3000000,
+   "decisions": 3904855,
+   "n": 12,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 12,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 46.0182,
+   "conflicts": 3000000,
+   "decisions": 3387210,
+   "n": 13,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 13,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 39.7948,
+   "conflicts": 3000002,
+   "decisions": 4009633,
+   "n": 13,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 13,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 52.5951,
+   "conflicts": 3000002,
+   "decisions": 3407995,
+   "n": 14,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 1,
+   "decisions": 0,
+   "n": 14,
+   "solver": "CaDiCaL 1.5.3",
+   "symmetry": true
+  },
+  {
+   "result": null,
+   "seconds": 57.5398,
+   "conflicts": 3000000,
+   "decisions": 4212051,
+   "n": 14,
+   "solver": "MiniSat 2.2",
+   "symmetry": false
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 0,
+   "decisions": 0,
+   "n": 14,
+   "solver": "MiniSat 2.2",
+   "symmetry": true
+  }
+ ],
+ "tseitin": [
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 64,
+   "decisions": 63,
+   "vertices": 10,
+   "edges": 15,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.3e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 53,
+   "decisions": 64,
+   "vertices": 10,
+   "edges": 15,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.3e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 64,
+   "decisions": 63,
+   "vertices": 10,
+   "edges": 15,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 2e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 46,
+   "decisions": 63,
+   "vertices": 10,
+   "edges": 15,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 2e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 56,
+   "decisions": 55,
+   "vertices": 10,
+   "edges": 15,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 1.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 56,
+   "decisions": 56,
+   "vertices": 10,
+   "edges": 15,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 1.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 67,
+   "decisions": 75,
+   "vertices": 14,
+   "edges": 21,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 74,
+   "decisions": 94,
+   "vertices": 14,
+   "edges": 21,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 75,
+   "decisions": 114,
+   "vertices": 14,
+   "edges": 21,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0001,
+   "conflicts": 94,
+   "decisions": 158,
+   "vertices": 14,
+   "edges": 21,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0002,
+   "conflicts": 128,
+   "decisions": 136,
+   "vertices": 14,
+   "edges": 21,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0002,
+   "conflicts": 111,
+   "decisions": 119,
+   "vertices": 14,
+   "edges": 21,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 2.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0003,
+   "conflicts": 153,
+   "decisions": 187,
+   "vertices": 18,
+   "edges": 27,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 4.1e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0003,
+   "conflicts": 165,
+   "decisions": 242,
+   "vertices": 18,
+   "edges": 27,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 4.1e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0002,
+   "conflicts": 94,
+   "decisions": 130,
+   "vertices": 18,
+   "edges": 27,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 4.2e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0002,
+   "conflicts": 153,
+   "decisions": 206,
+   "vertices": 18,
+   "edges": 27,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 4.2e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0008,
+   "conflicts": 341,
+   "decisions": 394,
+   "vertices": 18,
+   "edges": 27,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 4.1e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0004,
+   "conflicts": 272,
+   "decisions": 445,
+   "vertices": 18,
+   "edges": 27,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 4.1e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0004,
+   "conflicts": 211,
+   "decisions": 311,
+   "vertices": 22,
+   "edges": 33,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 5.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0006,
+   "conflicts": 416,
+   "decisions": 797,
+   "vertices": 22,
+   "edges": 33,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 5.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.001,
+   "conflicts": 321,
+   "decisions": 353,
+   "vertices": 22,
+   "edges": 33,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0005,
+   "conflicts": 335,
+   "decisions": 605,
+   "vertices": 22,
+   "edges": 33,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0006,
+   "conflicts": 222,
+   "decisions": 273,
+   "vertices": 22,
+   "edges": 33,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0003,
+   "conflicts": 235,
+   "decisions": 408,
+   "vertices": 22,
+   "edges": 33,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0008,
+   "conflicts": 391,
+   "decisions": 588,
+   "vertices": 26,
+   "edges": 39,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 7.6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0012,
+   "conflicts": 801,
+   "decisions": 1704,
+   "vertices": 26,
+   "edges": 39,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 7.6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0005,
+   "conflicts": 254,
+   "decisions": 406,
+   "vertices": 26,
+   "edges": 39,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 8.1e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.001,
+   "conflicts": 752,
+   "decisions": 1089,
+   "vertices": 26,
+   "edges": 39,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 8.1e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0009,
+   "conflicts": 347,
+   "decisions": 536,
+   "vertices": 26,
+   "edges": 39,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 7.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0009,
+   "conflicts": 642,
+   "decisions": 1035,
+   "vertices": 26,
+   "edges": 39,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 7.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0054,
+   "conflicts": 1626,
+   "decisions": 2115,
+   "vertices": 30,
+   "edges": 45,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 9.7e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0056,
+   "conflicts": 3385,
+   "decisions": 5294,
+   "vertices": 30,
+   "edges": 45,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 9.7e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0052,
+   "conflicts": 1425,
+   "decisions": 1795,
+   "vertices": 30,
+   "edges": 45,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 9.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0053,
+   "conflicts": 3490,
+   "decisions": 5365,
+   "vertices": 30,
+   "edges": 45,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 9.9e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0054,
+   "conflicts": 1382,
+   "decisions": 1541,
+   "vertices": 30,
+   "edges": 45,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 9.6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0026,
+   "conflicts": 1607,
+   "decisions": 3119,
+   "vertices": 30,
+   "edges": 45,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 9.6e-05
+  },
+  {
+   "result": false,
+   "seconds": 0.0082,
+   "conflicts": 2086,
+   "decisions": 2827,
+   "vertices": 34,
+   "edges": 51,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.00012
+  },
+  {
+   "result": false,
+   "seconds": 0.011,
+   "conflicts": 6460,
+   "decisions": 11384,
+   "vertices": 34,
+   "edges": 51,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.00012
+  },
+  {
+   "result": false,
+   "seconds": 0.0012,
+   "conflicts": 479,
+   "decisions": 688,
+   "vertices": 34,
+   "edges": 51,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.00012
+  },
+  {
+   "result": false,
+   "seconds": 0.0063,
+   "conflicts": 3882,
+   "decisions": 6611,
+   "vertices": 34,
+   "edges": 51,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.00012
+  },
+  {
+   "result": false,
+   "seconds": 0.0053,
+   "conflicts": 1558,
+   "decisions": 2162,
+   "vertices": 34,
+   "edges": 51,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000117
+  },
+  {
+   "result": false,
+   "seconds": 0.0167,
+   "conflicts": 10423,
+   "decisions": 19546,
+   "vertices": 34,
+   "edges": 51,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000117
+  },
+  {
+   "result": false,
+   "seconds": 0.0247,
+   "conflicts": 7343,
+   "decisions": 9449,
+   "vertices": 38,
+   "edges": 57,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000129
+  },
+  {
+   "result": false,
+   "seconds": 0.0258,
+   "conflicts": 16165,
+   "decisions": 28165,
+   "vertices": 38,
+   "edges": 57,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000129
+  },
+  {
+   "result": false,
+   "seconds": 0.0207,
+   "conflicts": 6006,
+   "decisions": 8641,
+   "vertices": 38,
+   "edges": 57,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000127
+  },
+  {
+   "result": false,
+   "seconds": 0.0152,
+   "conflicts": 9687,
+   "decisions": 16133,
+   "vertices": 38,
+   "edges": 57,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000127
+  },
+  {
+   "result": false,
+   "seconds": 0.0078,
+   "conflicts": 2236,
+   "decisions": 2642,
+   "vertices": 38,
+   "edges": 57,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000133
+  },
+  {
+   "result": false,
+   "seconds": 0.0114,
+   "conflicts": 8133,
+   "decisions": 11731,
+   "vertices": 38,
+   "edges": 57,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000133
+  },
+  {
+   "result": false,
+   "seconds": 0.0364,
+   "conflicts": 8338,
+   "decisions": 11537,
+   "vertices": 42,
+   "edges": 63,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000162
+  },
+  {
+   "result": false,
+   "seconds": 0.0273,
+   "conflicts": 16193,
+   "decisions": 30189,
+   "vertices": 42,
+   "edges": 63,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000162
+  },
+  {
+   "result": false,
+   "seconds": 0.0256,
+   "conflicts": 6733,
+   "decisions": 10395,
+   "vertices": 42,
+   "edges": 63,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000161
+  },
+  {
+   "result": false,
+   "seconds": 0.1185,
+   "conflicts": 70913,
+   "decisions": 124978,
+   "vertices": 42,
+   "edges": 63,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000161
+  },
+  {
+   "result": false,
+   "seconds": 0.0157,
+   "conflicts": 3301,
+   "decisions": 4324,
+   "vertices": 42,
+   "edges": 63,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000179
+  },
+  {
+   "result": false,
+   "seconds": 0.0183,
+   "conflicts": 10838,
+   "decisions": 18206,
+   "vertices": 42,
+   "edges": 63,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000179
+  },
+  {
+   "result": false,
+   "seconds": 0.0743,
+   "conflicts": 15076,
+   "decisions": 22934,
+   "vertices": 46,
+   "edges": 69,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000217
+  },
+  {
+   "result": false,
+   "seconds": 0.1868,
+   "conflicts": 98153,
+   "decisions": 166945,
+   "vertices": 46,
+   "edges": 69,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000217
+  },
+  {
+   "result": false,
+   "seconds": 0.0452,
+   "conflicts": 9303,
+   "decisions": 13634,
+   "vertices": 46,
+   "edges": 69,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000184
+  },
+  {
+   "result": false,
+   "seconds": 0.1107,
+   "conflicts": 62638,
+   "decisions": 96645,
+   "vertices": 46,
+   "edges": 69,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000184
+  },
+  {
+   "result": false,
+   "seconds": 0.0407,
+   "conflicts": 9226,
+   "decisions": 14449,
+   "vertices": 46,
+   "edges": 69,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.00021
+  },
+  {
+   "result": false,
+   "seconds": 0.1701,
+   "conflicts": 89169,
+   "decisions": 164432,
+   "vertices": 46,
+   "edges": 69,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.00021
+  },
+  {
+   "result": false,
+   "seconds": 0.0312,
+   "conflicts": 6944,
+   "decisions": 11669,
+   "vertices": 50,
+   "edges": 75,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000241
+  },
+  {
+   "result": false,
+   "seconds": 0.1007,
+   "conflicts": 55099,
+   "decisions": 103663,
+   "vertices": 50,
+   "edges": 75,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000241
+  },
+  {
+   "result": false,
+   "seconds": 0.0802,
+   "conflicts": 19290,
+   "decisions": 31549,
+   "vertices": 50,
+   "edges": 75,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000216
+  },
+  {
+   "result": false,
+   "seconds": 0.2597,
+   "conflicts": 163640,
+   "decisions": 251261,
+   "vertices": 50,
+   "edges": 75,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000216
+  },
+  {
+   "result": false,
+   "seconds": 0.0376,
+   "conflicts": 9280,
+   "decisions": 12739,
+   "vertices": 50,
+   "edges": 75,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000226
+  },
+  {
+   "result": false,
+   "seconds": 0.2952,
+   "conflicts": 166731,
+   "decisions": 259016,
+   "vertices": 50,
+   "edges": 75,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000226
+  },
+  {
+   "result": false,
+   "seconds": 1.1543,
+   "conflicts": 153936,
+   "decisions": 233223,
+   "vertices": 54,
+   "edges": 81,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000259
+  },
+  {
+   "result": false,
+   "seconds": 2.0744,
+   "conflicts": 1033695,
+   "decisions": 1708119,
+   "vertices": 54,
+   "edges": 81,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000259
+  },
+  {
+   "result": false,
+   "seconds": 0.0546,
+   "conflicts": 12506,
+   "decisions": 18252,
+   "vertices": 54,
+   "edges": 81,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000252
+  },
+  {
+   "result": false,
+   "seconds": 0.428,
+   "conflicts": 231640,
+   "decisions": 389594,
+   "vertices": 54,
+   "edges": 81,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000252
+  },
+  {
+   "result": false,
+   "seconds": 0.3962,
+   "conflicts": 73699,
+   "decisions": 101933,
+   "vertices": 54,
+   "edges": 81,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000247
+  },
+  {
+   "result": false,
+   "seconds": 0.5706,
+   "conflicts": 330644,
+   "decisions": 517168,
+   "vertices": 54,
+   "edges": 81,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000247
+  },
+  {
+   "result": false,
+   "seconds": 0.1276,
+   "conflicts": 29413,
+   "decisions": 43769,
+   "vertices": 58,
+   "edges": 87,
+   "rep": 0,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000275
+  },
+  {
+   "result": false,
+   "seconds": 0.4723,
+   "conflicts": 269847,
+   "decisions": 429224,
+   "vertices": 58,
+   "edges": 87,
+   "rep": 0,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000275
+  },
+  {
+   "result": false,
+   "seconds": 0.0422,
+   "conflicts": 9342,
+   "decisions": 15267,
+   "vertices": 58,
+   "edges": 87,
+   "rep": 1,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000285
+  },
+  {
+   "result": false,
+   "seconds": 0.1514,
+   "conflicts": 92551,
+   "decisions": 165985,
+   "vertices": 58,
+   "edges": 87,
+   "rep": 1,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000285
+  },
+  {
+   "result": false,
+   "seconds": 0.1893,
+   "conflicts": 37954,
+   "decisions": 59664,
+   "vertices": 58,
+   "edges": 87,
+   "rep": 2,
+   "solver": "CaDiCaL 1.5.3",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000256
+  },
+  {
+   "result": false,
+   "seconds": 0.8514,
+   "conflicts": 471134,
+   "decisions": 778682,
+   "vertices": 58,
+   "edges": 87,
+   "rep": 2,
+   "solver": "MiniSat 2.2",
+   "gauss_refuted": true,
+   "gauss_seconds": 0.000256
+  }
+ ],
+ "huang": [
+  {
+   "n": 1,
+   "size": 2,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -1.0,
+   "eig_max": 1.0,
+   "count_plus": 1,
+   "sqrt_n": 1.0
+  },
+  {
+   "n": 2,
+   "size": 4,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -1.4142135623730951,
+   "eig_max": 1.4142135623730956,
+   "count_plus": 2,
+   "sqrt_n": 1.4142135623730951
+  },
+  {
+   "n": 3,
+   "size": 8,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -1.7320508075688779,
+   "eig_max": 1.7320508075688772,
+   "count_plus": 4,
+   "sqrt_n": 1.7320508075688772
+  },
+  {
+   "n": 4,
+   "size": 16,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -2.0000000000000004,
+   "eig_max": 2.0000000000000004,
+   "count_plus": 8,
+   "sqrt_n": 2.0
+  },
+  {
+   "n": 5,
+   "size": 32,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -2.2360679774997956,
+   "eig_max": 2.2360679774997916,
+   "count_plus": 16,
+   "sqrt_n": 2.23606797749979
+  },
+  {
+   "n": 6,
+   "size": 64,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -2.4494897427831805,
+   "eig_max": 2.4494897427831828,
+   "count_plus": 32,
+   "sqrt_n": 2.449489742783178
+  },
+  {
+   "n": 7,
+   "size": 128,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -2.6457513110645947,
+   "eig_max": 2.645751311064597,
+   "count_plus": 64,
+   "sqrt_n": 2.6457513110645907
+  },
+  {
+   "n": 8,
+   "size": 256,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -2.8284271247461983,
+   "eig_max": 2.8284271247461974,
+   "count_plus": 128,
+   "sqrt_n": 2.8284271247461903
+  },
+  {
+   "n": 9,
+   "size": 512,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -3.0000000000000115,
+   "eig_max": 3.0000000000000133,
+   "count_plus": 256,
+   "sqrt_n": 3.0
+  },
+  {
+   "n": 10,
+   "size": 1024,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -3.1622776601684026,
+   "eig_max": 3.1622776601683973,
+   "count_plus": 512,
+   "sqrt_n": 3.1622776601683795
+  },
+  {
+   "n": 11,
+   "size": 2048,
+   "max_dev_A2_minus_nI": 0.0,
+   "eig_min": -3.316624790355426,
+   "eig_max": 3.3166247903554265,
+   "count_plus": 1024,
+   "sqrt_n": 3.3166247903554
+  }
+ ],
+ "subgraph": [
+  {
+   "n": 2,
+   "best_max_degree": 2,
+   "runs": [
+    2,
+    2,
+    2
+   ],
+   "sqrt_n": 1.4142135623730951,
+   "ceil_sqrt_n": 2,
+   "seconds": 0.0
+  },
+  {
+   "n": 3,
+   "best_max_degree": 2,
+   "runs": [
+    2,
+    2,
+    3
+   ],
+   "sqrt_n": 1.7320508075688772,
+   "ceil_sqrt_n": 2,
+   "seconds": 0.02
+  },
+  {
+   "n": 4,
+   "best_max_degree": 3,
+   "runs": [
+    3,
+    3,
+    3
+   ],
+   "sqrt_n": 2.0,
+   "ceil_sqrt_n": 2,
+   "seconds": 0.11
+  },
+  {
+   "n": 5,
+   "best_max_degree": 3,
+   "runs": [
+    3,
+    3,
+    3
+   ],
+   "sqrt_n": 2.23606797749979,
+   "ceil_sqrt_n": 3,
+   "seconds": 0.34
+  },
+  {
+   "n": 6,
+   "best_max_degree": 4,
+   "runs": [
+    4,
+    4,
+    4
+   ],
+   "sqrt_n": 2.449489742783178,
+   "ceil_sqrt_n": 3,
+   "seconds": 0.7
+  },
+  {
+   "n": 7,
+   "best_max_degree": 4,
+   "runs": [
+    4,
+    5,
+    4
+   ],
+   "sqrt_n": 2.6457513110645907,
+   "ceil_sqrt_n": 3,
+   "seconds": 1.39
+  },
+  {
+   "n": 8,
+   "best_max_degree": 5,
+   "runs": [
+    5,
+    5,
+    5
+   ],
+   "sqrt_n": 2.8284271247461903,
+   "ceil_sqrt_n": 3,
+   "seconds": 2.67
+  },
+  {
+   "n": 9,
+   "best_max_degree": 5,
+   "runs": [
+    5,
+    5
+   ],
+   "sqrt_n": 3.0,
+   "ceil_sqrt_n": 3,
+   "seconds": 1.95
+  },
+  {
+   "n": 10,
+   "best_max_degree": 6,
+   "runs": [
+    6,
+    6
+   ],
+   "sqrt_n": 3.1622776601683795,
+   "ceil_sqrt_n": 4,
+   "seconds": 4.22
+  }
+ ],
+ "crossover": {
+  "eth_constant1_log2_n": 558.0037173795074,
+  "eth_constant1_log10_n": 167.9758566232385,
+  "note": "smallest n (as log2 n) where log2(log2 n)/sqrt(log2 n) < log2(1.307), i.e. 2^(n loglog n/sqrt(log n)) < 1.307^n with all hidden constants 1",
+  "3sum": {
+   "2": 376.3,
+   "10": 1250.0,
+   "1000": 3750.0
+  },
+  "apsp": {
+   "2": 602.1,
+   "10": 2000.0,
+   "1000": 6000.0
+  }
+ },
+ "finished": "2026-12-24 16:26"
+}
