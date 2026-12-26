@@ -534,6 +534,12 @@
    "number": 5,
    "title": "Store less, compute the rest: space, time and computation as candidates for what is fundamental, from Kolmogorov, Bennett and Landauer to holography and complexity = volume, and from Bergson, Heidegger and Sartre to Whitehead, Simondon, Hui and Cantwell Smith",
    "date": "December 26, 2026"
+  },
+  {
+   "issue": 7,
+   "number": 6,
+   "title": "Matrix multiplication in 2026: Strassen to ω = 9/4, bilinear rank and machine-found schemes, the laser method and its barriers, numerical stability, kernels on CPUs, GPUs and matrix units, low precision and FP64 emulation, and when faster algorithms pay",
+   "date": "December 26, 2026"
   }
  ]
 }
