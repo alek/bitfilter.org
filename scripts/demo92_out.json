@@ -1,0 +1,1404 @@
+{
+ "kev": {
+  "catalog_version": "2026.12.22",
+  "total": 1863,
+  "rows": [
+   {
+    "cve": "CVE-2021-28663",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali Graphics Processing Unit (GPU)",
+    "added": "2021-11-03",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-28664",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali Graphics Processing Unit (GPU)",
+    "added": "2021-11-03",
+    "weakness": "authorization / access control",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-29256",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali Graphics Processing Unit (GPU)",
+    "added": "2023-07-07",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2022-22706",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali Graphics Processing Unit (GPU)",
+    "added": "2023-03-30",
+    "weakness": "authorization / access control",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2022-38181",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali Graphics Processing Unit (GPU)",
+    "added": "2023-03-30",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-26083",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali Graphics Processing Unit (GPU)",
+    "added": "2023-04-07",
+    "weakness": "information disclosure",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-4211",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali GPU Kernel Driver",
+    "added": "2023-10-03",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2024-4610",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Arm",
+    "product": "Mali GPU Kernel Driver",
+    "added": "2024-06-12",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-25369",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Samsung",
+    "product": "Mobile Devices",
+    "added": "2022-11-08",
+    "weakness": "authorization / access control",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-25370",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Samsung",
+    "product": "Mobile Devices",
+    "added": "2022-11-08",
+    "weakness": "memory corruption (unspecified)",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-1905",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Qualcomm",
+    "product": "Multiple Chipsets",
+    "added": "2021-11-03",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-1906",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Qualcomm",
+    "product": "Multiple Chipsets",
+    "added": "2021-11-03",
+    "weakness": "error handling",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-33106",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Qualcomm",
+    "product": "Multiple Chipsets",
+    "added": "2023-12-05",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-33107",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Qualcomm",
+    "product": "Multiple Chipsets",
+    "added": "2023-12-05",
+    "weakness": "integer overflow",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2025-21479",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Qualcomm",
+    "product": "Multiple Chipsets",
+    "added": "2025-06-03",
+    "weakness": "authorization / access control",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2025-21480",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Qualcomm",
+    "product": "Multiple Chipsets",
+    "added": "2025-06-03",
+    "weakness": "authorization / access control",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2025-27038",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Qualcomm",
+    "product": "Multiple Chipsets",
+    "added": "2025-06-03",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-30900",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Apple",
+    "product": "iOS, iPadOS, and macOS",
+    "added": "2023-03-30",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2022-32793",
+    "layer": "Mobile GPU kernel drivers",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "added": "2026-12-16",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-30807",
+    "layer": "Apple display and surface drivers",
+    "vendor": "Apple",
+    "product": "Multiple Products",
+    "added": "2021-11-03",
+    "weakness": "memory corruption (unspecified)",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2022-22587",
+    "layer": "Apple display and surface drivers",
+    "vendor": "Apple",
+    "product": "iOS and macOS",
+    "added": "2022-01-28",
+    "weakness": "memory corruption (unspecified)",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-28206",
+    "layer": "Apple display and surface drivers",
+    "vendor": "Apple",
+    "product": "iOS, iPadOS, and macOS",
+    "added": "2023-04-10",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2021-30554",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Chromium WebGL",
+    "added": "2021-11-03",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2022-4135",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Chromium GPU",
+    "added": "2022-11-28",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2022-26486",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Mozilla",
+    "product": "Firefox",
+    "added": "2022-03-07",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-2136",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Chromium Skia",
+    "added": "2023-04-21",
+    "weakness": "integer overflow",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-6345",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Chromium Skia",
+    "added": "2023-11-30",
+    "weakness": "integer overflow",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2024-3157",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Chromium",
+    "added": "2026-12-16",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2025-6558",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Chromium",
+    "added": "2025-07-22",
+    "weakness": "input validation",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2025-14174",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Chromium",
+    "added": "2025-12-12",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2026-3909",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Skia",
+    "added": "2026-03-13",
+    "weakness": "out of bounds",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2026-5281",
+    "layer": "Browser GPU and graphics stack",
+    "vendor": "Google",
+    "product": "Dawn",
+    "added": "2026-04-01",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2018-8405",
+    "layer": "Windows graphics kernel and compositor",
+    "vendor": "Microsoft",
+    "product": "DirectX Graphics Kernel (DXGKRNL)",
+    "added": "2022-03-28",
+    "weakness": "unspecified",
+    "ransomware": "Known"
+   },
+   {
+    "cve": "CVE-2018-8406",
+    "layer": "Windows graphics kernel and compositor",
+    "vendor": "Microsoft",
+    "product": "DirectX Graphics Kernel (DXGKRNL)",
+    "added": "2022-03-28",
+    "weakness": "unspecified",
+    "ransomware": "Known"
+   },
+   {
+    "cve": "CVE-2021-33739",
+    "layer": "Windows graphics kernel and compositor",
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "added": "2021-11-03",
+    "weakness": "unspecified",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2023-36033",
+    "layer": "Windows graphics kernel and compositor",
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "added": "2023-11-14",
+    "weakness": "unspecified",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2024-30051",
+    "layer": "Windows graphics kernel and compositor",
+    "vendor": "Microsoft",
+    "product": "DWM Core Library",
+    "added": "2024-05-14",
+    "weakness": "unspecified",
+    "ransomware": "Known"
+   },
+   {
+    "cve": "CVE-2025-30400",
+    "layer": "Windows graphics kernel and compositor",
+    "vendor": "Microsoft",
+    "product": "Windows",
+    "added": "2025-05-13",
+    "weakness": "use after free",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2020-1040",
+    "layer": "Virtualized GPU (Hyper-V RemoteFX)",
+    "vendor": "Microsoft",
+    "product": "Hyper-V RemoteFX",
+    "added": "2021-11-03",
+    "weakness": "input validation",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2026-102895",
+    "layer": "GPU cluster management software",
+    "vendor": "GPUStack",
+    "product": "GPUStack",
+    "added": "2026-11-09",
+    "weakness": "unspecified",
+    "ransomware": "Unknown"
+   },
+   {
+    "cve": "CVE-2018-19320",
+    "layer": "GPU vendor utility drivers",
+    "vendor": "GIGABYTE",
+    "product": "Multiple Products",
+    "added": "2022-10-24",
+    "weakness": "unspecified",
+    "ransomware": "Known"
+   },
+   {
+    "cve": "CVE-2018-19321",
+    "layer": "GPU vendor utility drivers",
+    "vendor": "GIGABYTE",
+    "product": "Multiple Products",
+    "added": "2022-10-24",
+    "weakness": "unspecified",
+    "ransomware": "Known"
+   },
+   {
+    "cve": "CVE-2018-19322",
+    "layer": "GPU vendor utility drivers",
+    "vendor": "GIGABYTE",
+    "product": "Multiple Products",
+    "added": "2022-10-24",
+    "weakness": "unspecified",
+    "ransomware": "Known"
+   },
+   {
+    "cve": "CVE-2018-19323",
+    "layer": "GPU vendor utility drivers",
+    "vendor": "GIGABYTE",
+    "product": "Multiple Products",
+    "added": "2022-10-24",
+    "weakness": "unspecified",
+    "ransomware": "Known"
+   }
+  ],
+  "by_layer": {
+   "Mobile GPU kernel drivers": 19,
+   "Apple display and surface drivers": 3,
+   "Browser GPU and graphics stack": 10,
+   "Windows graphics kernel and compositor": 6,
+   "Virtualized GPU (Hyper-V RemoteFX)": 1,
+   "GPU cluster management software": 1,
+   "GPU vendor utility drivers": 4
+  },
+  "by_weakness": {
+   "use after free": 11,
+   "authorization / access control": 5,
+   "information disclosure": 1,
+   "memory corruption (unspecified)": 3,
+   "error handling": 1,
+   "out of bounds": 8,
+   "integer overflow": 3,
+   "input validation": 2,
+   "unspecified": 10
+  },
+  "by_year_added": {
+   "2021": 8,
+   "2023": 12,
+   "2024": 2,
+   "2022": 11,
+   "2025": 6,
+   "2026": 5
+  },
+  "vendor_totals": {
+   "NVIDIA": 0,
+   "AMD": 0,
+   "Intel": 2,
+   "Imagination Technologies": 0,
+   "Arm": 9,
+   "Qualcomm": 12
+  }
+ },
+ "runs": [
+  {
+   "sections": [
+    "kev",
+    "mps"
+   ],
+   "seconds": 4.4,
+   "when": "2026-12-26 18:07"
+  },
+  {
+   "sections": [
+    "mps"
+   ],
+   "seconds": 10.1,
+   "when": "2026-12-26 18:07"
+  },
+  {
+   "sections": [
+    "nvd"
+   ],
+   "seconds": 60.6,
+   "when": "2026-12-26 18:08"
+  },
+  {
+   "sections": [
+    "nvd"
+   ],
+   "seconds": 22.5,
+   "when": "2026-12-26 18:09"
+  },
+  {
+   "sections": [
+    "kev"
+   ],
+   "seconds": 0.0,
+   "when": "2026-12-26 18:16"
+  }
+ ],
+ "mps_trials": [
+  {
+   "torch": "2.8.0",
+   "machine": "arm64",
+   "chip": "Apple M4",
+   "load_start": 1.95654296875,
+   "zero_fill": [
+    {
+     "MB": 16,
+     "empty_s": 7.499999999938112e-07,
+     "zero_s": 0.00042437500000003237,
+     "zero_med_s": 0.0004305419999999227,
+     "rw_s": 0.0016869579999999607,
+     "zero_GBps": 36.81885125183813,
+     "rw_GBps": 18.524468303301404
+    },
+    {
+     "MB": 64,
+     "empty_s": 7.910000000554973e-07,
+     "zero_s": 0.0012641669999999827,
+     "zero_med_s": 0.0016911250000000155,
+     "rw_s": 0.0021965830000000297,
+     "zero_GBps": 49.43967054985683,
+     "rw_GBps": 56.90656806503479
+    },
+    {
+     "MB": 256,
+     "empty_s": 8.330000000889015e-07,
+     "zero_s": 0.002750915999999881,
+     "zero_med_s": 0.0029354169999999957,
+     "rw_s": 0.0053813750000000216,
+     "zero_GBps": 90.87882000032383,
+     "rw_GBps": 92.91305660727937
+    },
+    {
+     "MB": 1024,
+     "empty_s": 7.90999999944475e-07,
+     "zero_s": 0.010511457999999863,
+     "zero_med_s": 0.010667916999999916,
+     "rw_s": 0.020805874999999974,
+     "zero_GBps": 95.1342810864119,
+     "rw_GBps": 96.12669498398903
+    }
+   ],
+   "gather": [
+    {
+     "n_src": 65536,
+     "threads": 16777216,
+     "gather_raw": 0.0017292089999996207,
+     "gather_chk": 0.0017096670000000813,
+     "gather_clamp": 0.0017098749999999718,
+     "check_ok": true
+    },
+    {
+     "n_src": 16777216,
+     "threads": 16777216,
+     "gather_raw": 0.012797999999999643,
+     "gather_chk": 0.012880875000000014,
+     "gather_clamp": 0.012891500000000278,
+     "check_ok": true
+    }
+   ],
+   "chase": [
+    {
+     "n": 4096,
+     "threads": 65536,
+     "steps": 256,
+     "chase_raw": 0.0004786660000002385,
+     "chase_chk": 0.00047987499999990746
+    },
+    {
+     "n": 4194304,
+     "threads": 65536,
+     "steps": 256,
+     "chase_raw": 0.00881929200000009,
+     "chase_chk": 0.008663874999999877
+    }
+   ],
+   "threadgroup": [
+    {
+     "reps": 16,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.0017170000000001906,
+     "tg_zero": 0.001826667000000004
+    },
+    {
+     "reps": 64,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.0022460419999998926,
+     "tg_zero": 0.002428625000000295
+    },
+    {
+     "reps": 256,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.004690915999999934,
+     "tg_zero": 0.0048164159999997125
+    },
+    {
+     "reps": 1024,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.014189250000000264,
+     "tg_zero": 0.014351125000000131
+    }
+   ],
+   "load_end": 1.95654296875
+  },
+  {
+   "torch": "2.8.0",
+   "machine": "arm64",
+   "chip": "Apple M4",
+   "load_start": 1.95654296875,
+   "zero_fill": [
+    {
+     "MB": 16,
+     "empty_s": 1.0829999999018014e-06,
+     "zero_s": 0.0002958749999999455,
+     "zero_med_s": 0.00034512499999994617,
+     "rw_s": 0.0005701670000002323,
+     "zero_GBps": 52.80946345586102,
+     "rw_GBps": 54.808503473521384
+    },
+    {
+     "MB": 64,
+     "empty_s": 7.909999997224304e-07,
+     "zero_s": 0.0011201249999999163,
+     "zero_med_s": 0.0012739590000006018,
+     "rw_s": 0.002255250000000153,
+     "zero_GBps": 55.79734404642756,
+     "rw_GBps": 55.4262276909396
+    },
+    {
+     "MB": 256,
+     "empty_s": 7.499999998827889e-07,
+     "zero_s": 0.0027994169999994156,
+     "zero_med_s": 0.0035125000000002515,
+     "rw_s": 0.006009458999999495,
+     "zero_GBps": 89.30430871858397,
+     "rw_GBps": 83.20216512002861
+    },
+    {
+     "MB": 1024,
+     "empty_s": 8.329999996448123e-07,
+     "zero_s": 0.010505167000000704,
+     "zero_med_s": 0.010935292000000096,
+     "rw_s": 0.020734416999999894,
+     "zero_GBps": 95.19125207623382,
+     "rw_GBps": 96.45798095022447
+    }
+   ],
+   "gather": [
+    {
+     "n_src": 65536,
+     "threads": 16777216,
+     "gather_raw": 0.0020635840000000627,
+     "gather_chk": 0.0017540840000007663,
+     "gather_clamp": 0.001731750000000254,
+     "check_ok": true
+    },
+    {
+     "n_src": 16777216,
+     "threads": 16777216,
+     "gather_raw": 0.012789500000000231,
+     "gather_chk": 0.012915041000000294,
+     "gather_clamp": 0.012976749999999981,
+     "check_ok": true
+    }
+   ],
+   "chase": [
+    {
+     "n": 4096,
+     "threads": 65536,
+     "steps": 256,
+     "chase_raw": 0.0005350000000001742,
+     "chase_chk": 0.0005143340000000052
+    },
+    {
+     "n": 4194304,
+     "threads": 65536,
+     "steps": 256,
+     "chase_raw": 0.00862454100000054,
+     "chase_chk": 0.008634166999999415
+    }
+   ],
+   "threadgroup": [
+    {
+     "reps": 16,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.001663916000000043,
+     "tg_zero": 0.0017884999999999707
+    },
+    {
+     "reps": 64,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.0022463750000003557,
+     "tg_zero": 0.002374416999999518
+    },
+    {
+     "reps": 256,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.00464662499999946,
+     "tg_zero": 0.004793000000000269
+    },
+    {
+     "reps": 1024,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.014177749999999989,
+     "tg_zero": 0.01435633400000036
+    }
+   ],
+   "load_end": 1.9599609375
+  },
+  {
+   "torch": "2.8.0",
+   "machine": "arm64",
+   "chip": "Apple M4",
+   "load_start": 1.9599609375,
+   "zero_fill": [
+    {
+     "MB": 16,
+     "empty_s": 2.1249999999639613e-06,
+     "zero_s": 0.00032366699999997195,
+     "zero_med_s": 0.000331334000000183,
+     "rw_s": 0.0005660419999999888,
+     "zero_GBps": 48.274924536642146,
+     "rw_GBps": 55.20791743368976
+    },
+    {
+     "MB": 64,
+     "empty_s": 8.749999995671942e-07,
+     "zero_s": 0.0008192500000001601,
+     "zero_med_s": 0.0008689590000008351,
+     "rw_s": 0.0014902499999998042,
+     "zero_GBps": 76.28928898381176,
+     "rw_GBps": 83.87854386848946
+    },
+    {
+     "MB": 256,
+     "empty_s": 7.909999997224304e-07,
+     "zero_s": 0.002731332999999836,
+     "zero_med_s": 0.0028801669999998225,
+     "rw_s": 0.0053278329999999485,
+     "zero_GBps": 91.53039925926828,
+     "rw_GBps": 93.8467853628304
+    },
+    {
+     "MB": 1024,
+     "empty_s": 7.919999998051708e-07,
+     "zero_s": 0.010402416999999886,
+     "zero_med_s": 0.011061917000000143,
+     "rw_s": 0.020851792000000202,
+     "zero_GBps": 96.13150482238993,
+     "rw_GBps": 95.91501775962377
+    }
+   ],
+   "gather": [
+    {
+     "n_src": 65536,
+     "threads": 16777216,
+     "gather_raw": 0.0021750420000010706,
+     "gather_chk": 0.0017425000000006463,
+     "gather_clamp": 0.0017117920000000453,
+     "check_ok": true
+    },
+    {
+     "n_src": 16777216,
+     "threads": 16777216,
+     "gather_raw": 0.012897957999999932,
+     "gather_chk": 0.012881542000000579,
+     "gather_clamp": 0.012915624999999764,
+     "check_ok": true
+    }
+   ],
+   "chase": [
+    {
+     "n": 4096,
+     "threads": 65536,
+     "steps": 256,
+     "chase_raw": 0.0005271249999996286,
+     "chase_chk": 0.0005276670000000649
+    },
+    {
+     "n": 4194304,
+     "threads": 65536,
+     "steps": 256,
+     "chase_raw": 0.008566249999999442,
+     "chase_chk": 0.008525166000000084
+    }
+   ],
+   "threadgroup": [
+    {
+     "reps": 16,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.001616709000000327,
+     "tg_zero": 0.001741374999999934
+    },
+    {
+     "reps": 64,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.00220583399999974,
+     "tg_zero": 0.002322500000000005
+    },
+    {
+     "reps": 256,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.004589250000000433,
+     "tg_zero": 0.0047246670000014035
+    },
+    {
+     "reps": 1024,
+     "groups": 4096,
+     "tg_bytes": 32768,
+     "tg_raw": 0.014084042000000352,
+     "tg_zero": 0.014312958999999736
+    }
+   ],
+   "load_end": 1.8828125
+  }
+ ],
+ "nvd": {
+  "NVIDIA GPU display driver": {
+   "phrase": "GPU Display Driver",
+   "n": 336,
+   "years": {
+    "2016": 31,
+    "2017": 47,
+    "2018": 7,
+    "2019": 21,
+    "2020": 12,
+    "2021": 21,
+    "2022": 49,
+    "2023": 25,
+    "2024": 15,
+    "2025": 8,
+    "2026": 100
+   },
+   "top_cwe": [
+    [
+     "CWE-476",
+     46
+    ],
+    [
+     "CWE-125",
+     34
+    ],
+    [
+     "CWE-787",
+     34
+    ],
+    [
+     "CWE-20",
+     29
+    ],
+    [
+     "CWE-119",
+     17
+    ],
+    [
+     "CWE-264",
+     16
+    ],
+    [
+     "CWE-416",
+     16
+    ],
+    [
+     "CWE-190",
+     13
+    ]
+   ],
+   "groups": [
+    [
+     "other",
+     55
+    ],
+    [
+     "null dereference",
+     46
+    ],
+    [
+     "access control",
+     40
+    ],
+    [
+     "out-of-bounds read",
+     34
+    ],
+    [
+     "out-of-bounds write",
+     34
+    ],
+    [
+     "input validation",
+     29
+    ],
+    [
+     "memory bounds (generic)",
+     19
+    ],
+    [
+     "no CWE",
+     17
+    ],
+    [
+     "use after free",
+     16
+    ],
+    [
+     "integer overflow",
+     15
+    ],
+    [
+     "improper index validation",
+     12
+    ],
+    [
+     "search path",
+     7
+    ],
+    [
+     "untrusted pointer dereference",
+     7
+    ],
+    [
+     "information exposure",
+     6
+    ],
+    [
+     "link following",
+     4
+    ],
+    [
+     "resource leak / DoS",
+     4
+    ],
+    [
+     "race / TOCTOU",
+     3
+    ],
+    [
+     "uninitialized resource",
+     2
+    ]
+   ],
+   "severity": {
+    "HIGH": 208,
+    "MEDIUM": 121,
+    "CRITICAL": 2,
+    "LOW": 5
+   }
+  },
+  "NVIDIA vGPU software": {
+   "phrase": "vGPU",
+   "n": 96,
+   "years": {
+    "2015": 2,
+    "2019": 1,
+    "2020": 15,
+    "2021": 31,
+    "2022": 9,
+    "2023": 4,
+    "2024": 8,
+    "2025": 9,
+    "2026": 17
+   },
+   "top_cwe": [
+    [
+     "CWE-20",
+     11
+    ],
+    [
+     "CWE-476",
+     10
+    ],
+    [
+     "CWE-125",
+     9
+    ],
+    [
+     "CWE-787",
+     7
+    ],
+    [
+     "CWE-1284",
+     5
+    ],
+    [
+     "CWE-416",
+     4
+    ],
+    [
+     "CWE-120",
+     4
+    ],
+    [
+     "CWE-459",
+     3
+    ]
+   ],
+   "groups": [
+    [
+     "other",
+     26
+    ],
+    [
+     "access control",
+     11
+    ],
+    [
+     "input validation",
+     11
+    ],
+    [
+     "null dereference",
+     10
+    ],
+    [
+     "out-of-bounds read",
+     9
+    ],
+    [
+     "out-of-bounds write",
+     7
+    ],
+    [
+     "memory bounds (generic)",
+     6
+    ],
+    [
+     "use after free",
+     4
+    ],
+    [
+     "resource leak / DoS",
+     4
+    ],
+    [
+     "no CWE",
+     3
+    ],
+    [
+     "improper index validation",
+     2
+    ],
+    [
+     "race / TOCTOU",
+     2
+    ],
+    [
+     "integer overflow",
+     2
+    ],
+    [
+     "information exposure",
+     1
+    ],
+    [
+     "untrusted pointer dereference",
+     1
+    ]
+   ],
+   "severity": {
+    "none": 2,
+    "MEDIUM": 34,
+    "HIGH": 59,
+    "LOW": 1
+   }
+  },
+  "NVIDIA Container Toolkit": {
+   "phrase": "NVIDIA Container Toolkit",
+   "n": 10,
+   "years": {
+    "2024": 3,
+    "2025": 6,
+    "2026": 1
+   },
+   "top_cwe": [
+    [
+     "CWE-367",
+     4
+    ],
+    [
+     "CWE-653",
+     3
+    ],
+    [
+     "CWE-61",
+     1
+    ],
+    [
+     "CWE-426",
+     1
+    ],
+    [
+     "CWE-59",
+     1
+    ]
+   ],
+   "groups": [
+    [
+     "race / TOCTOU",
+     4
+    ],
+    [
+     "other",
+     4
+    ],
+    [
+     "search path",
+     1
+    ],
+    [
+     "link following",
+     1
+    ]
+   ],
+   "severity": {
+    "CRITICAL": 2,
+    "MEDIUM": 3,
+    "HIGH": 5
+   }
+  },
+  "Arm Mali GPU kernel driver": {
+   "phrase": "GPU Kernel Driver",
+   "n": 52,
+   "years": {
+    "2021": 3,
+    "2022": 10,
+    "2023": 8,
+    "2024": 13,
+    "2025": 10,
+    "2026": 8
+   },
+   "top_cwe": [
+    [
+     "CWE-416",
+     39
+    ],
+    [
+     "CWE-787",
+     3
+    ],
+    [
+     "CWE-119",
+     2
+    ],
+    [
+     "CWE-200",
+     2
+    ],
+    [
+     "CWE-123",
+     1
+    ],
+    [
+     "CWE-401",
+     1
+    ],
+    [
+     "CWE-835",
+     1
+    ],
+    [
+     "CWE-362",
+     1
+    ]
+   ],
+   "groups": [
+    [
+     "use after free",
+     39
+    ],
+    [
+     "out-of-bounds write",
+     3
+    ],
+    [
+     "memory bounds (generic)",
+     2
+    ],
+    [
+     "no CWE",
+     2
+    ],
+    [
+     "other",
+     2
+    ],
+    [
+     "information exposure",
+     2
+    ],
+    [
+     "resource leak / DoS",
+     1
+    ],
+    [
+     "race / TOCTOU",
+     1
+    ]
+   ],
+   "severity": {
+    "HIGH": 31,
+    "CRITICAL": 3,
+    "MEDIUM": 16,
+    "LOW": 2
+   }
+  },
+  "Intel graphics drivers": {
+   "phrase": "Intel(R) Graphics",
+   "n": 120,
+   "years": {
+    "2019": 32,
+    "2020": 25,
+    "2021": 26,
+    "2024": 7,
+    "2025": 21,
+    "2026": 9
+   },
+   "top_cwe": [
+    [
+     "CWE-20",
+     18
+    ],
+    [
+     "CWE-427",
+     12
+    ],
+    [
+     "CWE-787",
+     10
+    ],
+    [
+     "CWE-119",
+     9
+    ],
+    [
+     "CWE-125",
+     9
+    ],
+    [
+     "CWE-276",
+     7
+    ],
+    [
+     "CWE-476",
+     4
+    ],
+    [
+     "CWE-732",
+     3
+    ]
+   ],
+   "groups": [
+    [
+     "other",
+     23
+    ],
+    [
+     "input validation",
+     18
+    ],
+    [
+     "no CWE",
+     15
+    ],
+    [
+     "search path",
+     12
+    ],
+    [
+     "memory bounds (generic)",
+     11
+    ],
+    [
+     "out-of-bounds write",
+     10
+    ],
+    [
+     "out-of-bounds read",
+     9
+    ],
+    [
+     "access control",
+     7
+    ],
+    [
+     "null dereference",
+     4
+    ],
+    [
+     "use after free",
+     3
+    ],
+    [
+     "integer overflow",
+     3
+    ],
+    [
+     "race / TOCTOU",
+     2
+    ],
+    [
+     "untrusted pointer dereference",
+     2
+    ],
+    [
+     "information exposure",
+     1
+    ],
+    [
+     "link following",
+     1
+    ]
+   ],
+   "severity": {
+    "LOW": 9,
+    "MEDIUM": 64,
+    "HIGH": 41,
+    "none": 6
+   }
+  },
+  "AMD graphics drivers": {
+   "phrase": "Graphics Driver",
+   "n": 30,
+   "years": {
+    "2020": 1,
+    "2021": 23,
+    "2025": 2,
+    "2026": 4
+   },
+   "top_cwe": [
+    [
+     "CWE-787",
+     12
+    ],
+    [
+     "CWE-20",
+     4
+    ],
+    [
+     "CWE-125",
+     3
+    ],
+    [
+     "CWE-763",
+     2
+    ],
+    [
+     "CWE-200",
+     1
+    ],
+    [
+     "CWE-416",
+     1
+    ],
+    [
+     "CWE-129",
+     1
+    ],
+    [
+     "CWE-822",
+     1
+    ]
+   ],
+   "groups": [
+    [
+     "out-of-bounds write",
+     12
+    ],
+    [
+     "no CWE",
+     5
+    ],
+    [
+     "input validation",
+     4
+    ],
+    [
+     "out-of-bounds read",
+     3
+    ],
+    [
+     "other",
+     2
+    ],
+    [
+     "information exposure",
+     1
+    ],
+    [
+     "use after free",
+     1
+    ],
+    [
+     "improper index validation",
+     1
+    ],
+    [
+     "untrusted pointer dereference",
+     1
+    ],
+    [
+     "integer overflow",
+     1
+    ]
+   ],
+   "severity": {
+    "CRITICAL": 1,
+    "HIGH": 19,
+    "MEDIUM": 7,
+    "LOW": 1,
+    "none": 2
+   }
+  }
+ }
+}
