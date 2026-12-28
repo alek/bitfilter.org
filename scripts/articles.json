@@ -546,6 +546,12 @@
    "number": 7,
    "title": "GPU security in 2026: what CPUs learned and GPUs skipped, memory-unsafe kernels, leftover memory, side channels, Rowhammer in GDDR, drivers and container toolkits, shared and confidential GPUs, and what it costs to catch up",
    "date": "December 26, 2026"
+  },
+  {
+   "issue": 7,
+   "number": 8,
+   "title": "Where AI can move the physical sciences: materials, fusion, particles, quantum matter, weather and climate, earthquakes and floods, the sky, simulation and chip design, what has been verified, what was overclaimed, and where the bottlenecks are",
+   "date": "December 28, 2026"
   }
  ]
 }
