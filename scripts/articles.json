@@ -552,6 +552,12 @@
    "number": 8,
    "title": "Where AI can move the physical sciences: materials, fusion, particles, quantum matter, weather and climate, earthquakes and floods, the sky, simulation and chip design, what has been verified, what was overclaimed, and where the bottlenecks are",
    "date": "December 28, 2026"
+  },
+  {
+   "issue": 7,
+   "number": 9,
+   "title": "Reading TorchCAD from zero: the prerequisites for a differentiable implicit CAD kernel, from floating point, curvature and NURBS to B-rep, CSG, signed distance fields, persistent naming, meshing and tolerancing, and how it differs from Parasolid, Open CASCADE and the other kernels",
+   "date": "December 28, 2026"
   }
  ]
 }
