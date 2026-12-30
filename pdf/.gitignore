@@ -1,0 +1,4 @@
+build/
+__pycache__/
+# 88 MB: copied to the server by scripts/deploy.sh
+bitfilter.pdf

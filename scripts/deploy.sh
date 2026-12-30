@@ -16,6 +16,11 @@ if [ -n "$(git status --porcelain --untracked-files=no)" ]; then
   exit 1
 fi
 git push -q origin main
+# The PDF edition (pdf/src/build.py) is too big for git, so it is copied straight to the server, when it changed.
+if [ -f pdf/bitfilter.pdf ]; then
+  ssh "$HOST" 'mkdir -p ~/bitfilter.org/pdf'
+  rsync -t pdf/bitfilter.pdf "$HOST:bitfilter.org/pdf/bitfilter.pdf"
+fi
 before=$(ssh "$HOST" 'cd ~/bitfilter.org && git rev-parse HEAD')
 ssh "$HOST" 'cd ~/bitfilter.org && git pull -q --ff-only origin main'
 # The search index is generated, not committed: rebuild it on the server (the model downloads once, then is reused).
